@@ -2,6 +2,23 @@
 
 Research prototype for evaluating historical-evidence updates in streaming video understanding. Intended research direction: CVPR. This repository does **not** establish a novel streaming-specific failure or contain a finished benchmark.
 
+## ECHO: Evidence-Constrained Historical Operations
+
+A proposed VLM inference-time harness for retrospective visual revision: arrival-only evidence access, blind perception, order-balanced event binding, versioned single-slot transactions, and a bounded model-directed tool loop.
+
+- [Architecture, motivation, tool SDK and experimental plan](docs/RETROSPECTIVE_HARNESS.md)
+- [Implementation](stream_eval/revision_harness/)
+- [Regression tests](tests/test_revision_harness.py)
+
+Run the controlled HoloAssist pilot using a local VLM:
+
+```bash
+pip install -e ".[dev,vlm]"
+python -m stream_eval.revision_harness --model Qwen/Qwen2-VL-2B-Instruct --output scratch/echo_pilot.json
+```
+
+This is an engineering prototype, not evidence of improved real-model accuracy or established novelty.
+
 ## Streaming Agent Environment (`stream_eval`)
 
 The repository includes a modular, extensible **Agent Environment** for running streaming video evaluation experiments.
