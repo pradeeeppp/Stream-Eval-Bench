@@ -49,6 +49,7 @@ flowchart LR
 - ingest: immutable media-content digest, capture interval, arrival watermark.
 - search: considers only arrived anchor packets whose supplied intervals overlap.
 - inspect: isolated raw media interpretation, no prior generated state.
+- inspect_region: active zoom on one arrived image using normalized bounds; the planner may request a region and verify it against a padded crop. Original media hashes and crop coordinates make the operation replayable. This is a candidate mitigation for small visual details, not a guarantee of perception.
 - bind: compare incoming media against arrived anchors, reverse candidate order
   on the check; accept explicit unknown.
 - verify: require binding and value agreement, mint a versioned receipt.
@@ -56,10 +57,10 @@ flowchart LR
   only the selected record. Unrelated slots cannot be overwritten by a transaction.
 - state: read the flattened belief ledger. Trace records raw calls, rejection,
   duration, packet digests and before/after values.
-- agentic_revise: model chooses search/inspect/verify/commit/finish via JSON.
+- agentic_revise: model chooses search/inspect/inspect_region/verify/commit/finish via JSON.
   No arbitrary generated Python execution; the only exposed mutation is commit.
 - evaluate: arrival-only delivery, final and target accuracy, non-target accuracy,
-  coverage, call count, gate qualification. Expected answers stay evaluator-side.
+  coverage, last-arrival justified correction and collateral corruption, false non-target changes, call count, gate qualification. Expected answers stay evaluator-side.
 
 A receipt is a consistency check, not a ground-truth certificate. Greedy repeated
 reads may agree while wrong; same-model checks are not independent. Incorrect

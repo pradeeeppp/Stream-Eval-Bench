@@ -14,8 +14,8 @@ def agentic_revise(sdk, packet_id, max_steps=6):
     for _ in range(max_steps):
         try:
             action = sdk._ask("plan", "Choose one JSON action for the current packet. "
-                              "Tools: search, inspect(event_id), verify(event_id), "
-                              "commit(receipt_id), finish. Use action and named arguments only. "
+                              "Tools: search, inspect(event_id), inspect_region(event_id,box), verify(event_id) or verify(event_id,box), "
+                              "commit(receipt_id), finish. box is normalized [x1,y1,x2,y2]. Use action and named arguments only. "
                               "Candidates: " + json.dumps(candidates) +
                               ". Feedback: " + json.dumps(feedback), [sdk._packet(packet_id)])
             name = action.get("action")
@@ -25,8 +25,10 @@ def agentic_revise(sdk, packet_id, max_steps=6):
                 result = candidates
             elif name == "inspect" and set(action) == {"action", "event_id"} and action["event_id"] in candidates:
                 result = sdk.inspect(packet_id, sdk.events[action["event_id"]].field)
-            elif name == "verify" and set(action) == {"action", "event_id"}:
-                r = sdk.verify(packet_id, action["event_id"])
+            elif name == "inspect_region" and set(action) == {"action", "event_id", "box"} and action["event_id"] in candidates:
+                result = sdk.inspect_region(packet_id, sdk.events[action["event_id"]].field, action["box"])
+            elif name == "verify" and set(action) in ({"action", "event_id"}, {"action", "event_id", "box"}):
+                r = sdk.verify(packet_id, action["event_id"], box=action.get("box"))
                 result = {"receipt_id": r.receipt_id, "event_id": r.event_id}
             elif name == "commit" and set(action) == {"action", "receipt_id"}:
                 rid = action["receipt_id"]

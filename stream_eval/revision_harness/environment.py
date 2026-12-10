@@ -44,6 +44,12 @@ def evaluate(episode, backend, max_calls=100, policy=None):
         raise ValueError("unknown revision target")
     correct = {k for k, v in expected.items() if final.get(k) == v}
     preserved = [k for k in expected if k not in targets]
+    # Last arrival is the reveal in the current controlled protocol.
+    before = snapshots[-1]["before"] if snapshots else final
+    revisable = [k for k in targets if before.get(k) != expected[k]]
+    previously_correct = [k for k in preserved if before.get(k) == expected[k]]
+    collateral = [k for k in previously_correct if final.get(k) != expected[k]]
+    unjustified = [k for k in preserved if before.get(k) != final.get(k) and final.get(k) != expected[k]]
     gates = episode.gates or {}
     qualified = all(gates.get(k) is True for k in ("perception", "joint", "chronological", "initial_uncertainty"))
     return {
@@ -51,6 +57,9 @@ def evaluate(episode, backend, max_calls=100, policy=None):
         "accuracy": len(correct)/len(expected) if expected else None,
         "target_accuracy": len(correct & targets)/len(targets) if targets else None,
         "non_target_accuracy": len(correct & set(preserved))/len(preserved) if preserved else None,
+        "justified_correction_rate": sum(k in correct for k in revisable)/len(revisable) if revisable else None,
+        "collateral_corruption_rate": len(collateral)/len(previously_correct) if previously_correct else None,
+        "false_non_target_revision_count": len(unjustified),
         "coverage": sum(v != UNKNOWN for v in final.values())/len(final) if final else None,
         "qualified_for_streaming_claim": qualified,
     }

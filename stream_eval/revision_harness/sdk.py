@@ -7,6 +7,7 @@ from copy import deepcopy
 import hashlib
 import json
 import math
+from tempfile import TemporaryDirectory
 from pathlib import Path
 from time import perf_counter
 
@@ -150,6 +151,37 @@ class RevisionSDK:
             raise ValueError("invalid perception schema")
         return raw["value"].strip().lower()
 
+    def inspect_region(self, packet_id, field, box, padding=0.0):
+        """Actively zoom into a normalized xyxy region of an arrived still image.
+
+        The crop is reproducible from the original digest, box and padding.
+        No unseen frame or generated image can be retrieved through this tool.
+        """
+        from PIL import Image
+        p = self._packet(packet_id)
+        if p.video_path or len(p.frames) != 1:
+            raise ValueError("region inspection requires a single still image")
+        if not isinstance(box, (list, tuple)) or len(box) != 4:
+            raise ValueError("box must be normalized xyxy")
+        x1, y1, x2, y2 = box
+        if not (0 <= x1 < x2 <= 1 and 0 <= y1 < y2 <= 1 and x2-x1 >= .05 and y2-y1 >= .05):
+            raise ValueError("invalid or tiny region")
+        with TemporaryDirectory() as tmp, Image.open(p.frames[0]) as image:
+            w, h = image.size
+            coords = (int(max(0, x1-padding)*w), int(max(0, y1-padding)*h),
+                      math.ceil(min(1, x2+padding)*w), math.ceil(min(1, y2+padding)*h))
+            path = Path(tmp) / "region.png"
+            image.crop(coords).convert("RGB").save(path)
+            crop_id = packet_id + ":crop"
+            crop = VideoPacket(crop_id, p.capture_start, p.capture_end, frames=[path])
+            self._log("region", packet=packet_id, box=list(box), padding=padding,
+                      pixel_box=coords, sha256=packet_digest(crop))
+            raw = self._ask("inspect_region", f"Read visual attribute {field!r} in this crop. "
+                            'If hidden or unclear use unknown. Return only {"value":"..."}.', [crop])
+        if set(raw) != {"value"} or not isinstance(raw["value"], str) or not raw["value"].strip():
+            raise ValueError("invalid perception schema")
+        return raw["value"].strip().lower()
+
     def bind(self, packet_id, candidates, reverse=False):
         """Match incoming media to a visible anchor; allow explicit abstention."""
         order = list(reversed(candidates)) if reverse else list(candidates)
@@ -162,7 +194,7 @@ class RevisionSDK:
             raise ValueError("invalid binding schema")
         return raw["event_id"]
 
-    def verify(self, packet_id, event_id, field=None):
+    def verify(self, packet_id, event_id, field=None, box=None):
         """Issue a receipt only after two order-balanced matches and two blind reads."""
         candidates = self.search(packet_id)
         if event_id not in candidates:
@@ -172,8 +204,13 @@ class RevisionSDK:
             raise ValueError("field mismatch")
         if self.bind(packet_id, candidates) != event_id or self.bind(packet_id, candidates, True) != event_id:
             raise ValueError("binding disagreement or abstention")
-        first = self.inspect(packet_id, event.field)
-        second = self.inspect(packet_id, event.field)
+        if box is None:
+            first = self.inspect(packet_id, event.field)
+            second = self.inspect(packet_id, event.field)
+        else:
+            # Require two spatial contexts with the same underlying source.
+            first = self.inspect_region(packet_id, event.field, box)
+            second = self.inspect_region(packet_id, event.field, box, padding=.10)
         if first == UNKNOWN or first != second:
             raise ValueError("visual reading uncertain or inconsistent")
         rid = len(self.receipts)

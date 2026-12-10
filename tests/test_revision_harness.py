@@ -28,6 +28,8 @@ def test_late_revision_and_preservation(scenario):
     assert result["state"] == {"E1":"red","E2":"blue"}
     assert result["snapshots"][-1]["before"]["E2"] == result["snapshots"][-1]["after"]["E2"]
     assert result["accuracy"] == 1
+    assert result["justified_correction_rate"] == 1
+    assert result["collateral_corruption_rate"] == 0
     assert not result["qualified_for_streaming_claim"]
     assert any(x.get("late") for x in result["trace"])
 
@@ -103,3 +105,24 @@ def test_stale_receipt_cannot_be_reused_after_another_commit(scenario):
     s.commit(current.receipt_id, 0)
     with pytest.raises(ValueError, match="stale"):
         s.commit(old.receipt_id, 1)
+
+def test_region_tools(scenario):
+    from PIL import Image
+    events, arrivals = scenario
+    for p in arrivals:
+        Image.new("RGB", (20, 20), "red").save(p.frames[0])
+    def vision(prompt, packets):
+        if "Which anchor" in prompt:
+            return '{"event_id":"E1"}'
+        with Image.open(packets[0].frames[0]) as img:
+            assert img.width <= 20
+            return '{"value":"red"}'
+    s = RevisionSDK(events, vision)
+    s.ingest(arrivals[0])
+    s.ingest(arrivals[-1])
+    with pytest.raises(ValueError, match="tiny"):
+        s.inspect_region("r","color",[0,0,.01,.01])
+    r = s.verify("r","E1",box=[.1,.1,.8,.8])
+    s.commit(r.receipt_id,0)
+    assert s.state()["E1"] == "red"
+    assert len([t for t in s.trace if t["tool"] == "region"]) == 2
