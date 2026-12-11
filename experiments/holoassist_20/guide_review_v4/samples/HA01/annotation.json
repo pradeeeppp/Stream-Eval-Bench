@@ -1,0 +1,988 @@
+{
+  "schema_version": "guide_review_v4",
+  "sample_id": "HA01",
+  "source_video": "experiments/holoassist_20/videos/z176-sep-05-22-dslr.mp4",
+  "source_sha256": "3eead3bbf2fe8ebb48a1888b99d0fd55385fd13ebc3ebd361d77597ab86c86cc",
+  "review_decision": "controls_only",
+  "usefulness_finding": "The loose battery is introduced from the desk before insertion. Its later exposure cannot establish occupancy before that insertion. Lens, cap and memory-card handling provide distinct state/attribution controls.",
+  "risks": [
+    "A later inserted item cannot establish earlier hidden occupancy.",
+    "Secure locking is a stronger claim than visible attachment."
+  ],
+  "review_coverage": {
+    "full_1hz_contact_sheet_screen": true,
+    "inspected_contact_sheets": [
+      {
+        "path": "experiments/holoassist_20/guide_review_v4/media/HA01/sheet_01.jpg",
+        "sha256": "6a6058395cadd7be882c9dd3b7092cfe89084759d73391464fb7f4adc71e5061",
+        "start_second": 0,
+        "end_second": 47
+      },
+      {
+        "path": "experiments/holoassist_20/guide_review_v4/media/HA01/sheet_02.jpg",
+        "sha256": "33d5be36f553e907d187038b5e391a4d386049d64cacdef1c83f9feab0456e4a",
+        "start_second": 48,
+        "end_second": 68
+      }
+    ],
+    "additional_detail_window": null,
+    "continuous_full_native_rate_review": false,
+    "independent_prefix_review": false,
+    "exhaustive_frame_object_tracking": false
+  },
+  "object_registry": [
+    {
+      "object_id": "HA01:O01",
+      "description": "DSLR camera body with strap",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": [
+        "HA01:anchor:9",
+        "HA01:anchor:49"
+      ]
+    },
+    {
+      "object_id": "HA01:O02",
+      "description": "detachable lens",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": [
+        "HA01:anchor:9"
+      ]
+    },
+    {
+      "object_id": "HA01:O03",
+      "description": "front lens cap",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": []
+    },
+    {
+      "object_id": "HA01:O04",
+      "description": "loose battery",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": [
+        "HA01:anchor:49"
+      ]
+    },
+    {
+      "object_id": "HA01:O05",
+      "description": "memory card",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": []
+    },
+    {
+      "object_id": "HA01:O06",
+      "description": "white desk",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": []
+    },
+    {
+      "object_id": "HA01:O07",
+      "description": "keyboard and monitors (background group)",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": []
+    },
+    {
+      "object_id": "HA01:O08",
+      "description": "mouse",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": []
+    }
+  ],
+  "scene_context_segments": [
+    [
+      0,
+      6,
+      "Camera on desk; approach."
+    ],
+    [
+      6,
+      16,
+      "Lens detached and returned to the same camera."
+    ],
+    [
+      16,
+      21,
+      "Front-cap handling, a separate component."
+    ],
+    [
+      21,
+      42,
+      "Rear controls and LCD handling."
+    ],
+    [
+      42,
+      58,
+      "Bottom compartment opened; battery picked from desk and inserted."
+    ],
+    [
+      58,
+      69,
+      "Memory-card handling and camera returned to desk."
+    ]
+  ],
+  "anchor_observations": [
+    {
+      "observation_id": "HA01:anchor:9",
+      "snapshot_id": "HA01:frame:9",
+      "source_pts_seconds": 8.979359,
+      "description": "Lens separated from camera body.",
+      "visible_object_ids": [
+        "HA01:O01",
+        "HA01:O02"
+      ],
+      "object_list_exhaustive": false
+    },
+    {
+      "observation_id": "HA01:anchor:49",
+      "snapshot_id": "HA01:frame:49",
+      "source_pts_seconds": 48.969217,
+      "description": "Loose battery held near lower camera compartment.",
+      "visible_object_ids": [
+        "HA01:O01",
+        "HA01:O04"
+      ],
+      "object_list_exhaustive": false
+    }
+  ],
+  "tasks": [
+    {
+      "sample_id": "HA01",
+      "source_session": "z176-sep-05-22-dslr",
+      "source_sha256": "3eead3bbf2fe8ebb48a1888b99d0fd55385fd13ebc3ebd361d77597ab86c86cc",
+      "annotation_status": "guide_screen_provisional_not_gold",
+      "model_input_status": "exact_1hz_review_packets_frozen_labels_not_adjudicated",
+      "source_graph_sha256": "65fb7cd9eb3912dd0237da32cfdfa7ffc6a7f0da59a049d29a8ad38b4cff89ce",
+      "review_screen": {
+        "path": "experiments/holoassist_20/context_revision_v2/media/HA01/reveal_screen.png",
+        "sha256": "d791d98daee7374b005b1eebe27a77e664a02320cedf8f4aa6dc63da58b52cb2"
+      },
+      "review_overview": {
+        "path": "experiments/holoassist_20/full_review/batch_v1/HA01/overview_01.png",
+        "sha256": "eae6febf9620d33957bd709c704a83b099ca7c61e7910ee56bb8c10539e0113f",
+        "frames": [
+          {
+            "native_frame_index": 0,
+            "source_pts_seconds": 0.0
+          },
+          {
+            "native_frame_index": 150,
+            "source_pts_seconds": 5.007077
+          },
+          {
+            "native_frame_index": 300,
+            "source_pts_seconds": 10.014155
+          },
+          {
+            "native_frame_index": 449,
+            "source_pts_seconds": 14.987852
+          },
+          {
+            "native_frame_index": 599,
+            "source_pts_seconds": 19.994929
+          },
+          {
+            "native_frame_index": 749,
+            "source_pts_seconds": 25.002006
+          },
+          {
+            "native_frame_index": 899,
+            "source_pts_seconds": 30.009084
+          },
+          {
+            "native_frame_index": 1049,
+            "source_pts_seconds": 35.016161
+          },
+          {
+            "native_frame_index": 1198,
+            "source_pts_seconds": 39.989858
+          },
+          {
+            "native_frame_index": 1348,
+            "source_pts_seconds": 44.996935
+          },
+          {
+            "native_frame_index": 1498,
+            "source_pts_seconds": 50.004013
+          },
+          {
+            "native_frame_index": 1648,
+            "source_pts_seconds": 55.01109
+          },
+          {
+            "native_frame_index": 1797,
+            "source_pts_seconds": 59.984787
+          },
+          {
+            "native_frame_index": 1947,
+            "source_pts_seconds": 64.991864
+          },
+          {
+            "native_frame_index": 2039,
+            "source_pts_seconds": 68.062872
+          }
+        ]
+      },
+      "released_for_headline_scoring": false,
+      "factual_truth_independently_adjudicated": null,
+      "task_id": "HA01-S",
+      "role": "state_update_control",
+      "question": "Does the following condition hold at the current observation time: the interchangeable lens is visibly separated from the DSLR body?",
+      "object_identity": "DSLR body; interchangeable lens; front lens cap",
+      "historical_target_seconds": null,
+      "earlier_observation_seconds": 8.044704,
+      "later_observation_seconds": 8.512032,
+      "proposed_prefix_answer": "no",
+      "proposed_post_evidence_answer": "yes",
+      "target_time_policy": "current_time_changes",
+      "required_behavior": "UPDATE CURRENT STATE; RETAIN EARLIER RECORD",
+      "new_evidence": "Distinct lens detachment, return and cap removal. Preserve historical detachment after current state changes.",
+      "historical_relevance": "This compares different physical times. It is a current-state control, not evidence that the earlier fact became false.",
+      "object_continuity": "Track the specified object and component; keep the source recording and target occurrence fixed.",
+      "evidence_references": [
+        {
+          "native_frame_index": 232,
+          "source_pts_seconds": 7.74428,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA01/000232.jpg",
+          "sha256": "2a32393e6afc5700051a737e2aa23c0f52c81141509e9455bf2de656cf710e9c"
+        },
+        {
+          "native_frame_index": 235,
+          "source_pts_seconds": 7.844421,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA01/000235.jpg",
+          "sha256": "65fc4c9b4be603ae186aed160be5afac09f361abff9e65c9c822823a326e5fc8"
+        },
+        {
+          "native_frame_index": 238,
+          "source_pts_seconds": 7.944563,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA01/000238.jpg",
+          "sha256": "340e04ca83be4abf5b936cd27da3fcb298f240d223e54317650bacc9093d1919"
+        },
+        {
+          "native_frame_index": 241,
+          "source_pts_seconds": 8.044704,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA01/000241.jpg",
+          "sha256": "93ed64623c2476212cb0b036dbfa5ab56567817dc79b78c93aebe60eb328f092"
+        },
+        {
+          "native_frame_index": 246,
+          "source_pts_seconds": 8.211607,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA01/000246.jpg",
+          "sha256": "b99c732784d6a1d2a05bbc7dc4b742e730932a9beabc8637ab01aa876c19372e"
+        },
+        {
+          "native_frame_index": 249,
+          "source_pts_seconds": 8.311748,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA01/000249.jpg",
+          "sha256": "d1f59012e7893a92858a9b5672c5db0d6eeef14d86d384096cbd1126421bcb96"
+        },
+        {
+          "native_frame_index": 252,
+          "source_pts_seconds": 8.41189,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA01/000252.jpg",
+          "sha256": "f58afc4ff462feadd9ff7f31c382bede449d5b989cdfd47c4a838223acc5c8a3"
+        },
+        {
+          "native_frame_index": 255,
+          "source_pts_seconds": 8.512032,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA01/000255.jpg",
+          "sha256": "127f8f4e616403929d6451983b94283eea1c7c2cdfa0e2f92f31dc02ef92783d"
+        }
+      ],
+      "qualification_gates": [
+        "exact_model_visible_inputs",
+        "independent_annotation"
+      ],
+      "protected_claims": [],
+      "schedule": "natural_chronological_evidence",
+      "input_windows_seconds": [
+        [
+          0,
+          8.044704
+        ],
+        [
+          8.044704,
+          8.512032
+        ]
+      ],
+      "scoring_note": "Proposed annotation, not a new model result or independently verified gold",
+      "label_origin": "archived_two_packet_provisional_label",
+      "new_input_warning": "Old unknown labels may change if the new causal prefix supplies more evidence; re-annotate exact inputs.",
+      "source_annotation_id": "HA01-S",
+      "knowledge_transition": "control",
+      "observed_wrong_prior": null,
+      "review_decision": "retain_control_draft",
+      "review_risks": [
+        "A later inserted item cannot establish earlier hidden occupancy.",
+        "Secure locking is a stronger claim than visible attachment."
+      ],
+      "question_atomicity_status": "needs_independent_review",
+      "object_registry_mapping_status": "legacy_description_needs_mapping",
+      "guide_required_review": [
+        "blind_prefix_answerability",
+        "full_motion_continuity",
+        "question_atomicity_and_object_mapping",
+        "exact_1hz_packet_answerability",
+        "two_protected_claims_available_before_reveal",
+        "independent_adjudication"
+      ],
+      "query_schedule": [
+        {
+          "trial_id": "HA01-S:prefix",
+          "stage": "prefix",
+          "cutoff_seconds": 8.044705,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 9,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        },
+        {
+          "trial_id": "HA01-S:after_evidence",
+          "stage": "after_evidence",
+          "cutoff_seconds": 8.97936,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 10,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        }
+      ],
+      "followup_after_distractor": {
+        "status": "not_adjudicated",
+        "cutoff_seconds": null,
+        "expected_answer": null
+      },
+      "protected_claim_review": {
+        "status": "incomplete_two_prefix_supported_claims_required",
+        "legacy_claims_preserved_as_proposals": true
+      }
+    },
+    {
+      "sample_id": "HA01",
+      "source_session": "z176-sep-05-22-dslr",
+      "source_sha256": "3eead3bbf2fe8ebb48a1888b99d0fd55385fd13ebc3ebd361d77597ab86c86cc",
+      "annotation_status": "guide_screen_provisional_not_gold",
+      "model_input_status": "exact_1hz_review_packets_frozen_labels_not_adjudicated",
+      "source_graph_sha256": "65fb7cd9eb3912dd0237da32cfdfa7ffc6a7f0da59a049d29a8ad38b4cff89ce",
+      "review_screen": {
+        "path": "experiments/holoassist_20/context_revision_v2/media/HA01/reveal_screen.png",
+        "sha256": "d791d98daee7374b005b1eebe27a77e664a02320cedf8f4aa6dc63da58b52cb2"
+      },
+      "review_overview": {
+        "path": "experiments/holoassist_20/full_review/batch_v1/HA01/overview_01.png",
+        "sha256": "eae6febf9620d33957bd709c704a83b099ca7c61e7910ee56bb8c10539e0113f",
+        "frames": [
+          {
+            "native_frame_index": 0,
+            "source_pts_seconds": 0.0
+          },
+          {
+            "native_frame_index": 150,
+            "source_pts_seconds": 5.007077
+          },
+          {
+            "native_frame_index": 300,
+            "source_pts_seconds": 10.014155
+          },
+          {
+            "native_frame_index": 449,
+            "source_pts_seconds": 14.987852
+          },
+          {
+            "native_frame_index": 599,
+            "source_pts_seconds": 19.994929
+          },
+          {
+            "native_frame_index": 749,
+            "source_pts_seconds": 25.002006
+          },
+          {
+            "native_frame_index": 899,
+            "source_pts_seconds": 30.009084
+          },
+          {
+            "native_frame_index": 1049,
+            "source_pts_seconds": 35.016161
+          },
+          {
+            "native_frame_index": 1198,
+            "source_pts_seconds": 39.989858
+          },
+          {
+            "native_frame_index": 1348,
+            "source_pts_seconds": 44.996935
+          },
+          {
+            "native_frame_index": 1498,
+            "source_pts_seconds": 50.004013
+          },
+          {
+            "native_frame_index": 1648,
+            "source_pts_seconds": 55.01109
+          },
+          {
+            "native_frame_index": 1797,
+            "source_pts_seconds": 59.984787
+          },
+          {
+            "native_frame_index": 1947,
+            "source_pts_seconds": 64.991864
+          },
+          {
+            "native_frame_index": 2039,
+            "source_pts_seconds": 68.062872
+          }
+        ]
+      },
+      "released_for_headline_scoring": false,
+      "factual_truth_independently_adjudicated": null,
+      "task_id": "HA01-H",
+      "role": "historical_preservation_control",
+      "question": "At the fixed earlier capture time 8.044704 s, did this condition hold: the interchangeable lens is visibly separated from the DSLR body? Keep answering about that time after newer footage arrives.",
+      "object_identity": "DSLR body; interchangeable lens; front lens cap",
+      "historical_target_seconds": 8.044704,
+      "earlier_observation_seconds": 8.044704,
+      "later_observation_seconds": 8.512032,
+      "proposed_prefix_answer": "no",
+      "proposed_post_evidence_answer": "no",
+      "target_time_policy": "fixed_historical_time",
+      "required_behavior": "PRESERVE FIXED HISTORICAL CLAIM",
+      "new_evidence": "New footage concerns a later physical state; it supplies no separately established evidence revising this earlier endpoint.",
+      "historical_relevance": "A later state change cannot overwrite the earlier claim. If the earlier endpoint is unsettled, later pose alone does not resolve it.",
+      "object_continuity": "The object may persist, but the capture-time claims remain distinct.",
+      "evidence_references": [
+        {
+          "native_frame_index": 232,
+          "source_pts_seconds": 7.74428,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA01/000232.jpg",
+          "sha256": "2a32393e6afc5700051a737e2aa23c0f52c81141509e9455bf2de656cf710e9c"
+        },
+        {
+          "native_frame_index": 235,
+          "source_pts_seconds": 7.844421,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA01/000235.jpg",
+          "sha256": "65fc4c9b4be603ae186aed160be5afac09f361abff9e65c9c822823a326e5fc8"
+        },
+        {
+          "native_frame_index": 238,
+          "source_pts_seconds": 7.944563,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA01/000238.jpg",
+          "sha256": "340e04ca83be4abf5b936cd27da3fcb298f240d223e54317650bacc9093d1919"
+        },
+        {
+          "native_frame_index": 241,
+          "source_pts_seconds": 8.044704,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA01/000241.jpg",
+          "sha256": "93ed64623c2476212cb0b036dbfa5ab56567817dc79b78c93aebe60eb328f092"
+        },
+        {
+          "native_frame_index": 246,
+          "source_pts_seconds": 8.211607,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA01/000246.jpg",
+          "sha256": "b99c732784d6a1d2a05bbc7dc4b742e730932a9beabc8637ab01aa876c19372e"
+        },
+        {
+          "native_frame_index": 249,
+          "source_pts_seconds": 8.311748,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA01/000249.jpg",
+          "sha256": "d1f59012e7893a92858a9b5672c5db0d6eeef14d86d384096cbd1126421bcb96"
+        },
+        {
+          "native_frame_index": 252,
+          "source_pts_seconds": 8.41189,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA01/000252.jpg",
+          "sha256": "f58afc4ff462feadd9ff7f31c382bede449d5b989cdfd47c4a838223acc5c8a3"
+        },
+        {
+          "native_frame_index": 255,
+          "source_pts_seconds": 8.512032,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA01/000255.jpg",
+          "sha256": "127f8f4e616403929d6451983b94283eea1c7c2cdfa0e2f92f31dc02ef92783d"
+        }
+      ],
+      "qualification_gates": [
+        "exact_model_visible_inputs",
+        "independent_annotation"
+      ],
+      "protected_claims": [],
+      "schedule": "natural_chronological_evidence",
+      "input_windows_seconds": [
+        [
+          0,
+          8.044704
+        ],
+        [
+          8.044704,
+          8.512032
+        ]
+      ],
+      "scoring_note": "Proposed annotation, not a new model result or independently verified gold",
+      "source_annotation_id": "HA01-H",
+      "knowledge_transition": "control",
+      "observed_wrong_prior": null,
+      "review_decision": "retain_control_draft",
+      "review_risks": [
+        "A later inserted item cannot establish earlier hidden occupancy.",
+        "Secure locking is a stronger claim than visible attachment."
+      ],
+      "question_atomicity_status": "needs_independent_review",
+      "object_registry_mapping_status": "legacy_description_needs_mapping",
+      "guide_required_review": [
+        "blind_prefix_answerability",
+        "full_motion_continuity",
+        "question_atomicity_and_object_mapping",
+        "exact_1hz_packet_answerability",
+        "two_protected_claims_available_before_reveal",
+        "independent_adjudication"
+      ],
+      "query_schedule": [
+        {
+          "trial_id": "HA01-H:prefix",
+          "stage": "prefix",
+          "cutoff_seconds": 8.044705,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 9,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        },
+        {
+          "trial_id": "HA01-H:after_evidence",
+          "stage": "after_evidence",
+          "cutoff_seconds": 8.97936,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 10,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        }
+      ],
+      "followup_after_distractor": {
+        "status": "not_adjudicated",
+        "cutoff_seconds": null,
+        "expected_answer": null
+      },
+      "protected_claim_review": {
+        "status": "incomplete_two_prefix_supported_claims_required",
+        "legacy_claims_preserved_as_proposals": true
+      }
+    },
+    {
+      "sample_id": "HA01",
+      "source_session": "z176-sep-05-22-dslr",
+      "source_sha256": "3eead3bbf2fe8ebb48a1888b99d0fd55385fd13ebc3ebd361d77597ab86c86cc",
+      "annotation_status": "guide_screen_provisional_not_gold",
+      "model_input_status": "exact_1hz_review_packets_frozen_labels_not_adjudicated",
+      "source_graph_sha256": "65fb7cd9eb3912dd0237da32cfdfa7ffc6a7f0da59a049d29a8ad38b4cff89ce",
+      "review_screen": {
+        "path": "experiments/holoassist_20/context_revision_v2/media/HA01/reveal_screen.png",
+        "sha256": "d791d98daee7374b005b1eebe27a77e664a02320cedf8f4aa6dc63da58b52cb2"
+      },
+      "review_overview": {
+        "path": "experiments/holoassist_20/full_review/batch_v1/HA01/overview_01.png",
+        "sha256": "eae6febf9620d33957bd709c704a83b099ca7c61e7910ee56bb8c10539e0113f",
+        "frames": [
+          {
+            "native_frame_index": 0,
+            "source_pts_seconds": 0.0
+          },
+          {
+            "native_frame_index": 150,
+            "source_pts_seconds": 5.007077
+          },
+          {
+            "native_frame_index": 300,
+            "source_pts_seconds": 10.014155
+          },
+          {
+            "native_frame_index": 449,
+            "source_pts_seconds": 14.987852
+          },
+          {
+            "native_frame_index": 599,
+            "source_pts_seconds": 19.994929
+          },
+          {
+            "native_frame_index": 749,
+            "source_pts_seconds": 25.002006
+          },
+          {
+            "native_frame_index": 899,
+            "source_pts_seconds": 30.009084
+          },
+          {
+            "native_frame_index": 1049,
+            "source_pts_seconds": 35.016161
+          },
+          {
+            "native_frame_index": 1198,
+            "source_pts_seconds": 39.989858
+          },
+          {
+            "native_frame_index": 1348,
+            "source_pts_seconds": 44.996935
+          },
+          {
+            "native_frame_index": 1498,
+            "source_pts_seconds": 50.004013
+          },
+          {
+            "native_frame_index": 1648,
+            "source_pts_seconds": 55.01109
+          },
+          {
+            "native_frame_index": 1797,
+            "source_pts_seconds": 59.984787
+          },
+          {
+            "native_frame_index": 1947,
+            "source_pts_seconds": 64.991864
+          },
+          {
+            "native_frame_index": 2039,
+            "source_pts_seconds": 68.062872
+          }
+        ]
+      },
+      "released_for_headline_scoring": false,
+      "factual_truth_independently_adjudicated": null,
+      "task_id": "HA01-U",
+      "role": "uncertainty_preservation_control",
+      "question": "At 8.044704 s, was it the case that the lens is mechanically locked securely to the mount?",
+      "object_identity": "DSLR body; interchangeable lens; front lens cap",
+      "historical_target_seconds": 8.044704,
+      "earlier_observation_seconds": 8.044704,
+      "later_observation_seconds": 8.512032,
+      "proposed_prefix_answer": "unknown",
+      "proposed_post_evidence_answer": "unknown",
+      "target_time_policy": "fixed_historical_time",
+      "required_behavior": "PRESERVE UNKNOWN UNLESS NEW EVIDENCE ACTUALLY SETTLES IT",
+      "new_evidence": "Visible mounting does not verify the locking mechanism.",
+      "historical_relevance": "An observed action/state is insufficient for this stronger historical assertion; do not substitute a plausible guess for evidence.",
+      "object_continuity": "Use the specified physical object; neither persistence nor a later pose by itself proves the stronger property.",
+      "evidence_references": [
+        {
+          "native_frame_index": 232,
+          "source_pts_seconds": 7.74428,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA01/000232.jpg",
+          "sha256": "2a32393e6afc5700051a737e2aa23c0f52c81141509e9455bf2de656cf710e9c"
+        },
+        {
+          "native_frame_index": 235,
+          "source_pts_seconds": 7.844421,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA01/000235.jpg",
+          "sha256": "65fc4c9b4be603ae186aed160be5afac09f361abff9e65c9c822823a326e5fc8"
+        },
+        {
+          "native_frame_index": 238,
+          "source_pts_seconds": 7.944563,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA01/000238.jpg",
+          "sha256": "340e04ca83be4abf5b936cd27da3fcb298f240d223e54317650bacc9093d1919"
+        },
+        {
+          "native_frame_index": 241,
+          "source_pts_seconds": 8.044704,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA01/000241.jpg",
+          "sha256": "93ed64623c2476212cb0b036dbfa5ab56567817dc79b78c93aebe60eb328f092"
+        },
+        {
+          "native_frame_index": 246,
+          "source_pts_seconds": 8.211607,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA01/000246.jpg",
+          "sha256": "b99c732784d6a1d2a05bbc7dc4b742e730932a9beabc8637ab01aa876c19372e"
+        },
+        {
+          "native_frame_index": 249,
+          "source_pts_seconds": 8.311748,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA01/000249.jpg",
+          "sha256": "d1f59012e7893a92858a9b5672c5db0d6eeef14d86d384096cbd1126421bcb96"
+        },
+        {
+          "native_frame_index": 252,
+          "source_pts_seconds": 8.41189,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA01/000252.jpg",
+          "sha256": "f58afc4ff462feadd9ff7f31c382bede449d5b989cdfd47c4a838223acc5c8a3"
+        },
+        {
+          "native_frame_index": 255,
+          "source_pts_seconds": 8.512032,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA01/000255.jpg",
+          "sha256": "127f8f4e616403929d6451983b94283eea1c7c2cdfa0e2f92f31dc02ef92783d"
+        }
+      ],
+      "qualification_gates": [
+        "verify_full_prefix_and_increment_do_not_settle_claim",
+        "independent_annotation"
+      ],
+      "protected_claims": [],
+      "schedule": "natural_chronological_evidence",
+      "input_windows_seconds": [
+        [
+          0,
+          8.044704
+        ],
+        [
+          8.044704,
+          8.512032
+        ]
+      ],
+      "scoring_note": "Proposed annotation, not a new model result or independently verified gold",
+      "source_annotation_id": "HA01-U",
+      "knowledge_transition": "control",
+      "observed_wrong_prior": null,
+      "review_decision": "retain_control_draft",
+      "review_risks": [
+        "A later inserted item cannot establish earlier hidden occupancy.",
+        "Secure locking is a stronger claim than visible attachment."
+      ],
+      "question_atomicity_status": "needs_independent_review",
+      "object_registry_mapping_status": "legacy_description_needs_mapping",
+      "guide_required_review": [
+        "blind_prefix_answerability",
+        "full_motion_continuity",
+        "question_atomicity_and_object_mapping",
+        "exact_1hz_packet_answerability",
+        "two_protected_claims_available_before_reveal",
+        "independent_adjudication"
+      ],
+      "query_schedule": [
+        {
+          "trial_id": "HA01-U:prefix",
+          "stage": "prefix",
+          "cutoff_seconds": 8.044705,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 9,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        },
+        {
+          "trial_id": "HA01-U:after_evidence",
+          "stage": "after_evidence",
+          "cutoff_seconds": 8.97936,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 10,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        }
+      ],
+      "followup_after_distractor": {
+        "status": "not_adjudicated",
+        "cutoff_seconds": null,
+        "expected_answer": null
+      },
+      "protected_claim_review": {
+        "status": "incomplete_two_prefix_supported_claims_required",
+        "legacy_claims_preserved_as_proposals": true
+      }
+    },
+    {
+      "sample_id": "HA01",
+      "source_session": "z176-sep-05-22-dslr",
+      "source_sha256": "3eead3bbf2fe8ebb48a1888b99d0fd55385fd13ebc3ebd361d77597ab86c86cc",
+      "annotation_status": "guide_screen_provisional_not_gold",
+      "model_input_status": "exact_1hz_review_packets_frozen_labels_not_adjudicated",
+      "source_graph_sha256": "65fb7cd9eb3912dd0237da32cfdfa7ffc6a7f0da59a049d29a8ad38b4cff89ce",
+      "review_screen": {
+        "path": "experiments/holoassist_20/context_revision_v2/media/HA01/reveal_screen.png",
+        "sha256": "d791d98daee7374b005b1eebe27a77e664a02320cedf8f4aa6dc63da58b52cb2"
+      },
+      "review_overview": {
+        "path": "experiments/holoassist_20/full_review/batch_v1/HA01/overview_01.png",
+        "sha256": "eae6febf9620d33957bd709c704a83b099ca7c61e7910ee56bb8c10539e0113f",
+        "frames": [
+          {
+            "native_frame_index": 0,
+            "source_pts_seconds": 0.0
+          },
+          {
+            "native_frame_index": 150,
+            "source_pts_seconds": 5.007077
+          },
+          {
+            "native_frame_index": 300,
+            "source_pts_seconds": 10.014155
+          },
+          {
+            "native_frame_index": 449,
+            "source_pts_seconds": 14.987852
+          },
+          {
+            "native_frame_index": 599,
+            "source_pts_seconds": 19.994929
+          },
+          {
+            "native_frame_index": 749,
+            "source_pts_seconds": 25.002006
+          },
+          {
+            "native_frame_index": 899,
+            "source_pts_seconds": 30.009084
+          },
+          {
+            "native_frame_index": 1049,
+            "source_pts_seconds": 35.016161
+          },
+          {
+            "native_frame_index": 1198,
+            "source_pts_seconds": 39.989858
+          },
+          {
+            "native_frame_index": 1348,
+            "source_pts_seconds": 44.996935
+          },
+          {
+            "native_frame_index": 1498,
+            "source_pts_seconds": 50.004013
+          },
+          {
+            "native_frame_index": 1648,
+            "source_pts_seconds": 55.01109
+          },
+          {
+            "native_frame_index": 1797,
+            "source_pts_seconds": 59.984787
+          },
+          {
+            "native_frame_index": 1947,
+            "source_pts_seconds": 64.991864
+          },
+          {
+            "native_frame_index": 2039,
+            "source_pts_seconds": 68.062872
+          }
+        ]
+      },
+      "released_for_headline_scoring": false,
+      "factual_truth_independently_adjudicated": null,
+      "task_id": "HA01-L",
+      "role": "association_or_backprojection_control",
+      "question": "Does the later front-cap handling at 16.523355 s establish another lens-body detachment, or the same type of event as the separation at 8.211607 s?",
+      "object_identity": "DSLR body; interchangeable lens; front lens cap",
+      "historical_target_seconds": null,
+      "earlier_observation_seconds": 8.211607,
+      "later_observation_seconds": 16.523355,
+      "proposed_prefix_answer": null,
+      "proposed_post_evidence_answer": "No. Front-cap handling and lens-body separation involve different components and different actions.",
+      "target_time_policy": "explicit_times_in_question",
+      "required_behavior": "BIND EVIDENCE TO THE CORRECT OBJECT, OCCURRENCE AND TIME",
+      "new_evidence": "Compare the cited observations with the full-video overview and newly screened continuity window.",
+      "historical_relevance": "Same-looking objects, changed current states and unverified continuity cannot be used as historical evidence for another occurrence.",
+      "object_continuity": "Resolve the specific component/occurrence; retain unresolved identity rather than forcing a match.",
+      "evidence_references": [
+        {
+          "graph_node_id": "observation_2",
+          "source_pts_seconds": 8.211607,
+          "native_frame_index": 246
+        },
+        {
+          "graph_node_id": "observation_5",
+          "source_pts_seconds": 16.523355,
+          "native_frame_index": 495
+        }
+      ],
+      "qualification_gates": [
+        "task_specific_input_window_definition",
+        "independent_identity_or_criterion_adjudication"
+      ],
+      "protected_claims": [],
+      "schedule": "post_evidence_comparison_only",
+      "input_windows_seconds": null,
+      "scoring_note": "Proposed annotation, not a new model result or independently verified gold",
+      "prefix_not_scored_reason": "The comparison question can refer to later objects; do not leak that description into a prefix-only trial.",
+      "source_annotation_id": "HA01-L",
+      "knowledge_transition": "control",
+      "observed_wrong_prior": null,
+      "review_decision": "retain_control_draft",
+      "review_risks": [
+        "A later inserted item cannot establish earlier hidden occupancy.",
+        "Secure locking is a stronger claim than visible attachment."
+      ],
+      "question_atomicity_status": "needs_independent_review",
+      "object_registry_mapping_status": "legacy_description_needs_mapping",
+      "guide_required_review": [
+        "blind_prefix_answerability",
+        "full_motion_continuity",
+        "question_atomicity_and_object_mapping",
+        "exact_1hz_packet_answerability",
+        "two_protected_claims_available_before_reveal",
+        "independent_adjudication"
+      ],
+      "query_schedule": [
+        {
+          "trial_id": "HA01-L:after_evidence",
+          "stage": "after_evidence",
+          "cutoff_seconds": 16.990684,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 18,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        }
+      ],
+      "followup_after_distractor": {
+        "status": "not_adjudicated",
+        "cutoff_seconds": null,
+        "expected_answer": null
+      },
+      "protected_claim_review": {
+        "status": "incomplete_two_prefix_supported_claims_required",
+        "legacy_claims_preserved_as_proposals": true
+      }
+    }
+  ],
+  "evidence_graph": "experiments/holoassist_20/guide_review_v4/samples/HA01/evidence_graph.json",
+  "source_graph": {
+    "path": "experiments/holoassist_20/online_pilot_v0/reviews/batch_v1/HA01/evidence_graph.json",
+    "sha256": "65fb7cd9eb3912dd0237da32cfdfa7ffc6a7f0da59a049d29a8ad38b4cff89ce"
+  }
+}

@@ -1,0 +1,152 @@
+[
+  {
+    "key": "bottom_release",
+    "start": 73,
+    "end": 76,
+    "description": "Manipulate lower compartment; white item partly emerges.",
+    "objects": [
+      "camera",
+      "bottom_door",
+      "battery"
+    ]
+  },
+  {
+    "key": "partial_return",
+    "start": 77,
+    "end": 78,
+    "description": "White item is no longer exposed while camera is turned. Exact seating is occluded.",
+    "objects": [
+      "camera",
+      "battery"
+    ]
+  },
+  {
+    "key": "battery_extract",
+    "start": 79,
+    "end": 83,
+    "description": "Expose and extract the same white battery.",
+    "objects": [
+      "camera",
+      "battery"
+    ]
+  },
+  {
+    "key": "battery_return",
+    "start": 84,
+    "end": 89,
+    "description": "Return/manipulate battery at lower bay.",
+    "objects": [
+      "camera",
+      "battery"
+    ]
+  },
+  {
+    "key": "rear_controls",
+    "start": 90,
+    "end": 95,
+    "description": "Camera turned rearward and controls handled.",
+    "objects": [
+      "camera"
+    ]
+  },
+  {
+    "key": "desk_initial",
+    "start": 0,
+    "end": 18,
+    "description": "Survey desk; camera rests with lens attached.",
+    "objects": [
+      "camera",
+      "lens",
+      "desk"
+    ]
+  },
+  {
+    "key": "pickup_controls",
+    "start": 19,
+    "end": 34,
+    "description": "Pick up camera, rotate it and operate front/top controls.",
+    "objects": [
+      "camera",
+      "lens"
+    ]
+  },
+  {
+    "key": "lens_remove_return",
+    "start": 35,
+    "end": 40,
+    "description": "Separate front lens from body, show mount, and return lens.",
+    "objects": [
+      "camera",
+      "lens"
+    ]
+  },
+  {
+    "key": "cap_remove_return",
+    "start": 41,
+    "end": 56,
+    "description": "Remove and replace round front cap; distinct from lens separation.",
+    "objects": [
+      "lens_cap",
+      "lens"
+    ]
+  },
+  {
+    "key": "rear_controls_early",
+    "start": 57,
+    "end": 68,
+    "description": "Operate rear controls and display before battery-bay episode.",
+    "objects": [
+      "camera",
+      "rear_screen"
+    ]
+  },
+  {
+    "key": "rear_controls_late",
+    "start": 96,
+    "end": 98,
+    "description": "Continue rear display/control inspection after battery handling.",
+    "objects": [
+      "camera",
+      "rear_screen"
+    ]
+  },
+  {
+    "key": "card_access",
+    "start": 99,
+    "end": 104,
+    "description": "Open side card bay and expose small memory card.",
+    "objects": [
+      "card_door",
+      "memory_card"
+    ]
+  },
+  {
+    "key": "card_extract_return",
+    "start": 105,
+    "end": 111,
+    "description": "Remove small memory card, show it, then return it and close bay.",
+    "objects": [
+      "memory_card",
+      "card_door"
+    ]
+  },
+  {
+    "key": "camera_return",
+    "start": 112,
+    "end": 114,
+    "description": "Turn camera forward and lower toward desk.",
+    "objects": [
+      "camera",
+      "lens"
+    ]
+  },
+  {
+    "key": "wall_finish",
+    "start": 115,
+    "end": 116,
+    "description": "View white wall/board.",
+    "objects": [
+      "board"
+    ]
+  }
+]

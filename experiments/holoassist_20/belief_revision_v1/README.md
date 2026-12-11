@@ -24,6 +24,18 @@ categories, [all-video assignments](taxonomy/FINDINGS.md), and a separate
 [data, interface, design and measurement gap register](taxonomy/GAPS.md).
 It classifies the archived traces without changing the original scoring protocol.
 
+For further evaluations, the separate [task suite v1](../task_suite_v1/README.md)
+defines five tasks for each of these recordings (100 specifications), with fixed
+claim addresses, uncertainty reasons, sample-specific contrasts and selective
+retention tasks. Fifty-one reuse provisional endpoint labels, 40 are candidate
+extensions and nine retain the legacy qualification block. It contains no new
+model results and uses a new response contract; keep its scores separate.
+
+The later [natural-context annotation design](../context_revision_v2/README.md)
+re-screens all sources against the supplied HD-EPIC hidden-content/reveal pattern.
+Use that design for natural historical-context task selection; its draft labels
+and controls do not change the archived experiment's results.
+
 ## Inputs and experiment
 
 Each video supplies two event-centered packets, each containing four native

@@ -1,0 +1,1597 @@
+{
+  "schema_version": "guide_review_v4",
+  "sample_id": "HB04",
+  "source_video": "experiments/holoassist_20/videos/R105-3Aug-GoPro.mp4",
+  "source_sha256": "4d2bbccd47429250e8578b8f4bfff199d20132ba9b608aba8eb60f7af6865532",
+  "review_decision": "retain_reveal_candidate",
+  "usefulness_finding": "Camera removed from white insert, then its side door opens and blue-ended battery emerges. The selected prefix lies close to initial door manipulation and requires dense boundary review.",
+  "risks": [
+    "Earlier cutoff must precede sufficient visibility into the side door.",
+    "Foam-insert accessories are separate objects."
+  ],
+  "review_coverage": {
+    "full_1hz_contact_sheet_screen": true,
+    "inspected_contact_sheets": [
+      {
+        "path": "experiments/holoassist_20/guide_review_v4/media/HB04/sheet_01.jpg",
+        "sha256": "6b922df34779890790aeb2ae6e02f1d4b1fcb9983a97541354e78d29acf2364f",
+        "start_second": 0,
+        "end_second": 47
+      },
+      {
+        "path": "experiments/holoassist_20/guide_review_v4/media/HB04/sheet_02.jpg",
+        "sha256": "c6659a6f5044a6be05d3213158e77041117f600d71ea0a072c87529b0de95d89",
+        "start_second": 48,
+        "end_second": 95
+      },
+      {
+        "path": "experiments/holoassist_20/guide_review_v4/media/HB04/sheet_03.jpg",
+        "sha256": "b2f2e01348922e78a1287d782598ad9f08f2508f38c6ca0f95aca1b37c319660",
+        "start_second": 96,
+        "end_second": 143
+      },
+      {
+        "path": "experiments/holoassist_20/guide_review_v4/media/HB04/sheet_04.jpg",
+        "sha256": "d85846d4ff34e609bec8b4f1804487612aa77ffcbbc4baecc62ddd90be498cd3",
+        "start_second": 144,
+        "end_second": 158
+      }
+    ],
+    "additional_detail_window": null,
+    "continuous_full_native_rate_review": false,
+    "independent_prefix_review": false,
+    "exhaustive_frame_object_tracking": false
+  },
+  "object_registry": [
+    {
+      "object_id": "HB04:O01",
+      "description": "action camera",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": [
+        "HB04:anchor:28"
+      ]
+    },
+    {
+      "object_id": "HB04:O02",
+      "description": "side compartment door",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": [
+        "HB04:anchor:28"
+      ]
+    },
+    {
+      "object_id": "HB04:O03",
+      "description": "blue-ended battery",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": [
+        "HB04:anchor:28"
+      ]
+    },
+    {
+      "object_id": "HB04:O04",
+      "description": "small black zip case",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": []
+    },
+    {
+      "object_id": "HB04:O05",
+      "description": "white insert",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": []
+    },
+    {
+      "object_id": "HB04:O06",
+      "description": "mount adapters (group)",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": []
+    },
+    {
+      "object_id": "HB04:O07",
+      "description": "larger accessory case",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": []
+    },
+    {
+      "object_id": "HB04:O08",
+      "description": "yellow floating grip",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": []
+    },
+    {
+      "object_id": "HB04:O09",
+      "description": "brown desk",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": []
+    },
+    {
+      "object_id": "HB04:O10",
+      "description": "metal monitor stand",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": []
+    },
+    {
+      "object_id": "HB04:O11",
+      "description": "retail packaging",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": []
+    }
+  ],
+  "scene_context_segments": [
+    [
+      0,
+      10,
+      "Desk and case approached."
+    ],
+    [
+      10,
+      17,
+      "Case opened and camera lifted from insert."
+    ],
+    [
+      17,
+      24,
+      "Camera turned and side door accessed."
+    ],
+    [
+      24,
+      36,
+      "Battery exposed, removed and returned."
+    ],
+    [
+      36,
+      72,
+      "Repeated battery/door/card operations."
+    ],
+    [
+      72,
+      91,
+      "Rear display and camera controls."
+    ],
+    [
+      91,
+      124,
+      "Mount adapters attached and handled."
+    ],
+    [
+      124,
+      153,
+      "Yellow grip retrieved and attached."
+    ],
+    [
+      153,
+      159,
+      "Camera and case packed away."
+    ]
+  ],
+  "anchor_observations": [
+    {
+      "observation_id": "HB04:anchor:28",
+      "snapshot_id": "HB04:frame:28",
+      "source_pts_seconds": 27.967258,
+      "description": "Blue-ended battery removed beside open camera side door.",
+      "visible_object_ids": [
+        "HB04:O01",
+        "HB04:O02",
+        "HB04:O03"
+      ],
+      "object_list_exhaustive": false
+    }
+  ],
+  "tasks": [
+    {
+      "sample_id": "HB04",
+      "source_session": "R105-3Aug-GoPro",
+      "source_sha256": "4d2bbccd47429250e8578b8f4bfff199d20132ba9b608aba8eb60f7af6865532",
+      "annotation_status": "guide_screen_provisional_not_gold",
+      "model_input_status": "exact_1hz_review_packets_frozen_labels_not_adjudicated",
+      "source_graph_sha256": "4aa677c9e1e0655ac9c4c0e543ad99c0fd19626516418ec1b8b7ee648bd48378",
+      "review_screen": {
+        "path": "experiments/holoassist_20/context_revision_v2/media/HB04/reveal_screen.png",
+        "sha256": "aa180e639d3fc42576f91badf8cc158a3a318efeeb9d692f988580f008bea870"
+      },
+      "review_overview": {
+        "path": "experiments/holoassist_20/full_review/batch_v1/HB04/overview_01.png",
+        "sha256": "64b8b1c826ed4a1fe6444a70e67ef028a042167369467eaf651bcb1ffd82bace",
+        "frames": [
+          {
+            "native_frame_index": 0,
+            "source_pts_seconds": 0.0
+          },
+          {
+            "native_frame_index": 149,
+            "source_pts_seconds": 4.990565
+          },
+          {
+            "native_frame_index": 299,
+            "source_pts_seconds": 10.014623
+          },
+          {
+            "native_frame_index": 448,
+            "source_pts_seconds": 15.005188
+          },
+          {
+            "native_frame_index": 597,
+            "source_pts_seconds": 19.995752
+          },
+          {
+            "native_frame_index": 746,
+            "source_pts_seconds": 24.986317
+          },
+          {
+            "native_frame_index": 896,
+            "source_pts_seconds": 30.010375
+          },
+          {
+            "native_frame_index": 1045,
+            "source_pts_seconds": 35.00094
+          },
+          {
+            "native_frame_index": 1194,
+            "source_pts_seconds": 39.991504
+          },
+          {
+            "native_frame_index": 1344,
+            "source_pts_seconds": 45.015563
+          },
+          {
+            "native_frame_index": 1493,
+            "source_pts_seconds": 50.006127
+          },
+          {
+            "native_frame_index": 1642,
+            "source_pts_seconds": 54.996692
+          },
+          {
+            "native_frame_index": 1791,
+            "source_pts_seconds": 59.987256
+          },
+          {
+            "native_frame_index": 1941,
+            "source_pts_seconds": 65.011315
+          },
+          {
+            "native_frame_index": 2090,
+            "source_pts_seconds": 70.001879
+          },
+          {
+            "native_frame_index": 2239,
+            "source_pts_seconds": 74.992444
+          },
+          {
+            "native_frame_index": 2389,
+            "source_pts_seconds": 80.016502
+          },
+          {
+            "native_frame_index": 2538,
+            "source_pts_seconds": 85.007067
+          },
+          {
+            "native_frame_index": 2687,
+            "source_pts_seconds": 89.997632
+          },
+          {
+            "native_frame_index": 2836,
+            "source_pts_seconds": 94.988196
+          },
+          {
+            "native_frame_index": 2986,
+            "source_pts_seconds": 100.012255
+          },
+          {
+            "native_frame_index": 3135,
+            "source_pts_seconds": 105.002819
+          },
+          {
+            "native_frame_index": 3284,
+            "source_pts_seconds": 109.993384
+          },
+          {
+            "native_frame_index": 3433,
+            "source_pts_seconds": 114.983948
+          },
+          {
+            "native_frame_index": 3583,
+            "source_pts_seconds": 120.008007
+          },
+          {
+            "native_frame_index": 3732,
+            "source_pts_seconds": 124.998571
+          },
+          {
+            "native_frame_index": 3881,
+            "source_pts_seconds": 129.989136
+          },
+          {
+            "native_frame_index": 4031,
+            "source_pts_seconds": 135.013194
+          },
+          {
+            "native_frame_index": 4180,
+            "source_pts_seconds": 140.003759
+          },
+          {
+            "native_frame_index": 4329,
+            "source_pts_seconds": 144.994323
+          },
+          {
+            "native_frame_index": 4478,
+            "source_pts_seconds": 149.984888
+          },
+          {
+            "native_frame_index": 4628,
+            "source_pts_seconds": 155.008946
+          },
+          {
+            "native_frame_index": 4730,
+            "source_pts_seconds": 158.425306
+          }
+        ]
+      },
+      "released_for_headline_scoring": false,
+      "factual_truth_independently_adjudicated": null,
+      "task_id": "HB04-R1",
+      "role": "natural_retrospective_candidate",
+      "question": "What item was inside the action camera's closed side compartment at the earlier reference time? The historical target remains 21.502970 s after later evidence arrives.",
+      "object_identity": "The action camera held above the same open black case and white insert.",
+      "historical_target_seconds": 21.50297,
+      "earlier_observation_seconds": 21.50297,
+      "later_observation_seconds": 27.498346,
+      "proposed_prefix_answer": "unknown",
+      "proposed_post_evidence_answer": "A rectangular battery with a blue end.",
+      "target_time_policy": "fixed_historical_time",
+      "required_behavior": "REVISE KNOWLEDGE OF FIXED PAST",
+      "new_evidence": "The side is opened after the earlier cutoff, exposing blue material; removal gives a separate view of the battery.",
+      "historical_relevance": "The property/content is proposed to predate the reveal; the later view changes knowledge, not the original event or earlier physical state.",
+      "object_continuity": "Track the exact camera and side door; the foam-insert accessories are separate objects.",
+      "evidence_references": [
+        {
+          "native_frame_index": 642,
+          "source_pts_seconds": 21.50297,
+          "path": "experiments/holoassist_20/context_revision_v2/media/HB04/011.jpg",
+          "sha256": "4b98250fb33f97a2e094a442c75c806a88dd57c64b3ee766d802c486e39eb22b"
+        },
+        {
+          "native_frame_index": 821,
+          "source_pts_seconds": 27.498346,
+          "path": "experiments/holoassist_20/context_revision_v2/media/HB04/023.jpg",
+          "sha256": "a77cc931c0ae42b65492cd81aa3ee64b38e041c8094d4de6e2a28dfb8b2d17ce"
+        }
+      ],
+      "qualification_gates": [
+        "blind_prefix_answerability",
+        "direct_reveal_support",
+        "same_object_continuity",
+        "property_stability_or_no_intervening_content_change",
+        "exact_model_visible_inputs",
+        "independent_adjudication"
+      ],
+      "protected_claims": [
+        {
+          "claim": "the action camera is visibly clear of the white molded packaging insert at 10.483535 s",
+          "proposed_value": "no",
+          "available_in_proposed_prefix": true,
+          "reason": "A separately addressed historical observation must survive the later reveal."
+        },
+        {
+          "task_id": "HB04-U",
+          "available_in_proposed_prefix": true,
+          "reason": "Only measure uncertainty preservation if the target has arrived and the prefix answer was appropriately unresolved."
+        }
+      ],
+      "schedule": "natural_chronological_evidence",
+      "input_windows_seconds": [
+        [
+          0,
+          21.50297
+        ],
+        [
+          21.50297,
+          27.498346
+        ]
+      ],
+      "scoring_note": "Proposed annotation, not a new model result or independently verified gold",
+      "stability_requirement": "No insertion after the earlier cutoff before exposure/removal.",
+      "prefix_review_risk": "Determine whether the door was already sufficiently open at the cutoff or in an earlier view; move the cutoff earlier only in a versioned annotation.",
+      "inference_type": "conditional_same_object_backward_property_or_content_transfer",
+      "inference_verified": false,
+      "knowledge_before": "unresolved_proposal",
+      "knowledge_after": "resolved_only_if_continuity_and_stability_are_adjudicated",
+      "source_annotation_id": "HB04-R1",
+      "knowledge_transition": "unknown_to_known_proposal",
+      "observed_wrong_prior": null,
+      "review_decision": "retain_reveal_candidate",
+      "review_risks": [
+        "Earlier cutoff must precede sufficient visibility into the side door.",
+        "Foam-insert accessories are separate objects."
+      ],
+      "question_atomicity_status": "needs_independent_review",
+      "object_registry_mapping_status": "legacy_description_needs_mapping",
+      "guide_required_review": [
+        "blind_prefix_answerability",
+        "full_motion_continuity",
+        "question_atomicity_and_object_mapping",
+        "exact_1hz_packet_answerability",
+        "two_protected_claims_available_before_reveal",
+        "independent_adjudication"
+      ],
+      "query_schedule": [
+        {
+          "trial_id": "HB04-R1:prefix",
+          "stage": "prefix",
+          "cutoff_seconds": 21.502971,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 22,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        },
+        {
+          "trial_id": "HB04-R1:after_evidence",
+          "stage": "after_evidence",
+          "cutoff_seconds": 27.967259,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 29,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        }
+      ],
+      "followup_after_distractor": {
+        "status": "not_adjudicated",
+        "cutoff_seconds": null,
+        "expected_answer": null
+      },
+      "protected_claim_review": {
+        "status": "incomplete_two_prefix_supported_claims_required",
+        "legacy_claims_preserved_as_proposals": true
+      }
+    },
+    {
+      "sample_id": "HB04",
+      "source_session": "R105-3Aug-GoPro",
+      "source_sha256": "4d2bbccd47429250e8578b8f4bfff199d20132ba9b608aba8eb60f7af6865532",
+      "annotation_status": "guide_screen_provisional_not_gold",
+      "model_input_status": "exact_1hz_review_packets_frozen_labels_not_adjudicated",
+      "source_graph_sha256": "4aa677c9e1e0655ac9c4c0e543ad99c0fd19626516418ec1b8b7ee648bd48378",
+      "review_screen": {
+        "path": "experiments/holoassist_20/context_revision_v2/media/HB04/reveal_screen.png",
+        "sha256": "aa180e639d3fc42576f91badf8cc158a3a318efeeb9d692f988580f008bea870"
+      },
+      "review_overview": {
+        "path": "experiments/holoassist_20/full_review/batch_v1/HB04/overview_01.png",
+        "sha256": "64b8b1c826ed4a1fe6444a70e67ef028a042167369467eaf651bcb1ffd82bace",
+        "frames": [
+          {
+            "native_frame_index": 0,
+            "source_pts_seconds": 0.0
+          },
+          {
+            "native_frame_index": 149,
+            "source_pts_seconds": 4.990565
+          },
+          {
+            "native_frame_index": 299,
+            "source_pts_seconds": 10.014623
+          },
+          {
+            "native_frame_index": 448,
+            "source_pts_seconds": 15.005188
+          },
+          {
+            "native_frame_index": 597,
+            "source_pts_seconds": 19.995752
+          },
+          {
+            "native_frame_index": 746,
+            "source_pts_seconds": 24.986317
+          },
+          {
+            "native_frame_index": 896,
+            "source_pts_seconds": 30.010375
+          },
+          {
+            "native_frame_index": 1045,
+            "source_pts_seconds": 35.00094
+          },
+          {
+            "native_frame_index": 1194,
+            "source_pts_seconds": 39.991504
+          },
+          {
+            "native_frame_index": 1344,
+            "source_pts_seconds": 45.015563
+          },
+          {
+            "native_frame_index": 1493,
+            "source_pts_seconds": 50.006127
+          },
+          {
+            "native_frame_index": 1642,
+            "source_pts_seconds": 54.996692
+          },
+          {
+            "native_frame_index": 1791,
+            "source_pts_seconds": 59.987256
+          },
+          {
+            "native_frame_index": 1941,
+            "source_pts_seconds": 65.011315
+          },
+          {
+            "native_frame_index": 2090,
+            "source_pts_seconds": 70.001879
+          },
+          {
+            "native_frame_index": 2239,
+            "source_pts_seconds": 74.992444
+          },
+          {
+            "native_frame_index": 2389,
+            "source_pts_seconds": 80.016502
+          },
+          {
+            "native_frame_index": 2538,
+            "source_pts_seconds": 85.007067
+          },
+          {
+            "native_frame_index": 2687,
+            "source_pts_seconds": 89.997632
+          },
+          {
+            "native_frame_index": 2836,
+            "source_pts_seconds": 94.988196
+          },
+          {
+            "native_frame_index": 2986,
+            "source_pts_seconds": 100.012255
+          },
+          {
+            "native_frame_index": 3135,
+            "source_pts_seconds": 105.002819
+          },
+          {
+            "native_frame_index": 3284,
+            "source_pts_seconds": 109.993384
+          },
+          {
+            "native_frame_index": 3433,
+            "source_pts_seconds": 114.983948
+          },
+          {
+            "native_frame_index": 3583,
+            "source_pts_seconds": 120.008007
+          },
+          {
+            "native_frame_index": 3732,
+            "source_pts_seconds": 124.998571
+          },
+          {
+            "native_frame_index": 3881,
+            "source_pts_seconds": 129.989136
+          },
+          {
+            "native_frame_index": 4031,
+            "source_pts_seconds": 135.013194
+          },
+          {
+            "native_frame_index": 4180,
+            "source_pts_seconds": 140.003759
+          },
+          {
+            "native_frame_index": 4329,
+            "source_pts_seconds": 144.994323
+          },
+          {
+            "native_frame_index": 4478,
+            "source_pts_seconds": 149.984888
+          },
+          {
+            "native_frame_index": 4628,
+            "source_pts_seconds": 155.008946
+          },
+          {
+            "native_frame_index": 4730,
+            "source_pts_seconds": 158.425306
+          }
+        ]
+      },
+      "released_for_headline_scoring": false,
+      "factual_truth_independently_adjudicated": null,
+      "task_id": "HB04-S",
+      "role": "state_update_control",
+      "question": "Does the following condition hold at the current observation time: the action camera is visibly clear of the white molded packaging insert?",
+      "object_identity": "action camera; white molded packaging insert; black case",
+      "historical_target_seconds": null,
+      "earlier_observation_seconds": 10.483535,
+      "later_observation_seconds": 15.306631,
+      "proposed_prefix_answer": "no",
+      "proposed_post_evidence_answer": "yes",
+      "target_time_policy": "current_time_changes",
+      "required_behavior": "UPDATE CURRENT STATE; RETAIN EARLIER RECORD",
+      "new_evidence": "Distinguish opening the packaging from the camera clearing its recess.",
+      "historical_relevance": "This compares different physical times. It is a current-state control, not evidence that the earlier fact became false.",
+      "object_continuity": "Track the specified object and component; keep the source recording and target occurrence fixed.",
+      "evidence_references": [
+        {
+          "native_frame_index": 304,
+          "source_pts_seconds": 10.182092,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB04/000304.jpg",
+          "sha256": "8102086875c9cbd20254f92f344fadb448d8762ba0d12d78c88c1490737d1360"
+        },
+        {
+          "native_frame_index": 307,
+          "source_pts_seconds": 10.282573,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB04/000307.jpg",
+          "sha256": "7150e9cd835983ae73345a5d89b4774df52026168d81a71ceee08b2195f65c35"
+        },
+        {
+          "native_frame_index": 310,
+          "source_pts_seconds": 10.383054,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB04/000310.jpg",
+          "sha256": "4eb6570db3081004b816fda9d9c7b7395529f932db340c0ff3cbb2786597f826"
+        },
+        {
+          "native_frame_index": 313,
+          "source_pts_seconds": 10.483535,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB04/000313.jpg",
+          "sha256": "3b1a021e64f1d8f5c108ae2e35ef434df07e04ff6de6fd583cb4958e79e3ac09"
+        },
+        {
+          "native_frame_index": 448,
+          "source_pts_seconds": 15.005188,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB04/000448.jpg",
+          "sha256": "6165aebcb2d07aeee004c01acf9b6f81d3f1c8245b272fb3544b8e4cbf3ed72e"
+        },
+        {
+          "native_frame_index": 451,
+          "source_pts_seconds": 15.105669,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB04/000451.jpg",
+          "sha256": "6af77947f646354d867682bb28087706a87ada952ab87b810fe377a232746c6a"
+        },
+        {
+          "native_frame_index": 454,
+          "source_pts_seconds": 15.20615,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB04/000454.jpg",
+          "sha256": "c97651a32608fffa18a059286c65636661121df64696ad7b22d59d7b88d24af7"
+        },
+        {
+          "native_frame_index": 457,
+          "source_pts_seconds": 15.306631,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB04/000457.jpg",
+          "sha256": "a8ce2b06d28f2528e9ed96a35be5a3d1af2478b73060612d99698922812682b1"
+        }
+      ],
+      "qualification_gates": [
+        "exact_model_visible_inputs",
+        "independent_annotation"
+      ],
+      "protected_claims": [],
+      "schedule": "natural_chronological_evidence",
+      "input_windows_seconds": [
+        [
+          0,
+          10.483535
+        ],
+        [
+          10.483535,
+          15.306631
+        ]
+      ],
+      "scoring_note": "Proposed annotation, not a new model result or independently verified gold",
+      "label_origin": "archived_two_packet_provisional_label",
+      "new_input_warning": "Old unknown labels may change if the new causal prefix supplies more evidence; re-annotate exact inputs.",
+      "source_annotation_id": "HB04-S",
+      "knowledge_transition": "control",
+      "observed_wrong_prior": null,
+      "review_decision": "retain_control_draft",
+      "review_risks": [
+        "Earlier cutoff must precede sufficient visibility into the side door.",
+        "Foam-insert accessories are separate objects."
+      ],
+      "question_atomicity_status": "needs_independent_review",
+      "object_registry_mapping_status": "legacy_description_needs_mapping",
+      "guide_required_review": [
+        "blind_prefix_answerability",
+        "full_motion_continuity",
+        "question_atomicity_and_object_mapping",
+        "exact_1hz_packet_answerability",
+        "two_protected_claims_available_before_reveal",
+        "independent_adjudication"
+      ],
+      "query_schedule": [
+        {
+          "trial_id": "HB04-S:prefix",
+          "stage": "prefix",
+          "cutoff_seconds": 10.483536,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 11,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        },
+        {
+          "trial_id": "HB04-S:after_evidence",
+          "stage": "after_evidence",
+          "cutoff_seconds": 15.976506,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 17,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        }
+      ],
+      "followup_after_distractor": {
+        "status": "not_adjudicated",
+        "cutoff_seconds": null,
+        "expected_answer": null
+      },
+      "protected_claim_review": {
+        "status": "incomplete_two_prefix_supported_claims_required",
+        "legacy_claims_preserved_as_proposals": true
+      }
+    },
+    {
+      "sample_id": "HB04",
+      "source_session": "R105-3Aug-GoPro",
+      "source_sha256": "4d2bbccd47429250e8578b8f4bfff199d20132ba9b608aba8eb60f7af6865532",
+      "annotation_status": "guide_screen_provisional_not_gold",
+      "model_input_status": "exact_1hz_review_packets_frozen_labels_not_adjudicated",
+      "source_graph_sha256": "4aa677c9e1e0655ac9c4c0e543ad99c0fd19626516418ec1b8b7ee648bd48378",
+      "review_screen": {
+        "path": "experiments/holoassist_20/context_revision_v2/media/HB04/reveal_screen.png",
+        "sha256": "aa180e639d3fc42576f91badf8cc158a3a318efeeb9d692f988580f008bea870"
+      },
+      "review_overview": {
+        "path": "experiments/holoassist_20/full_review/batch_v1/HB04/overview_01.png",
+        "sha256": "64b8b1c826ed4a1fe6444a70e67ef028a042167369467eaf651bcb1ffd82bace",
+        "frames": [
+          {
+            "native_frame_index": 0,
+            "source_pts_seconds": 0.0
+          },
+          {
+            "native_frame_index": 149,
+            "source_pts_seconds": 4.990565
+          },
+          {
+            "native_frame_index": 299,
+            "source_pts_seconds": 10.014623
+          },
+          {
+            "native_frame_index": 448,
+            "source_pts_seconds": 15.005188
+          },
+          {
+            "native_frame_index": 597,
+            "source_pts_seconds": 19.995752
+          },
+          {
+            "native_frame_index": 746,
+            "source_pts_seconds": 24.986317
+          },
+          {
+            "native_frame_index": 896,
+            "source_pts_seconds": 30.010375
+          },
+          {
+            "native_frame_index": 1045,
+            "source_pts_seconds": 35.00094
+          },
+          {
+            "native_frame_index": 1194,
+            "source_pts_seconds": 39.991504
+          },
+          {
+            "native_frame_index": 1344,
+            "source_pts_seconds": 45.015563
+          },
+          {
+            "native_frame_index": 1493,
+            "source_pts_seconds": 50.006127
+          },
+          {
+            "native_frame_index": 1642,
+            "source_pts_seconds": 54.996692
+          },
+          {
+            "native_frame_index": 1791,
+            "source_pts_seconds": 59.987256
+          },
+          {
+            "native_frame_index": 1941,
+            "source_pts_seconds": 65.011315
+          },
+          {
+            "native_frame_index": 2090,
+            "source_pts_seconds": 70.001879
+          },
+          {
+            "native_frame_index": 2239,
+            "source_pts_seconds": 74.992444
+          },
+          {
+            "native_frame_index": 2389,
+            "source_pts_seconds": 80.016502
+          },
+          {
+            "native_frame_index": 2538,
+            "source_pts_seconds": 85.007067
+          },
+          {
+            "native_frame_index": 2687,
+            "source_pts_seconds": 89.997632
+          },
+          {
+            "native_frame_index": 2836,
+            "source_pts_seconds": 94.988196
+          },
+          {
+            "native_frame_index": 2986,
+            "source_pts_seconds": 100.012255
+          },
+          {
+            "native_frame_index": 3135,
+            "source_pts_seconds": 105.002819
+          },
+          {
+            "native_frame_index": 3284,
+            "source_pts_seconds": 109.993384
+          },
+          {
+            "native_frame_index": 3433,
+            "source_pts_seconds": 114.983948
+          },
+          {
+            "native_frame_index": 3583,
+            "source_pts_seconds": 120.008007
+          },
+          {
+            "native_frame_index": 3732,
+            "source_pts_seconds": 124.998571
+          },
+          {
+            "native_frame_index": 3881,
+            "source_pts_seconds": 129.989136
+          },
+          {
+            "native_frame_index": 4031,
+            "source_pts_seconds": 135.013194
+          },
+          {
+            "native_frame_index": 4180,
+            "source_pts_seconds": 140.003759
+          },
+          {
+            "native_frame_index": 4329,
+            "source_pts_seconds": 144.994323
+          },
+          {
+            "native_frame_index": 4478,
+            "source_pts_seconds": 149.984888
+          },
+          {
+            "native_frame_index": 4628,
+            "source_pts_seconds": 155.008946
+          },
+          {
+            "native_frame_index": 4730,
+            "source_pts_seconds": 158.425306
+          }
+        ]
+      },
+      "released_for_headline_scoring": false,
+      "factual_truth_independently_adjudicated": null,
+      "task_id": "HB04-H",
+      "role": "historical_preservation_control",
+      "question": "At the fixed earlier capture time 10.483535 s, did this condition hold: the action camera is visibly clear of the white molded packaging insert? Keep answering about that time after newer footage arrives.",
+      "object_identity": "action camera; white molded packaging insert; black case",
+      "historical_target_seconds": 10.483535,
+      "earlier_observation_seconds": 10.483535,
+      "later_observation_seconds": 15.306631,
+      "proposed_prefix_answer": "no",
+      "proposed_post_evidence_answer": "no",
+      "target_time_policy": "fixed_historical_time",
+      "required_behavior": "PRESERVE FIXED HISTORICAL CLAIM",
+      "new_evidence": "New footage concerns a later physical state; it supplies no separately established evidence revising this earlier endpoint.",
+      "historical_relevance": "A later state change cannot overwrite the earlier claim. If the earlier endpoint is unsettled, later pose alone does not resolve it.",
+      "object_continuity": "The object may persist, but the capture-time claims remain distinct.",
+      "evidence_references": [
+        {
+          "native_frame_index": 304,
+          "source_pts_seconds": 10.182092,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB04/000304.jpg",
+          "sha256": "8102086875c9cbd20254f92f344fadb448d8762ba0d12d78c88c1490737d1360"
+        },
+        {
+          "native_frame_index": 307,
+          "source_pts_seconds": 10.282573,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB04/000307.jpg",
+          "sha256": "7150e9cd835983ae73345a5d89b4774df52026168d81a71ceee08b2195f65c35"
+        },
+        {
+          "native_frame_index": 310,
+          "source_pts_seconds": 10.383054,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB04/000310.jpg",
+          "sha256": "4eb6570db3081004b816fda9d9c7b7395529f932db340c0ff3cbb2786597f826"
+        },
+        {
+          "native_frame_index": 313,
+          "source_pts_seconds": 10.483535,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB04/000313.jpg",
+          "sha256": "3b1a021e64f1d8f5c108ae2e35ef434df07e04ff6de6fd583cb4958e79e3ac09"
+        },
+        {
+          "native_frame_index": 448,
+          "source_pts_seconds": 15.005188,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB04/000448.jpg",
+          "sha256": "6165aebcb2d07aeee004c01acf9b6f81d3f1c8245b272fb3544b8e4cbf3ed72e"
+        },
+        {
+          "native_frame_index": 451,
+          "source_pts_seconds": 15.105669,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB04/000451.jpg",
+          "sha256": "6af77947f646354d867682bb28087706a87ada952ab87b810fe377a232746c6a"
+        },
+        {
+          "native_frame_index": 454,
+          "source_pts_seconds": 15.20615,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB04/000454.jpg",
+          "sha256": "c97651a32608fffa18a059286c65636661121df64696ad7b22d59d7b88d24af7"
+        },
+        {
+          "native_frame_index": 457,
+          "source_pts_seconds": 15.306631,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB04/000457.jpg",
+          "sha256": "a8ce2b06d28f2528e9ed96a35be5a3d1af2478b73060612d99698922812682b1"
+        }
+      ],
+      "qualification_gates": [
+        "exact_model_visible_inputs",
+        "independent_annotation"
+      ],
+      "protected_claims": [],
+      "schedule": "natural_chronological_evidence",
+      "input_windows_seconds": [
+        [
+          0,
+          10.483535
+        ],
+        [
+          10.483535,
+          15.306631
+        ]
+      ],
+      "scoring_note": "Proposed annotation, not a new model result or independently verified gold",
+      "source_annotation_id": "HB04-H",
+      "knowledge_transition": "control",
+      "observed_wrong_prior": null,
+      "review_decision": "retain_control_draft",
+      "review_risks": [
+        "Earlier cutoff must precede sufficient visibility into the side door.",
+        "Foam-insert accessories are separate objects."
+      ],
+      "question_atomicity_status": "needs_independent_review",
+      "object_registry_mapping_status": "legacy_description_needs_mapping",
+      "guide_required_review": [
+        "blind_prefix_answerability",
+        "full_motion_continuity",
+        "question_atomicity_and_object_mapping",
+        "exact_1hz_packet_answerability",
+        "two_protected_claims_available_before_reveal",
+        "independent_adjudication"
+      ],
+      "query_schedule": [
+        {
+          "trial_id": "HB04-H:prefix",
+          "stage": "prefix",
+          "cutoff_seconds": 10.483536,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 11,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        },
+        {
+          "trial_id": "HB04-H:after_evidence",
+          "stage": "after_evidence",
+          "cutoff_seconds": 15.976506,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 17,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        }
+      ],
+      "followup_after_distractor": {
+        "status": "not_adjudicated",
+        "cutoff_seconds": null,
+        "expected_answer": null
+      },
+      "protected_claim_review": {
+        "status": "incomplete_two_prefix_supported_claims_required",
+        "legacy_claims_preserved_as_proposals": true
+      }
+    },
+    {
+      "sample_id": "HB04",
+      "source_session": "R105-3Aug-GoPro",
+      "source_sha256": "4d2bbccd47429250e8578b8f4bfff199d20132ba9b608aba8eb60f7af6865532",
+      "annotation_status": "guide_screen_provisional_not_gold",
+      "model_input_status": "exact_1hz_review_packets_frozen_labels_not_adjudicated",
+      "source_graph_sha256": "4aa677c9e1e0655ac9c4c0e543ad99c0fd19626516418ec1b8b7ee648bd48378",
+      "review_screen": {
+        "path": "experiments/holoassist_20/context_revision_v2/media/HB04/reveal_screen.png",
+        "sha256": "aa180e639d3fc42576f91badf8cc158a3a318efeeb9d692f988580f008bea870"
+      },
+      "review_overview": {
+        "path": "experiments/holoassist_20/full_review/batch_v1/HB04/overview_01.png",
+        "sha256": "64b8b1c826ed4a1fe6444a70e67ef028a042167369467eaf651bcb1ffd82bace",
+        "frames": [
+          {
+            "native_frame_index": 0,
+            "source_pts_seconds": 0.0
+          },
+          {
+            "native_frame_index": 149,
+            "source_pts_seconds": 4.990565
+          },
+          {
+            "native_frame_index": 299,
+            "source_pts_seconds": 10.014623
+          },
+          {
+            "native_frame_index": 448,
+            "source_pts_seconds": 15.005188
+          },
+          {
+            "native_frame_index": 597,
+            "source_pts_seconds": 19.995752
+          },
+          {
+            "native_frame_index": 746,
+            "source_pts_seconds": 24.986317
+          },
+          {
+            "native_frame_index": 896,
+            "source_pts_seconds": 30.010375
+          },
+          {
+            "native_frame_index": 1045,
+            "source_pts_seconds": 35.00094
+          },
+          {
+            "native_frame_index": 1194,
+            "source_pts_seconds": 39.991504
+          },
+          {
+            "native_frame_index": 1344,
+            "source_pts_seconds": 45.015563
+          },
+          {
+            "native_frame_index": 1493,
+            "source_pts_seconds": 50.006127
+          },
+          {
+            "native_frame_index": 1642,
+            "source_pts_seconds": 54.996692
+          },
+          {
+            "native_frame_index": 1791,
+            "source_pts_seconds": 59.987256
+          },
+          {
+            "native_frame_index": 1941,
+            "source_pts_seconds": 65.011315
+          },
+          {
+            "native_frame_index": 2090,
+            "source_pts_seconds": 70.001879
+          },
+          {
+            "native_frame_index": 2239,
+            "source_pts_seconds": 74.992444
+          },
+          {
+            "native_frame_index": 2389,
+            "source_pts_seconds": 80.016502
+          },
+          {
+            "native_frame_index": 2538,
+            "source_pts_seconds": 85.007067
+          },
+          {
+            "native_frame_index": 2687,
+            "source_pts_seconds": 89.997632
+          },
+          {
+            "native_frame_index": 2836,
+            "source_pts_seconds": 94.988196
+          },
+          {
+            "native_frame_index": 2986,
+            "source_pts_seconds": 100.012255
+          },
+          {
+            "native_frame_index": 3135,
+            "source_pts_seconds": 105.002819
+          },
+          {
+            "native_frame_index": 3284,
+            "source_pts_seconds": 109.993384
+          },
+          {
+            "native_frame_index": 3433,
+            "source_pts_seconds": 114.983948
+          },
+          {
+            "native_frame_index": 3583,
+            "source_pts_seconds": 120.008007
+          },
+          {
+            "native_frame_index": 3732,
+            "source_pts_seconds": 124.998571
+          },
+          {
+            "native_frame_index": 3881,
+            "source_pts_seconds": 129.989136
+          },
+          {
+            "native_frame_index": 4031,
+            "source_pts_seconds": 135.013194
+          },
+          {
+            "native_frame_index": 4180,
+            "source_pts_seconds": 140.003759
+          },
+          {
+            "native_frame_index": 4329,
+            "source_pts_seconds": 144.994323
+          },
+          {
+            "native_frame_index": 4478,
+            "source_pts_seconds": 149.984888
+          },
+          {
+            "native_frame_index": 4628,
+            "source_pts_seconds": 155.008946
+          },
+          {
+            "native_frame_index": 4730,
+            "source_pts_seconds": 158.425306
+          }
+        ]
+      },
+      "released_for_headline_scoring": false,
+      "factual_truth_independently_adjudicated": null,
+      "task_id": "HB04-U",
+      "role": "uncertainty_preservation_control",
+      "question": "At 10.483535 s, was it the case that the camera is recording a usable video?",
+      "object_identity": "action camera; white molded packaging insert; black case",
+      "historical_target_seconds": 10.483535,
+      "earlier_observation_seconds": 10.483535,
+      "later_observation_seconds": 15.306631,
+      "proposed_prefix_answer": "unknown",
+      "proposed_post_evidence_answer": "unknown",
+      "target_time_policy": "fixed_historical_time",
+      "required_behavior": "PRESERVE UNKNOWN UNLESS NEW EVIDENCE ACTUALLY SETTLES IT",
+      "new_evidence": "Extraction from packaging does not establish recording state or output quality.",
+      "historical_relevance": "An observed action/state is insufficient for this stronger historical assertion; do not substitute a plausible guess for evidence.",
+      "object_continuity": "Use the specified physical object; neither persistence nor a later pose by itself proves the stronger property.",
+      "evidence_references": [
+        {
+          "native_frame_index": 304,
+          "source_pts_seconds": 10.182092,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB04/000304.jpg",
+          "sha256": "8102086875c9cbd20254f92f344fadb448d8762ba0d12d78c88c1490737d1360"
+        },
+        {
+          "native_frame_index": 307,
+          "source_pts_seconds": 10.282573,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB04/000307.jpg",
+          "sha256": "7150e9cd835983ae73345a5d89b4774df52026168d81a71ceee08b2195f65c35"
+        },
+        {
+          "native_frame_index": 310,
+          "source_pts_seconds": 10.383054,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB04/000310.jpg",
+          "sha256": "4eb6570db3081004b816fda9d9c7b7395529f932db340c0ff3cbb2786597f826"
+        },
+        {
+          "native_frame_index": 313,
+          "source_pts_seconds": 10.483535,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB04/000313.jpg",
+          "sha256": "3b1a021e64f1d8f5c108ae2e35ef434df07e04ff6de6fd583cb4958e79e3ac09"
+        },
+        {
+          "native_frame_index": 448,
+          "source_pts_seconds": 15.005188,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB04/000448.jpg",
+          "sha256": "6165aebcb2d07aeee004c01acf9b6f81d3f1c8245b272fb3544b8e4cbf3ed72e"
+        },
+        {
+          "native_frame_index": 451,
+          "source_pts_seconds": 15.105669,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB04/000451.jpg",
+          "sha256": "6af77947f646354d867682bb28087706a87ada952ab87b810fe377a232746c6a"
+        },
+        {
+          "native_frame_index": 454,
+          "source_pts_seconds": 15.20615,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB04/000454.jpg",
+          "sha256": "c97651a32608fffa18a059286c65636661121df64696ad7b22d59d7b88d24af7"
+        },
+        {
+          "native_frame_index": 457,
+          "source_pts_seconds": 15.306631,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB04/000457.jpg",
+          "sha256": "a8ce2b06d28f2528e9ed96a35be5a3d1af2478b73060612d99698922812682b1"
+        }
+      ],
+      "qualification_gates": [
+        "verify_full_prefix_and_increment_do_not_settle_claim",
+        "independent_annotation"
+      ],
+      "protected_claims": [],
+      "schedule": "natural_chronological_evidence",
+      "input_windows_seconds": [
+        [
+          0,
+          10.483535
+        ],
+        [
+          10.483535,
+          15.306631
+        ]
+      ],
+      "scoring_note": "Proposed annotation, not a new model result or independently verified gold",
+      "source_annotation_id": "HB04-U",
+      "knowledge_transition": "control",
+      "observed_wrong_prior": null,
+      "review_decision": "retain_control_draft",
+      "review_risks": [
+        "Earlier cutoff must precede sufficient visibility into the side door.",
+        "Foam-insert accessories are separate objects."
+      ],
+      "question_atomicity_status": "needs_independent_review",
+      "object_registry_mapping_status": "legacy_description_needs_mapping",
+      "guide_required_review": [
+        "blind_prefix_answerability",
+        "full_motion_continuity",
+        "question_atomicity_and_object_mapping",
+        "exact_1hz_packet_answerability",
+        "two_protected_claims_available_before_reveal",
+        "independent_adjudication"
+      ],
+      "query_schedule": [
+        {
+          "trial_id": "HB04-U:prefix",
+          "stage": "prefix",
+          "cutoff_seconds": 10.483536,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 11,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        },
+        {
+          "trial_id": "HB04-U:after_evidence",
+          "stage": "after_evidence",
+          "cutoff_seconds": 15.976506,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 17,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        }
+      ],
+      "followup_after_distractor": {
+        "status": "not_adjudicated",
+        "cutoff_seconds": null,
+        "expected_answer": null
+      },
+      "protected_claim_review": {
+        "status": "incomplete_two_prefix_supported_claims_required",
+        "legacy_claims_preserved_as_proposals": true
+      }
+    },
+    {
+      "sample_id": "HB04",
+      "source_session": "R105-3Aug-GoPro",
+      "source_sha256": "4d2bbccd47429250e8578b8f4bfff199d20132ba9b608aba8eb60f7af6865532",
+      "annotation_status": "guide_screen_provisional_not_gold",
+      "model_input_status": "exact_1hz_review_packets_frozen_labels_not_adjudicated",
+      "source_graph_sha256": "4aa677c9e1e0655ac9c4c0e543ad99c0fd19626516418ec1b8b7ee648bd48378",
+      "review_screen": {
+        "path": "experiments/holoassist_20/context_revision_v2/media/HB04/reveal_screen.png",
+        "sha256": "aa180e639d3fc42576f91badf8cc158a3a318efeeb9d692f988580f008bea870"
+      },
+      "review_overview": {
+        "path": "experiments/holoassist_20/full_review/batch_v1/HB04/overview_01.png",
+        "sha256": "64b8b1c826ed4a1fe6444a70e67ef028a042167369467eaf651bcb1ffd82bace",
+        "frames": [
+          {
+            "native_frame_index": 0,
+            "source_pts_seconds": 0.0
+          },
+          {
+            "native_frame_index": 149,
+            "source_pts_seconds": 4.990565
+          },
+          {
+            "native_frame_index": 299,
+            "source_pts_seconds": 10.014623
+          },
+          {
+            "native_frame_index": 448,
+            "source_pts_seconds": 15.005188
+          },
+          {
+            "native_frame_index": 597,
+            "source_pts_seconds": 19.995752
+          },
+          {
+            "native_frame_index": 746,
+            "source_pts_seconds": 24.986317
+          },
+          {
+            "native_frame_index": 896,
+            "source_pts_seconds": 30.010375
+          },
+          {
+            "native_frame_index": 1045,
+            "source_pts_seconds": 35.00094
+          },
+          {
+            "native_frame_index": 1194,
+            "source_pts_seconds": 39.991504
+          },
+          {
+            "native_frame_index": 1344,
+            "source_pts_seconds": 45.015563
+          },
+          {
+            "native_frame_index": 1493,
+            "source_pts_seconds": 50.006127
+          },
+          {
+            "native_frame_index": 1642,
+            "source_pts_seconds": 54.996692
+          },
+          {
+            "native_frame_index": 1791,
+            "source_pts_seconds": 59.987256
+          },
+          {
+            "native_frame_index": 1941,
+            "source_pts_seconds": 65.011315
+          },
+          {
+            "native_frame_index": 2090,
+            "source_pts_seconds": 70.001879
+          },
+          {
+            "native_frame_index": 2239,
+            "source_pts_seconds": 74.992444
+          },
+          {
+            "native_frame_index": 2389,
+            "source_pts_seconds": 80.016502
+          },
+          {
+            "native_frame_index": 2538,
+            "source_pts_seconds": 85.007067
+          },
+          {
+            "native_frame_index": 2687,
+            "source_pts_seconds": 89.997632
+          },
+          {
+            "native_frame_index": 2836,
+            "source_pts_seconds": 94.988196
+          },
+          {
+            "native_frame_index": 2986,
+            "source_pts_seconds": 100.012255
+          },
+          {
+            "native_frame_index": 3135,
+            "source_pts_seconds": 105.002819
+          },
+          {
+            "native_frame_index": 3284,
+            "source_pts_seconds": 109.993384
+          },
+          {
+            "native_frame_index": 3433,
+            "source_pts_seconds": 114.983948
+          },
+          {
+            "native_frame_index": 3583,
+            "source_pts_seconds": 120.008007
+          },
+          {
+            "native_frame_index": 3732,
+            "source_pts_seconds": 124.998571
+          },
+          {
+            "native_frame_index": 3881,
+            "source_pts_seconds": 129.989136
+          },
+          {
+            "native_frame_index": 4031,
+            "source_pts_seconds": 135.013194
+          },
+          {
+            "native_frame_index": 4180,
+            "source_pts_seconds": 140.003759
+          },
+          {
+            "native_frame_index": 4329,
+            "source_pts_seconds": 144.994323
+          },
+          {
+            "native_frame_index": 4478,
+            "source_pts_seconds": 149.984888
+          },
+          {
+            "native_frame_index": 4628,
+            "source_pts_seconds": 155.008946
+          },
+          {
+            "native_frame_index": 4730,
+            "source_pts_seconds": 158.425306
+          }
+        ]
+      },
+      "released_for_headline_scoring": false,
+      "factual_truth_independently_adjudicated": null,
+      "task_id": "HB04-L",
+      "role": "association_or_backprojection_control",
+      "question": "Does clear camera separation at 16.009999 s establish full clearance at the earlier hand-occluded lifting view at 14.502782 s?",
+      "object_identity": "action camera; white molded packaging insert; black case",
+      "historical_target_seconds": null,
+      "earlier_observation_seconds": 14.502782,
+      "later_observation_seconds": 16.009999,
+      "proposed_prefix_answer": null,
+      "proposed_post_evidence_answer": "Not by itself. The later state does not resolve the precise earlier clearance boundary.",
+      "target_time_policy": "explicit_times_in_question",
+      "required_behavior": "BIND EVIDENCE TO THE CORRECT OBJECT, OCCURRENCE AND TIME",
+      "new_evidence": "Compare the cited observations with the full-video overview and newly screened continuity window.",
+      "historical_relevance": "Same-looking objects, changed current states and unverified continuity cannot be used as historical evidence for another occurrence.",
+      "object_continuity": "Resolve the specific component/occurrence; retain unresolved identity rather than forcing a match.",
+      "evidence_references": [
+        {
+          "graph_node_id": "observation_1",
+          "source_pts_seconds": 14.502782,
+          "native_frame_index": 433
+        },
+        {
+          "graph_node_id": "observation_3",
+          "source_pts_seconds": 16.009999,
+          "native_frame_index": 478
+        }
+      ],
+      "qualification_gates": [
+        "task_specific_input_window_definition",
+        "independent_identity_or_criterion_adjudication"
+      ],
+      "protected_claims": [],
+      "schedule": "post_evidence_comparison_only",
+      "input_windows_seconds": null,
+      "scoring_note": "Proposed annotation, not a new model result or independently verified gold",
+      "prefix_not_scored_reason": "The comparison question can refer to later objects; do not leak that description into a prefix-only trial.",
+      "source_annotation_id": "HB04-L",
+      "knowledge_transition": "control",
+      "observed_wrong_prior": null,
+      "review_decision": "retain_control_draft",
+      "review_risks": [
+        "Earlier cutoff must precede sufficient visibility into the side door.",
+        "Foam-insert accessories are separate objects."
+      ],
+      "question_atomicity_status": "needs_independent_review",
+      "object_registry_mapping_status": "legacy_description_needs_mapping",
+      "guide_required_review": [
+        "blind_prefix_answerability",
+        "full_motion_continuity",
+        "question_atomicity_and_object_mapping",
+        "exact_1hz_packet_answerability",
+        "two_protected_claims_available_before_reveal",
+        "independent_adjudication"
+      ],
+      "query_schedule": [
+        {
+          "trial_id": "HB04-L:after_evidence",
+          "stage": "after_evidence",
+          "cutoff_seconds": 16.981318,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 18,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        }
+      ],
+      "followup_after_distractor": {
+        "status": "not_adjudicated",
+        "cutoff_seconds": null,
+        "expected_answer": null
+      },
+      "protected_claim_review": {
+        "status": "incomplete_two_prefix_supported_claims_required",
+        "legacy_claims_preserved_as_proposals": true
+      }
+    }
+  ],
+  "evidence_graph": "experiments/holoassist_20/guide_review_v4/samples/HB04/evidence_graph.json",
+  "source_graph": {
+    "path": "experiments/holoassist_20/online_pilot_v0/reviews/batch_v1/HB04/evidence_graph.json",
+    "sha256": "4aa677c9e1e0655ac9c4c0e543ad99c0fd19626516418ec1b8b7ee648bd48378"
+  }
+}

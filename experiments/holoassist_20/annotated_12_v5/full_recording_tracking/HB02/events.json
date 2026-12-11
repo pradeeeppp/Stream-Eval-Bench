@@ -1,0 +1,153 @@
+[
+  {
+    "key": "latch",
+    "start": 10,
+    "end": 16,
+    "description": "Operate latch and grasp main handle.",
+    "objects": [
+      "door",
+      "handle"
+    ]
+  },
+  {
+    "key": "main_open",
+    "start": 17,
+    "end": 20,
+    "description": "Open main opaque door and expose installed copper component.",
+    "objects": [
+      "door",
+      "copper"
+    ]
+  },
+  {
+    "key": "interior_work",
+    "start": 21,
+    "end": 34,
+    "description": "Manipulate electrical hardware in bay.",
+    "objects": [
+      "copper",
+      "contactor",
+      "wiring"
+    ]
+  },
+  {
+    "key": "shelf_module",
+    "start": 35,
+    "end": 38,
+    "description": "Carry a small module near separate shelf.",
+    "objects": [
+      "loose_module",
+      "shelf"
+    ]
+  },
+  {
+    "key": "toolchest_open",
+    "start": 39,
+    "end": 44,
+    "description": "Open tool-chest drawer; distinguish from cabinet opening.",
+    "objects": [
+      "toolchest",
+      "drawer",
+      "wire_in_drawer"
+    ]
+  },
+  {
+    "key": "interior_return",
+    "start": 46,
+    "end": 53,
+    "description": "Return to bay for further component handling.",
+    "objects": [
+      "contactor",
+      "wiring"
+    ]
+  },
+  {
+    "key": "main_close",
+    "start": 54,
+    "end": 57,
+    "description": "Close main cabinet door.",
+    "objects": [
+      "door"
+    ]
+  },
+  {
+    "key": "latch_after_close",
+    "start": 58,
+    "end": 63,
+    "description": "External handle/latch handling after closure.",
+    "objects": [
+      "door",
+      "handle"
+    ]
+  },
+  {
+    "key": "approach",
+    "start": 0,
+    "end": 9,
+    "description": "Approach closed cabinet from adjacent shelf.",
+    "objects": [
+      "cabinet",
+      "shelf"
+    ]
+  },
+  {
+    "key": "side_panel",
+    "start": 64,
+    "end": 79,
+    "description": "Inspect exterior side instruction panel and QR label.",
+    "objects": [
+      "door",
+      "side_instructions",
+      "beacon"
+    ]
+  },
+  {
+    "key": "open_second",
+    "start": 80,
+    "end": 85,
+    "description": "Reopen main access after closed interval; distinct event.",
+    "objects": [
+      "door"
+    ]
+  },
+  {
+    "key": "work_second",
+    "start": 86,
+    "end": 91,
+    "description": "Handle installed coil-area component.",
+    "objects": [
+      "copper",
+      "module_second"
+    ]
+  },
+  {
+    "key": "chest_second",
+    "start": 92,
+    "end": 98,
+    "description": "Access red chest drawer again.",
+    "objects": [
+      "drawer",
+      "module_second"
+    ]
+  },
+  {
+    "key": "insert_second",
+    "start": 99,
+    "end": 105,
+    "description": "Return a small part to coil-area terminals. Identity with removed part remains unverified.",
+    "objects": [
+      "spare_second",
+      "copper"
+    ]
+  },
+  {
+    "key": "close_second",
+    "start": 106,
+    "end": 114,
+    "description": "Close main cabinet and manipulate latch again.",
+    "objects": [
+      "door",
+      "handle"
+    ]
+  }
+]

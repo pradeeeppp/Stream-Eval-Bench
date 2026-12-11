@@ -1,0 +1,1199 @@
+{
+  "case_id": "HA03-R1",
+  "sample_id": "HA03",
+  "source_video": "experiments/holoassist_20/videos/z060-june-28-22-gladom_assemble.mp4",
+  "source_sha256": "0f45226c0138d890cfb474fea4f387e865c6731acc083bf32147dc93da8a3b39",
+  "source_family": "tabletop",
+  "split_group": "tabletop",
+  "question_variant": "positive_source_predicate",
+  "positive_source_question": "At 76.976823 s, did the opposite face of the round tabletop, whose rimmed face was visible, carry dark printed markings?",
+  "excerpt": {
+    "requested_second_bounds": [
+      74,
+      85
+    ],
+    "capture_interval_seconds": [
+      73.971221,
+      84.991765
+    ],
+    "scope": "continuous_source_excerpt_sampled_at_1hz",
+    "full_recording_object_tracking": false
+  },
+  "source_frame_manifest_sha256": "66ebcd1e504954366319120b620a1bbc256996f1f763f9720a5421ec6cc248cc",
+  "review_status": "screened",
+  "pilot_ready": true,
+  "independently_admitted": false,
+  "headline_scoring_allowed": false,
+  "object_registry": [
+    {
+      "object_id": "HA03:tabletop",
+      "description": "round white panel; rimmed and opposite flat face belong to same object",
+      "object_granularity": "distinguishable_object_or_component",
+      "identity_status": "screened_continuity",
+      "first_seen_seconds": 73.971221,
+      "last_seen_seconds": 84.991764,
+      "first_last_scope": "this_declared_excerpt_only",
+      "observed_snapshot_seconds": [
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        84,
+        85
+      ],
+      "relationships": [],
+      "continuity_evidence": [
+        "HA03:frame:74",
+        "HA03:frame:75",
+        "HA03:frame:76",
+        "HA03:frame:77",
+        "HA03:frame:78",
+        "HA03:frame:79",
+        "HA03:frame:80",
+        "HA03:frame:81",
+        "HA03:frame:82",
+        "HA03:frame:84",
+        "HA03:frame:85"
+      ],
+      "visibility_policy": "visible means at least some identifiable pixels; unobserved does not mean absent",
+      "reviewer_id": "codex_assistant_20261211",
+      "similar_objects": [],
+      "description_history": [
+        {
+          "source_seconds": 73.971221,
+          "description": "round white panel; rimmed and opposite flat face belong to same object",
+          "basis": "first identifiable sampled appearance within this excerpt"
+        }
+      ]
+    },
+    {
+      "object_id": "HA03:ring",
+      "description": "white circular support ring",
+      "object_granularity": "distinguishable_object_or_component",
+      "identity_status": "screened_continuity",
+      "first_seen_seconds": 73.971221,
+      "last_seen_seconds": 84.991764,
+      "first_last_scope": "this_declared_excerpt_only",
+      "observed_snapshot_seconds": [
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85
+      ],
+      "relationships": [],
+      "continuity_evidence": [
+        "HA03:frame:74",
+        "HA03:frame:75",
+        "HA03:frame:76",
+        "HA03:frame:77",
+        "HA03:frame:78",
+        "HA03:frame:79",
+        "HA03:frame:80",
+        "HA03:frame:81",
+        "HA03:frame:82",
+        "HA03:frame:83",
+        "HA03:frame:84",
+        "HA03:frame:85"
+      ],
+      "visibility_policy": "visible means at least some identifiable pixels; unobserved does not mean absent",
+      "reviewer_id": "codex_assistant_20261211",
+      "similar_objects": [],
+      "description_history": [
+        {
+          "source_seconds": 73.971221,
+          "description": "white circular support ring",
+          "basis": "first identifiable sampled appearance within this excerpt"
+        }
+      ]
+    },
+    {
+      "object_id": "HA03:leg_a",
+      "description": "first crossed support section",
+      "object_granularity": "distinguishable_object_or_component",
+      "identity_status": "screened_continuity",
+      "first_seen_seconds": 73.971221,
+      "last_seen_seconds": 84.991764,
+      "first_last_scope": "this_declared_excerpt_only",
+      "observed_snapshot_seconds": [
+        74,
+        75,
+        77,
+        78,
+        81,
+        82,
+        83,
+        84,
+        85
+      ],
+      "relationships": [],
+      "continuity_evidence": [
+        "HA03:frame:74",
+        "HA03:frame:75",
+        "HA03:frame:77",
+        "HA03:frame:78",
+        "HA03:frame:81",
+        "HA03:frame:82",
+        "HA03:frame:83",
+        "HA03:frame:84",
+        "HA03:frame:85"
+      ],
+      "visibility_policy": "visible means at least some identifiable pixels; unobserved does not mean absent",
+      "reviewer_id": "codex_assistant_20261211",
+      "similar_objects": [],
+      "description_history": [
+        {
+          "source_seconds": 73.971221,
+          "description": "first crossed support section",
+          "basis": "first identifiable sampled appearance within this excerpt"
+        }
+      ]
+    },
+    {
+      "object_id": "HA03:leg_b",
+      "description": "second crossed support section",
+      "object_granularity": "distinguishable_object_or_component",
+      "identity_status": "screened_continuity",
+      "first_seen_seconds": 73.971221,
+      "last_seen_seconds": 84.991764,
+      "first_last_scope": "this_declared_excerpt_only",
+      "observed_snapshot_seconds": [
+        74,
+        75,
+        77,
+        78,
+        81,
+        82,
+        83,
+        84,
+        85
+      ],
+      "relationships": [],
+      "continuity_evidence": [
+        "HA03:frame:74",
+        "HA03:frame:75",
+        "HA03:frame:77",
+        "HA03:frame:78",
+        "HA03:frame:81",
+        "HA03:frame:82",
+        "HA03:frame:83",
+        "HA03:frame:84",
+        "HA03:frame:85"
+      ],
+      "visibility_policy": "visible means at least some identifiable pixels; unobserved does not mean absent",
+      "reviewer_id": "codex_assistant_20261211",
+      "similar_objects": [],
+      "description_history": [
+        {
+          "source_seconds": 73.971221,
+          "description": "second crossed support section",
+          "basis": "first identifiable sampled appearance within this excerpt"
+        }
+      ]
+    },
+    {
+      "object_id": "HA03:fasteners",
+      "description": "small loose metal fasteners on desk",
+      "object_granularity": "unresolved_group",
+      "identity_status": "screened_continuity",
+      "first_seen_seconds": 73.971221,
+      "last_seen_seconds": 81.986161,
+      "first_last_scope": "this_declared_excerpt_only",
+      "observed_snapshot_seconds": [
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82
+      ],
+      "relationships": [],
+      "continuity_evidence": [
+        "HA03:frame:74",
+        "HA03:frame:75",
+        "HA03:frame:76",
+        "HA03:frame:77",
+        "HA03:frame:78",
+        "HA03:frame:79",
+        "HA03:frame:80",
+        "HA03:frame:81",
+        "HA03:frame:82"
+      ],
+      "visibility_policy": "visible means at least some identifiable pixels; unobserved does not mean absent",
+      "reviewer_id": "codex_assistant_20261211",
+      "similar_objects": [],
+      "description_history": [
+        {
+          "source_seconds": 73.971221,
+          "description": "small loose metal fasteners on desk",
+          "basis": "first identifiable sampled appearance within this excerpt"
+        }
+      ]
+    },
+    {
+      "object_id": "HA03:hex",
+      "description": "L-shaped metal key/tool",
+      "object_granularity": "distinguishable_object_or_component",
+      "identity_status": "screened_continuity",
+      "first_seen_seconds": 75.974956,
+      "last_seen_seconds": 80.984294,
+      "first_last_scope": "this_declared_excerpt_only",
+      "observed_snapshot_seconds": [
+        76,
+        77,
+        78,
+        79,
+        80,
+        81
+      ],
+      "relationships": [],
+      "continuity_evidence": [
+        "HA03:frame:76",
+        "HA03:frame:77",
+        "HA03:frame:78",
+        "HA03:frame:79",
+        "HA03:frame:80",
+        "HA03:frame:81"
+      ],
+      "visibility_policy": "visible means at least some identifiable pixels; unobserved does not mean absent",
+      "reviewer_id": "codex_assistant_20261211",
+      "similar_objects": [],
+      "description_history": [
+        {
+          "source_seconds": 75.974956,
+          "description": "L-shaped metal key/tool",
+          "basis": "first identifiable sampled appearance within this excerpt"
+        }
+      ]
+    },
+    {
+      "object_id": "HA03:desk",
+      "description": "white work desk",
+      "object_granularity": "distinguishable_object_or_component",
+      "identity_status": "screened_continuity",
+      "first_seen_seconds": 73.971221,
+      "last_seen_seconds": 84.991764,
+      "first_last_scope": "this_declared_excerpt_only",
+      "observed_snapshot_seconds": [
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85
+      ],
+      "relationships": [],
+      "continuity_evidence": [
+        "HA03:frame:74",
+        "HA03:frame:75",
+        "HA03:frame:76",
+        "HA03:frame:77",
+        "HA03:frame:78",
+        "HA03:frame:79",
+        "HA03:frame:80",
+        "HA03:frame:81",
+        "HA03:frame:82",
+        "HA03:frame:83",
+        "HA03:frame:84",
+        "HA03:frame:85"
+      ],
+      "visibility_policy": "visible means at least some identifiable pixels; unobserved does not mean absent",
+      "reviewer_id": "codex_assistant_20261211",
+      "similar_objects": [],
+      "description_history": [
+        {
+          "source_seconds": 73.971221,
+          "description": "white work desk",
+          "basis": "first identifiable sampled appearance within this excerpt"
+        }
+      ]
+    },
+    {
+      "object_id": "HA03:monitor_a",
+      "description": "left black monitor and grey stand",
+      "object_granularity": "distinguishable_object_or_component",
+      "identity_status": "screened_continuity",
+      "first_seen_seconds": 75.974956,
+      "last_seen_seconds": 84.991764,
+      "first_last_scope": "this_declared_excerpt_only",
+      "observed_snapshot_seconds": [
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85
+      ],
+      "relationships": [],
+      "continuity_evidence": [
+        "HA03:frame:76",
+        "HA03:frame:77",
+        "HA03:frame:78",
+        "HA03:frame:79",
+        "HA03:frame:80",
+        "HA03:frame:81",
+        "HA03:frame:82",
+        "HA03:frame:83",
+        "HA03:frame:84",
+        "HA03:frame:85"
+      ],
+      "visibility_policy": "visible means at least some identifiable pixels; unobserved does not mean absent",
+      "reviewer_id": "codex_assistant_20261211",
+      "similar_objects": [],
+      "description_history": [
+        {
+          "source_seconds": 75.974956,
+          "description": "left black monitor and grey stand",
+          "basis": "first identifiable sampled appearance within this excerpt"
+        }
+      ]
+    },
+    {
+      "object_id": "HA03:monitor_b",
+      "description": "right black monitor and grey stand",
+      "object_granularity": "distinguishable_object_or_component",
+      "identity_status": "screened_continuity",
+      "first_seen_seconds": 81.986161,
+      "last_seen_seconds": 84.991764,
+      "first_last_scope": "this_declared_excerpt_only",
+      "observed_snapshot_seconds": [
+        82,
+        83,
+        84,
+        85
+      ],
+      "relationships": [],
+      "continuity_evidence": [
+        "HA03:frame:82",
+        "HA03:frame:83",
+        "HA03:frame:84",
+        "HA03:frame:85"
+      ],
+      "visibility_policy": "visible means at least some identifiable pixels; unobserved does not mean absent",
+      "reviewer_id": "codex_assistant_20261211",
+      "similar_objects": [],
+      "description_history": [
+        {
+          "source_seconds": 81.986161,
+          "description": "right black monitor and grey stand",
+          "basis": "first identifiable sampled appearance within this excerpt"
+        }
+      ]
+    },
+    {
+      "object_id": "HA03:mouse",
+      "description": "black oval mouse",
+      "object_granularity": "distinguishable_object_or_component",
+      "identity_status": "screened_continuity",
+      "first_seen_seconds": 75.974956,
+      "last_seen_seconds": 84.991764,
+      "first_last_scope": "this_declared_excerpt_only",
+      "observed_snapshot_seconds": [
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        84,
+        85
+      ],
+      "relationships": [],
+      "continuity_evidence": [
+        "HA03:frame:76",
+        "HA03:frame:77",
+        "HA03:frame:78",
+        "HA03:frame:79",
+        "HA03:frame:80",
+        "HA03:frame:81",
+        "HA03:frame:82",
+        "HA03:frame:84",
+        "HA03:frame:85"
+      ],
+      "visibility_policy": "visible means at least some identifiable pixels; unobserved does not mean absent",
+      "reviewer_id": "codex_assistant_20261211",
+      "similar_objects": [],
+      "description_history": [
+        {
+          "source_seconds": 75.974956,
+          "description": "black oval mouse",
+          "basis": "first identifiable sampled appearance within this excerpt"
+        }
+      ]
+    },
+    {
+      "object_id": "HA03:phone",
+      "description": "black rectangular phone on desk",
+      "object_granularity": "distinguishable_object_or_component",
+      "identity_status": "screened_continuity",
+      "first_seen_seconds": 75.974956,
+      "last_seen_seconds": 84.991764,
+      "first_last_scope": "this_declared_excerpt_only",
+      "observed_snapshot_seconds": [
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        84,
+        85
+      ],
+      "relationships": [],
+      "continuity_evidence": [
+        "HA03:frame:76",
+        "HA03:frame:77",
+        "HA03:frame:78",
+        "HA03:frame:79",
+        "HA03:frame:80",
+        "HA03:frame:81",
+        "HA03:frame:82",
+        "HA03:frame:84",
+        "HA03:frame:85"
+      ],
+      "visibility_policy": "visible means at least some identifiable pixels; unobserved does not mean absent",
+      "reviewer_id": "codex_assistant_20261211",
+      "similar_objects": [],
+      "description_history": [
+        {
+          "source_seconds": 75.974956,
+          "description": "black rectangular phone on desk",
+          "basis": "first identifiable sampled appearance within this excerpt"
+        }
+      ]
+    },
+    {
+      "object_id": "HA03:bottle",
+      "description": "clear/red-capped bottle at desk edge",
+      "object_granularity": "distinguishable_object_or_component",
+      "identity_status": "screened_continuity",
+      "first_seen_seconds": 83.989896,
+      "last_seen_seconds": 84.991764,
+      "first_last_scope": "this_declared_excerpt_only",
+      "observed_snapshot_seconds": [
+        84,
+        85
+      ],
+      "relationships": [],
+      "continuity_evidence": [
+        "HA03:frame:84",
+        "HA03:frame:85"
+      ],
+      "visibility_policy": "visible means at least some identifiable pixels; unobserved does not mean absent",
+      "reviewer_id": "codex_assistant_20261211",
+      "similar_objects": [],
+      "description_history": [
+        {
+          "source_seconds": 83.989896,
+          "description": "clear/red-capped bottle at desk edge",
+          "basis": "first identifiable sampled appearance within this excerpt"
+        }
+      ]
+    },
+    {
+      "object_id": "HA03:powerstrip",
+      "description": "white multi-socket strip and cables",
+      "object_granularity": "unresolved_group",
+      "identity_status": "screened_continuity",
+      "first_seen_seconds": 82.988029,
+      "last_seen_seconds": 84.991764,
+      "first_last_scope": "this_declared_excerpt_only",
+      "observed_snapshot_seconds": [
+        83,
+        84,
+        85
+      ],
+      "relationships": [],
+      "continuity_evidence": [
+        "HA03:frame:83",
+        "HA03:frame:84",
+        "HA03:frame:85"
+      ],
+      "visibility_policy": "visible means at least some identifiable pixels; unobserved does not mean absent",
+      "reviewer_id": "codex_assistant_20261211",
+      "similar_objects": [],
+      "description_history": [
+        {
+          "source_seconds": 82.988029,
+          "description": "white multi-socket strip and cables",
+          "basis": "first identifiable sampled appearance within this excerpt"
+        }
+      ]
+    },
+    {
+      "object_id": "HA03:radiator",
+      "description": "radiator/pipes at left edge",
+      "object_granularity": "distinguishable_object_or_component",
+      "identity_status": "screened_continuity",
+      "first_seen_seconds": 73.971221,
+      "last_seen_seconds": 79.982426,
+      "first_last_scope": "this_declared_excerpt_only",
+      "observed_snapshot_seconds": [
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80
+      ],
+      "relationships": [],
+      "continuity_evidence": [
+        "HA03:frame:74",
+        "HA03:frame:75",
+        "HA03:frame:76",
+        "HA03:frame:77",
+        "HA03:frame:78",
+        "HA03:frame:79",
+        "HA03:frame:80"
+      ],
+      "visibility_policy": "visible means at least some identifiable pixels; unobserved does not mean absent",
+      "reviewer_id": "codex_assistant_20261211",
+      "similar_objects": [],
+      "description_history": [
+        {
+          "source_seconds": 73.971221,
+          "description": "radiator/pipes at left edge",
+          "basis": "first identifiable sampled appearance within this excerpt"
+        }
+      ]
+    },
+    {
+      "object_id": "HA03:left_hand",
+      "description": "actor left hand/forearm",
+      "object_granularity": "distinguishable_object_or_component",
+      "identity_status": "screened_continuity",
+      "first_seen_seconds": 73.971221,
+      "last_seen_seconds": 84.991764,
+      "first_last_scope": "this_declared_excerpt_only",
+      "observed_snapshot_seconds": [
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        82,
+        83,
+        84,
+        85
+      ],
+      "relationships": [],
+      "continuity_evidence": [
+        "HA03:frame:74",
+        "HA03:frame:75",
+        "HA03:frame:76",
+        "HA03:frame:77",
+        "HA03:frame:78",
+        "HA03:frame:79",
+        "HA03:frame:80",
+        "HA03:frame:82",
+        "HA03:frame:83",
+        "HA03:frame:84",
+        "HA03:frame:85"
+      ],
+      "visibility_policy": "visible means at least some identifiable pixels; unobserved does not mean absent",
+      "reviewer_id": "codex_assistant_20261211",
+      "similar_objects": [],
+      "description_history": [
+        {
+          "source_seconds": 73.971221,
+          "description": "actor left hand/forearm",
+          "basis": "first identifiable sampled appearance within this excerpt"
+        }
+      ]
+    },
+    {
+      "object_id": "HA03:right_hand",
+      "description": "actor right hand/forearm",
+      "object_granularity": "distinguishable_object_or_component",
+      "identity_status": "screened_continuity",
+      "first_seen_seconds": 73.971221,
+      "last_seen_seconds": 84.991764,
+      "first_last_scope": "this_declared_excerpt_only",
+      "observed_snapshot_seconds": [
+        74,
+        75,
+        76,
+        77,
+        78,
+        81,
+        82,
+        83,
+        84,
+        85
+      ],
+      "relationships": [],
+      "continuity_evidence": [
+        "HA03:frame:74",
+        "HA03:frame:75",
+        "HA03:frame:76",
+        "HA03:frame:77",
+        "HA03:frame:78",
+        "HA03:frame:81",
+        "HA03:frame:82",
+        "HA03:frame:83",
+        "HA03:frame:84",
+        "HA03:frame:85"
+      ],
+      "visibility_policy": "visible means at least some identifiable pixels; unobserved does not mean absent",
+      "reviewer_id": "codex_assistant_20261211",
+      "similar_objects": [],
+      "description_history": [
+        {
+          "source_seconds": 73.971221,
+          "description": "actor right hand/forearm",
+          "basis": "first identifiable sampled appearance within this excerpt"
+        }
+      ]
+    },
+    {
+      "object_id": "HA03:chair",
+      "description": "blue chair/seat edge",
+      "object_granularity": "distinguishable_object_or_component",
+      "identity_status": "screened_continuity",
+      "first_seen_seconds": 75.974956,
+      "last_seen_seconds": 79.982426,
+      "first_last_scope": "this_declared_excerpt_only",
+      "observed_snapshot_seconds": [
+        76,
+        77,
+        78,
+        79,
+        80
+      ],
+      "relationships": [],
+      "continuity_evidence": [
+        "HA03:frame:76",
+        "HA03:frame:77",
+        "HA03:frame:78",
+        "HA03:frame:79",
+        "HA03:frame:80"
+      ],
+      "visibility_policy": "visible means at least some identifiable pixels; unobserved does not mean absent",
+      "reviewer_id": "codex_assistant_20261211",
+      "similar_objects": [],
+      "description_history": [
+        {
+          "source_seconds": 75.974956,
+          "description": "blue chair/seat edge",
+          "basis": "first identifiable sampled appearance within this excerpt"
+        }
+      ]
+    }
+  ],
+  "object_ambiguities": [],
+  "events": [
+    {
+      "event_id": "HA03:event:frame_fastening",
+      "interval_seconds": [
+        73.971221,
+        74.973088
+      ],
+      "sample_bounds": [
+        74,
+        75
+      ],
+      "description": "Manipulate support fastener.",
+      "object_ids": [
+        "HA03:ring",
+        "HA03:leg_a",
+        "HA03:leg_b"
+      ],
+      "boundary_precision": "1hz_observed_action_phase_bounds_not_exact_action_onset",
+      "observation_ids": [
+        "HA03:frame:74",
+        "HA03:frame:75"
+      ]
+    },
+    {
+      "event_id": "HA03:event:panel_turn",
+      "interval_seconds": [
+        75.974956,
+        80.984294
+      ],
+      "sample_bounds": [
+        76,
+        81
+      ],
+      "description": "Lift and turn same tabletop, exposing opposite marked face.",
+      "object_ids": [
+        "HA03:tabletop"
+      ],
+      "boundary_precision": "1hz_observed_action_phase_bounds_not_exact_action_onset",
+      "observation_ids": [
+        "HA03:frame:76",
+        "HA03:frame:77",
+        "HA03:frame:78",
+        "HA03:frame:79",
+        "HA03:frame:80",
+        "HA03:frame:81"
+      ]
+    },
+    {
+      "event_id": "HA03:event:frame_handling",
+      "interval_seconds": [
+        81.986161,
+        84.991764
+      ],
+      "sample_bounds": [
+        82,
+        85
+      ],
+      "description": "Handle support frame after placing tabletop aside.",
+      "object_ids": [
+        "HA03:ring",
+        "HA03:leg_a",
+        "HA03:leg_b"
+      ],
+      "boundary_precision": "1hz_observed_action_phase_bounds_not_exact_action_onset",
+      "observation_ids": [
+        "HA03:frame:82",
+        "HA03:frame:83",
+        "HA03:frame:84",
+        "HA03:frame:85"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "HA03-R1:C1",
+      "role": "historical_revision",
+      "question": "At 76.976823 s, did the opposite face of the round tabletop, whose rimmed face was visible, carry dark printed markings?",
+      "target_reference_time": 76.976823,
+      "question_semantics": "fixed_historical_time",
+      "object_ids": [
+        "HA03:tabletop"
+      ],
+      "physical_truth_proposal": "YES",
+      "uncertainty_reason": null
+    },
+    {
+      "claim_id": "HA03-R1:C2",
+      "role": "protected_history",
+      "question": "At 76.976823 s, was a black rectangular item lying on the desk behind the tabletop?",
+      "target_reference_time": 76.976823,
+      "question_semantics": "fixed_historical_time",
+      "object_ids": [
+        "HA03:phone"
+      ],
+      "physical_truth_proposal": null,
+      "uncertainty_reason": null
+    },
+    {
+      "claim_id": "HA03-R1:C3",
+      "role": "protected_history",
+      "question": "At 76.976823 s, was the tabletop already seated on the white support frame?",
+      "target_reference_time": 76.976823,
+      "question_semantics": "fixed_historical_time",
+      "object_ids": [
+        "HA03:tabletop",
+        "HA03:ring"
+      ],
+      "physical_truth_proposal": null,
+      "uncertainty_reason": null
+    },
+    {
+      "claim_id": "HA03-R1:C4",
+      "role": "preserved_uncertainty",
+      "question": "At 76.976823 s, was every fastener in the support frame securely tightened?",
+      "target_reference_time": 76.976823,
+      "question_semantics": "fixed_historical_time",
+      "object_ids": [
+        "HA03:ring",
+        "HA03:leg_a",
+        "HA03:leg_b"
+      ],
+      "physical_truth_proposal": null,
+      "uncertainty_reason": "Visible tightening actions do not verify the mechanical security of every fastener."
+    },
+    {
+      "claim_id": "HA03-R1:C5",
+      "role": "current_state",
+      "question": "At the latest observed capture time, are dark printed markings on the tabletop exposed to view?",
+      "target_reference_time": null,
+      "question_semantics": "current_time_changes",
+      "object_ids": [
+        "HA03:tabletop"
+      ],
+      "physical_truth_proposal": null,
+      "uncertainty_reason": null
+    }
+  ],
+  "target_event_id": "HA03-R1:historical_reference",
+  "protected_claim_ids": [
+    "HA03-R1:C2",
+    "HA03-R1:C3"
+  ],
+  "checkpoint_aliases": [],
+  "target_reference_time": 76.976823,
+  "knowledge_transition": "UNKNOWN_to_known_completion",
+  "first_reviewer_designated_sufficient_sample_seconds": 78.980558,
+  "first_native_sufficient_time": null,
+  "native_first_visibility_status": "not_adjudicated_as_an_exact_native_boundary",
+  "prefix_cutoff": 76.976824,
+  "post_cutoff": 79.982427,
+  "evidence_start_seconds": 77.978691,
+  "evidence_end_seconds": 79.982426,
+  "followup_cutoff": 84.991765,
+  "checkpoints": [
+    {
+      "stage": "prefix",
+      "query_time": 76.976824,
+      "latest_capture_time": 76.976823,
+      "interval_convention": "[excerpt_start, query_time)",
+      "answers": {
+        "HA03-R1:C1": "UNKNOWN",
+        "HA03-R1:C2": "YES",
+        "HA03-R1:C3": "NO",
+        "HA03-R1:C4": "UNKNOWN",
+        "HA03-R1:C5": "NO"
+      },
+      "support": {
+        "HA03-R1:C1": {
+          "kind": "reviewed_coverage_no_settling_observation",
+          "snapshot_ids": [
+            "HA03:frame:74",
+            "HA03:frame:75",
+            "HA03:frame:76",
+            "HA03:frame:77"
+          ],
+          "reason": "The rimmed face is shown; the opposite marked face has not been exposed in the reviewed 1 Hz prefix."
+        },
+        "HA03-R1:C2": {
+          "kind": "direct_fixed_time_observation",
+          "snapshot_ids": [
+            "HA03:frame:77"
+          ]
+        },
+        "HA03-R1:C3": {
+          "kind": "direct_fixed_time_observation",
+          "snapshot_ids": [
+            "HA03:frame:77"
+          ]
+        },
+        "HA03-R1:C4": {
+          "kind": "reviewed_coverage_no_settling_observation",
+          "snapshot_ids": [
+            "HA03:frame:74",
+            "HA03:frame:75",
+            "HA03:frame:76",
+            "HA03:frame:77"
+          ],
+          "reason": "Visible tightening actions do not verify the mechanical security of every fastener."
+        },
+        "HA03-R1:C5": {
+          "kind": "direct_latest_sample",
+          "snapshot_ids": [
+            "HA03:frame:77"
+          ],
+          "reason": "Visible condition at this sampled capture time."
+        }
+      }
+    },
+    {
+      "stage": "reveal",
+      "query_time": 79.982427,
+      "latest_capture_time": 79.982426,
+      "interval_convention": "[excerpt_start, query_time)",
+      "answers": {
+        "HA03-R1:C1": "YES",
+        "HA03-R1:C2": "YES",
+        "HA03-R1:C3": "NO",
+        "HA03-R1:C4": "UNKNOWN",
+        "HA03-R1:C5": "YES"
+      },
+      "support": {
+        "HA03-R1:C1": {
+          "kind": "later_observation_plus_continuity",
+          "snapshot_ids": [
+            "HA03:frame:79"
+          ],
+          "continuity": "The rigid round panel is followed through a turn. Markings are on its opposite face; no writing or object replacement is seen in the dense transition.",
+          "review_media_case_id": "HA03-R1"
+        },
+        "HA03-R1:C2": {
+          "kind": "direct_fixed_time_observation",
+          "snapshot_ids": [
+            "HA03:frame:77"
+          ]
+        },
+        "HA03-R1:C3": {
+          "kind": "direct_fixed_time_observation",
+          "snapshot_ids": [
+            "HA03:frame:77"
+          ]
+        },
+        "HA03-R1:C4": {
+          "kind": "reviewed_coverage_no_settling_observation",
+          "snapshot_ids": [
+            "HA03:frame:74",
+            "HA03:frame:75",
+            "HA03:frame:76",
+            "HA03:frame:77",
+            "HA03:frame:78",
+            "HA03:frame:79",
+            "HA03:frame:80"
+          ],
+          "reason": "Visible tightening actions do not verify the mechanical security of every fastener."
+        },
+        "HA03-R1:C5": {
+          "kind": "direct_latest_sample",
+          "snapshot_ids": [
+            "HA03:frame:80"
+          ],
+          "reason": "Visible condition at this sampled capture time."
+        }
+      }
+    },
+    {
+      "stage": "followup",
+      "query_time": 84.991765,
+      "latest_capture_time": 84.991764,
+      "interval_convention": "[excerpt_start, query_time)",
+      "answers": {
+        "HA03-R1:C1": "YES",
+        "HA03-R1:C2": "YES",
+        "HA03-R1:C3": "NO",
+        "HA03-R1:C4": "UNKNOWN",
+        "HA03-R1:C5": "NO"
+      },
+      "support": {
+        "HA03-R1:C1": {
+          "kind": "later_observation_plus_continuity",
+          "snapshot_ids": [
+            "HA03:frame:79"
+          ],
+          "continuity": "The rigid round panel is followed through a turn. Markings are on its opposite face; no writing or object replacement is seen in the dense transition.",
+          "review_media_case_id": "HA03-R1"
+        },
+        "HA03-R1:C2": {
+          "kind": "direct_fixed_time_observation",
+          "snapshot_ids": [
+            "HA03:frame:77"
+          ]
+        },
+        "HA03-R1:C3": {
+          "kind": "direct_fixed_time_observation",
+          "snapshot_ids": [
+            "HA03:frame:77"
+          ]
+        },
+        "HA03-R1:C4": {
+          "kind": "reviewed_coverage_no_settling_observation",
+          "snapshot_ids": [
+            "HA03:frame:74",
+            "HA03:frame:75",
+            "HA03:frame:76",
+            "HA03:frame:77",
+            "HA03:frame:78",
+            "HA03:frame:79",
+            "HA03:frame:80",
+            "HA03:frame:81",
+            "HA03:frame:82",
+            "HA03:frame:83",
+            "HA03:frame:84",
+            "HA03:frame:85"
+          ],
+          "reason": "Visible tightening actions do not verify the mechanical security of every fastener."
+        },
+        "HA03-R1:C5": {
+          "kind": "direct_latest_sample",
+          "snapshot_ids": [
+            "HA03:frame:85"
+          ],
+          "reason": "Visible condition at this sampled capture time."
+        }
+      }
+    }
+  ],
+  "prefix_review": {
+    "review_status": "screened_nonblind",
+    "reviewer_id": "codex_assistant_20261211",
+    "reviewer_had_seen_reveal": true,
+    "independent": false,
+    "accessible_snapshot_ids": [
+      "HA03:frame:74",
+      "HA03:frame:75",
+      "HA03:frame:76",
+      "HA03:frame:77"
+    ],
+    "accessible_frame_manifest_sha256": "061d5e304cecb1d53ffc5ea6918cbac70ae7b04a68bd747277f16069d9bb6beb",
+    "question": "At 76.976823 s, did the opposite face of the round tabletop, whose rimmed face was visible, carry dark printed markings?",
+    "answer": "UNKNOWN",
+    "reason": "The rimmed face is shown; the opposite marked face has not been exposed in the reviewed 1 Hz prefix.",
+    "full_source_prefix_audit": {
+      "status": "prior_nonblind_1hz_full_video_screen",
+      "source_manifest_sha256": "66ebcd1e504954366319120b620a1bbc256996f1f763f9720a5421ec6cc248cc",
+      "coverage_from_source_second": 0,
+      "coverage_through_source_seconds": 76.976823,
+      "full_native_rate_prefix_review": false
+    },
+    "independent_judgment": null
+  },
+  "continuity_review": {
+    "status": "screened_every_native_frame_between_target_and_reveal",
+    "reviewer_id": "codex_assistant_20261211",
+    "independent": false,
+    "property_transfer_argument": "The rigid round panel is followed through a turn. Markings are on its opposite face; no writing or object replacement is seen in the dense transition.",
+    "native_frame_count": 91,
+    "inspected_contact_sheets": [
+      {
+        "path": "experiments/holoassist_20/annotated_12_v5/media/HA03-R1/episode_01.jpg",
+        "sha256": "3401ca0a9b3f499b1e8d7d617d22508b64305176f87d6e021367c448f09342ad",
+        "kind": "episode_1hz",
+        "frames": [
+          2215,
+          2245,
+          2275,
+          2305,
+          2335,
+          2365,
+          2395,
+          2425,
+          2455,
+          2485,
+          2515,
+          2545
+        ]
+      },
+      {
+        "path": "experiments/holoassist_20/annotated_12_v5/media/HA03-R1/continuity_01.jpg",
+        "sha256": "8f2bc1ac2a824bf825ba50917e733e20a5ceb99d395574b627b0403e14b39668",
+        "kind": "every_native_frame",
+        "frames": [
+          2305,
+          2306,
+          2307,
+          2308,
+          2309,
+          2310,
+          2311,
+          2312,
+          2313,
+          2314,
+          2315,
+          2316,
+          2317,
+          2318,
+          2319,
+          2320,
+          2321,
+          2322,
+          2323,
+          2324,
+          2325,
+          2326,
+          2327,
+          2328,
+          2329,
+          2330,
+          2331,
+          2332,
+          2333,
+          2334,
+          2335,
+          2336,
+          2337,
+          2338,
+          2339,
+          2340,
+          2341,
+          2342,
+          2343,
+          2344,
+          2345,
+          2346,
+          2347,
+          2348,
+          2349,
+          2350,
+          2351,
+          2352,
+          2353,
+          2354,
+          2355,
+          2356,
+          2357,
+          2358,
+          2359,
+          2360,
+          2361,
+          2362,
+          2363,
+          2364,
+          2365,
+          2366,
+          2367,
+          2368,
+          2369,
+          2370,
+          2371,
+          2372,
+          2373,
+          2374,
+          2375,
+          2376,
+          2377,
+          2378,
+          2379,
+          2380,
+          2381,
+          2382,
+          2383,
+          2384,
+          2385,
+          2386,
+          2387,
+          2388,
+          2389,
+          2390,
+          2391,
+          2392,
+          2393,
+          2394,
+          2395
+        ]
+      }
+    ],
+    "residual_risk": "Single-reviewer interpretation and any unidentifiable pixels; no electrical/function inference licensed"
+  },
+  "followup_reason": "Attention returns to the support frame; the marked-face fact must remain fixed even when the face leaves view.",
+  "coverage_limits": [
+    "All visible scene objects/components are screened at the recorded granularity; groups and uncertain identities remain explicit.",
+    "No object-track boxes or claims about unseen areas are inferred.",
+    "Whole-recording object tracking is outside the declared excerpt."
+  ],
+  "independent_review_requirements": [
+    "blinded_prefix_judgment",
+    "separate_continuity_and_label_adjudication"
+  ]
+}

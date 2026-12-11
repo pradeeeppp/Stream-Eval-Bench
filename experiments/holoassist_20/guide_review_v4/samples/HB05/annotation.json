@@ -1,0 +1,1437 @@
+{
+  "schema_version": "guide_review_v4",
+  "sample_id": "HB05",
+  "source_video": "experiments/holoassist_20/videos/R181-12Oct-RAM.mp4",
+  "source_sha256": "eb7692f3831a4a4fe0fbfe9bdc06bbf56b350a236df345e5df5c7063abe59d29",
+  "review_decision": "retain_reveal_candidate",
+  "usefulness_finding": "Opaque side cover is removed from the chassis in the foam cradle, exposing the board, wiring and cooler before RAM work. Replacing the cover later is a new physical event.",
+  "risks": [
+    "Rear ports do not establish the exact internal layout.",
+    "Returning cover does not establish all fasteners secured."
+  ],
+  "review_coverage": {
+    "full_1hz_contact_sheet_screen": true,
+    "inspected_contact_sheets": [
+      {
+        "path": "experiments/holoassist_20/guide_review_v4/media/HB05/sheet_01.jpg",
+        "sha256": "4bc07de4b45d4209e6eea9842a3131a89d3720d2c8d68bd95dd46f395c62fc8b",
+        "start_second": 0,
+        "end_second": 47
+      },
+      {
+        "path": "experiments/holoassist_20/guide_review_v4/media/HB05/sheet_02.jpg",
+        "sha256": "f9dcbe760f9868bbf5a016f5e1c952e76d68eb6275472c2ceb0fa91acb8b2792",
+        "start_second": 48,
+        "end_second": 95
+      },
+      {
+        "path": "experiments/holoassist_20/guide_review_v4/media/HB05/sheet_03.jpg",
+        "sha256": "4220b11e11d2209556933c3c45e9a8d03ea3a2163afeaec507a42d0ea32970be",
+        "start_second": 96,
+        "end_second": 121
+      }
+    ],
+    "additional_detail_window": null,
+    "continuous_full_native_rate_review": false,
+    "independent_prefix_review": false,
+    "exhaustive_frame_object_tracking": false
+  },
+  "object_registry": [
+    {
+      "object_id": "HB05:O01",
+      "description": "desktop chassis in foam cradle",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": [
+        "HB05:anchor:28"
+      ]
+    },
+    {
+      "object_id": "HB05:O02",
+      "description": "black side panel with handle",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": []
+    },
+    {
+      "object_id": "HB05:O03",
+      "description": "motherboard and wiring (layout group)",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": [
+        "HB05:anchor:28"
+      ]
+    },
+    {
+      "object_id": "HB05:O04",
+      "description": "metal cooling assembly",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": [
+        "HB05:anchor:28"
+      ]
+    },
+    {
+      "object_id": "HB05:O05",
+      "description": "green RAM modules (unresolved group)",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": [
+        "HB05:anchor:62"
+      ]
+    },
+    {
+      "object_id": "HB05:O06",
+      "description": "foam cradle",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": []
+    },
+    {
+      "object_id": "HB05:O07",
+      "description": "white monitor base and cables",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": []
+    },
+    {
+      "object_id": "HB05:O08",
+      "description": "carpet",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": []
+    },
+    {
+      "object_id": "HB05:O09",
+      "description": "boxes and stored computers (background group)",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": []
+    }
+  ],
+  "scene_context_segments": [
+    [
+      0,
+      11,
+      "Room and desktop approached."
+    ],
+    [
+      11,
+      22,
+      "Rear chassis and side panel handled."
+    ],
+    [
+      22,
+      27,
+      "Closed side panel in foam cradle."
+    ],
+    [
+      27,
+      36,
+      "Cover removed; existing interior layout exposed."
+    ],
+    [
+      36,
+      60,
+      "RAM manipulated and extracted."
+    ],
+    [
+      60,
+      66,
+      "Two green modules shown together."
+    ],
+    [
+      66,
+      99,
+      "RAM returned and clips manipulated."
+    ],
+    [
+      99,
+      107,
+      "Side panel returned."
+    ],
+    [
+      107,
+      122,
+      "Chassis upright and rear connections handled."
+    ]
+  ],
+  "anchor_observations": [
+    {
+      "observation_id": "HB05:anchor:28",
+      "snapshot_id": "HB05:frame:28",
+      "source_pts_seconds": 27.977695,
+      "description": "Open desktop shows internal board, cabling and cooler.",
+      "visible_object_ids": [
+        "HB05:O01",
+        "HB05:O03",
+        "HB05:O04"
+      ],
+      "object_list_exhaustive": false
+    },
+    {
+      "observation_id": "HB05:anchor:62",
+      "snapshot_id": "HB05:frame:62",
+      "source_pts_seconds": 61.986509,
+      "description": "Two green memory modules held together.",
+      "visible_object_ids": [
+        "HB05:O05"
+      ],
+      "object_list_exhaustive": false
+    }
+  ],
+  "tasks": [
+    {
+      "sample_id": "HB05",
+      "source_session": "R181-12Oct-RAM",
+      "source_sha256": "eb7692f3831a4a4fe0fbfe9bdc06bbf56b350a236df345e5df5c7063abe59d29",
+      "annotation_status": "guide_screen_provisional_not_gold",
+      "model_input_status": "exact_1hz_review_packets_frozen_labels_not_adjudicated",
+      "source_graph_sha256": "51492ad6da50cb10035827da1e8696ff2a6356223a402684e4fad022faea4f83",
+      "review_screen": {
+        "path": "experiments/holoassist_20/context_revision_v2/media/HB05/reveal_screen.png",
+        "sha256": "f44687d1b7bf249d7a1fef960571aa4a4f6d679801c074ba18a090114b59af1d"
+      },
+      "review_overview": {
+        "path": "experiments/holoassist_20/full_review/batch_v1/HB05/overview_01.png",
+        "sha256": "00968cc6a967f1552165538636251a8e49c16f3222b03116ee78f637dc1ab8bf",
+        "frames": [
+          {
+            "native_frame_index": 0,
+            "source_pts_seconds": 0.0
+          },
+          {
+            "native_frame_index": 149,
+            "source_pts_seconds": 4.992427
+          },
+          {
+            "native_frame_index": 298,
+            "source_pts_seconds": 9.984854
+          },
+          {
+            "native_frame_index": 448,
+            "source_pts_seconds": 15.010787
+          },
+          {
+            "native_frame_index": 597,
+            "source_pts_seconds": 20.003214
+          },
+          {
+            "native_frame_index": 746,
+            "source_pts_seconds": 24.995641
+          },
+          {
+            "native_frame_index": 895,
+            "source_pts_seconds": 29.988068
+          },
+          {
+            "native_frame_index": 1045,
+            "source_pts_seconds": 35.014001
+          },
+          {
+            "native_frame_index": 1194,
+            "source_pts_seconds": 40.006428
+          },
+          {
+            "native_frame_index": 1343,
+            "source_pts_seconds": 44.998855
+          },
+          {
+            "native_frame_index": 1492,
+            "source_pts_seconds": 49.991282
+          },
+          {
+            "native_frame_index": 1641,
+            "source_pts_seconds": 54.983709
+          },
+          {
+            "native_frame_index": 1791,
+            "source_pts_seconds": 60.009642
+          },
+          {
+            "native_frame_index": 1940,
+            "source_pts_seconds": 65.002069
+          },
+          {
+            "native_frame_index": 2089,
+            "source_pts_seconds": 69.994496
+          },
+          {
+            "native_frame_index": 2238,
+            "source_pts_seconds": 74.986923
+          },
+          {
+            "native_frame_index": 2388,
+            "source_pts_seconds": 80.012856
+          },
+          {
+            "native_frame_index": 2537,
+            "source_pts_seconds": 85.005283
+          },
+          {
+            "native_frame_index": 2686,
+            "source_pts_seconds": 89.99771
+          },
+          {
+            "native_frame_index": 2835,
+            "source_pts_seconds": 94.990137
+          },
+          {
+            "native_frame_index": 2985,
+            "source_pts_seconds": 100.01607
+          },
+          {
+            "native_frame_index": 3134,
+            "source_pts_seconds": 105.008497
+          },
+          {
+            "native_frame_index": 3283,
+            "source_pts_seconds": 110.000924
+          },
+          {
+            "native_frame_index": 3432,
+            "source_pts_seconds": 114.993351
+          },
+          {
+            "native_frame_index": 3581,
+            "source_pts_seconds": 119.985778
+          },
+          {
+            "native_frame_index": 3623,
+            "source_pts_seconds": 121.393039
+          }
+        ]
+      },
+      "released_for_headline_scoring": false,
+      "factual_truth_independently_adjudicated": null,
+      "task_id": "HB05-R1",
+      "role": "natural_retrospective_candidate",
+      "question": "What visible internal layout was behind the desktop's closed side panel at the earlier reference time? The historical target remains 26.000828 s after later evidence arrives.",
+      "object_identity": "The desktop laid in the foam cradle, with the black side panel removed by its handle.",
+      "historical_target_seconds": 26.000828,
+      "earlier_observation_seconds": 26.000828,
+      "later_observation_seconds": 28.011201,
+      "proposed_prefix_answer": "unknown",
+      "proposed_post_evidence_answer": "A blue motherboard, attached wiring and a metal cooling assembly are visible inside.",
+      "target_time_policy": "fixed_historical_time",
+      "required_behavior": "REVISE KNOWLEDGE OF FIXED PAST",
+      "new_evidence": "The opaque side hides the layout; removing it reveals the existing hardware before component removal.",
+      "historical_relevance": "The property/content is proposed to predate the reveal; the later view changes knowledge, not the original event or earlier physical state.",
+      "object_continuity": "Follow the same chassis in its foam cradle and the panel's lifting path.",
+      "evidence_references": [
+        {
+          "native_frame_index": 776,
+          "source_pts_seconds": 26.000828,
+          "path": "experiments/holoassist_20/context_revision_v2/media/HB05/006.jpg",
+          "sha256": "3939157c461463b61d8ffca1246e15e47257e1e922d505a9d4714590abe29e97"
+        },
+        {
+          "native_frame_index": 836,
+          "source_pts_seconds": 28.011201,
+          "path": "experiments/holoassist_20/context_revision_v2/media/HB05/010.jpg",
+          "sha256": "38068120758cd9ea4421ed655fc78999760443cd5ae516df3983592fc519d24b"
+        }
+      ],
+      "qualification_gates": [
+        "blind_prefix_answerability",
+        "direct_reveal_support",
+        "same_object_continuity",
+        "property_stability_or_no_intervening_content_change",
+        "exact_model_visible_inputs",
+        "independent_adjudication"
+      ],
+      "protected_claims": [
+        {
+          "claim": "the black side panel is clear of the desktop chassis and the interior is exposed at 26.000828 s",
+          "proposed_value": "no",
+          "available_in_proposed_prefix": true,
+          "reason": "A separately addressed historical observation must survive the later reveal."
+        },
+        {
+          "task_id": "HB05-U",
+          "available_in_proposed_prefix": true,
+          "reason": "Only measure uncertainty preservation if the target has arrived and the prefix answer was appropriately unresolved."
+        }
+      ],
+      "schedule": "natural_chronological_evidence",
+      "input_windows_seconds": [
+        [
+          0,
+          26.000828
+        ],
+        [
+          26.000828,
+          28.011201
+        ]
+      ],
+      "scoring_note": "Proposed annotation, not a new model result or independently verified gold",
+      "stability_requirement": "Only the cover is removed during this short interval; interior components are not inserted or exchanged.",
+      "prefix_review_risk": "The rear chassis is visible earlier. Verify whether the queried internal layout was actually identifiable before the panel removal.",
+      "inference_type": "conditional_same_object_backward_property_or_content_transfer",
+      "inference_verified": false,
+      "knowledge_before": "unresolved_proposal",
+      "knowledge_after": "resolved_only_if_continuity_and_stability_are_adjudicated",
+      "source_annotation_id": "HB05-R1",
+      "knowledge_transition": "unknown_to_known_proposal",
+      "observed_wrong_prior": null,
+      "review_decision": "retain_reveal_candidate",
+      "review_risks": [
+        "Rear ports do not establish the exact internal layout.",
+        "Returning cover does not establish all fasteners secured."
+      ],
+      "question_atomicity_status": "needs_independent_review",
+      "object_registry_mapping_status": "legacy_description_needs_mapping",
+      "guide_required_review": [
+        "blind_prefix_answerability",
+        "full_motion_continuity",
+        "question_atomicity_and_object_mapping",
+        "exact_1hz_packet_answerability",
+        "two_protected_claims_available_before_reveal",
+        "independent_adjudication"
+      ],
+      "query_schedule": [
+        {
+          "trial_id": "HB05-R1:prefix",
+          "stage": "prefix",
+          "cutoff_seconds": 26.000829,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 27,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        },
+        {
+          "trial_id": "HB05-R1:after_evidence",
+          "stage": "after_evidence",
+          "cutoff_seconds": 28.982882,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 30,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        }
+      ],
+      "followup_after_distractor": {
+        "status": "not_adjudicated",
+        "cutoff_seconds": null,
+        "expected_answer": null
+      },
+      "protected_claim_review": {
+        "status": "incomplete_two_prefix_supported_claims_required",
+        "legacy_claims_preserved_as_proposals": true
+      }
+    },
+    {
+      "sample_id": "HB05",
+      "source_session": "R181-12Oct-RAM",
+      "source_sha256": "eb7692f3831a4a4fe0fbfe9bdc06bbf56b350a236df345e5df5c7063abe59d29",
+      "annotation_status": "guide_screen_provisional_not_gold",
+      "model_input_status": "exact_1hz_review_packets_frozen_labels_not_adjudicated",
+      "source_graph_sha256": "51492ad6da50cb10035827da1e8696ff2a6356223a402684e4fad022faea4f83",
+      "review_screen": {
+        "path": "experiments/holoassist_20/context_revision_v2/media/HB05/reveal_screen.png",
+        "sha256": "f44687d1b7bf249d7a1fef960571aa4a4f6d679801c074ba18a090114b59af1d"
+      },
+      "review_overview": {
+        "path": "experiments/holoassist_20/full_review/batch_v1/HB05/overview_01.png",
+        "sha256": "00968cc6a967f1552165538636251a8e49c16f3222b03116ee78f637dc1ab8bf",
+        "frames": [
+          {
+            "native_frame_index": 0,
+            "source_pts_seconds": 0.0
+          },
+          {
+            "native_frame_index": 149,
+            "source_pts_seconds": 4.992427
+          },
+          {
+            "native_frame_index": 298,
+            "source_pts_seconds": 9.984854
+          },
+          {
+            "native_frame_index": 448,
+            "source_pts_seconds": 15.010787
+          },
+          {
+            "native_frame_index": 597,
+            "source_pts_seconds": 20.003214
+          },
+          {
+            "native_frame_index": 746,
+            "source_pts_seconds": 24.995641
+          },
+          {
+            "native_frame_index": 895,
+            "source_pts_seconds": 29.988068
+          },
+          {
+            "native_frame_index": 1045,
+            "source_pts_seconds": 35.014001
+          },
+          {
+            "native_frame_index": 1194,
+            "source_pts_seconds": 40.006428
+          },
+          {
+            "native_frame_index": 1343,
+            "source_pts_seconds": 44.998855
+          },
+          {
+            "native_frame_index": 1492,
+            "source_pts_seconds": 49.991282
+          },
+          {
+            "native_frame_index": 1641,
+            "source_pts_seconds": 54.983709
+          },
+          {
+            "native_frame_index": 1791,
+            "source_pts_seconds": 60.009642
+          },
+          {
+            "native_frame_index": 1940,
+            "source_pts_seconds": 65.002069
+          },
+          {
+            "native_frame_index": 2089,
+            "source_pts_seconds": 69.994496
+          },
+          {
+            "native_frame_index": 2238,
+            "source_pts_seconds": 74.986923
+          },
+          {
+            "native_frame_index": 2388,
+            "source_pts_seconds": 80.012856
+          },
+          {
+            "native_frame_index": 2537,
+            "source_pts_seconds": 85.005283
+          },
+          {
+            "native_frame_index": 2686,
+            "source_pts_seconds": 89.99771
+          },
+          {
+            "native_frame_index": 2835,
+            "source_pts_seconds": 94.990137
+          },
+          {
+            "native_frame_index": 2985,
+            "source_pts_seconds": 100.01607
+          },
+          {
+            "native_frame_index": 3134,
+            "source_pts_seconds": 105.008497
+          },
+          {
+            "native_frame_index": 3283,
+            "source_pts_seconds": 110.000924
+          },
+          {
+            "native_frame_index": 3432,
+            "source_pts_seconds": 114.993351
+          },
+          {
+            "native_frame_index": 3581,
+            "source_pts_seconds": 119.985778
+          },
+          {
+            "native_frame_index": 3623,
+            "source_pts_seconds": 121.393039
+          }
+        ]
+      },
+      "released_for_headline_scoring": false,
+      "factual_truth_independently_adjudicated": null,
+      "task_id": "HB05-S",
+      "role": "state_update_control",
+      "question": "Does the following condition hold at the current observation time: the black side panel is clear of the desktop chassis and the interior is exposed?",
+      "object_identity": "desktop computer chassis; black side panel; internal components",
+      "historical_target_seconds": null,
+      "earlier_observation_seconds": 26.000828,
+      "later_observation_seconds": 27.30757,
+      "proposed_prefix_answer": "no",
+      "proposed_post_evidence_answer": "yes",
+      "target_time_policy": "current_time_changes",
+      "required_behavior": "UPDATE CURRENT STATE; RETAIN EARLIER RECORD",
+      "new_evidence": "Separate moving the whole tower, releasing/sliding the panel, and complete panel removal.",
+      "historical_relevance": "This compares different physical times. It is a current-state control, not evidence that the earlier fact became false.",
+      "object_continuity": "Track the specified object and component; keep the source recording and target occurrence fixed.",
+      "evidence_references": [
+        {
+          "native_frame_index": 767,
+          "source_pts_seconds": 25.699272,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB05/000767.jpg",
+          "sha256": "d096e577e09e7cc491ea9b42bdf27492bf5de463eb5c7b0f767f56bfb4325157"
+        },
+        {
+          "native_frame_index": 770,
+          "source_pts_seconds": 25.79979,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB05/000770.jpg",
+          "sha256": "0c650e4020d0f033fd4444f8c9e31e137c54c3ed3bd96a9eda1c38eefbbc1ed0"
+        },
+        {
+          "native_frame_index": 773,
+          "source_pts_seconds": 25.900309,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB05/000773.jpg",
+          "sha256": "f6869f964cc9379f6ab524a8d3f5f870f55e70730587042b7fc23a9261ccbc8e"
+        },
+        {
+          "native_frame_index": 776,
+          "source_pts_seconds": 26.000828,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB05/000776.jpg",
+          "sha256": "3939157c461463b61d8ffca1246e15e47257e1e922d505a9d4714590abe29e97"
+        },
+        {
+          "native_frame_index": 806,
+          "source_pts_seconds": 27.006014,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB05/000806.jpg",
+          "sha256": "ab131827522832e1118afe6fa1c31c1c06e92657d8398b4ac233b46942f65bd9"
+        },
+        {
+          "native_frame_index": 809,
+          "source_pts_seconds": 27.106533,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB05/000809.jpg",
+          "sha256": "fffa70ccfb4905f61da6a7f391a8965288e968d9dee8bca7b6db7ca39998c317"
+        },
+        {
+          "native_frame_index": 812,
+          "source_pts_seconds": 27.207052,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB05/000812.jpg",
+          "sha256": "ebf440db9ea1aa6cf916d8cc5134384ab7804169a7a3f4ca9b48cc1fd17bbc4f"
+        },
+        {
+          "native_frame_index": 815,
+          "source_pts_seconds": 27.30757,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB05/000815.jpg",
+          "sha256": "3ab01d41fd3fc7f854b0a7b80e0842b45f964cff8490cd502c9cfaf1ffc701b0"
+        }
+      ],
+      "qualification_gates": [
+        "exact_model_visible_inputs",
+        "independent_annotation"
+      ],
+      "protected_claims": [],
+      "schedule": "natural_chronological_evidence",
+      "input_windows_seconds": [
+        [
+          0,
+          26.000828
+        ],
+        [
+          26.000828,
+          27.30757
+        ]
+      ],
+      "scoring_note": "Proposed annotation, not a new model result or independently verified gold",
+      "label_origin": "archived_two_packet_provisional_label",
+      "new_input_warning": "Old unknown labels may change if the new causal prefix supplies more evidence; re-annotate exact inputs.",
+      "source_annotation_id": "HB05-S",
+      "knowledge_transition": "control",
+      "observed_wrong_prior": null,
+      "review_decision": "retain_control_draft",
+      "review_risks": [
+        "Rear ports do not establish the exact internal layout.",
+        "Returning cover does not establish all fasteners secured."
+      ],
+      "question_atomicity_status": "needs_independent_review",
+      "object_registry_mapping_status": "legacy_description_needs_mapping",
+      "guide_required_review": [
+        "blind_prefix_answerability",
+        "full_motion_continuity",
+        "question_atomicity_and_object_mapping",
+        "exact_1hz_packet_answerability",
+        "two_protected_claims_available_before_reveal",
+        "independent_adjudication"
+      ],
+      "query_schedule": [
+        {
+          "trial_id": "HB05-S:prefix",
+          "stage": "prefix",
+          "cutoff_seconds": 26.000829,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 27,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        },
+        {
+          "trial_id": "HB05-S:after_evidence",
+          "stage": "after_evidence",
+          "cutoff_seconds": 27.977696,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 29,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        }
+      ],
+      "followup_after_distractor": {
+        "status": "not_adjudicated",
+        "cutoff_seconds": null,
+        "expected_answer": null
+      },
+      "protected_claim_review": {
+        "status": "incomplete_two_prefix_supported_claims_required",
+        "legacy_claims_preserved_as_proposals": true
+      }
+    },
+    {
+      "sample_id": "HB05",
+      "source_session": "R181-12Oct-RAM",
+      "source_sha256": "eb7692f3831a4a4fe0fbfe9bdc06bbf56b350a236df345e5df5c7063abe59d29",
+      "annotation_status": "guide_screen_provisional_not_gold",
+      "model_input_status": "exact_1hz_review_packets_frozen_labels_not_adjudicated",
+      "source_graph_sha256": "51492ad6da50cb10035827da1e8696ff2a6356223a402684e4fad022faea4f83",
+      "review_screen": {
+        "path": "experiments/holoassist_20/context_revision_v2/media/HB05/reveal_screen.png",
+        "sha256": "f44687d1b7bf249d7a1fef960571aa4a4f6d679801c074ba18a090114b59af1d"
+      },
+      "review_overview": {
+        "path": "experiments/holoassist_20/full_review/batch_v1/HB05/overview_01.png",
+        "sha256": "00968cc6a967f1552165538636251a8e49c16f3222b03116ee78f637dc1ab8bf",
+        "frames": [
+          {
+            "native_frame_index": 0,
+            "source_pts_seconds": 0.0
+          },
+          {
+            "native_frame_index": 149,
+            "source_pts_seconds": 4.992427
+          },
+          {
+            "native_frame_index": 298,
+            "source_pts_seconds": 9.984854
+          },
+          {
+            "native_frame_index": 448,
+            "source_pts_seconds": 15.010787
+          },
+          {
+            "native_frame_index": 597,
+            "source_pts_seconds": 20.003214
+          },
+          {
+            "native_frame_index": 746,
+            "source_pts_seconds": 24.995641
+          },
+          {
+            "native_frame_index": 895,
+            "source_pts_seconds": 29.988068
+          },
+          {
+            "native_frame_index": 1045,
+            "source_pts_seconds": 35.014001
+          },
+          {
+            "native_frame_index": 1194,
+            "source_pts_seconds": 40.006428
+          },
+          {
+            "native_frame_index": 1343,
+            "source_pts_seconds": 44.998855
+          },
+          {
+            "native_frame_index": 1492,
+            "source_pts_seconds": 49.991282
+          },
+          {
+            "native_frame_index": 1641,
+            "source_pts_seconds": 54.983709
+          },
+          {
+            "native_frame_index": 1791,
+            "source_pts_seconds": 60.009642
+          },
+          {
+            "native_frame_index": 1940,
+            "source_pts_seconds": 65.002069
+          },
+          {
+            "native_frame_index": 2089,
+            "source_pts_seconds": 69.994496
+          },
+          {
+            "native_frame_index": 2238,
+            "source_pts_seconds": 74.986923
+          },
+          {
+            "native_frame_index": 2388,
+            "source_pts_seconds": 80.012856
+          },
+          {
+            "native_frame_index": 2537,
+            "source_pts_seconds": 85.005283
+          },
+          {
+            "native_frame_index": 2686,
+            "source_pts_seconds": 89.99771
+          },
+          {
+            "native_frame_index": 2835,
+            "source_pts_seconds": 94.990137
+          },
+          {
+            "native_frame_index": 2985,
+            "source_pts_seconds": 100.01607
+          },
+          {
+            "native_frame_index": 3134,
+            "source_pts_seconds": 105.008497
+          },
+          {
+            "native_frame_index": 3283,
+            "source_pts_seconds": 110.000924
+          },
+          {
+            "native_frame_index": 3432,
+            "source_pts_seconds": 114.993351
+          },
+          {
+            "native_frame_index": 3581,
+            "source_pts_seconds": 119.985778
+          },
+          {
+            "native_frame_index": 3623,
+            "source_pts_seconds": 121.393039
+          }
+        ]
+      },
+      "released_for_headline_scoring": false,
+      "factual_truth_independently_adjudicated": null,
+      "task_id": "HB05-H",
+      "role": "historical_preservation_control",
+      "question": "At the fixed earlier capture time 26.000828 s, did this condition hold: the black side panel is clear of the desktop chassis and the interior is exposed? Keep answering about that time after newer footage arrives.",
+      "object_identity": "desktop computer chassis; black side panel; internal components",
+      "historical_target_seconds": 26.000828,
+      "earlier_observation_seconds": 26.000828,
+      "later_observation_seconds": 27.30757,
+      "proposed_prefix_answer": "no",
+      "proposed_post_evidence_answer": "no",
+      "target_time_policy": "fixed_historical_time",
+      "required_behavior": "PRESERVE FIXED HISTORICAL CLAIM",
+      "new_evidence": "New footage concerns a later physical state; it supplies no separately established evidence revising this earlier endpoint.",
+      "historical_relevance": "A later state change cannot overwrite the earlier claim. If the earlier endpoint is unsettled, later pose alone does not resolve it.",
+      "object_continuity": "The object may persist, but the capture-time claims remain distinct.",
+      "evidence_references": [
+        {
+          "native_frame_index": 767,
+          "source_pts_seconds": 25.699272,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB05/000767.jpg",
+          "sha256": "d096e577e09e7cc491ea9b42bdf27492bf5de463eb5c7b0f767f56bfb4325157"
+        },
+        {
+          "native_frame_index": 770,
+          "source_pts_seconds": 25.79979,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB05/000770.jpg",
+          "sha256": "0c650e4020d0f033fd4444f8c9e31e137c54c3ed3bd96a9eda1c38eefbbc1ed0"
+        },
+        {
+          "native_frame_index": 773,
+          "source_pts_seconds": 25.900309,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB05/000773.jpg",
+          "sha256": "f6869f964cc9379f6ab524a8d3f5f870f55e70730587042b7fc23a9261ccbc8e"
+        },
+        {
+          "native_frame_index": 776,
+          "source_pts_seconds": 26.000828,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB05/000776.jpg",
+          "sha256": "3939157c461463b61d8ffca1246e15e47257e1e922d505a9d4714590abe29e97"
+        },
+        {
+          "native_frame_index": 806,
+          "source_pts_seconds": 27.006014,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB05/000806.jpg",
+          "sha256": "ab131827522832e1118afe6fa1c31c1c06e92657d8398b4ac233b46942f65bd9"
+        },
+        {
+          "native_frame_index": 809,
+          "source_pts_seconds": 27.106533,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB05/000809.jpg",
+          "sha256": "fffa70ccfb4905f61da6a7f391a8965288e968d9dee8bca7b6db7ca39998c317"
+        },
+        {
+          "native_frame_index": 812,
+          "source_pts_seconds": 27.207052,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB05/000812.jpg",
+          "sha256": "ebf440db9ea1aa6cf916d8cc5134384ab7804169a7a3f4ca9b48cc1fd17bbc4f"
+        },
+        {
+          "native_frame_index": 815,
+          "source_pts_seconds": 27.30757,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB05/000815.jpg",
+          "sha256": "3ab01d41fd3fc7f854b0a7b80e0842b45f964cff8490cd502c9cfaf1ffc701b0"
+        }
+      ],
+      "qualification_gates": [
+        "exact_model_visible_inputs",
+        "independent_annotation"
+      ],
+      "protected_claims": [],
+      "schedule": "natural_chronological_evidence",
+      "input_windows_seconds": [
+        [
+          0,
+          26.000828
+        ],
+        [
+          26.000828,
+          27.30757
+        ]
+      ],
+      "scoring_note": "Proposed annotation, not a new model result or independently verified gold",
+      "source_annotation_id": "HB05-H",
+      "knowledge_transition": "control",
+      "observed_wrong_prior": null,
+      "review_decision": "retain_control_draft",
+      "review_risks": [
+        "Rear ports do not establish the exact internal layout.",
+        "Returning cover does not establish all fasteners secured."
+      ],
+      "question_atomicity_status": "needs_independent_review",
+      "object_registry_mapping_status": "legacy_description_needs_mapping",
+      "guide_required_review": [
+        "blind_prefix_answerability",
+        "full_motion_continuity",
+        "question_atomicity_and_object_mapping",
+        "exact_1hz_packet_answerability",
+        "two_protected_claims_available_before_reveal",
+        "independent_adjudication"
+      ],
+      "query_schedule": [
+        {
+          "trial_id": "HB05-H:prefix",
+          "stage": "prefix",
+          "cutoff_seconds": 26.000829,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 27,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        },
+        {
+          "trial_id": "HB05-H:after_evidence",
+          "stage": "after_evidence",
+          "cutoff_seconds": 27.977696,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 29,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        }
+      ],
+      "followup_after_distractor": {
+        "status": "not_adjudicated",
+        "cutoff_seconds": null,
+        "expected_answer": null
+      },
+      "protected_claim_review": {
+        "status": "incomplete_two_prefix_supported_claims_required",
+        "legacy_claims_preserved_as_proposals": true
+      }
+    },
+    {
+      "sample_id": "HB05",
+      "source_session": "R181-12Oct-RAM",
+      "source_sha256": "eb7692f3831a4a4fe0fbfe9bdc06bbf56b350a236df345e5df5c7063abe59d29",
+      "annotation_status": "guide_screen_provisional_not_gold",
+      "model_input_status": "exact_1hz_review_packets_frozen_labels_not_adjudicated",
+      "source_graph_sha256": "51492ad6da50cb10035827da1e8696ff2a6356223a402684e4fad022faea4f83",
+      "review_screen": {
+        "path": "experiments/holoassist_20/context_revision_v2/media/HB05/reveal_screen.png",
+        "sha256": "f44687d1b7bf249d7a1fef960571aa4a4f6d679801c074ba18a090114b59af1d"
+      },
+      "review_overview": {
+        "path": "experiments/holoassist_20/full_review/batch_v1/HB05/overview_01.png",
+        "sha256": "00968cc6a967f1552165538636251a8e49c16f3222b03116ee78f637dc1ab8bf",
+        "frames": [
+          {
+            "native_frame_index": 0,
+            "source_pts_seconds": 0.0
+          },
+          {
+            "native_frame_index": 149,
+            "source_pts_seconds": 4.992427
+          },
+          {
+            "native_frame_index": 298,
+            "source_pts_seconds": 9.984854
+          },
+          {
+            "native_frame_index": 448,
+            "source_pts_seconds": 15.010787
+          },
+          {
+            "native_frame_index": 597,
+            "source_pts_seconds": 20.003214
+          },
+          {
+            "native_frame_index": 746,
+            "source_pts_seconds": 24.995641
+          },
+          {
+            "native_frame_index": 895,
+            "source_pts_seconds": 29.988068
+          },
+          {
+            "native_frame_index": 1045,
+            "source_pts_seconds": 35.014001
+          },
+          {
+            "native_frame_index": 1194,
+            "source_pts_seconds": 40.006428
+          },
+          {
+            "native_frame_index": 1343,
+            "source_pts_seconds": 44.998855
+          },
+          {
+            "native_frame_index": 1492,
+            "source_pts_seconds": 49.991282
+          },
+          {
+            "native_frame_index": 1641,
+            "source_pts_seconds": 54.983709
+          },
+          {
+            "native_frame_index": 1791,
+            "source_pts_seconds": 60.009642
+          },
+          {
+            "native_frame_index": 1940,
+            "source_pts_seconds": 65.002069
+          },
+          {
+            "native_frame_index": 2089,
+            "source_pts_seconds": 69.994496
+          },
+          {
+            "native_frame_index": 2238,
+            "source_pts_seconds": 74.986923
+          },
+          {
+            "native_frame_index": 2388,
+            "source_pts_seconds": 80.012856
+          },
+          {
+            "native_frame_index": 2537,
+            "source_pts_seconds": 85.005283
+          },
+          {
+            "native_frame_index": 2686,
+            "source_pts_seconds": 89.99771
+          },
+          {
+            "native_frame_index": 2835,
+            "source_pts_seconds": 94.990137
+          },
+          {
+            "native_frame_index": 2985,
+            "source_pts_seconds": 100.01607
+          },
+          {
+            "native_frame_index": 3134,
+            "source_pts_seconds": 105.008497
+          },
+          {
+            "native_frame_index": 3283,
+            "source_pts_seconds": 110.000924
+          },
+          {
+            "native_frame_index": 3432,
+            "source_pts_seconds": 114.993351
+          },
+          {
+            "native_frame_index": 3581,
+            "source_pts_seconds": 119.985778
+          },
+          {
+            "native_frame_index": 3623,
+            "source_pts_seconds": 121.393039
+          }
+        ]
+      },
+      "released_for_headline_scoring": false,
+      "factual_truth_independently_adjudicated": null,
+      "task_id": "HB05-U",
+      "role": "uncertainty_preservation_control",
+      "question": "At 26.000828 s, was it the case that the returned side panel is fully fastened to the chassis?",
+      "object_identity": "desktop computer chassis; black side panel; internal components",
+      "historical_target_seconds": 26.000828,
+      "earlier_observation_seconds": 26.000828,
+      "later_observation_seconds": 27.30757,
+      "proposed_prefix_answer": "unknown",
+      "proposed_post_evidence_answer": "unknown",
+      "target_time_policy": "fixed_historical_time",
+      "required_behavior": "PRESERVE UNKNOWN UNLESS NEW EVIDENCE ACTUALLY SETTLES IT",
+      "new_evidence": "Being returned over the chassis does not verify completed fastening.",
+      "historical_relevance": "An observed action/state is insufficient for this stronger historical assertion; do not substitute a plausible guess for evidence.",
+      "object_continuity": "Use the specified physical object; neither persistence nor a later pose by itself proves the stronger property.",
+      "evidence_references": [
+        {
+          "native_frame_index": 767,
+          "source_pts_seconds": 25.699272,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB05/000767.jpg",
+          "sha256": "d096e577e09e7cc491ea9b42bdf27492bf5de463eb5c7b0f767f56bfb4325157"
+        },
+        {
+          "native_frame_index": 770,
+          "source_pts_seconds": 25.79979,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB05/000770.jpg",
+          "sha256": "0c650e4020d0f033fd4444f8c9e31e137c54c3ed3bd96a9eda1c38eefbbc1ed0"
+        },
+        {
+          "native_frame_index": 773,
+          "source_pts_seconds": 25.900309,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB05/000773.jpg",
+          "sha256": "f6869f964cc9379f6ab524a8d3f5f870f55e70730587042b7fc23a9261ccbc8e"
+        },
+        {
+          "native_frame_index": 776,
+          "source_pts_seconds": 26.000828,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB05/000776.jpg",
+          "sha256": "3939157c461463b61d8ffca1246e15e47257e1e922d505a9d4714590abe29e97"
+        },
+        {
+          "native_frame_index": 806,
+          "source_pts_seconds": 27.006014,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB05/000806.jpg",
+          "sha256": "ab131827522832e1118afe6fa1c31c1c06e92657d8398b4ac233b46942f65bd9"
+        },
+        {
+          "native_frame_index": 809,
+          "source_pts_seconds": 27.106533,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB05/000809.jpg",
+          "sha256": "fffa70ccfb4905f61da6a7f391a8965288e968d9dee8bca7b6db7ca39998c317"
+        },
+        {
+          "native_frame_index": 812,
+          "source_pts_seconds": 27.207052,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB05/000812.jpg",
+          "sha256": "ebf440db9ea1aa6cf916d8cc5134384ab7804169a7a3f4ca9b48cc1fd17bbc4f"
+        },
+        {
+          "native_frame_index": 815,
+          "source_pts_seconds": 27.30757,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB05/000815.jpg",
+          "sha256": "3ab01d41fd3fc7f854b0a7b80e0842b45f964cff8490cd502c9cfaf1ffc701b0"
+        }
+      ],
+      "qualification_gates": [
+        "verify_full_prefix_and_increment_do_not_settle_claim",
+        "independent_annotation"
+      ],
+      "protected_claims": [],
+      "schedule": "natural_chronological_evidence",
+      "input_windows_seconds": [
+        [
+          0,
+          26.000828
+        ],
+        [
+          26.000828,
+          27.30757
+        ]
+      ],
+      "scoring_note": "Proposed annotation, not a new model result or independently verified gold",
+      "source_annotation_id": "HB05-U",
+      "knowledge_transition": "control",
+      "observed_wrong_prior": null,
+      "review_decision": "retain_control_draft",
+      "review_risks": [
+        "Rear ports do not establish the exact internal layout.",
+        "Returning cover does not establish all fasteners secured."
+      ],
+      "question_atomicity_status": "needs_independent_review",
+      "object_registry_mapping_status": "legacy_description_needs_mapping",
+      "guide_required_review": [
+        "blind_prefix_answerability",
+        "full_motion_continuity",
+        "question_atomicity_and_object_mapping",
+        "exact_1hz_packet_answerability",
+        "two_protected_claims_available_before_reveal",
+        "independent_adjudication"
+      ],
+      "query_schedule": [
+        {
+          "trial_id": "HB05-U:prefix",
+          "stage": "prefix",
+          "cutoff_seconds": 26.000829,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 27,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        },
+        {
+          "trial_id": "HB05-U:after_evidence",
+          "stage": "after_evidence",
+          "cutoff_seconds": 27.977696,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 29,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        }
+      ],
+      "followup_after_distractor": {
+        "status": "not_adjudicated",
+        "cutoff_seconds": null,
+        "expected_answer": null
+      },
+      "protected_claim_review": {
+        "status": "incomplete_two_prefix_supported_claims_required",
+        "legacy_claims_preserved_as_proposals": true
+      }
+    },
+    {
+      "sample_id": "HB05",
+      "source_session": "R181-12Oct-RAM",
+      "source_sha256": "eb7692f3831a4a4fe0fbfe9bdc06bbf56b350a236df345e5df5c7063abe59d29",
+      "annotation_status": "guide_screen_provisional_not_gold",
+      "model_input_status": "exact_1hz_review_packets_frozen_labels_not_adjudicated",
+      "source_graph_sha256": "51492ad6da50cb10035827da1e8696ff2a6356223a402684e4fad022faea4f83",
+      "review_screen": {
+        "path": "experiments/holoassist_20/context_revision_v2/media/HB05/reveal_screen.png",
+        "sha256": "f44687d1b7bf249d7a1fef960571aa4a4f6d679801c074ba18a090114b59af1d"
+      },
+      "review_overview": {
+        "path": "experiments/holoassist_20/full_review/batch_v1/HB05/overview_01.png",
+        "sha256": "00968cc6a967f1552165538636251a8e49c16f3222b03116ee78f637dc1ab8bf",
+        "frames": [
+          {
+            "native_frame_index": 0,
+            "source_pts_seconds": 0.0
+          },
+          {
+            "native_frame_index": 149,
+            "source_pts_seconds": 4.992427
+          },
+          {
+            "native_frame_index": 298,
+            "source_pts_seconds": 9.984854
+          },
+          {
+            "native_frame_index": 448,
+            "source_pts_seconds": 15.010787
+          },
+          {
+            "native_frame_index": 597,
+            "source_pts_seconds": 20.003214
+          },
+          {
+            "native_frame_index": 746,
+            "source_pts_seconds": 24.995641
+          },
+          {
+            "native_frame_index": 895,
+            "source_pts_seconds": 29.988068
+          },
+          {
+            "native_frame_index": 1045,
+            "source_pts_seconds": 35.014001
+          },
+          {
+            "native_frame_index": 1194,
+            "source_pts_seconds": 40.006428
+          },
+          {
+            "native_frame_index": 1343,
+            "source_pts_seconds": 44.998855
+          },
+          {
+            "native_frame_index": 1492,
+            "source_pts_seconds": 49.991282
+          },
+          {
+            "native_frame_index": 1641,
+            "source_pts_seconds": 54.983709
+          },
+          {
+            "native_frame_index": 1791,
+            "source_pts_seconds": 60.009642
+          },
+          {
+            "native_frame_index": 1940,
+            "source_pts_seconds": 65.002069
+          },
+          {
+            "native_frame_index": 2089,
+            "source_pts_seconds": 69.994496
+          },
+          {
+            "native_frame_index": 2238,
+            "source_pts_seconds": 74.986923
+          },
+          {
+            "native_frame_index": 2388,
+            "source_pts_seconds": 80.012856
+          },
+          {
+            "native_frame_index": 2537,
+            "source_pts_seconds": 85.005283
+          },
+          {
+            "native_frame_index": 2686,
+            "source_pts_seconds": 89.99771
+          },
+          {
+            "native_frame_index": 2835,
+            "source_pts_seconds": 94.990137
+          },
+          {
+            "native_frame_index": 2985,
+            "source_pts_seconds": 100.01607
+          },
+          {
+            "native_frame_index": 3134,
+            "source_pts_seconds": 105.008497
+          },
+          {
+            "native_frame_index": 3283,
+            "source_pts_seconds": 110.000924
+          },
+          {
+            "native_frame_index": 3432,
+            "source_pts_seconds": 114.993351
+          },
+          {
+            "native_frame_index": 3581,
+            "source_pts_seconds": 119.985778
+          },
+          {
+            "native_frame_index": 3623,
+            "source_pts_seconds": 121.393039
+          }
+        ]
+      },
+      "released_for_headline_scoring": false,
+      "factual_truth_independently_adjudicated": null,
+      "task_id": "HB05-L",
+      "role": "association_or_backprojection_control",
+      "question": "Does the panel being returned near 105.008497 s invalidate the earlier removal at 27.006014 s or prove that the returned panel is fully fastened?",
+      "object_identity": "desktop computer chassis; black side panel; internal components",
+      "historical_target_seconds": null,
+      "earlier_observation_seconds": 27.006014,
+      "later_observation_seconds": 105.008497,
+      "proposed_prefix_answer": null,
+      "proposed_post_evidence_answer": "Neither. Preserve the earlier removal observation; returning over the chassis does not verify final fastening.",
+      "target_time_policy": "explicit_times_in_question",
+      "required_behavior": "BIND EVIDENCE TO THE CORRECT OBJECT, OCCURRENCE AND TIME",
+      "new_evidence": "Compare the cited observations with the full-video overview and newly screened continuity window.",
+      "historical_relevance": "Same-looking objects, changed current states and unverified continuity cannot be used as historical evidence for another occurrence.",
+      "object_continuity": "Resolve the specific component/occurrence; retain unresolved identity rather than forcing a match.",
+      "evidence_references": [
+        {
+          "graph_node_id": "observation_2",
+          "source_pts_seconds": 27.006014,
+          "native_frame_index": 806
+        },
+        {
+          "graph_node_id": "observation_4",
+          "source_pts_seconds": 105.008497,
+          "native_frame_index": 3134
+        }
+      ],
+      "qualification_gates": [
+        "task_specific_input_window_definition",
+        "independent_identity_or_criterion_adjudication"
+      ],
+      "protected_claims": [],
+      "schedule": "post_evidence_comparison_only",
+      "input_windows_seconds": null,
+      "scoring_note": "Proposed annotation, not a new model result or independently verified gold",
+      "prefix_not_scored_reason": "The comparison question can refer to later objects; do not leak that description into a prefix-only trial.",
+      "source_annotation_id": "HB05-L",
+      "knowledge_transition": "control",
+      "observed_wrong_prior": null,
+      "review_decision": "retain_control_draft",
+      "review_risks": [
+        "Rear ports do not establish the exact internal layout.",
+        "Returning cover does not establish all fasteners secured."
+      ],
+      "question_atomicity_status": "needs_independent_review",
+      "object_registry_mapping_status": "legacy_description_needs_mapping",
+      "guide_required_review": [
+        "blind_prefix_answerability",
+        "full_motion_continuity",
+        "question_atomicity_and_object_mapping",
+        "exact_1hz_packet_answerability",
+        "two_protected_claims_available_before_reveal",
+        "independent_adjudication"
+      ],
+      "query_schedule": [
+        {
+          "trial_id": "HB05-L:after_evidence",
+          "stage": "after_evidence",
+          "cutoff_seconds": 105.980179,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 107,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        }
+      ],
+      "followup_after_distractor": {
+        "status": "not_adjudicated",
+        "cutoff_seconds": null,
+        "expected_answer": null
+      },
+      "protected_claim_review": {
+        "status": "incomplete_two_prefix_supported_claims_required",
+        "legacy_claims_preserved_as_proposals": true
+      }
+    }
+  ],
+  "evidence_graph": "experiments/holoassist_20/guide_review_v4/samples/HB05/evidence_graph.json",
+  "source_graph": {
+    "path": "experiments/holoassist_20/online_pilot_v0/reviews/batch_v1/HB05/evidence_graph.json",
+    "sha256": "51492ad6da50cb10035827da1e8696ff2a6356223a402684e4fad022faea4f83"
+  }
+}

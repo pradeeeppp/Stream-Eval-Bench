@@ -14,6 +14,10 @@ states. An event remains fixed; the model's knowledge of it can change.
 | [Dataset expansion](docs/DATASET_EXPANSION.md) | Candidate sources, admission gates, controls and collection stages |
 | [Experiment index](experiments/README.md) | Completed, historical, inconclusive and mock work |
 | [Failure taxonomy](experiments/holoassist_20/belief_revision_v1/taxonomy/README.md) | Exclusive outcome rules, all-video assignments and research gaps |
+| [New evaluation tasks](experiments/holoassist_20/task_suite_v1/README.md) | Five tasks per video, with prompts, eligibility, evidence manifests and evaluator rubrics |
+| [Natural historical-context tasks](experiments/holoassist_20/context_revision_v2/README.md) | Reference-aligned re-screening: 93 annotations, with 14 natural-reveal candidates and explicit controls |
+| [Annotation-guide review of the 20 videos](experiments/holoassist_20/guide_review_v4/README.md) | Full 1 Hz screen: 12 videos to pursue, five controls, three deferred; 95 task drafts, with guide-completion gaps explicit |
+| [Annotated 12-video pilot](experiments/holoassist_20/annotated_12_v5/README.md) | 12 fully tracked recordings, 1,616 snapshots, 13 evaluation episodes, 26 protected facts and 91 prepared requests; screened labels, independent admission pending |
 
 ## Current measured result
 
@@ -61,6 +65,8 @@ outside the normal tracked work. The exact evaluated input bundle and legacy
 python3 -m unittest discover -s tests -p 'test_*.py'
 python3 -m unittest discover -s experiments/holoassist_20/belief_revision_v1 -p 'test_*.py'
 python3 -m unittest discover -s experiments/holoassist_20/belief_revision_v1/taxonomy -p 'test_*.py'
+python3 -m unittest discover -s experiments/holoassist_20/task_suite_v1 -p 'test_*.py'
+python3 -m unittest discover -s experiments/holoassist_20/context_revision_v2 -p 'test_*.py'
 python3 experiments/holoassist_20/belief_revision_v1/audit.py
 ```
 

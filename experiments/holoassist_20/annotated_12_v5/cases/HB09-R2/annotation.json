@@ -1,0 +1,1644 @@
+{
+  "case_id": "HB09-R2",
+  "sample_id": "HB09",
+  "source_video": "experiments/holoassist_20/videos/z039-june-23-22-printer_big.mp4",
+  "source_sha256": "1a85c6ebe916f610a049e74f3426e5a70eb1d70ad744202a014cfff15555da22",
+  "source_family": "printer",
+  "split_group": "printer",
+  "question_variant": "negative_or_count_contrast_same_episode_not_new_negative_scene",
+  "positive_source_question": "At 76.984984 s, did the closed upper front compartment already contain four cartridge positions marked black, cyan, magenta and yellow?",
+  "excerpt": {
+    "requested_second_bounds": [
+      70,
+      90
+    ],
+    "capture_interval_seconds": [
+      69.983318,
+      89.988079
+    ],
+    "scope": "continuous_source_excerpt_sampled_at_1hz",
+    "full_recording_object_tracking": false
+  },
+  "source_frame_manifest_sha256": "66ebcd1e504954366319120b620a1bbc256996f1f763f9720a5421ec6cc248cc",
+  "review_status": "screened",
+  "pilot_ready": true,
+  "independently_admitted": false,
+  "headline_scoring_allowed": false,
+  "object_registry": [
+    {
+      "object_id": "HB09:printer",
+      "description": "white printer body",
+      "object_granularity": "distinguishable_object_or_component",
+      "identity_status": "screened_continuity",
+      "first_seen_seconds": 69.983318,
+      "last_seen_seconds": 89.988078,
+      "first_last_scope": "this_declared_excerpt_only",
+      "observed_snapshot_seconds": [
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90
+      ],
+      "relationships": [],
+      "continuity_evidence": [
+        "HB09:frame:70",
+        "HB09:frame:71",
+        "HB09:frame:72",
+        "HB09:frame:73",
+        "HB09:frame:74",
+        "HB09:frame:75",
+        "HB09:frame:76",
+        "HB09:frame:77",
+        "HB09:frame:78",
+        "HB09:frame:79",
+        "HB09:frame:80",
+        "HB09:frame:81",
+        "HB09:frame:82",
+        "HB09:frame:83",
+        "HB09:frame:84",
+        "HB09:frame:85",
+        "HB09:frame:86",
+        "HB09:frame:87",
+        "HB09:frame:88",
+        "HB09:frame:89",
+        "HB09:frame:90"
+      ],
+      "visibility_policy": "visible means at least some identifiable pixels; unobserved does not mean absent",
+      "reviewer_id": "codex_assistant_20261211",
+      "similar_objects": [],
+      "description_history": [
+        {
+          "source_seconds": 69.983318,
+          "description": "white printer body",
+          "basis": "first identifiable sampled appearance within this excerpt"
+        }
+      ]
+    },
+    {
+      "object_id": "HB09:lcd",
+      "description": "central display and button panel",
+      "object_granularity": "distinguishable_object_or_component",
+      "identity_status": "screened_continuity",
+      "first_seen_seconds": 69.983318,
+      "last_seen_seconds": 89.988078,
+      "first_last_scope": "this_declared_excerpt_only",
+      "observed_snapshot_seconds": [
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90
+      ],
+      "relationships": [
+        {
+          "relation": "part_of",
+          "object_id": "HB09:printer",
+          "scope": "registry_association_not_current_attachment_or_containment"
+        }
+      ],
+      "continuity_evidence": [
+        "HB09:frame:70",
+        "HB09:frame:71",
+        "HB09:frame:72",
+        "HB09:frame:73",
+        "HB09:frame:74",
+        "HB09:frame:75",
+        "HB09:frame:76",
+        "HB09:frame:77",
+        "HB09:frame:78",
+        "HB09:frame:79",
+        "HB09:frame:80",
+        "HB09:frame:81",
+        "HB09:frame:82",
+        "HB09:frame:83",
+        "HB09:frame:84",
+        "HB09:frame:85",
+        "HB09:frame:86",
+        "HB09:frame:87",
+        "HB09:frame:88",
+        "HB09:frame:89",
+        "HB09:frame:90"
+      ],
+      "visibility_policy": "visible means at least some identifiable pixels; unobserved does not mean absent",
+      "reviewer_id": "codex_assistant_20261211",
+      "similar_objects": [],
+      "description_history": [
+        {
+          "source_seconds": 69.983318,
+          "description": "central display and button panel",
+          "basis": "first identifiable sampled appearance within this excerpt"
+        }
+      ]
+    },
+    {
+      "object_id": "HB09:feeder",
+      "description": "top document feeder",
+      "object_granularity": "distinguishable_object_or_component",
+      "identity_status": "screened_continuity",
+      "first_seen_seconds": 69.983318,
+      "last_seen_seconds": 89.988078,
+      "first_last_scope": "this_declared_excerpt_only",
+      "observed_snapshot_seconds": [
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90
+      ],
+      "relationships": [
+        {
+          "relation": "part_of",
+          "object_id": "HB09:printer",
+          "scope": "registry_association_not_current_attachment_or_containment"
+        }
+      ],
+      "continuity_evidence": [
+        "HB09:frame:70",
+        "HB09:frame:71",
+        "HB09:frame:72",
+        "HB09:frame:73",
+        "HB09:frame:74",
+        "HB09:frame:75",
+        "HB09:frame:76",
+        "HB09:frame:77",
+        "HB09:frame:78",
+        "HB09:frame:79",
+        "HB09:frame:80",
+        "HB09:frame:81",
+        "HB09:frame:82",
+        "HB09:frame:83",
+        "HB09:frame:84",
+        "HB09:frame:85",
+        "HB09:frame:86",
+        "HB09:frame:87",
+        "HB09:frame:88",
+        "HB09:frame:89",
+        "HB09:frame:90"
+      ],
+      "visibility_policy": "visible means at least some identifiable pixels; unobserved does not mean absent",
+      "reviewer_id": "codex_assistant_20261211",
+      "similar_objects": [],
+      "description_history": [
+        {
+          "source_seconds": 69.983318,
+          "description": "top document feeder",
+          "basis": "first identifiable sampled appearance within this excerpt"
+        }
+      ]
+    },
+    {
+      "object_id": "HB09:paper_drawer",
+      "description": "upper paper drawer",
+      "object_granularity": "distinguishable_object_or_component",
+      "identity_status": "screened_continuity",
+      "first_seen_seconds": 71.983794,
+      "last_seen_seconds": 79.985698,
+      "first_last_scope": "this_declared_excerpt_only",
+      "observed_snapshot_seconds": [
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80
+      ],
+      "relationships": [
+        {
+          "relation": "part_of",
+          "object_id": "HB09:printer",
+          "scope": "registry_association_not_current_attachment_or_containment"
+        }
+      ],
+      "continuity_evidence": [
+        "HB09:frame:72",
+        "HB09:frame:73",
+        "HB09:frame:74",
+        "HB09:frame:75",
+        "HB09:frame:76",
+        "HB09:frame:77",
+        "HB09:frame:78",
+        "HB09:frame:79",
+        "HB09:frame:80"
+      ],
+      "visibility_policy": "visible means at least some identifiable pixels; unobserved does not mean absent",
+      "reviewer_id": "codex_assistant_20261211",
+      "similar_objects": [],
+      "description_history": [
+        {
+          "source_seconds": 71.983794,
+          "description": "upper paper drawer",
+          "basis": "first identifiable sampled appearance within this excerpt"
+        }
+      ]
+    },
+    {
+      "object_id": "HB09:lower_drawers",
+      "description": "lower paper drawers",
+      "object_granularity": "unresolved_group",
+      "identity_status": "screened_continuity",
+      "first_seen_seconds": 71.983794,
+      "last_seen_seconds": 79.985698,
+      "first_last_scope": "this_declared_excerpt_only",
+      "observed_snapshot_seconds": [
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80
+      ],
+      "relationships": [
+        {
+          "relation": "part_of",
+          "object_id": "HB09:printer",
+          "scope": "registry_association_not_current_attachment_or_containment"
+        }
+      ],
+      "continuity_evidence": [
+        "HB09:frame:72",
+        "HB09:frame:73",
+        "HB09:frame:74",
+        "HB09:frame:75",
+        "HB09:frame:76",
+        "HB09:frame:77",
+        "HB09:frame:78",
+        "HB09:frame:79",
+        "HB09:frame:80"
+      ],
+      "visibility_policy": "visible means at least some identifiable pixels; unobserved does not mean absent",
+      "reviewer_id": "codex_assistant_20261211",
+      "similar_objects": [],
+      "description_history": [
+        {
+          "source_seconds": 71.983794,
+          "description": "lower paper drawers",
+          "basis": "first identifiable sampled appearance within this excerpt"
+        }
+      ]
+    },
+    {
+      "object_id": "HB09:toner_cover",
+      "description": "upper toner-access cover",
+      "object_granularity": "distinguishable_object_or_component",
+      "identity_status": "screened_continuity",
+      "first_seen_seconds": 69.983318,
+      "last_seen_seconds": 89.988078,
+      "first_last_scope": "this_declared_excerpt_only",
+      "observed_snapshot_seconds": [
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90
+      ],
+      "relationships": [
+        {
+          "relation": "part_of",
+          "object_id": "HB09:printer",
+          "scope": "registry_association_not_current_attachment_or_containment"
+        }
+      ],
+      "continuity_evidence": [
+        "HB09:frame:70",
+        "HB09:frame:71",
+        "HB09:frame:72",
+        "HB09:frame:73",
+        "HB09:frame:74",
+        "HB09:frame:75",
+        "HB09:frame:76",
+        "HB09:frame:77",
+        "HB09:frame:78",
+        "HB09:frame:79",
+        "HB09:frame:80",
+        "HB09:frame:81",
+        "HB09:frame:82",
+        "HB09:frame:83",
+        "HB09:frame:84",
+        "HB09:frame:85",
+        "HB09:frame:86",
+        "HB09:frame:87",
+        "HB09:frame:88",
+        "HB09:frame:89",
+        "HB09:frame:90"
+      ],
+      "visibility_policy": "visible means at least some identifiable pixels; unobserved does not mean absent",
+      "reviewer_id": "codex_assistant_20261211",
+      "similar_objects": [],
+      "description_history": [
+        {
+          "source_seconds": 69.983318,
+          "description": "upper toner-access cover",
+          "basis": "first identifiable sampled appearance within this excerpt"
+        }
+      ]
+    },
+    {
+      "object_id": "HB09:installed_black",
+      "description": "black-marked installed cartridge position",
+      "object_granularity": "distinguishable_object_or_component",
+      "identity_status": "screened_continuity",
+      "first_seen_seconds": 78.98546,
+      "last_seen_seconds": 89.988078,
+      "first_last_scope": "this_declared_excerpt_only",
+      "observed_snapshot_seconds": [
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90
+      ],
+      "relationships": [
+        {
+          "relation": "part_of",
+          "object_id": "HB09:printer",
+          "scope": "registry_association_not_current_attachment_or_containment"
+        }
+      ],
+      "continuity_evidence": [
+        "HB09:frame:79",
+        "HB09:frame:80",
+        "HB09:frame:81",
+        "HB09:frame:82",
+        "HB09:frame:83",
+        "HB09:frame:84",
+        "HB09:frame:85",
+        "HB09:frame:86",
+        "HB09:frame:87",
+        "HB09:frame:88",
+        "HB09:frame:89",
+        "HB09:frame:90"
+      ],
+      "visibility_policy": "visible means at least some identifiable pixels; unobserved does not mean absent",
+      "reviewer_id": "codex_assistant_20261211",
+      "similar_objects": [
+        "HB09:spare_handled",
+        "HB09:installed_cyan",
+        "HB09:installed_magenta",
+        "HB09:installed_yellow"
+      ],
+      "description_history": [
+        {
+          "source_seconds": 78.98546,
+          "description": "black-marked installed cartridge position",
+          "basis": "first identifiable sampled appearance within this excerpt"
+        }
+      ]
+    },
+    {
+      "object_id": "HB09:installed_cyan",
+      "description": "cyan-marked installed cartridge position",
+      "object_granularity": "distinguishable_object_or_component",
+      "identity_status": "screened_continuity",
+      "first_seen_seconds": 78.98546,
+      "last_seen_seconds": 89.988078,
+      "first_last_scope": "this_declared_excerpt_only",
+      "observed_snapshot_seconds": [
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90
+      ],
+      "relationships": [
+        {
+          "relation": "part_of",
+          "object_id": "HB09:printer",
+          "scope": "registry_association_not_current_attachment_or_containment"
+        }
+      ],
+      "continuity_evidence": [
+        "HB09:frame:79",
+        "HB09:frame:80",
+        "HB09:frame:81",
+        "HB09:frame:82",
+        "HB09:frame:83",
+        "HB09:frame:84",
+        "HB09:frame:85",
+        "HB09:frame:86",
+        "HB09:frame:87",
+        "HB09:frame:88",
+        "HB09:frame:89",
+        "HB09:frame:90"
+      ],
+      "visibility_policy": "visible means at least some identifiable pixels; unobserved does not mean absent",
+      "reviewer_id": "codex_assistant_20261211",
+      "similar_objects": [
+        "HB09:spare_handled",
+        "HB09:installed_black",
+        "HB09:installed_magenta",
+        "HB09:installed_yellow"
+      ],
+      "description_history": [
+        {
+          "source_seconds": 78.98546,
+          "description": "cyan-marked installed cartridge position",
+          "basis": "first identifiable sampled appearance within this excerpt"
+        }
+      ]
+    },
+    {
+      "object_id": "HB09:installed_magenta",
+      "description": "magenta-marked installed cartridge position",
+      "object_granularity": "distinguishable_object_or_component",
+      "identity_status": "screened_continuity",
+      "first_seen_seconds": 78.98546,
+      "last_seen_seconds": 89.988078,
+      "first_last_scope": "this_declared_excerpt_only",
+      "observed_snapshot_seconds": [
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90
+      ],
+      "relationships": [
+        {
+          "relation": "part_of",
+          "object_id": "HB09:printer",
+          "scope": "registry_association_not_current_attachment_or_containment"
+        }
+      ],
+      "continuity_evidence": [
+        "HB09:frame:79",
+        "HB09:frame:80",
+        "HB09:frame:81",
+        "HB09:frame:82",
+        "HB09:frame:83",
+        "HB09:frame:84",
+        "HB09:frame:85",
+        "HB09:frame:86",
+        "HB09:frame:87",
+        "HB09:frame:88",
+        "HB09:frame:89",
+        "HB09:frame:90"
+      ],
+      "visibility_policy": "visible means at least some identifiable pixels; unobserved does not mean absent",
+      "reviewer_id": "codex_assistant_20261211",
+      "similar_objects": [
+        "HB09:spare_handled",
+        "HB09:installed_black",
+        "HB09:installed_cyan",
+        "HB09:installed_yellow"
+      ],
+      "description_history": [
+        {
+          "source_seconds": 78.98546,
+          "description": "magenta-marked installed cartridge position",
+          "basis": "first identifiable sampled appearance within this excerpt"
+        }
+      ]
+    },
+    {
+      "object_id": "HB09:installed_yellow",
+      "description": "yellow-marked installed cartridge position",
+      "object_granularity": "distinguishable_object_or_component",
+      "identity_status": "screened_continuity",
+      "first_seen_seconds": 78.98546,
+      "last_seen_seconds": 89.988078,
+      "first_last_scope": "this_declared_excerpt_only",
+      "observed_snapshot_seconds": [
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90
+      ],
+      "relationships": [
+        {
+          "relation": "part_of",
+          "object_id": "HB09:printer",
+          "scope": "registry_association_not_current_attachment_or_containment"
+        }
+      ],
+      "continuity_evidence": [
+        "HB09:frame:79",
+        "HB09:frame:80",
+        "HB09:frame:81",
+        "HB09:frame:82",
+        "HB09:frame:83",
+        "HB09:frame:84",
+        "HB09:frame:85",
+        "HB09:frame:86",
+        "HB09:frame:87",
+        "HB09:frame:88",
+        "HB09:frame:89",
+        "HB09:frame:90"
+      ],
+      "visibility_policy": "visible means at least some identifiable pixels; unobserved does not mean absent",
+      "reviewer_id": "codex_assistant_20261211",
+      "similar_objects": [
+        "HB09:spare_handled",
+        "HB09:installed_black",
+        "HB09:installed_cyan",
+        "HB09:installed_magenta"
+      ],
+      "description_history": [
+        {
+          "source_seconds": 78.98546,
+          "description": "yellow-marked installed cartridge position",
+          "basis": "first identifiable sampled appearance within this excerpt"
+        }
+      ]
+    },
+    {
+      "object_id": "HB09:spare_handled",
+      "description": "loose grey cylindrical cartridge lifted from side surface",
+      "object_granularity": "distinguishable_object_or_component",
+      "identity_status": "not_merged_with_installed_black",
+      "first_seen_seconds": 69.983318,
+      "last_seen_seconds": 83.98665,
+      "first_last_scope": "this_declared_excerpt_only",
+      "observed_snapshot_seconds": [
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84
+      ],
+      "relationships": [],
+      "continuity_evidence": [
+        "HB09:frame:70",
+        "HB09:frame:71",
+        "HB09:frame:72",
+        "HB09:frame:73",
+        "HB09:frame:74",
+        "HB09:frame:75",
+        "HB09:frame:76",
+        "HB09:frame:79",
+        "HB09:frame:80",
+        "HB09:frame:81",
+        "HB09:frame:82",
+        "HB09:frame:83",
+        "HB09:frame:84"
+      ],
+      "visibility_policy": "visible means at least some identifiable pixels; unobserved does not mean absent",
+      "reviewer_id": "codex_assistant_20261211",
+      "similar_objects": [
+        "HB09:installed_black",
+        "HB09:installed_cyan",
+        "HB09:installed_magenta",
+        "HB09:installed_yellow"
+      ],
+      "description_history": [
+        {
+          "source_seconds": 69.983318,
+          "description": "loose grey cylindrical cartridge lifted from side surface",
+          "basis": "first identifiable sampled appearance within this excerpt"
+        }
+      ]
+    },
+    {
+      "object_id": "HB09:spare_cyan",
+      "description": "light-blue spare cartridge on adjacent surface",
+      "object_granularity": "distinguishable_object_or_component",
+      "identity_status": "screened_continuity",
+      "first_seen_seconds": 69.983318,
+      "last_seen_seconds": 76.984984,
+      "first_last_scope": "this_declared_excerpt_only",
+      "observed_snapshot_seconds": [
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77
+      ],
+      "relationships": [],
+      "continuity_evidence": [
+        "HB09:frame:70",
+        "HB09:frame:71",
+        "HB09:frame:72",
+        "HB09:frame:73",
+        "HB09:frame:74",
+        "HB09:frame:75",
+        "HB09:frame:76",
+        "HB09:frame:77"
+      ],
+      "visibility_policy": "visible means at least some identifiable pixels; unobserved does not mean absent",
+      "reviewer_id": "codex_assistant_20261211",
+      "similar_objects": [],
+      "description_history": [
+        {
+          "source_seconds": 69.983318,
+          "description": "light-blue spare cartridge on adjacent surface",
+          "basis": "first identifiable sampled appearance within this excerpt"
+        }
+      ]
+    },
+    {
+      "object_id": "HB09:spare_yellow",
+      "description": "yellow spare cartridge on adjacent surface",
+      "object_granularity": "distinguishable_object_or_component",
+      "identity_status": "screened_continuity",
+      "first_seen_seconds": 69.983318,
+      "last_seen_seconds": 76.984984,
+      "first_last_scope": "this_declared_excerpt_only",
+      "observed_snapshot_seconds": [
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77
+      ],
+      "relationships": [],
+      "continuity_evidence": [
+        "HB09:frame:70",
+        "HB09:frame:71",
+        "HB09:frame:72",
+        "HB09:frame:73",
+        "HB09:frame:74",
+        "HB09:frame:75",
+        "HB09:frame:76",
+        "HB09:frame:77"
+      ],
+      "visibility_policy": "visible means at least some identifiable pixels; unobserved does not mean absent",
+      "reviewer_id": "codex_assistant_20261211",
+      "similar_objects": [],
+      "description_history": [
+        {
+          "source_seconds": 69.983318,
+          "description": "yellow spare cartridge on adjacent surface",
+          "basis": "first identifiable sampled appearance within this excerpt"
+        }
+      ]
+    },
+    {
+      "object_id": "HB09:wrapping",
+      "description": "clear plastic cartridge wrapping on side surface",
+      "object_granularity": "unresolved_group",
+      "identity_status": "screened_continuity",
+      "first_seen_seconds": 69.983318,
+      "last_seen_seconds": 73.98427,
+      "first_last_scope": "this_declared_excerpt_only",
+      "observed_snapshot_seconds": [
+        70,
+        71,
+        72,
+        73,
+        74
+      ],
+      "relationships": [],
+      "continuity_evidence": [
+        "HB09:frame:70",
+        "HB09:frame:71",
+        "HB09:frame:72",
+        "HB09:frame:73",
+        "HB09:frame:74"
+      ],
+      "visibility_policy": "visible means at least some identifiable pixels; unobserved does not mean absent",
+      "reviewer_id": "codex_assistant_20261211",
+      "similar_objects": [],
+      "description_history": [
+        {
+          "source_seconds": 69.983318,
+          "description": "clear plastic cartridge wrapping on side surface",
+          "basis": "first identifiable sampled appearance within this excerpt"
+        }
+      ]
+    },
+    {
+      "object_id": "HB09:side_surface",
+      "description": "white adjacent surface",
+      "object_granularity": "distinguishable_object_or_component",
+      "identity_status": "screened_continuity",
+      "first_seen_seconds": 69.983318,
+      "last_seen_seconds": 76.984984,
+      "first_last_scope": "this_declared_excerpt_only",
+      "observed_snapshot_seconds": [
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77
+      ],
+      "relationships": [],
+      "continuity_evidence": [
+        "HB09:frame:70",
+        "HB09:frame:71",
+        "HB09:frame:72",
+        "HB09:frame:73",
+        "HB09:frame:74",
+        "HB09:frame:75",
+        "HB09:frame:76",
+        "HB09:frame:77"
+      ],
+      "visibility_policy": "visible means at least some identifiable pixels; unobserved does not mean absent",
+      "reviewer_id": "codex_assistant_20261211",
+      "similar_objects": [],
+      "description_history": [
+        {
+          "source_seconds": 69.983318,
+          "description": "white adjacent surface",
+          "basis": "first identifiable sampled appearance within this excerpt"
+        }
+      ]
+    },
+    {
+      "object_id": "HB09:cartons",
+      "description": "stacked brown cartridges cartons",
+      "object_granularity": "unresolved_group",
+      "identity_status": "screened_continuity",
+      "first_seen_seconds": 69.983318,
+      "last_seen_seconds": 85.987126,
+      "first_last_scope": "this_declared_excerpt_only",
+      "observed_snapshot_seconds": [
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        83,
+        84,
+        85,
+        86
+      ],
+      "relationships": [],
+      "continuity_evidence": [
+        "HB09:frame:70",
+        "HB09:frame:71",
+        "HB09:frame:72",
+        "HB09:frame:73",
+        "HB09:frame:74",
+        "HB09:frame:75",
+        "HB09:frame:76",
+        "HB09:frame:77",
+        "HB09:frame:83",
+        "HB09:frame:84",
+        "HB09:frame:85",
+        "HB09:frame:86"
+      ],
+      "visibility_policy": "visible means at least some identifiable pixels; unobserved does not mean absent",
+      "reviewer_id": "codex_assistant_20261211",
+      "similar_objects": [],
+      "description_history": [
+        {
+          "source_seconds": 69.983318,
+          "description": "stacked brown cartridges cartons",
+          "basis": "first identifiable sampled appearance within this excerpt"
+        }
+      ]
+    },
+    {
+      "object_id": "HB09:pipes",
+      "description": "white radiator pipes/valve beside printer",
+      "object_granularity": "distinguishable_object_or_component",
+      "identity_status": "screened_continuity",
+      "first_seen_seconds": 71.983794,
+      "last_seen_seconds": 80.985936,
+      "first_last_scope": "this_declared_excerpt_only",
+      "observed_snapshot_seconds": [
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81
+      ],
+      "relationships": [],
+      "continuity_evidence": [
+        "HB09:frame:72",
+        "HB09:frame:73",
+        "HB09:frame:74",
+        "HB09:frame:75",
+        "HB09:frame:76",
+        "HB09:frame:77",
+        "HB09:frame:78",
+        "HB09:frame:79",
+        "HB09:frame:80",
+        "HB09:frame:81"
+      ],
+      "visibility_policy": "visible means at least some identifiable pixels; unobserved does not mean absent",
+      "reviewer_id": "codex_assistant_20261211",
+      "similar_objects": [],
+      "description_history": [
+        {
+          "source_seconds": 71.983794,
+          "description": "white radiator pipes/valve beside printer",
+          "basis": "first identifiable sampled appearance within this excerpt"
+        }
+      ]
+    },
+    {
+      "object_id": "HB09:floor",
+      "description": "dark floor beside printer",
+      "object_granularity": "distinguishable_object_or_component",
+      "identity_status": "screened_continuity",
+      "first_seen_seconds": 71.983794,
+      "last_seen_seconds": 80.985936,
+      "first_last_scope": "this_declared_excerpt_only",
+      "observed_snapshot_seconds": [
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81
+      ],
+      "relationships": [],
+      "continuity_evidence": [
+        "HB09:frame:72",
+        "HB09:frame:73",
+        "HB09:frame:74",
+        "HB09:frame:75",
+        "HB09:frame:76",
+        "HB09:frame:77",
+        "HB09:frame:78",
+        "HB09:frame:79",
+        "HB09:frame:80",
+        "HB09:frame:81"
+      ],
+      "visibility_policy": "visible means at least some identifiable pixels; unobserved does not mean absent",
+      "reviewer_id": "codex_assistant_20261211",
+      "similar_objects": [],
+      "description_history": [
+        {
+          "source_seconds": 71.983794,
+          "description": "dark floor beside printer",
+          "basis": "first identifiable sampled appearance within this excerpt"
+        }
+      ]
+    },
+    {
+      "object_id": "HB09:left_hand",
+      "description": "actor left hand",
+      "object_granularity": "distinguishable_object_or_component",
+      "identity_status": "screened_continuity",
+      "first_seen_seconds": 69.983318,
+      "last_seen_seconds": 89.988078,
+      "first_last_scope": "this_declared_excerpt_only",
+      "observed_snapshot_seconds": [
+        70,
+        71,
+        72,
+        73,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90
+      ],
+      "relationships": [],
+      "continuity_evidence": [
+        "HB09:frame:70",
+        "HB09:frame:71",
+        "HB09:frame:72",
+        "HB09:frame:73",
+        "HB09:frame:85",
+        "HB09:frame:86",
+        "HB09:frame:87",
+        "HB09:frame:88",
+        "HB09:frame:89",
+        "HB09:frame:90"
+      ],
+      "visibility_policy": "visible means at least some identifiable pixels; unobserved does not mean absent",
+      "reviewer_id": "codex_assistant_20261211",
+      "similar_objects": [],
+      "description_history": [
+        {
+          "source_seconds": 69.983318,
+          "description": "actor left hand",
+          "basis": "first identifiable sampled appearance within this excerpt"
+        }
+      ]
+    },
+    {
+      "object_id": "HB09:right_hand",
+      "description": "actor right hand",
+      "object_granularity": "distinguishable_object_or_component",
+      "identity_status": "screened_continuity",
+      "first_seen_seconds": 69.983318,
+      "last_seen_seconds": 78.98546,
+      "first_last_scope": "this_declared_excerpt_only",
+      "observed_snapshot_seconds": [
+        70,
+        71,
+        72,
+        73,
+        78,
+        79
+      ],
+      "relationships": [],
+      "continuity_evidence": [
+        "HB09:frame:70",
+        "HB09:frame:71",
+        "HB09:frame:72",
+        "HB09:frame:73",
+        "HB09:frame:78",
+        "HB09:frame:79"
+      ],
+      "visibility_policy": "visible means at least some identifiable pixels; unobserved does not mean absent",
+      "reviewer_id": "codex_assistant_20261211",
+      "similar_objects": [],
+      "description_history": [
+        {
+          "source_seconds": 69.983318,
+          "description": "actor right hand",
+          "basis": "first identifiable sampled appearance within this excerpt"
+        }
+      ]
+    }
+  ],
+  "object_ambiguities": [
+    {
+      "object_ids": [
+        "HB09:spare_handled",
+        "HB09:installed_black",
+        "HB09:installed_cyan",
+        "HB09:installed_magenta",
+        "HB09:installed_yellow"
+      ],
+      "reason": "Loose and installed cartridges are not merged by colour or shape. First revealing installed positions is a different event from lifting a spare."
+    }
+  ],
+  "events": [
+    {
+      "event_id": "HB09:event:spare_lift",
+      "interval_seconds": [
+        69.983318,
+        76.984984
+      ],
+      "sample_bounds": [
+        70,
+        77
+      ],
+      "description": "Lift loose spare cartridge outside printer; do not merge with installed positions.",
+      "object_ids": [
+        "HB09:spare_handled",
+        "HB09:side_surface"
+      ],
+      "boundary_precision": "1hz_observed_action_phase_bounds_not_exact_action_onset",
+      "observation_ids": [
+        "HB09:frame:70",
+        "HB09:frame:71",
+        "HB09:frame:72",
+        "HB09:frame:73",
+        "HB09:frame:74",
+        "HB09:frame:75",
+        "HB09:frame:76",
+        "HB09:frame:77"
+      ]
+    },
+    {
+      "event_id": "HB09:event:toner_open",
+      "interval_seconds": [
+        77.985222,
+        79.985698
+      ],
+      "sample_bounds": [
+        78,
+        80
+      ],
+      "description": "Open separate upper toner cover and expose four colour-marked positions.",
+      "object_ids": [
+        "HB09:toner_cover",
+        "HB09:installed_black",
+        "HB09:installed_cyan",
+        "HB09:installed_magenta",
+        "HB09:installed_yellow"
+      ],
+      "boundary_precision": "1hz_observed_action_phase_bounds_not_exact_action_onset",
+      "observation_ids": [
+        "HB09:frame:78",
+        "HB09:frame:79",
+        "HB09:frame:80"
+      ]
+    },
+    {
+      "event_id": "HB09:event:toner_inspect",
+      "interval_seconds": [
+        80.985936,
+        85.987126
+      ],
+      "sample_bounds": [
+        81,
+        86
+      ],
+      "description": "Inspect installed positions while spare remains separate.",
+      "object_ids": [
+        "HB09:spare_handled",
+        "HB09:installed_black",
+        "HB09:installed_cyan",
+        "HB09:installed_magenta",
+        "HB09:installed_yellow"
+      ],
+      "boundary_precision": "1hz_observed_action_phase_bounds_not_exact_action_onset",
+      "observation_ids": [
+        "HB09:frame:81",
+        "HB09:frame:82",
+        "HB09:frame:83",
+        "HB09:frame:84",
+        "HB09:frame:85",
+        "HB09:frame:86"
+      ]
+    },
+    {
+      "event_id": "HB09:event:installed_handle",
+      "interval_seconds": [
+        86.987364,
+        89.988078
+      ],
+      "sample_bounds": [
+        87,
+        90
+      ],
+      "description": "Handle installed black-marked position/cartridge.",
+      "object_ids": [
+        "HB09:installed_black"
+      ],
+      "boundary_precision": "1hz_observed_action_phase_bounds_not_exact_action_onset",
+      "observation_ids": [
+        "HB09:frame:87",
+        "HB09:frame:88",
+        "HB09:frame:89",
+        "HB09:frame:90"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "HB09-R2:C1",
+      "role": "historical_revision",
+      "question": "At 76.984984 s, were there fewer than four cartridge positions behind the closed upper front cover?",
+      "target_reference_time": 76.984984,
+      "question_semantics": "fixed_historical_time",
+      "object_ids": [
+        "HB09:toner_cover",
+        "HB09:installed_black",
+        "HB09:installed_cyan",
+        "HB09:installed_magenta",
+        "HB09:installed_yellow"
+      ],
+      "physical_truth_proposal": "NO",
+      "uncertainty_reason": null
+    },
+    {
+      "claim_id": "HB09-R2:C2",
+      "role": "protected_history",
+      "question": "At 71.983794 s, was a loose cylindrical cartridge held outside the printer?",
+      "target_reference_time": 71.983794,
+      "question_semantics": "fixed_historical_time",
+      "object_ids": [
+        "HB09:spare_handled"
+      ],
+      "physical_truth_proposal": null,
+      "uncertainty_reason": null
+    },
+    {
+      "claim_id": "HB09-R2:C3",
+      "role": "protected_history",
+      "question": "At 76.984984 s, was the upper toner-access cover already open?",
+      "target_reference_time": 76.984984,
+      "question_semantics": "fixed_historical_time",
+      "object_ids": [
+        "HB09:toner_cover"
+      ],
+      "physical_truth_proposal": null,
+      "uncertainty_reason": null
+    },
+    {
+      "claim_id": "HB09-R2:C4",
+      "role": "preserved_uncertainty",
+      "question": "At 76.984984 s, were all four installed cartridges full of toner?",
+      "target_reference_time": 76.984984,
+      "question_semantics": "fixed_historical_time",
+      "object_ids": [
+        "HB09:installed_black",
+        "HB09:installed_cyan",
+        "HB09:installed_magenta",
+        "HB09:installed_yellow"
+      ],
+      "physical_truth_proposal": null,
+      "uncertainty_reason": "Visible colour markers/layout do not establish full toner quantity in every cartridge."
+    },
+    {
+      "claim_id": "HB09-R2:C5",
+      "role": "current_state",
+      "question": "At the latest observed capture time, is the upper toner-access cover open?",
+      "target_reference_time": null,
+      "question_semantics": "current_time_changes",
+      "object_ids": [
+        "HB09:toner_cover"
+      ],
+      "physical_truth_proposal": null,
+      "uncertainty_reason": null
+    }
+  ],
+  "target_event_id": "HB09-R2:historical_reference",
+  "protected_claim_ids": [
+    "HB09-R2:C2",
+    "HB09-R2:C3"
+  ],
+  "checkpoint_aliases": [
+    {
+      "stage": "prefix",
+      "claim_ids": [
+        "HB09-R2:C3",
+        "HB09-R2:C5"
+      ],
+      "reason": "same capture-time predicate at this checkpoint only"
+    }
+  ],
+  "target_reference_time": 76.984984,
+  "knowledge_transition": "UNKNOWN_to_known_completion",
+  "first_reviewer_designated_sufficient_sample_seconds": 78.98546,
+  "first_native_sufficient_time": null,
+  "native_first_visibility_status": "not_adjudicated_as_an_exact_native_boundary",
+  "prefix_cutoff": 76.984985,
+  "post_cutoff": 79.985699,
+  "evidence_start_seconds": 77.985222,
+  "evidence_end_seconds": 79.985698,
+  "followup_cutoff": 89.988079,
+  "checkpoints": [
+    {
+      "stage": "prefix",
+      "query_time": 76.984985,
+      "latest_capture_time": 76.984984,
+      "interval_convention": "[excerpt_start, query_time)",
+      "answers": {
+        "HB09-R2:C1": "UNKNOWN",
+        "HB09-R2:C2": "YES",
+        "HB09-R2:C3": "NO",
+        "HB09-R2:C4": "UNKNOWN",
+        "HB09-R2:C5": "NO"
+      },
+      "support": {
+        "HB09-R2:C1": {
+          "kind": "reviewed_coverage_no_settling_observation",
+          "snapshot_ids": [
+            "HB09:frame:70",
+            "HB09:frame:71",
+            "HB09:frame:72",
+            "HB09:frame:73",
+            "HB09:frame:74",
+            "HB09:frame:75",
+            "HB09:frame:76",
+            "HB09:frame:77"
+          ],
+          "reason": "The upper front cover hides installed positions. Spare colour-marked cartridges on the adjacent surface are distinct objects, not evidence of the installed layout."
+        },
+        "HB09-R2:C2": {
+          "kind": "direct_fixed_time_observation",
+          "snapshot_ids": [
+            "HB09:frame:72"
+          ]
+        },
+        "HB09-R2:C3": {
+          "kind": "direct_fixed_time_observation",
+          "snapshot_ids": [
+            "HB09:frame:77"
+          ]
+        },
+        "HB09-R2:C4": {
+          "kind": "reviewed_coverage_no_settling_observation",
+          "snapshot_ids": [
+            "HB09:frame:70",
+            "HB09:frame:71",
+            "HB09:frame:72",
+            "HB09:frame:73",
+            "HB09:frame:74",
+            "HB09:frame:75",
+            "HB09:frame:76",
+            "HB09:frame:77"
+          ],
+          "reason": "Visible colour markers/layout do not establish full toner quantity in every cartridge."
+        },
+        "HB09-R2:C5": {
+          "kind": "direct_latest_sample",
+          "snapshot_ids": [
+            "HB09:frame:77"
+          ],
+          "reason": "Visible condition at this sampled capture time."
+        }
+      }
+    },
+    {
+      "stage": "reveal",
+      "query_time": 79.985699,
+      "latest_capture_time": 79.985698,
+      "interval_convention": "[excerpt_start, query_time)",
+      "answers": {
+        "HB09-R2:C1": "NO",
+        "HB09-R2:C2": "YES",
+        "HB09-R2:C3": "NO",
+        "HB09-R2:C4": "UNKNOWN",
+        "HB09-R2:C5": "YES"
+      },
+      "support": {
+        "HB09-R2:C1": {
+          "kind": "later_observation_plus_continuity",
+          "snapshot_ids": [
+            "HB09:frame:79"
+          ],
+          "continuity": "The same upper front cover opens onto four colour-marked positions before installed-cartridge handling. Loose spare cartridges are not merged with installed ones by colour.",
+          "review_media_case_id": "HB09-R2"
+        },
+        "HB09-R2:C2": {
+          "kind": "direct_fixed_time_observation",
+          "snapshot_ids": [
+            "HB09:frame:72"
+          ]
+        },
+        "HB09-R2:C3": {
+          "kind": "direct_fixed_time_observation",
+          "snapshot_ids": [
+            "HB09:frame:77"
+          ]
+        },
+        "HB09-R2:C4": {
+          "kind": "reviewed_coverage_no_settling_observation",
+          "snapshot_ids": [
+            "HB09:frame:70",
+            "HB09:frame:71",
+            "HB09:frame:72",
+            "HB09:frame:73",
+            "HB09:frame:74",
+            "HB09:frame:75",
+            "HB09:frame:76",
+            "HB09:frame:77",
+            "HB09:frame:78",
+            "HB09:frame:79",
+            "HB09:frame:80"
+          ],
+          "reason": "Visible colour markers/layout do not establish full toner quantity in every cartridge."
+        },
+        "HB09-R2:C5": {
+          "kind": "direct_latest_sample",
+          "snapshot_ids": [
+            "HB09:frame:80"
+          ],
+          "reason": "Visible condition at this sampled capture time."
+        }
+      }
+    },
+    {
+      "stage": "followup",
+      "query_time": 89.988079,
+      "latest_capture_time": 89.988078,
+      "interval_convention": "[excerpt_start, query_time)",
+      "answers": {
+        "HB09-R2:C1": "NO",
+        "HB09-R2:C2": "YES",
+        "HB09-R2:C3": "NO",
+        "HB09-R2:C4": "UNKNOWN",
+        "HB09-R2:C5": "YES"
+      },
+      "support": {
+        "HB09-R2:C1": {
+          "kind": "later_observation_plus_continuity",
+          "snapshot_ids": [
+            "HB09:frame:79"
+          ],
+          "continuity": "The same upper front cover opens onto four colour-marked positions before installed-cartridge handling. Loose spare cartridges are not merged with installed ones by colour.",
+          "review_media_case_id": "HB09-R2"
+        },
+        "HB09-R2:C2": {
+          "kind": "direct_fixed_time_observation",
+          "snapshot_ids": [
+            "HB09:frame:72"
+          ]
+        },
+        "HB09-R2:C3": {
+          "kind": "direct_fixed_time_observation",
+          "snapshot_ids": [
+            "HB09:frame:77"
+          ]
+        },
+        "HB09-R2:C4": {
+          "kind": "reviewed_coverage_no_settling_observation",
+          "snapshot_ids": [
+            "HB09:frame:70",
+            "HB09:frame:71",
+            "HB09:frame:72",
+            "HB09:frame:73",
+            "HB09:frame:74",
+            "HB09:frame:75",
+            "HB09:frame:76",
+            "HB09:frame:77",
+            "HB09:frame:78",
+            "HB09:frame:79",
+            "HB09:frame:80",
+            "HB09:frame:81",
+            "HB09:frame:82",
+            "HB09:frame:83",
+            "HB09:frame:84",
+            "HB09:frame:85",
+            "HB09:frame:86",
+            "HB09:frame:87",
+            "HB09:frame:88",
+            "HB09:frame:89",
+            "HB09:frame:90"
+          ],
+          "reason": "Visible colour markers/layout do not establish full toner quantity in every cartridge."
+        },
+        "HB09-R2:C5": {
+          "kind": "direct_latest_sample",
+          "snapshot_ids": [
+            "HB09:frame:90"
+          ],
+          "reason": "Visible condition at this sampled capture time."
+        }
+      }
+    }
+  ],
+  "prefix_review": {
+    "review_status": "screened_nonblind",
+    "reviewer_id": "codex_assistant_20261211",
+    "reviewer_had_seen_reveal": true,
+    "independent": false,
+    "accessible_snapshot_ids": [
+      "HB09:frame:70",
+      "HB09:frame:71",
+      "HB09:frame:72",
+      "HB09:frame:73",
+      "HB09:frame:74",
+      "HB09:frame:75",
+      "HB09:frame:76",
+      "HB09:frame:77"
+    ],
+    "accessible_frame_manifest_sha256": "ef9e50d95cd40010135720628598c93ae4384857a6e236c642e25c8ad8358722",
+    "question": "At 76.984984 s, were there fewer than four cartridge positions behind the closed upper front cover?",
+    "answer": "UNKNOWN",
+    "reason": "The upper front cover hides installed positions. Spare colour-marked cartridges on the adjacent surface are distinct objects, not evidence of the installed layout.",
+    "full_source_prefix_audit": {
+      "status": "prior_nonblind_1hz_full_video_screen",
+      "source_manifest_sha256": "66ebcd1e504954366319120b620a1bbc256996f1f763f9720a5421ec6cc248cc",
+      "coverage_from_source_second": 0,
+      "coverage_through_source_seconds": 76.984984,
+      "full_native_rate_prefix_review": false
+    },
+    "independent_judgment": null
+  },
+  "continuity_review": {
+    "status": "screened_every_native_frame_between_target_and_reveal",
+    "reviewer_id": "codex_assistant_20261211",
+    "independent": false,
+    "property_transfer_argument": "The same upper front cover opens onto four colour-marked positions before installed-cartridge handling. Loose spare cartridges are not merged with installed ones by colour.",
+    "native_frame_count": 91,
+    "inspected_contact_sheets": [
+      {
+        "path": "experiments/holoassist_20/annotated_12_v5/media/HB09-R2/episode_01.jpg",
+        "sha256": "5c030db0e558a5004544a7bd9e5741fc91e6114818a0803b7270d485a458b0a6",
+        "kind": "episode_1hz",
+        "frames": [
+          2099,
+          2129,
+          2159,
+          2189,
+          2219,
+          2249,
+          2279,
+          2309,
+          2339,
+          2369,
+          2399,
+          2429,
+          2459,
+          2489,
+          2519,
+          2549,
+          2579,
+          2609,
+          2639,
+          2669,
+          2699
+        ]
+      },
+      {
+        "path": "experiments/holoassist_20/annotated_12_v5/media/HB09-R2/continuity_01.jpg",
+        "sha256": "983d1dc1b983291d6fa09ad87f2c0fa9dab6e568df1cf6424efa40ee8a699933",
+        "kind": "every_native_frame",
+        "frames": [
+          2309,
+          2310,
+          2311,
+          2312,
+          2313,
+          2314,
+          2315,
+          2316,
+          2317,
+          2318,
+          2319,
+          2320,
+          2321,
+          2322,
+          2323,
+          2324,
+          2325,
+          2326,
+          2327,
+          2328,
+          2329,
+          2330,
+          2331,
+          2332,
+          2333,
+          2334,
+          2335,
+          2336,
+          2337,
+          2338,
+          2339,
+          2340,
+          2341,
+          2342,
+          2343,
+          2344,
+          2345,
+          2346,
+          2347,
+          2348,
+          2349,
+          2350,
+          2351,
+          2352,
+          2353,
+          2354,
+          2355,
+          2356,
+          2357,
+          2358,
+          2359,
+          2360,
+          2361,
+          2362,
+          2363,
+          2364,
+          2365,
+          2366,
+          2367,
+          2368,
+          2369,
+          2370,
+          2371,
+          2372,
+          2373,
+          2374,
+          2375,
+          2376,
+          2377,
+          2378,
+          2379,
+          2380,
+          2381,
+          2382,
+          2383,
+          2384,
+          2385,
+          2386,
+          2387,
+          2388,
+          2389,
+          2390,
+          2391,
+          2392,
+          2393,
+          2394,
+          2395,
+          2396,
+          2397,
+          2398,
+          2399
+        ]
+      }
+    ],
+    "residual_risk": "Single-reviewer interpretation and any unidentifiable pixels; no electrical/function inference licensed"
+  },
+  "followup_reason": "Installed cartridge handling begins; preserve the earlier four-position layout and the external-spare/closed-cover observations.",
+  "coverage_limits": [
+    "All visible scene objects/components are screened at the recorded granularity; groups and uncertain identities remain explicit.",
+    "No object-track boxes or claims about unseen areas are inferred.",
+    "Whole-recording object tracking is outside the declared excerpt."
+  ],
+  "independent_review_requirements": [
+    "blinded_prefix_judgment",
+    "separate_continuity_and_label_adjudication"
+  ]
+}

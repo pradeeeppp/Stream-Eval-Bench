@@ -1,0 +1,133 @@
+[
+  {
+    "key": "frame_fastening",
+    "start": 74,
+    "end": 75,
+    "description": "Manipulate support fastener.",
+    "objects": [
+      "ring",
+      "leg_a",
+      "leg_b"
+    ]
+  },
+  {
+    "key": "panel_turn",
+    "start": 76,
+    "end": 81,
+    "description": "Lift and turn same tabletop, exposing opposite marked face.",
+    "objects": [
+      "tabletop"
+    ]
+  },
+  {
+    "key": "frame_handling",
+    "start": 82,
+    "end": 85,
+    "description": "Handle support frame after placing tabletop aside.",
+    "objects": [
+      "ring",
+      "leg_a",
+      "leg_b"
+    ]
+  },
+  {
+    "key": "initial_parts",
+    "start": 2,
+    "end": 9,
+    "description": "Initial loose tabletop and flattened support sections on desk.",
+    "objects": [
+      "tabletop",
+      "leg_a",
+      "leg_b"
+    ]
+  },
+  {
+    "key": "top_lift_first",
+    "start": 10,
+    "end": 15,
+    "description": "Lift tabletop with rimmed face visible and place it aside; no marked opposite-face readout established.",
+    "objects": [
+      "tabletop"
+    ]
+  },
+  {
+    "key": "support_lift",
+    "start": 16,
+    "end": 28,
+    "description": "Lift and orient support sections for assembly.",
+    "objects": [
+      "ring",
+      "leg_a",
+      "leg_b"
+    ]
+  },
+  {
+    "key": "fasten_joint_a",
+    "start": 29,
+    "end": 41,
+    "description": "Align support joint and manipulate small fastener.",
+    "objects": [
+      "leg_a",
+      "leg_b",
+      "fasteners",
+      "hex"
+    ]
+  },
+  {
+    "key": "fasten_joint_b",
+    "start": 43,
+    "end": 52,
+    "description": "Manipulate another support joint.",
+    "objects": [
+      "leg_a",
+      "leg_b",
+      "fasteners",
+      "hex"
+    ]
+  },
+  {
+    "key": "fasten_joint_c",
+    "start": 53,
+    "end": 73,
+    "description": "Continue fastening at a different joint/pose.",
+    "objects": [
+      "leg_a",
+      "leg_b",
+      "fasteners",
+      "hex"
+    ]
+  },
+  {
+    "key": "fasten_after_turn",
+    "start": 86,
+    "end": 111,
+    "description": "Return to support fasteners after marked face was revealed.",
+    "objects": [
+      "leg_a",
+      "leg_b",
+      "hex"
+    ]
+  },
+  {
+    "key": "seat_top",
+    "start": 112,
+    "end": 117,
+    "description": "Guide tabletop onto upright support. Alignment and full seating are different observations.",
+    "objects": [
+      "tabletop",
+      "ring"
+    ]
+  },
+  {
+    "key": "finished_table",
+    "start": 118,
+    "end": 121,
+    "description": "Assembled tabletop and support shown together.",
+    "objects": [
+      "tabletop",
+      "ring",
+      "leg_a",
+      "leg_b"
+    ]
+  }
+]

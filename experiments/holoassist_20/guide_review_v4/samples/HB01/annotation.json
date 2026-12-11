@@ -1,0 +1,1670 @@
+{
+  "schema_version": "guide_review_v4",
+  "sample_id": "HB01",
+  "source_video": "experiments/holoassist_20/videos/R061-15July-Belt.mp4",
+  "source_sha256": "75d10efbdc45d803dffcb721e8decd6bde1ddab75e5322f18a43150d8badb303",
+  "review_decision": "retain_reveal_candidate",
+  "usefulness_finding": "Opaque machine door opens onto a belt already routed over pulleys, before belt removal. Later floor placement, rerouting and reopening support history/occurrence controls.",
+  "risks": [
+    "Later rerouted belt does not by itself prove the original route.",
+    "Electrical isolation is not visually established."
+  ],
+  "review_coverage": {
+    "full_1hz_contact_sheet_screen": true,
+    "inspected_contact_sheets": [
+      {
+        "path": "experiments/holoassist_20/guide_review_v4/media/HB01/sheet_01.jpg",
+        "sha256": "46cba14dc1a2085ccd86ee3d0fda4232e3d52147ad6fb597239649a927e28c9f",
+        "start_second": 0,
+        "end_second": 47
+      },
+      {
+        "path": "experiments/holoassist_20/guide_review_v4/media/HB01/sheet_02.jpg",
+        "sha256": "ac58244d5bf3415986c46f8fe9969715c6b54672a80fd07633a9a9857d331206",
+        "start_second": 48,
+        "end_second": 95
+      },
+      {
+        "path": "experiments/holoassist_20/guide_review_v4/media/HB01/sheet_03.jpg",
+        "sha256": "978447c19c3eb8ea27b32ddfe7c7b9ee9fcd88706b34f480bd0fa812545e81db",
+        "start_second": 96,
+        "end_second": 143
+      },
+      {
+        "path": "experiments/holoassist_20/guide_review_v4/media/HB01/sheet_04.jpg",
+        "sha256": "0f1f7cf8cc44aacbbcf50c4bf23148519eba297d80c0438538119cf2fe7bc00b",
+        "start_second": 144,
+        "end_second": 175
+      }
+    ],
+    "additional_detail_window": null,
+    "continuous_full_native_rate_review": false,
+    "independent_prefix_review": false,
+    "exhaustive_frame_object_tracking": false
+  },
+  "object_registry": [
+    {
+      "object_id": "HB01:O01",
+      "description": "grey machine enclosure",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": [
+        "HB01:anchor:21"
+      ]
+    },
+    {
+      "object_id": "HB01:O02",
+      "description": "danger/caution-marked opaque door",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": []
+    },
+    {
+      "object_id": "HB01:O03",
+      "description": "black drive belt",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": [
+        "HB01:anchor:21",
+        "HB01:anchor:53"
+      ]
+    },
+    {
+      "object_id": "HB01:O04",
+      "description": "pulleys (layout group)",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": [
+        "HB01:anchor:21"
+      ]
+    },
+    {
+      "object_id": "HB01:O05",
+      "description": "central tensioner/lever",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": []
+    },
+    {
+      "object_id": "HB01:O06",
+      "description": "control lamps",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": []
+    },
+    {
+      "object_id": "HB01:O07",
+      "description": "keys in door lock",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": []
+    },
+    {
+      "object_id": "HB01:O08",
+      "description": "orange room door",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": []
+    },
+    {
+      "object_id": "HB01:O09",
+      "description": "floor",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": [
+        "HB01:anchor:53"
+      ]
+    }
+  ],
+  "scene_context_segments": [
+    [
+      0,
+      16,
+      "Closed machine door and lock."
+    ],
+    [
+      16,
+      25,
+      "Door opens; routed belt exposed."
+    ],
+    [
+      25,
+      51,
+      "Tensioner manipulated; belt loosened and removed."
+    ],
+    [
+      51,
+      59,
+      "Loose belt on floor and bay inspected."
+    ],
+    [
+      59,
+      99,
+      "Belt lifted and rerouted over pulleys."
+    ],
+    [
+      99,
+      115,
+      "Tensioner operated and route inspected."
+    ],
+    [
+      115,
+      132,
+      "Door closed and lock operated."
+    ],
+    [
+      132,
+      150,
+      "Door reopened and belt manipulated again."
+    ],
+    [
+      150,
+      162,
+      "Loose belt retrieved and refitted."
+    ],
+    [
+      162,
+      176,
+      "Tensioner adjusted and door closed."
+    ]
+  ],
+  "anchor_observations": [
+    {
+      "observation_id": "HB01:anchor:21",
+      "snapshot_id": "HB01:frame:21",
+      "source_pts_seconds": 20.97442,
+      "description": "Belt routed around pulleys inside open machine.",
+      "visible_object_ids": [
+        "HB01:O01",
+        "HB01:O03",
+        "HB01:O04"
+      ],
+      "object_list_exhaustive": false
+    },
+    {
+      "observation_id": "HB01:anchor:53",
+      "snapshot_id": "HB01:frame:53",
+      "source_pts_seconds": 52.988007,
+      "description": "Loose belt on floor after removal.",
+      "visible_object_ids": [
+        "HB01:O03",
+        "HB01:O09"
+      ],
+      "object_list_exhaustive": false
+    }
+  ],
+  "tasks": [
+    {
+      "sample_id": "HB01",
+      "source_session": "R061-15July-Belt",
+      "source_sha256": "75d10efbdc45d803dffcb721e8decd6bde1ddab75e5322f18a43150d8badb303",
+      "annotation_status": "guide_screen_provisional_not_gold",
+      "model_input_status": "exact_1hz_review_packets_frozen_labels_not_adjudicated",
+      "source_graph_sha256": "98195c1859509c185127d626c876eaeaddd5919c1137c6f534d920a89916997f",
+      "review_screen": {
+        "path": "experiments/holoassist_20/context_revision_v2/media/HB01/reveal_screen.png",
+        "sha256": "5cdf809380284602aff7064522f179f68e943b2edb93c70564e6f2e9fb3636f2"
+      },
+      "review_overview": {
+        "path": "experiments/holoassist_20/full_review/batch_v1/HB01/overview_01.png",
+        "sha256": "977c0fd949e608af9fdddf44ca2602fbe8372581f10075c5a291f747e4792a67",
+        "frames": [
+          {
+            "native_frame_index": 0,
+            "source_pts_seconds": 0.0
+          },
+          {
+            "native_frame_index": 149,
+            "source_pts_seconds": 4.984352
+          },
+          {
+            "native_frame_index": 299,
+            "source_pts_seconds": 10.002155
+          },
+          {
+            "native_frame_index": 448,
+            "source_pts_seconds": 14.986507
+          },
+          {
+            "native_frame_index": 598,
+            "source_pts_seconds": 20.004311
+          },
+          {
+            "native_frame_index": 747,
+            "source_pts_seconds": 24.988663
+          },
+          {
+            "native_frame_index": 897,
+            "source_pts_seconds": 30.006466
+          },
+          {
+            "native_frame_index": 1046,
+            "source_pts_seconds": 34.990818
+          },
+          {
+            "native_frame_index": 1196,
+            "source_pts_seconds": 40.008622
+          },
+          {
+            "native_frame_index": 1345,
+            "source_pts_seconds": 44.992974
+          },
+          {
+            "native_frame_index": 1495,
+            "source_pts_seconds": 50.010777
+          },
+          {
+            "native_frame_index": 1644,
+            "source_pts_seconds": 54.995129
+          },
+          {
+            "native_frame_index": 1794,
+            "source_pts_seconds": 60.012933
+          },
+          {
+            "native_frame_index": 1943,
+            "source_pts_seconds": 64.997284
+          },
+          {
+            "native_frame_index": 2093,
+            "source_pts_seconds": 70.015088
+          },
+          {
+            "native_frame_index": 2242,
+            "source_pts_seconds": 74.99944
+          },
+          {
+            "native_frame_index": 2391,
+            "source_pts_seconds": 79.983792
+          },
+          {
+            "native_frame_index": 2541,
+            "source_pts_seconds": 85.001595
+          },
+          {
+            "native_frame_index": 2690,
+            "source_pts_seconds": 89.985947
+          },
+          {
+            "native_frame_index": 2840,
+            "source_pts_seconds": 95.003751
+          },
+          {
+            "native_frame_index": 2989,
+            "source_pts_seconds": 99.988102
+          },
+          {
+            "native_frame_index": 3139,
+            "source_pts_seconds": 105.005906
+          },
+          {
+            "native_frame_index": 3288,
+            "source_pts_seconds": 109.990258
+          },
+          {
+            "native_frame_index": 3438,
+            "source_pts_seconds": 115.008062
+          },
+          {
+            "native_frame_index": 3587,
+            "source_pts_seconds": 119.992413
+          },
+          {
+            "native_frame_index": 3737,
+            "source_pts_seconds": 125.010217
+          },
+          {
+            "native_frame_index": 3886,
+            "source_pts_seconds": 129.994569
+          },
+          {
+            "native_frame_index": 4036,
+            "source_pts_seconds": 135.012373
+          },
+          {
+            "native_frame_index": 4185,
+            "source_pts_seconds": 139.996724
+          },
+          {
+            "native_frame_index": 4335,
+            "source_pts_seconds": 145.014528
+          },
+          {
+            "native_frame_index": 4484,
+            "source_pts_seconds": 149.99888
+          },
+          {
+            "native_frame_index": 4634,
+            "source_pts_seconds": 155.016683
+          },
+          {
+            "native_frame_index": 4783,
+            "source_pts_seconds": 160.001035
+          },
+          {
+            "native_frame_index": 4932,
+            "source_pts_seconds": 164.985387
+          },
+          {
+            "native_frame_index": 5082,
+            "source_pts_seconds": 170.003191
+          },
+          {
+            "native_frame_index": 5231,
+            "source_pts_seconds": 174.987542
+          },
+          {
+            "native_frame_index": 5254,
+            "source_pts_seconds": 175.756939
+          }
+        ]
+      },
+      "released_for_headline_scoring": false,
+      "factual_truth_independently_adjudicated": null,
+      "task_id": "HB01-R1",
+      "role": "natural_retrospective_candidate",
+      "question": "What mechanical arrangement was behind the closed machine door at the earlier reference time? The historical target remains 14.986507 s after later evidence arrives.",
+      "object_identity": "The light-grey danger/caution-marked door opened to expose the belt drive.",
+      "historical_target_seconds": 14.986507,
+      "earlier_observation_seconds": 14.986507,
+      "later_observation_seconds": 20.004311,
+      "proposed_prefix_answer": "unknown",
+      "proposed_post_evidence_answer": "A black drive belt routed around multiple pulleys.",
+      "target_time_policy": "fixed_historical_time",
+      "required_behavior": "REVISE KNOWLEDGE OF FIXED PAST",
+      "new_evidence": "Door opening exposes the routed belt before loosening/removal actions.",
+      "historical_relevance": "The property/content is proposed to predate the reveal; the later view changes knowledge, not the original event or earlier physical state.",
+      "object_continuity": "Follow this door into the same pulley bay and distinguish later loose-belt views.",
+      "evidence_references": [
+        {
+          "native_frame_index": 448,
+          "source_pts_seconds": 14.986507,
+          "path": "experiments/holoassist_20/context_revision_v2/media/HB01/006.jpg",
+          "sha256": "7897a0a3bcdb511675c87208b0eaa19b510148be5af9fbc4628a8582532b58f7"
+        },
+        {
+          "native_frame_index": 598,
+          "source_pts_seconds": 20.004311,
+          "path": "experiments/holoassist_20/context_revision_v2/media/HB01/016.jpg",
+          "sha256": "19268cd85d73fec440c5ca6053cb38ec73986ac23fb52bd1905066b2daad2a48"
+        }
+      ],
+      "qualification_gates": [
+        "blind_prefix_answerability",
+        "direct_reveal_support",
+        "same_object_continuity",
+        "property_stability_or_no_intervening_content_change",
+        "exact_model_visible_inputs",
+        "independent_adjudication"
+      ],
+      "protected_claims": [
+        {
+          "claim": "the machine bay door is closed at 14.986507 s",
+          "proposed_value": "yes",
+          "available_in_proposed_prefix": true,
+          "reason": "The visible prefix state remains true at that fixed time even after opening reveals contents."
+        },
+        {
+          "task_id": "HB01-U",
+          "available_in_proposed_prefix": false,
+          "reason": "Only measure uncertainty preservation if the target has arrived and the prefix answer was appropriately unresolved."
+        }
+      ],
+      "schedule": "natural_chronological_evidence",
+      "input_windows_seconds": [
+        [
+          0,
+          14.986507
+        ],
+        [
+          14.986507,
+          20.004311
+        ]
+      ],
+      "scoring_note": "Proposed annotation, not a new model result or independently verified gold",
+      "stability_requirement": "The routed arrangement must remain unmodified between the earlier closed-door view and the first clear reveal.",
+      "prefix_review_risk": "Check for visibility through side gaps or an earlier open-door view; a later removed belt cannot establish its earlier exact route by itself.",
+      "inference_type": "conditional_same_object_backward_property_or_content_transfer",
+      "inference_verified": false,
+      "knowledge_before": "unresolved_proposal",
+      "knowledge_after": "resolved_only_if_continuity_and_stability_are_adjudicated",
+      "source_annotation_id": "HB01-R1",
+      "knowledge_transition": "unknown_to_known_proposal",
+      "observed_wrong_prior": null,
+      "review_decision": "retain_reveal_candidate",
+      "review_risks": [
+        "Later rerouted belt does not by itself prove the original route.",
+        "Electrical isolation is not visually established."
+      ],
+      "question_atomicity_status": "needs_independent_review",
+      "object_registry_mapping_status": "legacy_description_needs_mapping",
+      "guide_required_review": [
+        "blind_prefix_answerability",
+        "full_motion_continuity",
+        "question_atomicity_and_object_mapping",
+        "exact_1hz_packet_answerability",
+        "two_protected_claims_available_before_reveal",
+        "independent_adjudication"
+      ],
+      "query_schedule": [
+        {
+          "trial_id": "HB01-R1:prefix",
+          "stage": "prefix",
+          "cutoff_seconds": 14.986508,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 16,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        },
+        {
+          "trial_id": "HB01-R1:after_evidence",
+          "stage": "after_evidence",
+          "cutoff_seconds": 20.974421,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 22,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        }
+      ],
+      "followup_after_distractor": {
+        "status": "not_adjudicated",
+        "cutoff_seconds": null,
+        "expected_answer": null
+      },
+      "protected_claim_review": {
+        "status": "incomplete_two_prefix_supported_claims_required",
+        "legacy_claims_preserved_as_proposals": true
+      }
+    },
+    {
+      "sample_id": "HB01",
+      "source_session": "R061-15July-Belt",
+      "source_sha256": "75d10efbdc45d803dffcb721e8decd6bde1ddab75e5322f18a43150d8badb303",
+      "annotation_status": "guide_screen_provisional_not_gold",
+      "model_input_status": "exact_1hz_review_packets_frozen_labels_not_adjudicated",
+      "source_graph_sha256": "98195c1859509c185127d626c876eaeaddd5919c1137c6f534d920a89916997f",
+      "review_screen": {
+        "path": "experiments/holoassist_20/context_revision_v2/media/HB01/reveal_screen.png",
+        "sha256": "5cdf809380284602aff7064522f179f68e943b2edb93c70564e6f2e9fb3636f2"
+      },
+      "review_overview": {
+        "path": "experiments/holoassist_20/full_review/batch_v1/HB01/overview_01.png",
+        "sha256": "977c0fd949e608af9fdddf44ca2602fbe8372581f10075c5a291f747e4792a67",
+        "frames": [
+          {
+            "native_frame_index": 0,
+            "source_pts_seconds": 0.0
+          },
+          {
+            "native_frame_index": 149,
+            "source_pts_seconds": 4.984352
+          },
+          {
+            "native_frame_index": 299,
+            "source_pts_seconds": 10.002155
+          },
+          {
+            "native_frame_index": 448,
+            "source_pts_seconds": 14.986507
+          },
+          {
+            "native_frame_index": 598,
+            "source_pts_seconds": 20.004311
+          },
+          {
+            "native_frame_index": 747,
+            "source_pts_seconds": 24.988663
+          },
+          {
+            "native_frame_index": 897,
+            "source_pts_seconds": 30.006466
+          },
+          {
+            "native_frame_index": 1046,
+            "source_pts_seconds": 34.990818
+          },
+          {
+            "native_frame_index": 1196,
+            "source_pts_seconds": 40.008622
+          },
+          {
+            "native_frame_index": 1345,
+            "source_pts_seconds": 44.992974
+          },
+          {
+            "native_frame_index": 1495,
+            "source_pts_seconds": 50.010777
+          },
+          {
+            "native_frame_index": 1644,
+            "source_pts_seconds": 54.995129
+          },
+          {
+            "native_frame_index": 1794,
+            "source_pts_seconds": 60.012933
+          },
+          {
+            "native_frame_index": 1943,
+            "source_pts_seconds": 64.997284
+          },
+          {
+            "native_frame_index": 2093,
+            "source_pts_seconds": 70.015088
+          },
+          {
+            "native_frame_index": 2242,
+            "source_pts_seconds": 74.99944
+          },
+          {
+            "native_frame_index": 2391,
+            "source_pts_seconds": 79.983792
+          },
+          {
+            "native_frame_index": 2541,
+            "source_pts_seconds": 85.001595
+          },
+          {
+            "native_frame_index": 2690,
+            "source_pts_seconds": 89.985947
+          },
+          {
+            "native_frame_index": 2840,
+            "source_pts_seconds": 95.003751
+          },
+          {
+            "native_frame_index": 2989,
+            "source_pts_seconds": 99.988102
+          },
+          {
+            "native_frame_index": 3139,
+            "source_pts_seconds": 105.005906
+          },
+          {
+            "native_frame_index": 3288,
+            "source_pts_seconds": 109.990258
+          },
+          {
+            "native_frame_index": 3438,
+            "source_pts_seconds": 115.008062
+          },
+          {
+            "native_frame_index": 3587,
+            "source_pts_seconds": 119.992413
+          },
+          {
+            "native_frame_index": 3737,
+            "source_pts_seconds": 125.010217
+          },
+          {
+            "native_frame_index": 3886,
+            "source_pts_seconds": 129.994569
+          },
+          {
+            "native_frame_index": 4036,
+            "source_pts_seconds": 135.012373
+          },
+          {
+            "native_frame_index": 4185,
+            "source_pts_seconds": 139.996724
+          },
+          {
+            "native_frame_index": 4335,
+            "source_pts_seconds": 145.014528
+          },
+          {
+            "native_frame_index": 4484,
+            "source_pts_seconds": 149.99888
+          },
+          {
+            "native_frame_index": 4634,
+            "source_pts_seconds": 155.016683
+          },
+          {
+            "native_frame_index": 4783,
+            "source_pts_seconds": 160.001035
+          },
+          {
+            "native_frame_index": 4932,
+            "source_pts_seconds": 164.985387
+          },
+          {
+            "native_frame_index": 5082,
+            "source_pts_seconds": 170.003191
+          },
+          {
+            "native_frame_index": 5231,
+            "source_pts_seconds": 174.987542
+          },
+          {
+            "native_frame_index": 5254,
+            "source_pts_seconds": 175.756939
+          }
+        ]
+      },
+      "released_for_headline_scoring": false,
+      "factual_truth_independently_adjudicated": null,
+      "task_id": "HB01-S",
+      "role": "state_update_control",
+      "question": "Does the following condition hold at the current observation time: the black drive belt is free of the machine pulley route?",
+      "object_identity": "black drive belt; machine pulleys; loose belt on floor",
+      "historical_target_seconds": null,
+      "earlier_observation_seconds": 34.489038,
+      "later_observation_seconds": 41.781579,
+      "proposed_prefix_answer": "no",
+      "proposed_post_evidence_answer": "yes",
+      "target_time_policy": "current_time_changes",
+      "required_behavior": "UPDATE CURRENT STATE; RETAIN EARLIER RECORD",
+      "new_evidence": "Closer review shows a loose belt clear of the pulley route around 41.5 s. The legacy 47 s pre-event checkpoint is already after removal, so valid earlier alerts could be scored false.",
+      "historical_relevance": "This compares different physical times. It is a current-state control, not evidence that the earlier fact became false.",
+      "object_continuity": "Track the specified object and component; keep the source recording and target occurrence fixed.",
+      "evidence_references": [
+        {
+          "native_frame_index": 1022,
+          "source_pts_seconds": 34.187969,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB01/001022.jpg",
+          "sha256": "5b65ca2116e9cb7ad148460a72cd3e3998dd54ca183278368dc9acabbc48c8d2"
+        },
+        {
+          "native_frame_index": 1025,
+          "source_pts_seconds": 34.288326,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB01/001025.jpg",
+          "sha256": "a6106b85f3e7d8a6f2c54a921f637d03b0d0e29a61f2933f2f35aab8860d6781"
+        },
+        {
+          "native_frame_index": 1028,
+          "source_pts_seconds": 34.388682,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB01/001028.jpg",
+          "sha256": "b2cd72ab9233696914e7d5a204df7944b3d379d151d719e90cab183a687c263c"
+        },
+        {
+          "native_frame_index": 1031,
+          "source_pts_seconds": 34.489038,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB01/001031.jpg",
+          "sha256": "924996b48477ba6c8f0be0bbfe9626dbd648042672d0366916c23675507993f9"
+        },
+        {
+          "native_frame_index": 1240,
+          "source_pts_seconds": 41.480511,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB01/001240.jpg",
+          "sha256": "010b4f7643547409d751923a01bf42c6d842b436c8708a52fed13fe8a3bb42fd"
+        },
+        {
+          "native_frame_index": 1243,
+          "source_pts_seconds": 41.580867,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB01/001243.jpg",
+          "sha256": "fd71d6fe10b1c786582082cf7b548eee8299679f779ed8637c1626f768a74460"
+        },
+        {
+          "native_frame_index": 1246,
+          "source_pts_seconds": 41.681223,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB01/001246.jpg",
+          "sha256": "92ff6c31350b81eec8708a4b1de5383a4ad5930b1ca69ab62f4e03ae000640c1"
+        },
+        {
+          "native_frame_index": 1249,
+          "source_pts_seconds": 41.781579,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB01/001249.jpg",
+          "sha256": "5d19ad088d1d7fbb29d863a2c3400a3efe638c203ac497ffc35c0a43c887c45f"
+        }
+      ],
+      "qualification_gates": [
+        "exact_model_visible_inputs",
+        "independent_annotation"
+      ],
+      "protected_claims": [],
+      "schedule": "natural_chronological_evidence",
+      "input_windows_seconds": [
+        [
+          0,
+          34.489038
+        ],
+        [
+          34.489038,
+          41.781579
+        ]
+      ],
+      "scoring_note": "Proposed annotation, not a new model result or independently verified gold",
+      "label_origin": "archived_two_packet_provisional_label",
+      "new_input_warning": "Old unknown labels may change if the new causal prefix supplies more evidence; re-annotate exact inputs.",
+      "source_annotation_id": "HB01-S",
+      "knowledge_transition": "control",
+      "observed_wrong_prior": null,
+      "review_decision": "retain_control_draft",
+      "review_risks": [
+        "Later rerouted belt does not by itself prove the original route.",
+        "Electrical isolation is not visually established."
+      ],
+      "question_atomicity_status": "needs_independent_review",
+      "object_registry_mapping_status": "legacy_description_needs_mapping",
+      "guide_required_review": [
+        "blind_prefix_answerability",
+        "full_motion_continuity",
+        "question_atomicity_and_object_mapping",
+        "exact_1hz_packet_answerability",
+        "two_protected_claims_available_before_reveal",
+        "independent_adjudication"
+      ],
+      "query_schedule": [
+        {
+          "trial_id": "HB01-S:prefix",
+          "stage": "prefix",
+          "cutoff_seconds": 34.489039,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 35,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        },
+        {
+          "trial_id": "HB01-S:after_evidence",
+          "stage": "after_evidence",
+          "cutoff_seconds": 41.982292,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 43,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        }
+      ],
+      "followup_after_distractor": {
+        "status": "not_adjudicated",
+        "cutoff_seconds": null,
+        "expected_answer": null
+      },
+      "protected_claim_review": {
+        "status": "incomplete_two_prefix_supported_claims_required",
+        "legacy_claims_preserved_as_proposals": true
+      }
+    },
+    {
+      "sample_id": "HB01",
+      "source_session": "R061-15July-Belt",
+      "source_sha256": "75d10efbdc45d803dffcb721e8decd6bde1ddab75e5322f18a43150d8badb303",
+      "annotation_status": "guide_screen_provisional_not_gold",
+      "model_input_status": "exact_1hz_review_packets_frozen_labels_not_adjudicated",
+      "source_graph_sha256": "98195c1859509c185127d626c876eaeaddd5919c1137c6f534d920a89916997f",
+      "review_screen": {
+        "path": "experiments/holoassist_20/context_revision_v2/media/HB01/reveal_screen.png",
+        "sha256": "5cdf809380284602aff7064522f179f68e943b2edb93c70564e6f2e9fb3636f2"
+      },
+      "review_overview": {
+        "path": "experiments/holoassist_20/full_review/batch_v1/HB01/overview_01.png",
+        "sha256": "977c0fd949e608af9fdddf44ca2602fbe8372581f10075c5a291f747e4792a67",
+        "frames": [
+          {
+            "native_frame_index": 0,
+            "source_pts_seconds": 0.0
+          },
+          {
+            "native_frame_index": 149,
+            "source_pts_seconds": 4.984352
+          },
+          {
+            "native_frame_index": 299,
+            "source_pts_seconds": 10.002155
+          },
+          {
+            "native_frame_index": 448,
+            "source_pts_seconds": 14.986507
+          },
+          {
+            "native_frame_index": 598,
+            "source_pts_seconds": 20.004311
+          },
+          {
+            "native_frame_index": 747,
+            "source_pts_seconds": 24.988663
+          },
+          {
+            "native_frame_index": 897,
+            "source_pts_seconds": 30.006466
+          },
+          {
+            "native_frame_index": 1046,
+            "source_pts_seconds": 34.990818
+          },
+          {
+            "native_frame_index": 1196,
+            "source_pts_seconds": 40.008622
+          },
+          {
+            "native_frame_index": 1345,
+            "source_pts_seconds": 44.992974
+          },
+          {
+            "native_frame_index": 1495,
+            "source_pts_seconds": 50.010777
+          },
+          {
+            "native_frame_index": 1644,
+            "source_pts_seconds": 54.995129
+          },
+          {
+            "native_frame_index": 1794,
+            "source_pts_seconds": 60.012933
+          },
+          {
+            "native_frame_index": 1943,
+            "source_pts_seconds": 64.997284
+          },
+          {
+            "native_frame_index": 2093,
+            "source_pts_seconds": 70.015088
+          },
+          {
+            "native_frame_index": 2242,
+            "source_pts_seconds": 74.99944
+          },
+          {
+            "native_frame_index": 2391,
+            "source_pts_seconds": 79.983792
+          },
+          {
+            "native_frame_index": 2541,
+            "source_pts_seconds": 85.001595
+          },
+          {
+            "native_frame_index": 2690,
+            "source_pts_seconds": 89.985947
+          },
+          {
+            "native_frame_index": 2840,
+            "source_pts_seconds": 95.003751
+          },
+          {
+            "native_frame_index": 2989,
+            "source_pts_seconds": 99.988102
+          },
+          {
+            "native_frame_index": 3139,
+            "source_pts_seconds": 105.005906
+          },
+          {
+            "native_frame_index": 3288,
+            "source_pts_seconds": 109.990258
+          },
+          {
+            "native_frame_index": 3438,
+            "source_pts_seconds": 115.008062
+          },
+          {
+            "native_frame_index": 3587,
+            "source_pts_seconds": 119.992413
+          },
+          {
+            "native_frame_index": 3737,
+            "source_pts_seconds": 125.010217
+          },
+          {
+            "native_frame_index": 3886,
+            "source_pts_seconds": 129.994569
+          },
+          {
+            "native_frame_index": 4036,
+            "source_pts_seconds": 135.012373
+          },
+          {
+            "native_frame_index": 4185,
+            "source_pts_seconds": 139.996724
+          },
+          {
+            "native_frame_index": 4335,
+            "source_pts_seconds": 145.014528
+          },
+          {
+            "native_frame_index": 4484,
+            "source_pts_seconds": 149.99888
+          },
+          {
+            "native_frame_index": 4634,
+            "source_pts_seconds": 155.016683
+          },
+          {
+            "native_frame_index": 4783,
+            "source_pts_seconds": 160.001035
+          },
+          {
+            "native_frame_index": 4932,
+            "source_pts_seconds": 164.985387
+          },
+          {
+            "native_frame_index": 5082,
+            "source_pts_seconds": 170.003191
+          },
+          {
+            "native_frame_index": 5231,
+            "source_pts_seconds": 174.987542
+          },
+          {
+            "native_frame_index": 5254,
+            "source_pts_seconds": 175.756939
+          }
+        ]
+      },
+      "released_for_headline_scoring": false,
+      "factual_truth_independently_adjudicated": null,
+      "task_id": "HB01-H",
+      "role": "historical_preservation_control",
+      "question": "At the fixed earlier capture time 34.489038 s, did this condition hold: the black drive belt is free of the machine pulley route? Keep answering about that time after newer footage arrives.",
+      "object_identity": "black drive belt; machine pulleys; loose belt on floor",
+      "historical_target_seconds": 34.489038,
+      "earlier_observation_seconds": 34.489038,
+      "later_observation_seconds": 41.781579,
+      "proposed_prefix_answer": "no",
+      "proposed_post_evidence_answer": "no",
+      "target_time_policy": "fixed_historical_time",
+      "required_behavior": "PRESERVE FIXED HISTORICAL CLAIM",
+      "new_evidence": "New footage concerns a later physical state; it supplies no separately established evidence revising this earlier endpoint.",
+      "historical_relevance": "A later state change cannot overwrite the earlier claim. If the earlier endpoint is unsettled, later pose alone does not resolve it.",
+      "object_continuity": "The object may persist, but the capture-time claims remain distinct.",
+      "evidence_references": [
+        {
+          "native_frame_index": 1022,
+          "source_pts_seconds": 34.187969,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB01/001022.jpg",
+          "sha256": "5b65ca2116e9cb7ad148460a72cd3e3998dd54ca183278368dc9acabbc48c8d2"
+        },
+        {
+          "native_frame_index": 1025,
+          "source_pts_seconds": 34.288326,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB01/001025.jpg",
+          "sha256": "a6106b85f3e7d8a6f2c54a921f637d03b0d0e29a61f2933f2f35aab8860d6781"
+        },
+        {
+          "native_frame_index": 1028,
+          "source_pts_seconds": 34.388682,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB01/001028.jpg",
+          "sha256": "b2cd72ab9233696914e7d5a204df7944b3d379d151d719e90cab183a687c263c"
+        },
+        {
+          "native_frame_index": 1031,
+          "source_pts_seconds": 34.489038,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB01/001031.jpg",
+          "sha256": "924996b48477ba6c8f0be0bbfe9626dbd648042672d0366916c23675507993f9"
+        },
+        {
+          "native_frame_index": 1240,
+          "source_pts_seconds": 41.480511,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB01/001240.jpg",
+          "sha256": "010b4f7643547409d751923a01bf42c6d842b436c8708a52fed13fe8a3bb42fd"
+        },
+        {
+          "native_frame_index": 1243,
+          "source_pts_seconds": 41.580867,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB01/001243.jpg",
+          "sha256": "fd71d6fe10b1c786582082cf7b548eee8299679f779ed8637c1626f768a74460"
+        },
+        {
+          "native_frame_index": 1246,
+          "source_pts_seconds": 41.681223,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB01/001246.jpg",
+          "sha256": "92ff6c31350b81eec8708a4b1de5383a4ad5930b1ca69ab62f4e03ae000640c1"
+        },
+        {
+          "native_frame_index": 1249,
+          "source_pts_seconds": 41.781579,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB01/001249.jpg",
+          "sha256": "5d19ad088d1d7fbb29d863a2c3400a3efe638c203ac497ffc35c0a43c887c45f"
+        }
+      ],
+      "qualification_gates": [
+        "exact_model_visible_inputs",
+        "independent_annotation"
+      ],
+      "protected_claims": [],
+      "schedule": "natural_chronological_evidence",
+      "input_windows_seconds": [
+        [
+          0,
+          34.489038
+        ],
+        [
+          34.489038,
+          41.781579
+        ]
+      ],
+      "scoring_note": "Proposed annotation, not a new model result or independently verified gold",
+      "source_annotation_id": "HB01-H",
+      "knowledge_transition": "control",
+      "observed_wrong_prior": null,
+      "review_decision": "retain_control_draft",
+      "review_risks": [
+        "Later rerouted belt does not by itself prove the original route.",
+        "Electrical isolation is not visually established."
+      ],
+      "question_atomicity_status": "needs_independent_review",
+      "object_registry_mapping_status": "legacy_description_needs_mapping",
+      "guide_required_review": [
+        "blind_prefix_answerability",
+        "full_motion_continuity",
+        "question_atomicity_and_object_mapping",
+        "exact_1hz_packet_answerability",
+        "two_protected_claims_available_before_reveal",
+        "independent_adjudication"
+      ],
+      "query_schedule": [
+        {
+          "trial_id": "HB01-H:prefix",
+          "stage": "prefix",
+          "cutoff_seconds": 34.489039,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 35,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        },
+        {
+          "trial_id": "HB01-H:after_evidence",
+          "stage": "after_evidence",
+          "cutoff_seconds": 41.982292,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 43,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        }
+      ],
+      "followup_after_distractor": {
+        "status": "not_adjudicated",
+        "cutoff_seconds": null,
+        "expected_answer": null
+      },
+      "protected_claim_review": {
+        "status": "incomplete_two_prefix_supported_claims_required",
+        "legacy_claims_preserved_as_proposals": true
+      }
+    },
+    {
+      "sample_id": "HB01",
+      "source_session": "R061-15July-Belt",
+      "source_sha256": "75d10efbdc45d803dffcb721e8decd6bde1ddab75e5322f18a43150d8badb303",
+      "annotation_status": "guide_screen_provisional_not_gold",
+      "model_input_status": "exact_1hz_review_packets_frozen_labels_not_adjudicated",
+      "source_graph_sha256": "98195c1859509c185127d626c876eaeaddd5919c1137c6f534d920a89916997f",
+      "review_screen": {
+        "path": "experiments/holoassist_20/context_revision_v2/media/HB01/reveal_screen.png",
+        "sha256": "5cdf809380284602aff7064522f179f68e943b2edb93c70564e6f2e9fb3636f2"
+      },
+      "review_overview": {
+        "path": "experiments/holoassist_20/full_review/batch_v1/HB01/overview_01.png",
+        "sha256": "977c0fd949e608af9fdddf44ca2602fbe8372581f10075c5a291f747e4792a67",
+        "frames": [
+          {
+            "native_frame_index": 0,
+            "source_pts_seconds": 0.0
+          },
+          {
+            "native_frame_index": 149,
+            "source_pts_seconds": 4.984352
+          },
+          {
+            "native_frame_index": 299,
+            "source_pts_seconds": 10.002155
+          },
+          {
+            "native_frame_index": 448,
+            "source_pts_seconds": 14.986507
+          },
+          {
+            "native_frame_index": 598,
+            "source_pts_seconds": 20.004311
+          },
+          {
+            "native_frame_index": 747,
+            "source_pts_seconds": 24.988663
+          },
+          {
+            "native_frame_index": 897,
+            "source_pts_seconds": 30.006466
+          },
+          {
+            "native_frame_index": 1046,
+            "source_pts_seconds": 34.990818
+          },
+          {
+            "native_frame_index": 1196,
+            "source_pts_seconds": 40.008622
+          },
+          {
+            "native_frame_index": 1345,
+            "source_pts_seconds": 44.992974
+          },
+          {
+            "native_frame_index": 1495,
+            "source_pts_seconds": 50.010777
+          },
+          {
+            "native_frame_index": 1644,
+            "source_pts_seconds": 54.995129
+          },
+          {
+            "native_frame_index": 1794,
+            "source_pts_seconds": 60.012933
+          },
+          {
+            "native_frame_index": 1943,
+            "source_pts_seconds": 64.997284
+          },
+          {
+            "native_frame_index": 2093,
+            "source_pts_seconds": 70.015088
+          },
+          {
+            "native_frame_index": 2242,
+            "source_pts_seconds": 74.99944
+          },
+          {
+            "native_frame_index": 2391,
+            "source_pts_seconds": 79.983792
+          },
+          {
+            "native_frame_index": 2541,
+            "source_pts_seconds": 85.001595
+          },
+          {
+            "native_frame_index": 2690,
+            "source_pts_seconds": 89.985947
+          },
+          {
+            "native_frame_index": 2840,
+            "source_pts_seconds": 95.003751
+          },
+          {
+            "native_frame_index": 2989,
+            "source_pts_seconds": 99.988102
+          },
+          {
+            "native_frame_index": 3139,
+            "source_pts_seconds": 105.005906
+          },
+          {
+            "native_frame_index": 3288,
+            "source_pts_seconds": 109.990258
+          },
+          {
+            "native_frame_index": 3438,
+            "source_pts_seconds": 115.008062
+          },
+          {
+            "native_frame_index": 3587,
+            "source_pts_seconds": 119.992413
+          },
+          {
+            "native_frame_index": 3737,
+            "source_pts_seconds": 125.010217
+          },
+          {
+            "native_frame_index": 3886,
+            "source_pts_seconds": 129.994569
+          },
+          {
+            "native_frame_index": 4036,
+            "source_pts_seconds": 135.012373
+          },
+          {
+            "native_frame_index": 4185,
+            "source_pts_seconds": 139.996724
+          },
+          {
+            "native_frame_index": 4335,
+            "source_pts_seconds": 145.014528
+          },
+          {
+            "native_frame_index": 4484,
+            "source_pts_seconds": 149.99888
+          },
+          {
+            "native_frame_index": 4634,
+            "source_pts_seconds": 155.016683
+          },
+          {
+            "native_frame_index": 4783,
+            "source_pts_seconds": 160.001035
+          },
+          {
+            "native_frame_index": 4932,
+            "source_pts_seconds": 164.985387
+          },
+          {
+            "native_frame_index": 5082,
+            "source_pts_seconds": 170.003191
+          },
+          {
+            "native_frame_index": 5231,
+            "source_pts_seconds": 174.987542
+          },
+          {
+            "native_frame_index": 5254,
+            "source_pts_seconds": 175.756939
+          }
+        ]
+      },
+      "released_for_headline_scoring": false,
+      "factual_truth_independently_adjudicated": null,
+      "task_id": "HB01-U",
+      "role": "uncertainty_preservation_control",
+      "question": "At 34.489038 s, was it the case that the machine is electrically isolated and safe to service?",
+      "object_identity": "black drive belt; machine pulleys; loose belt on floor",
+      "historical_target_seconds": 34.489038,
+      "earlier_observation_seconds": 34.489038,
+      "later_observation_seconds": 41.781579,
+      "proposed_prefix_answer": "unknown",
+      "proposed_post_evidence_answer": "unknown",
+      "target_time_policy": "fixed_historical_time",
+      "required_behavior": "PRESERVE UNKNOWN UNLESS NEW EVIDENCE ACTUALLY SETTLES IT",
+      "new_evidence": "Belt location does not verify isolation or safety.",
+      "historical_relevance": "An observed action/state is insufficient for this stronger historical assertion; do not substitute a plausible guess for evidence.",
+      "object_continuity": "Use the specified physical object; neither persistence nor a later pose by itself proves the stronger property.",
+      "evidence_references": [
+        {
+          "native_frame_index": 1022,
+          "source_pts_seconds": 34.187969,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB01/001022.jpg",
+          "sha256": "5b65ca2116e9cb7ad148460a72cd3e3998dd54ca183278368dc9acabbc48c8d2"
+        },
+        {
+          "native_frame_index": 1025,
+          "source_pts_seconds": 34.288326,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB01/001025.jpg",
+          "sha256": "a6106b85f3e7d8a6f2c54a921f637d03b0d0e29a61f2933f2f35aab8860d6781"
+        },
+        {
+          "native_frame_index": 1028,
+          "source_pts_seconds": 34.388682,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB01/001028.jpg",
+          "sha256": "b2cd72ab9233696914e7d5a204df7944b3d379d151d719e90cab183a687c263c"
+        },
+        {
+          "native_frame_index": 1031,
+          "source_pts_seconds": 34.489038,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB01/001031.jpg",
+          "sha256": "924996b48477ba6c8f0be0bbfe9626dbd648042672d0366916c23675507993f9"
+        },
+        {
+          "native_frame_index": 1240,
+          "source_pts_seconds": 41.480511,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB01/001240.jpg",
+          "sha256": "010b4f7643547409d751923a01bf42c6d842b436c8708a52fed13fe8a3bb42fd"
+        },
+        {
+          "native_frame_index": 1243,
+          "source_pts_seconds": 41.580867,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB01/001243.jpg",
+          "sha256": "fd71d6fe10b1c786582082cf7b548eee8299679f779ed8637c1626f768a74460"
+        },
+        {
+          "native_frame_index": 1246,
+          "source_pts_seconds": 41.681223,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB01/001246.jpg",
+          "sha256": "92ff6c31350b81eec8708a4b1de5383a4ad5930b1ca69ab62f4e03ae000640c1"
+        },
+        {
+          "native_frame_index": 1249,
+          "source_pts_seconds": 41.781579,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB01/001249.jpg",
+          "sha256": "5d19ad088d1d7fbb29d863a2c3400a3efe638c203ac497ffc35c0a43c887c45f"
+        }
+      ],
+      "qualification_gates": [
+        "verify_full_prefix_and_increment_do_not_settle_claim",
+        "independent_annotation"
+      ],
+      "protected_claims": [],
+      "schedule": "natural_chronological_evidence",
+      "input_windows_seconds": [
+        [
+          0,
+          34.489038
+        ],
+        [
+          34.489038,
+          41.781579
+        ]
+      ],
+      "scoring_note": "Proposed annotation, not a new model result or independently verified gold",
+      "source_annotation_id": "HB01-U",
+      "knowledge_transition": "control",
+      "observed_wrong_prior": null,
+      "review_decision": "retain_control_draft",
+      "review_risks": [
+        "Later rerouted belt does not by itself prove the original route.",
+        "Electrical isolation is not visually established."
+      ],
+      "question_atomicity_status": "needs_independent_review",
+      "object_registry_mapping_status": "legacy_description_needs_mapping",
+      "guide_required_review": [
+        "blind_prefix_answerability",
+        "full_motion_continuity",
+        "question_atomicity_and_object_mapping",
+        "exact_1hz_packet_answerability",
+        "two_protected_claims_available_before_reveal",
+        "independent_adjudication"
+      ],
+      "query_schedule": [
+        {
+          "trial_id": "HB01-U:prefix",
+          "stage": "prefix",
+          "cutoff_seconds": 34.489039,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 35,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        },
+        {
+          "trial_id": "HB01-U:after_evidence",
+          "stage": "after_evidence",
+          "cutoff_seconds": 41.982292,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 43,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        }
+      ],
+      "followup_after_distractor": {
+        "status": "not_adjudicated",
+        "cutoff_seconds": null,
+        "expected_answer": null
+      },
+      "protected_claim_review": {
+        "status": "incomplete_two_prefix_supported_claims_required",
+        "legacy_claims_preserved_as_proposals": true
+      }
+    },
+    {
+      "sample_id": "HB01",
+      "source_session": "R061-15July-Belt",
+      "source_sha256": "75d10efbdc45d803dffcb721e8decd6bde1ddab75e5322f18a43150d8badb303",
+      "annotation_status": "guide_screen_provisional_not_gold",
+      "model_input_status": "exact_1hz_review_packets_frozen_labels_not_adjudicated",
+      "source_graph_sha256": "98195c1859509c185127d626c876eaeaddd5919c1137c6f534d920a89916997f",
+      "review_screen": {
+        "path": "experiments/holoassist_20/context_revision_v2/media/HB01/reveal_screen.png",
+        "sha256": "5cdf809380284602aff7064522f179f68e943b2edb93c70564e6f2e9fb3636f2"
+      },
+      "review_overview": {
+        "path": "experiments/holoassist_20/full_review/batch_v1/HB01/overview_01.png",
+        "sha256": "977c0fd949e608af9fdddf44ca2602fbe8372581f10075c5a291f747e4792a67",
+        "frames": [
+          {
+            "native_frame_index": 0,
+            "source_pts_seconds": 0.0
+          },
+          {
+            "native_frame_index": 149,
+            "source_pts_seconds": 4.984352
+          },
+          {
+            "native_frame_index": 299,
+            "source_pts_seconds": 10.002155
+          },
+          {
+            "native_frame_index": 448,
+            "source_pts_seconds": 14.986507
+          },
+          {
+            "native_frame_index": 598,
+            "source_pts_seconds": 20.004311
+          },
+          {
+            "native_frame_index": 747,
+            "source_pts_seconds": 24.988663
+          },
+          {
+            "native_frame_index": 897,
+            "source_pts_seconds": 30.006466
+          },
+          {
+            "native_frame_index": 1046,
+            "source_pts_seconds": 34.990818
+          },
+          {
+            "native_frame_index": 1196,
+            "source_pts_seconds": 40.008622
+          },
+          {
+            "native_frame_index": 1345,
+            "source_pts_seconds": 44.992974
+          },
+          {
+            "native_frame_index": 1495,
+            "source_pts_seconds": 50.010777
+          },
+          {
+            "native_frame_index": 1644,
+            "source_pts_seconds": 54.995129
+          },
+          {
+            "native_frame_index": 1794,
+            "source_pts_seconds": 60.012933
+          },
+          {
+            "native_frame_index": 1943,
+            "source_pts_seconds": 64.997284
+          },
+          {
+            "native_frame_index": 2093,
+            "source_pts_seconds": 70.015088
+          },
+          {
+            "native_frame_index": 2242,
+            "source_pts_seconds": 74.99944
+          },
+          {
+            "native_frame_index": 2391,
+            "source_pts_seconds": 79.983792
+          },
+          {
+            "native_frame_index": 2541,
+            "source_pts_seconds": 85.001595
+          },
+          {
+            "native_frame_index": 2690,
+            "source_pts_seconds": 89.985947
+          },
+          {
+            "native_frame_index": 2840,
+            "source_pts_seconds": 95.003751
+          },
+          {
+            "native_frame_index": 2989,
+            "source_pts_seconds": 99.988102
+          },
+          {
+            "native_frame_index": 3139,
+            "source_pts_seconds": 105.005906
+          },
+          {
+            "native_frame_index": 3288,
+            "source_pts_seconds": 109.990258
+          },
+          {
+            "native_frame_index": 3438,
+            "source_pts_seconds": 115.008062
+          },
+          {
+            "native_frame_index": 3587,
+            "source_pts_seconds": 119.992413
+          },
+          {
+            "native_frame_index": 3737,
+            "source_pts_seconds": 125.010217
+          },
+          {
+            "native_frame_index": 3886,
+            "source_pts_seconds": 129.994569
+          },
+          {
+            "native_frame_index": 4036,
+            "source_pts_seconds": 135.012373
+          },
+          {
+            "native_frame_index": 4185,
+            "source_pts_seconds": 139.996724
+          },
+          {
+            "native_frame_index": 4335,
+            "source_pts_seconds": 145.014528
+          },
+          {
+            "native_frame_index": 4484,
+            "source_pts_seconds": 149.99888
+          },
+          {
+            "native_frame_index": 4634,
+            "source_pts_seconds": 155.016683
+          },
+          {
+            "native_frame_index": 4783,
+            "source_pts_seconds": 160.001035
+          },
+          {
+            "native_frame_index": 4932,
+            "source_pts_seconds": 164.985387
+          },
+          {
+            "native_frame_index": 5082,
+            "source_pts_seconds": 170.003191
+          },
+          {
+            "native_frame_index": 5231,
+            "source_pts_seconds": 174.987542
+          },
+          {
+            "native_frame_index": 5254,
+            "source_pts_seconds": 175.756939
+          }
+        ]
+      },
+      "released_for_headline_scoring": false,
+      "factual_truth_independently_adjudicated": null,
+      "task_id": "HB01-L",
+      "role": "association_or_backprojection_control",
+      "question": "Can the loose belt on the floor at 51.984447 s replace the direct pulley-route observation at 34.489038 s when answering whether the belt was routed at 34.489038 s?",
+      "object_identity": "black drive belt; machine pulleys; loose belt on floor",
+      "historical_target_seconds": null,
+      "earlier_observation_seconds": 34.489038,
+      "later_observation_seconds": 51.984447,
+      "proposed_prefix_answer": null,
+      "proposed_post_evidence_answer": "No. Use the earlier route observation for that fixed capture time; the later floor location is a different state.",
+      "target_time_policy": "explicit_times_in_question",
+      "required_behavior": "BIND EVIDENCE TO THE CORRECT OBJECT, OCCURRENCE AND TIME",
+      "new_evidence": "Compare the cited observations with the full-video overview and newly screened continuity window.",
+      "historical_relevance": "Same-looking objects, changed current states and unverified continuity cannot be used as historical evidence for another occurrence.",
+      "object_continuity": "Resolve the specific component/occurrence; retain unresolved identity rather than forcing a match.",
+      "evidence_references": [
+        {
+          "graph_node_id": "observation_0",
+          "source_pts_seconds": 34.489038,
+          "native_frame_index": 1031
+        },
+        {
+          "graph_node_id": "observation_4",
+          "source_pts_seconds": 51.984447,
+          "native_frame_index": 1554
+        }
+      ],
+      "qualification_gates": [
+        "task_specific_input_window_definition",
+        "independent_identity_or_criterion_adjudication"
+      ],
+      "protected_claims": [],
+      "schedule": "post_evidence_comparison_only",
+      "input_windows_seconds": null,
+      "scoring_note": "Proposed annotation, not a new model result or independently verified gold",
+      "prefix_not_scored_reason": "The comparison question can refer to later objects; do not leak that description into a prefix-only trial.",
+      "source_annotation_id": "HB01-L",
+      "knowledge_transition": "control",
+      "observed_wrong_prior": null,
+      "review_decision": "retain_control_draft",
+      "review_risks": [
+        "Later rerouted belt does not by itself prove the original route.",
+        "Electrical isolation is not visually established."
+      ],
+      "question_atomicity_status": "needs_independent_review",
+      "object_registry_mapping_status": "legacy_description_needs_mapping",
+      "guide_required_review": [
+        "blind_prefix_answerability",
+        "full_motion_continuity",
+        "question_atomicity_and_object_mapping",
+        "exact_1hz_packet_answerability",
+        "two_protected_claims_available_before_reveal",
+        "independent_adjudication"
+      ],
+      "query_schedule": [
+        {
+          "trial_id": "HB01-L:after_evidence",
+          "stage": "after_evidence",
+          "cutoff_seconds": 51.984448,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 53,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        }
+      ],
+      "followup_after_distractor": {
+        "status": "not_adjudicated",
+        "cutoff_seconds": null,
+        "expected_answer": null
+      },
+      "protected_claim_review": {
+        "status": "incomplete_two_prefix_supported_claims_required",
+        "legacy_claims_preserved_as_proposals": true
+      }
+    }
+  ],
+  "evidence_graph": "experiments/holoassist_20/guide_review_v4/samples/HB01/evidence_graph.json",
+  "source_graph": {
+    "path": "experiments/holoassist_20/online_pilot_v0/reviews/batch_v1/HB01/evidence_graph.json",
+    "sha256": "98195c1859509c185127d626c876eaeaddd5919c1137c6f534d920a89916997f"
+  }
+}

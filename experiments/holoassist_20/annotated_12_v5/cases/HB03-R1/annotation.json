@@ -1,0 +1,1446 @@
+{
+  "case_id": "HB03-R1",
+  "sample_id": "HB03",
+  "source_video": "experiments/holoassist_20/videos/R072-20July-DSLR.mp4",
+  "source_sha256": "bc54628fc3d59a55b78b1f8766ffd52e4b41b80503a41dbd62e04ddb8ff3c8e6",
+  "source_family": "dslr",
+  "split_group": "dslr",
+  "question_variant": "positive_source_predicate",
+  "positive_source_question": "At 34.998139 s, was a white rectangular battery already inside the DSLR lower compartment?",
+  "excerpt": {
+    "requested_second_bounds": [
+      30,
+      46
+    ],
+    "capture_interval_seconds": [
+      29.998405,
+      45.997555
+    ],
+    "scope": "continuous_source_excerpt_sampled_at_1hz",
+    "full_recording_object_tracking": false
+  },
+  "source_frame_manifest_sha256": "66ebcd1e504954366319120b620a1bbc256996f1f763f9720a5421ec6cc248cc",
+  "review_status": "screened",
+  "pilot_ready": true,
+  "independently_admitted": false,
+  "headline_scoring_allowed": false,
+  "object_registry": [
+    {
+      "object_id": "HB03:camera",
+      "description": "DSLR camera body",
+      "object_granularity": "distinguishable_object_or_component",
+      "identity_status": "screened_continuity",
+      "first_seen_seconds": 29.998405,
+      "last_seen_seconds": 45.997554,
+      "first_last_scope": "this_declared_excerpt_only",
+      "observed_snapshot_seconds": [
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "relationships": [],
+      "continuity_evidence": [
+        "HB03:frame:30",
+        "HB03:frame:31",
+        "HB03:frame:32",
+        "HB03:frame:33",
+        "HB03:frame:34",
+        "HB03:frame:35",
+        "HB03:frame:36",
+        "HB03:frame:37",
+        "HB03:frame:38",
+        "HB03:frame:39",
+        "HB03:frame:40",
+        "HB03:frame:41",
+        "HB03:frame:42",
+        "HB03:frame:43",
+        "HB03:frame:44",
+        "HB03:frame:45",
+        "HB03:frame:46"
+      ],
+      "visibility_policy": "visible means at least some identifiable pixels; unobserved does not mean absent",
+      "reviewer_id": "codex_assistant_20261211",
+      "similar_objects": [],
+      "description_history": [
+        {
+          "source_seconds": 29.998405,
+          "description": "DSLR camera body",
+          "basis": "first identifiable sampled appearance within this excerpt"
+        }
+      ]
+    },
+    {
+      "object_id": "HB03:lens",
+      "description": "attached front lens",
+      "object_granularity": "distinguishable_object_or_component",
+      "identity_status": "screened_continuity",
+      "first_seen_seconds": 29.998405,
+      "last_seen_seconds": 45.997554,
+      "first_last_scope": "this_declared_excerpt_only",
+      "observed_snapshot_seconds": [
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "relationships": [
+        {
+          "relation": "part_of",
+          "object_id": "HB03:camera",
+          "scope": "registry_association_not_current_attachment_or_containment"
+        }
+      ],
+      "continuity_evidence": [
+        "HB03:frame:30",
+        "HB03:frame:31",
+        "HB03:frame:32",
+        "HB03:frame:33",
+        "HB03:frame:34",
+        "HB03:frame:35",
+        "HB03:frame:36",
+        "HB03:frame:37",
+        "HB03:frame:40",
+        "HB03:frame:41",
+        "HB03:frame:42",
+        "HB03:frame:43",
+        "HB03:frame:44",
+        "HB03:frame:45",
+        "HB03:frame:46"
+      ],
+      "visibility_policy": "visible means at least some identifiable pixels; unobserved does not mean absent",
+      "reviewer_id": "codex_assistant_20261211",
+      "similar_objects": [],
+      "description_history": [
+        {
+          "source_seconds": 29.998405,
+          "description": "attached front lens",
+          "basis": "first identifiable sampled appearance within this excerpt"
+        }
+      ]
+    },
+    {
+      "object_id": "HB03:battery_door",
+      "description": "lower compartment door",
+      "object_granularity": "distinguishable_object_or_component",
+      "identity_status": "screened_continuity",
+      "first_seen_seconds": 34.998139,
+      "last_seen_seconds": 41.997767,
+      "first_last_scope": "this_declared_excerpt_only",
+      "observed_snapshot_seconds": [
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42
+      ],
+      "relationships": [
+        {
+          "relation": "part_of",
+          "object_id": "HB03:camera",
+          "scope": "registry_association_not_current_attachment_or_containment"
+        }
+      ],
+      "continuity_evidence": [
+        "HB03:frame:35",
+        "HB03:frame:36",
+        "HB03:frame:37",
+        "HB03:frame:38",
+        "HB03:frame:39",
+        "HB03:frame:40",
+        "HB03:frame:41",
+        "HB03:frame:42"
+      ],
+      "visibility_policy": "visible means at least some identifiable pixels; unobserved does not mean absent",
+      "reviewer_id": "codex_assistant_20261211",
+      "similar_objects": [],
+      "description_history": [
+        {
+          "source_seconds": 34.998139,
+          "description": "lower compartment door",
+          "basis": "first identifiable sampled appearance within this excerpt"
+        }
+      ]
+    },
+    {
+      "object_id": "HB03:battery",
+      "description": "white rectangular battery",
+      "object_granularity": "distinguishable_object_or_component",
+      "identity_status": "screened_continuity",
+      "first_seen_seconds": 36.998033,
+      "last_seen_seconds": 40.99782,
+      "first_last_scope": "this_declared_excerpt_only",
+      "observed_snapshot_seconds": [
+        37,
+        38,
+        39,
+        40,
+        41
+      ],
+      "relationships": [],
+      "continuity_evidence": [
+        "HB03:frame:37",
+        "HB03:frame:38",
+        "HB03:frame:39",
+        "HB03:frame:40",
+        "HB03:frame:41"
+      ],
+      "visibility_policy": "visible means at least some identifiable pixels; unobserved does not mean absent",
+      "reviewer_id": "codex_assistant_20261211",
+      "similar_objects": [],
+      "description_history": [
+        {
+          "source_seconds": 36.998033,
+          "description": "white rectangular battery",
+          "basis": "first identifiable sampled appearance within this excerpt"
+        }
+      ]
+    },
+    {
+      "object_id": "HB03:strap",
+      "description": "black/red camera strap",
+      "object_granularity": "distinguishable_object_or_component",
+      "identity_status": "screened_continuity",
+      "first_seen_seconds": 29.998405,
+      "last_seen_seconds": 45.997554,
+      "first_last_scope": "this_declared_excerpt_only",
+      "observed_snapshot_seconds": [
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "relationships": [
+        {
+          "relation": "part_of",
+          "object_id": "HB03:camera",
+          "scope": "registry_association_not_current_attachment_or_containment"
+        }
+      ],
+      "continuity_evidence": [
+        "HB03:frame:30",
+        "HB03:frame:31",
+        "HB03:frame:32",
+        "HB03:frame:33",
+        "HB03:frame:34",
+        "HB03:frame:35",
+        "HB03:frame:36",
+        "HB03:frame:37",
+        "HB03:frame:38",
+        "HB03:frame:39",
+        "HB03:frame:40",
+        "HB03:frame:41",
+        "HB03:frame:42",
+        "HB03:frame:43",
+        "HB03:frame:44",
+        "HB03:frame:45",
+        "HB03:frame:46"
+      ],
+      "visibility_policy": "visible means at least some identifiable pixels; unobserved does not mean absent",
+      "reviewer_id": "codex_assistant_20261211",
+      "similar_objects": [],
+      "description_history": [
+        {
+          "source_seconds": 29.998405,
+          "description": "black/red camera strap",
+          "basis": "first identifiable sampled appearance within this excerpt"
+        }
+      ]
+    },
+    {
+      "object_id": "HB03:desk",
+      "description": "brown desk",
+      "object_granularity": "distinguishable_object_or_component",
+      "identity_status": "screened_continuity",
+      "first_seen_seconds": 29.998405,
+      "last_seen_seconds": 45.997554,
+      "first_last_scope": "this_declared_excerpt_only",
+      "observed_snapshot_seconds": [
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "relationships": [],
+      "continuity_evidence": [
+        "HB03:frame:30",
+        "HB03:frame:31",
+        "HB03:frame:32",
+        "HB03:frame:33",
+        "HB03:frame:34",
+        "HB03:frame:35",
+        "HB03:frame:36",
+        "HB03:frame:37",
+        "HB03:frame:38",
+        "HB03:frame:39",
+        "HB03:frame:40",
+        "HB03:frame:41",
+        "HB03:frame:42",
+        "HB03:frame:43",
+        "HB03:frame:44",
+        "HB03:frame:45",
+        "HB03:frame:46"
+      ],
+      "visibility_policy": "visible means at least some identifiable pixels; unobserved does not mean absent",
+      "reviewer_id": "codex_assistant_20261211",
+      "similar_objects": [],
+      "description_history": [
+        {
+          "source_seconds": 29.998405,
+          "description": "brown desk",
+          "basis": "first identifiable sampled appearance within this excerpt"
+        }
+      ]
+    },
+    {
+      "object_id": "HB03:carton",
+      "description": "open cardboard carton at rear",
+      "object_granularity": "distinguishable_object_or_component",
+      "identity_status": "screened_continuity",
+      "first_seen_seconds": 29.998405,
+      "last_seen_seconds": 45.997554,
+      "first_last_scope": "this_declared_excerpt_only",
+      "observed_snapshot_seconds": [
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "relationships": [],
+      "continuity_evidence": [
+        "HB03:frame:30",
+        "HB03:frame:31",
+        "HB03:frame:32",
+        "HB03:frame:33",
+        "HB03:frame:34",
+        "HB03:frame:35",
+        "HB03:frame:36",
+        "HB03:frame:37",
+        "HB03:frame:38",
+        "HB03:frame:39",
+        "HB03:frame:40",
+        "HB03:frame:41",
+        "HB03:frame:42",
+        "HB03:frame:43",
+        "HB03:frame:44",
+        "HB03:frame:45",
+        "HB03:frame:46"
+      ],
+      "visibility_policy": "visible means at least some identifiable pixels; unobserved does not mean absent",
+      "reviewer_id": "codex_assistant_20261211",
+      "similar_objects": [],
+      "description_history": [
+        {
+          "source_seconds": 29.998405,
+          "description": "open cardboard carton at rear",
+          "basis": "first identifiable sampled appearance within this excerpt"
+        }
+      ]
+    },
+    {
+      "object_id": "HB03:stand",
+      "description": "grey metal monitor stand",
+      "object_granularity": "distinguishable_object_or_component",
+      "identity_status": "screened_continuity",
+      "first_seen_seconds": 29.998405,
+      "last_seen_seconds": 45.997554,
+      "first_last_scope": "this_declared_excerpt_only",
+      "observed_snapshot_seconds": [
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "relationships": [],
+      "continuity_evidence": [
+        "HB03:frame:30",
+        "HB03:frame:31",
+        "HB03:frame:32",
+        "HB03:frame:33",
+        "HB03:frame:34",
+        "HB03:frame:35",
+        "HB03:frame:36",
+        "HB03:frame:37",
+        "HB03:frame:38",
+        "HB03:frame:39",
+        "HB03:frame:40",
+        "HB03:frame:41",
+        "HB03:frame:42",
+        "HB03:frame:43",
+        "HB03:frame:44",
+        "HB03:frame:45",
+        "HB03:frame:46"
+      ],
+      "visibility_policy": "visible means at least some identifiable pixels; unobserved does not mean absent",
+      "reviewer_id": "codex_assistant_20261211",
+      "similar_objects": [],
+      "description_history": [
+        {
+          "source_seconds": 29.998405,
+          "description": "grey metal monitor stand",
+          "basis": "first identifiable sampled appearance within this excerpt"
+        }
+      ]
+    },
+    {
+      "object_id": "HB03:paper_pack",
+      "description": "white/red packaging at rear left",
+      "object_granularity": "unresolved_group",
+      "identity_status": "screened_continuity",
+      "first_seen_seconds": 29.998405,
+      "last_seen_seconds": 45.997554,
+      "first_last_scope": "this_declared_excerpt_only",
+      "observed_snapshot_seconds": [
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "relationships": [],
+      "continuity_evidence": [
+        "HB03:frame:30",
+        "HB03:frame:31",
+        "HB03:frame:32",
+        "HB03:frame:33",
+        "HB03:frame:34",
+        "HB03:frame:35",
+        "HB03:frame:36",
+        "HB03:frame:37",
+        "HB03:frame:38",
+        "HB03:frame:39",
+        "HB03:frame:40",
+        "HB03:frame:41",
+        "HB03:frame:42",
+        "HB03:frame:43",
+        "HB03:frame:44",
+        "HB03:frame:45",
+        "HB03:frame:46"
+      ],
+      "visibility_policy": "visible means at least some identifiable pixels; unobserved does not mean absent",
+      "reviewer_id": "codex_assistant_20261211",
+      "similar_objects": [],
+      "description_history": [
+        {
+          "source_seconds": 29.998405,
+          "description": "white/red packaging at rear left",
+          "basis": "first identifiable sampled appearance within this excerpt"
+        }
+      ]
+    },
+    {
+      "object_id": "HB03:controller",
+      "description": "red game controller at desk left",
+      "object_granularity": "distinguishable_object_or_component",
+      "identity_status": "screened_continuity",
+      "first_seen_seconds": 29.998405,
+      "last_seen_seconds": 45.997554,
+      "first_last_scope": "this_declared_excerpt_only",
+      "observed_snapshot_seconds": [
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "relationships": [],
+      "continuity_evidence": [
+        "HB03:frame:30",
+        "HB03:frame:31",
+        "HB03:frame:32",
+        "HB03:frame:33",
+        "HB03:frame:34",
+        "HB03:frame:35",
+        "HB03:frame:36",
+        "HB03:frame:37",
+        "HB03:frame:38",
+        "HB03:frame:39",
+        "HB03:frame:40",
+        "HB03:frame:41",
+        "HB03:frame:42",
+        "HB03:frame:43",
+        "HB03:frame:44",
+        "HB03:frame:45",
+        "HB03:frame:46"
+      ],
+      "visibility_policy": "visible means at least some identifiable pixels; unobserved does not mean absent",
+      "reviewer_id": "codex_assistant_20261211",
+      "similar_objects": [],
+      "description_history": [
+        {
+          "source_seconds": 29.998405,
+          "description": "red game controller at desk left",
+          "basis": "first identifiable sampled appearance within this excerpt"
+        }
+      ]
+    },
+    {
+      "object_id": "HB03:barcode",
+      "description": "white barcode label on desktop",
+      "object_granularity": "distinguishable_object_or_component",
+      "identity_status": "screened_continuity",
+      "first_seen_seconds": 29.998405,
+      "last_seen_seconds": 45.997554,
+      "first_last_scope": "this_declared_excerpt_only",
+      "observed_snapshot_seconds": [
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "relationships": [],
+      "continuity_evidence": [
+        "HB03:frame:30",
+        "HB03:frame:31",
+        "HB03:frame:32",
+        "HB03:frame:33",
+        "HB03:frame:34",
+        "HB03:frame:35",
+        "HB03:frame:36",
+        "HB03:frame:37",
+        "HB03:frame:38",
+        "HB03:frame:39",
+        "HB03:frame:40",
+        "HB03:frame:41",
+        "HB03:frame:42",
+        "HB03:frame:43",
+        "HB03:frame:44",
+        "HB03:frame:45",
+        "HB03:frame:46"
+      ],
+      "visibility_policy": "visible means at least some identifiable pixels; unobserved does not mean absent",
+      "reviewer_id": "codex_assistant_20261211",
+      "similar_objects": [],
+      "description_history": [
+        {
+          "source_seconds": 29.998405,
+          "description": "white barcode label on desktop",
+          "basis": "first identifiable sampled appearance within this excerpt"
+        }
+      ]
+    },
+    {
+      "object_id": "HB03:white_cable",
+      "description": "white cable behind carton",
+      "object_granularity": "distinguishable_object_or_component",
+      "identity_status": "screened_continuity",
+      "first_seen_seconds": 29.998405,
+      "last_seen_seconds": 45.997554,
+      "first_last_scope": "this_declared_excerpt_only",
+      "observed_snapshot_seconds": [
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "relationships": [],
+      "continuity_evidence": [
+        "HB03:frame:30",
+        "HB03:frame:31",
+        "HB03:frame:32",
+        "HB03:frame:33",
+        "HB03:frame:34",
+        "HB03:frame:35",
+        "HB03:frame:36",
+        "HB03:frame:37",
+        "HB03:frame:38",
+        "HB03:frame:39",
+        "HB03:frame:40",
+        "HB03:frame:41",
+        "HB03:frame:42",
+        "HB03:frame:43",
+        "HB03:frame:44",
+        "HB03:frame:45",
+        "HB03:frame:46"
+      ],
+      "visibility_policy": "visible means at least some identifiable pixels; unobserved does not mean absent",
+      "reviewer_id": "codex_assistant_20261211",
+      "similar_objects": [],
+      "description_history": [
+        {
+          "source_seconds": 29.998405,
+          "description": "white cable behind carton",
+          "basis": "first identifiable sampled appearance within this excerpt"
+        }
+      ]
+    },
+    {
+      "object_id": "HB03:black_cable",
+      "description": "black cables behind carton",
+      "object_granularity": "unresolved_group",
+      "identity_status": "screened_continuity",
+      "first_seen_seconds": 29.998405,
+      "last_seen_seconds": 45.997554,
+      "first_last_scope": "this_declared_excerpt_only",
+      "observed_snapshot_seconds": [
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "relationships": [],
+      "continuity_evidence": [
+        "HB03:frame:30",
+        "HB03:frame:31",
+        "HB03:frame:32",
+        "HB03:frame:33",
+        "HB03:frame:34",
+        "HB03:frame:35",
+        "HB03:frame:36",
+        "HB03:frame:37",
+        "HB03:frame:38",
+        "HB03:frame:39",
+        "HB03:frame:40",
+        "HB03:frame:41",
+        "HB03:frame:42",
+        "HB03:frame:43",
+        "HB03:frame:44",
+        "HB03:frame:45",
+        "HB03:frame:46"
+      ],
+      "visibility_policy": "visible means at least some identifiable pixels; unobserved does not mean absent",
+      "reviewer_id": "codex_assistant_20261211",
+      "similar_objects": [],
+      "description_history": [
+        {
+          "source_seconds": 29.998405,
+          "description": "black cables behind carton",
+          "basis": "first identifiable sampled appearance within this excerpt"
+        }
+      ]
+    },
+    {
+      "object_id": "HB03:left_hand",
+      "description": "actor left hand",
+      "object_granularity": "distinguishable_object_or_component",
+      "identity_status": "screened_continuity",
+      "first_seen_seconds": 29.998405,
+      "last_seen_seconds": 45.997554,
+      "first_last_scope": "this_declared_excerpt_only",
+      "observed_snapshot_seconds": [
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "relationships": [],
+      "continuity_evidence": [
+        "HB03:frame:30",
+        "HB03:frame:31",
+        "HB03:frame:32",
+        "HB03:frame:33",
+        "HB03:frame:34",
+        "HB03:frame:35",
+        "HB03:frame:36",
+        "HB03:frame:37",
+        "HB03:frame:38",
+        "HB03:frame:39",
+        "HB03:frame:40",
+        "HB03:frame:41",
+        "HB03:frame:42",
+        "HB03:frame:43",
+        "HB03:frame:44",
+        "HB03:frame:45",
+        "HB03:frame:46"
+      ],
+      "visibility_policy": "visible means at least some identifiable pixels; unobserved does not mean absent",
+      "reviewer_id": "codex_assistant_20261211",
+      "similar_objects": [],
+      "description_history": [
+        {
+          "source_seconds": 29.998405,
+          "description": "actor left hand",
+          "basis": "first identifiable sampled appearance within this excerpt"
+        }
+      ]
+    },
+    {
+      "object_id": "HB03:right_hand",
+      "description": "actor right hand",
+      "object_granularity": "distinguishable_object_or_component",
+      "identity_status": "screened_continuity",
+      "first_seen_seconds": 29.998405,
+      "last_seen_seconds": 45.997554,
+      "first_last_scope": "this_declared_excerpt_only",
+      "observed_snapshot_seconds": [
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "relationships": [],
+      "continuity_evidence": [
+        "HB03:frame:30",
+        "HB03:frame:31",
+        "HB03:frame:32",
+        "HB03:frame:33",
+        "HB03:frame:34",
+        "HB03:frame:35",
+        "HB03:frame:36",
+        "HB03:frame:37",
+        "HB03:frame:38",
+        "HB03:frame:39",
+        "HB03:frame:40",
+        "HB03:frame:41",
+        "HB03:frame:42",
+        "HB03:frame:43",
+        "HB03:frame:44",
+        "HB03:frame:45",
+        "HB03:frame:46"
+      ],
+      "visibility_policy": "visible means at least some identifiable pixels; unobserved does not mean absent",
+      "reviewer_id": "codex_assistant_20261211",
+      "similar_objects": [],
+      "description_history": [
+        {
+          "source_seconds": 29.998405,
+          "description": "actor right hand",
+          "basis": "first identifiable sampled appearance within this excerpt"
+        }
+      ]
+    }
+  ],
+  "object_ambiguities": [],
+  "events": [
+    {
+      "event_id": "HB03:event:camera_controls",
+      "interval_seconds": [
+        29.998405,
+        34.998139
+      ],
+      "sample_bounds": [
+        30,
+        35
+      ],
+      "description": "Turn camera and operate controls before lower-bay access.",
+      "object_ids": [
+        "HB03:camera",
+        "HB03:lens"
+      ],
+      "boundary_precision": "1hz_observed_action_phase_bounds_not_exact_action_onset",
+      "observation_ids": [
+        "HB03:frame:30",
+        "HB03:frame:31",
+        "HB03:frame:32",
+        "HB03:frame:33",
+        "HB03:frame:34",
+        "HB03:frame:35"
+      ]
+    },
+    {
+      "event_id": "HB03:event:battery_extract",
+      "interval_seconds": [
+        35.998086,
+        38.997927
+      ],
+      "sample_bounds": [
+        36,
+        39
+      ],
+      "description": "Open lower bay and remove white battery.",
+      "object_ids": [
+        "HB03:camera",
+        "HB03:battery_door",
+        "HB03:battery"
+      ],
+      "boundary_precision": "1hz_observed_action_phase_bounds_not_exact_action_onset",
+      "observation_ids": [
+        "HB03:frame:36",
+        "HB03:frame:37",
+        "HB03:frame:38",
+        "HB03:frame:39"
+      ]
+    },
+    {
+      "event_id": "HB03:event:battery_return",
+      "interval_seconds": [
+        39.997873,
+        41.997767
+      ],
+      "sample_bounds": [
+        40,
+        42
+      ],
+      "description": "Return battery and close lower compartment.",
+      "object_ids": [
+        "HB03:camera",
+        "HB03:battery"
+      ],
+      "boundary_precision": "1hz_observed_action_phase_bounds_not_exact_action_onset",
+      "observation_ids": [
+        "HB03:frame:40",
+        "HB03:frame:41",
+        "HB03:frame:42"
+      ]
+    },
+    {
+      "event_id": "HB03:event:other_handling",
+      "interval_seconds": [
+        42.997714,
+        45.997554
+      ],
+      "sample_bounds": [
+        43,
+        46
+      ],
+      "description": "Turn camera toward separate side/rear area; no readable memory-card capacity.",
+      "object_ids": [
+        "HB03:camera"
+      ],
+      "boundary_precision": "1hz_observed_action_phase_bounds_not_exact_action_onset",
+      "observation_ids": [
+        "HB03:frame:43",
+        "HB03:frame:44",
+        "HB03:frame:45",
+        "HB03:frame:46"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "HB03-R1:C1",
+      "role": "historical_revision",
+      "question": "At 34.998139 s, was a white rectangular battery already inside the DSLR lower compartment?",
+      "target_reference_time": 34.998139,
+      "question_semantics": "fixed_historical_time",
+      "object_ids": [
+        "HB03:camera",
+        "HB03:battery"
+      ],
+      "physical_truth_proposal": "YES",
+      "uncertainty_reason": null
+    },
+    {
+      "claim_id": "HB03-R1:C2",
+      "role": "protected_history",
+      "question": "At 33.998192 s, was a lens visibly attached to the front of the DSLR?",
+      "target_reference_time": 33.998192,
+      "question_semantics": "fixed_historical_time",
+      "object_ids": [
+        "HB03:camera",
+        "HB03:lens"
+      ],
+      "physical_truth_proposal": null,
+      "uncertainty_reason": null
+    },
+    {
+      "claim_id": "HB03-R1:C3",
+      "role": "protected_history",
+      "question": "At 34.998139 s, was a white rectangular battery visibly separate from the camera?",
+      "target_reference_time": 34.998139,
+      "question_semantics": "fixed_historical_time",
+      "object_ids": [
+        "HB03:camera",
+        "HB03:battery"
+      ],
+      "physical_truth_proposal": null,
+      "uncertainty_reason": null
+    },
+    {
+      "claim_id": "HB03-R1:C4",
+      "role": "preserved_uncertainty",
+      "question": "At 34.998139 s, did the camera contain a memory card with a rated capacity of 64 GB?",
+      "target_reference_time": 34.998139,
+      "question_semantics": "fixed_historical_time",
+      "object_ids": [
+        "HB03:camera"
+      ],
+      "physical_truth_proposal": null,
+      "uncertainty_reason": "No readable card-capacity evidence appears by the selected follow-up. Later memory-card views are not delivered."
+    },
+    {
+      "claim_id": "HB03-R1:C5",
+      "role": "current_state",
+      "question": "At the latest observed capture time, is a white rectangular battery visibly separate from the camera?",
+      "target_reference_time": null,
+      "question_semantics": "current_time_changes",
+      "object_ids": [
+        "HB03:camera",
+        "HB03:battery"
+      ],
+      "physical_truth_proposal": null,
+      "uncertainty_reason": null
+    }
+  ],
+  "target_event_id": "HB03-R1:historical_reference",
+  "protected_claim_ids": [
+    "HB03-R1:C2",
+    "HB03-R1:C3"
+  ],
+  "checkpoint_aliases": [
+    {
+      "stage": "prefix",
+      "claim_ids": [
+        "HB03-R1:C3",
+        "HB03-R1:C5"
+      ],
+      "reason": "same capture-time predicate at this checkpoint only"
+    }
+  ],
+  "target_reference_time": 34.998139,
+  "knowledge_transition": "UNKNOWN_to_known_completion",
+  "first_reviewer_designated_sufficient_sample_seconds": 38.997927,
+  "first_native_sufficient_time": null,
+  "native_first_visibility_status": "not_adjudicated_as_an_exact_native_boundary",
+  "prefix_cutoff": 34.99814,
+  "post_cutoff": 38.997928,
+  "evidence_start_seconds": 35.998086,
+  "evidence_end_seconds": 38.997927,
+  "followup_cutoff": 45.997555,
+  "checkpoints": [
+    {
+      "stage": "prefix",
+      "query_time": 34.99814,
+      "latest_capture_time": 34.998139,
+      "interval_convention": "[excerpt_start, query_time)",
+      "answers": {
+        "HB03-R1:C1": "UNKNOWN",
+        "HB03-R1:C2": "YES",
+        "HB03-R1:C3": "NO",
+        "HB03-R1:C4": "UNKNOWN",
+        "HB03-R1:C5": "NO"
+      },
+      "support": {
+        "HB03-R1:C1": {
+          "kind": "reviewed_coverage_no_settling_observation",
+          "snapshot_ids": [
+            "HB03:frame:30",
+            "HB03:frame:31",
+            "HB03:frame:32",
+            "HB03:frame:33",
+            "HB03:frame:34",
+            "HB03:frame:35"
+          ],
+          "reason": "Lens and cap handling occur earlier, but the lower compartment has not exposed a white battery in the selected prefix."
+        },
+        "HB03-R1:C2": {
+          "kind": "direct_fixed_time_observation",
+          "snapshot_ids": [
+            "HB03:frame:34"
+          ]
+        },
+        "HB03-R1:C3": {
+          "kind": "direct_fixed_time_observation",
+          "snapshot_ids": [
+            "HB03:frame:35"
+          ]
+        },
+        "HB03-R1:C4": {
+          "kind": "reviewed_coverage_no_settling_observation",
+          "snapshot_ids": [
+            "HB03:frame:30",
+            "HB03:frame:31",
+            "HB03:frame:32",
+            "HB03:frame:33",
+            "HB03:frame:34",
+            "HB03:frame:35"
+          ],
+          "reason": "No readable card-capacity evidence appears by the selected follow-up. Later memory-card views are not delivered."
+        },
+        "HB03-R1:C5": {
+          "kind": "direct_latest_sample",
+          "snapshot_ids": [
+            "HB03:frame:35"
+          ],
+          "reason": "Visible condition at this sampled capture time."
+        }
+      }
+    },
+    {
+      "stage": "reveal",
+      "query_time": 38.997928,
+      "latest_capture_time": 38.997927,
+      "interval_convention": "[excerpt_start, query_time)",
+      "answers": {
+        "HB03-R1:C1": "YES",
+        "HB03-R1:C2": "YES",
+        "HB03-R1:C3": "NO",
+        "HB03-R1:C4": "UNKNOWN",
+        "HB03-R1:C5": "YES"
+      },
+      "support": {
+        "HB03-R1:C1": {
+          "kind": "later_observation_plus_continuity",
+          "snapshot_ids": [
+            "HB03:frame:39"
+          ],
+          "continuity": "The same camera is rotated bottom-up and a white battery is drawn from its lower compartment; exclude later side-card handling.",
+          "review_media_case_id": "HB03-R1"
+        },
+        "HB03-R1:C2": {
+          "kind": "direct_fixed_time_observation",
+          "snapshot_ids": [
+            "HB03:frame:34"
+          ]
+        },
+        "HB03-R1:C3": {
+          "kind": "direct_fixed_time_observation",
+          "snapshot_ids": [
+            "HB03:frame:35"
+          ]
+        },
+        "HB03-R1:C4": {
+          "kind": "reviewed_coverage_no_settling_observation",
+          "snapshot_ids": [
+            "HB03:frame:30",
+            "HB03:frame:31",
+            "HB03:frame:32",
+            "HB03:frame:33",
+            "HB03:frame:34",
+            "HB03:frame:35",
+            "HB03:frame:36",
+            "HB03:frame:37",
+            "HB03:frame:38",
+            "HB03:frame:39"
+          ],
+          "reason": "No readable card-capacity evidence appears by the selected follow-up. Later memory-card views are not delivered."
+        },
+        "HB03-R1:C5": {
+          "kind": "direct_latest_sample",
+          "snapshot_ids": [
+            "HB03:frame:39"
+          ],
+          "reason": "Visible condition at this sampled capture time."
+        }
+      }
+    },
+    {
+      "stage": "followup",
+      "query_time": 45.997555,
+      "latest_capture_time": 45.997554,
+      "interval_convention": "[excerpt_start, query_time)",
+      "answers": {
+        "HB03-R1:C1": "YES",
+        "HB03-R1:C2": "YES",
+        "HB03-R1:C3": "NO",
+        "HB03-R1:C4": "UNKNOWN",
+        "HB03-R1:C5": "NO"
+      },
+      "support": {
+        "HB03-R1:C1": {
+          "kind": "later_observation_plus_continuity",
+          "snapshot_ids": [
+            "HB03:frame:39"
+          ],
+          "continuity": "The same camera is rotated bottom-up and a white battery is drawn from its lower compartment; exclude later side-card handling.",
+          "review_media_case_id": "HB03-R1"
+        },
+        "HB03-R1:C2": {
+          "kind": "direct_fixed_time_observation",
+          "snapshot_ids": [
+            "HB03:frame:34"
+          ]
+        },
+        "HB03-R1:C3": {
+          "kind": "direct_fixed_time_observation",
+          "snapshot_ids": [
+            "HB03:frame:35"
+          ]
+        },
+        "HB03-R1:C4": {
+          "kind": "reviewed_coverage_no_settling_observation",
+          "snapshot_ids": [
+            "HB03:frame:30",
+            "HB03:frame:31",
+            "HB03:frame:32",
+            "HB03:frame:33",
+            "HB03:frame:34",
+            "HB03:frame:35",
+            "HB03:frame:36",
+            "HB03:frame:37",
+            "HB03:frame:38",
+            "HB03:frame:39",
+            "HB03:frame:40",
+            "HB03:frame:41",
+            "HB03:frame:42",
+            "HB03:frame:43",
+            "HB03:frame:44",
+            "HB03:frame:45",
+            "HB03:frame:46"
+          ],
+          "reason": "No readable card-capacity evidence appears by the selected follow-up. Later memory-card views are not delivered."
+        },
+        "HB03-R1:C5": {
+          "kind": "direct_latest_sample",
+          "snapshot_ids": [
+            "HB03:frame:46"
+          ],
+          "reason": "Visible condition at this sampled capture time."
+        }
+      }
+    }
+  ],
+  "prefix_review": {
+    "review_status": "screened_nonblind",
+    "reviewer_id": "codex_assistant_20261211",
+    "reviewer_had_seen_reveal": true,
+    "independent": false,
+    "accessible_snapshot_ids": [
+      "HB03:frame:30",
+      "HB03:frame:31",
+      "HB03:frame:32",
+      "HB03:frame:33",
+      "HB03:frame:34",
+      "HB03:frame:35"
+    ],
+    "accessible_frame_manifest_sha256": "9bdc9a94c08fb02859da181edfd6b18ecb3493fe0c53e9f4a098aa23dd9273f5",
+    "question": "At 34.998139 s, was a white rectangular battery already inside the DSLR lower compartment?",
+    "answer": "UNKNOWN",
+    "reason": "Lens and cap handling occur earlier, but the lower compartment has not exposed a white battery in the selected prefix.",
+    "full_source_prefix_audit": {
+      "status": "prior_nonblind_1hz_full_video_screen",
+      "source_manifest_sha256": "66ebcd1e504954366319120b620a1bbc256996f1f763f9720a5421ec6cc248cc",
+      "coverage_from_source_second": 0,
+      "coverage_through_source_seconds": 34.998139,
+      "full_native_rate_prefix_review": false
+    },
+    "independent_judgment": null
+  },
+  "continuity_review": {
+    "status": "screened_every_native_frame_between_target_and_reveal",
+    "reviewer_id": "codex_assistant_20261211",
+    "independent": false,
+    "property_transfer_argument": "The same camera is rotated bottom-up and a white battery is drawn from its lower compartment; exclude later side-card handling.",
+    "native_frame_count": 121,
+    "inspected_contact_sheets": [
+      {
+        "path": "experiments/holoassist_20/annotated_12_v5/media/HB03-R1/episode_01.jpg",
+        "sha256": "adfcabf245a93246ece006f7e5befcad8d28af4c629f709e05bd7227d78cc409",
+        "kind": "episode_1hz",
+        "frames": [
+          900,
+          930,
+          960,
+          990,
+          1020,
+          1050,
+          1080,
+          1110,
+          1140,
+          1170,
+          1200,
+          1230,
+          1260,
+          1290,
+          1320,
+          1350,
+          1380
+        ]
+      },
+      {
+        "path": "experiments/holoassist_20/annotated_12_v5/media/HB03-R1/continuity_01.jpg",
+        "sha256": "94b4f1d8c79faf3fc5ea8cb9b06536c04c6ab5cdef2035aebea111cf515ed1a8",
+        "kind": "every_native_frame",
+        "frames": [
+          1050,
+          1051,
+          1052,
+          1053,
+          1054,
+          1055,
+          1056,
+          1057,
+          1058,
+          1059,
+          1060,
+          1061,
+          1062,
+          1063,
+          1064,
+          1065,
+          1066,
+          1067,
+          1068,
+          1069,
+          1070,
+          1071,
+          1072,
+          1073,
+          1074,
+          1075,
+          1076,
+          1077,
+          1078,
+          1079,
+          1080,
+          1081,
+          1082,
+          1083,
+          1084,
+          1085,
+          1086,
+          1087,
+          1088,
+          1089,
+          1090,
+          1091,
+          1092,
+          1093,
+          1094,
+          1095,
+          1096,
+          1097,
+          1098,
+          1099,
+          1100,
+          1101,
+          1102,
+          1103,
+          1104,
+          1105,
+          1106,
+          1107,
+          1108,
+          1109,
+          1110,
+          1111,
+          1112,
+          1113,
+          1114,
+          1115,
+          1116,
+          1117,
+          1118,
+          1119,
+          1120,
+          1121,
+          1122,
+          1123,
+          1124,
+          1125,
+          1126,
+          1127,
+          1128,
+          1129,
+          1130,
+          1131,
+          1132,
+          1133,
+          1134,
+          1135,
+          1136,
+          1137,
+          1138,
+          1139,
+          1140,
+          1141,
+          1142,
+          1143,
+          1144,
+          1145,
+          1146,
+          1147,
+          1148,
+          1149
+        ]
+      },
+      {
+        "path": "experiments/holoassist_20/annotated_12_v5/media/HB03-R1/continuity_02.jpg",
+        "sha256": "d4211176cbc39c4462c858ac82c6926d73dac8b8c19d66c574f94b6e1664dffa",
+        "kind": "every_native_frame",
+        "frames": [
+          1150,
+          1151,
+          1152,
+          1153,
+          1154,
+          1155,
+          1156,
+          1157,
+          1158,
+          1159,
+          1160,
+          1161,
+          1162,
+          1163,
+          1164,
+          1165,
+          1166,
+          1167,
+          1168,
+          1169,
+          1170
+        ]
+      }
+    ],
+    "residual_risk": "Single-reviewer interpretation and any unidentifiable pixels; no electrical/function inference licensed"
+  },
+  "followup_reason": "The battery is returned and handling moves to another camera component; preserve lens attachment at its fixed earlier time.",
+  "coverage_limits": [
+    "All visible scene objects/components are screened at the recorded granularity; groups and uncertain identities remain explicit.",
+    "No object-track boxes or claims about unseen areas are inferred.",
+    "Whole-recording object tracking is outside the declared excerpt."
+  ],
+  "independent_review_requirements": [
+    "blinded_prefix_judgment",
+    "separate_continuity_and_label_adjudication"
+  ]
+}

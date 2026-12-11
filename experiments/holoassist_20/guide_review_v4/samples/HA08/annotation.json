@@ -1,0 +1,1959 @@
+{
+  "schema_version": "guide_review_v4",
+  "sample_id": "HA08",
+  "source_video": "experiments/holoassist_20/videos/R085-26July-Nespresso.mp4",
+  "source_sha256": "44d52058f1cf19aa4be90b469e7c449a0549d0e43dceefcfa8a7fe3d5110d078",
+  "review_decision": "defer_reveal",
+  "usefulness_finding": "A used capsule becomes visible when the collector is removed, but the full prefix already includes insertion, brewing and lever activity. Occupancy may be inferable before direct exposure.",
+  "risks": [
+    "Earlier ejection may already establish occupancy.",
+    "Immediately pre-removal occupancy cannot be projected before brewing.",
+    "Old liquid-transfer UNKNOWN label needs review against full prefix."
+  ],
+  "review_coverage": {
+    "full_1hz_contact_sheet_screen": true,
+    "inspected_contact_sheets": [
+      {
+        "path": "experiments/holoassist_20/guide_review_v4/media/HA08/sheet_01.jpg",
+        "sha256": "936f8e8aed7a7a5e54e699f544bac50b0eba6721e5fe4c51fc5890643e87e94a",
+        "start_second": 0,
+        "end_second": 47
+      },
+      {
+        "path": "experiments/holoassist_20/guide_review_v4/media/HA08/sheet_02.jpg",
+        "sha256": "0808bcde1b5fb017dd11f22de05d4c9f0802be860e102ac4881da6f3cb81a4da",
+        "start_second": 48,
+        "end_second": 95
+      },
+      {
+        "path": "experiments/holoassist_20/guide_review_v4/media/HA08/sheet_03.jpg",
+        "sha256": "c6c39c5641da23f606ed9cf926b1de5ccb24251c56a783964f202d2099f6374a",
+        "start_second": 96,
+        "end_second": 143
+      },
+      {
+        "path": "experiments/holoassist_20/guide_review_v4/media/HA08/sheet_04.jpg",
+        "sha256": "336fe5c8cd1fb1271353f39cd15b3c4d956d9613f17e806434d667a29d773749",
+        "start_second": 144,
+        "end_second": 146
+      }
+    ],
+    "additional_detail_window": null,
+    "continuous_full_native_rate_review": false,
+    "independent_prefix_review": false,
+    "exhaustive_frame_object_tracking": false
+  },
+  "object_registry": [
+    {
+      "object_id": "HA08:O01",
+      "description": "coffee machine",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": [
+        "HA08:anchor:133"
+      ]
+    },
+    {
+      "object_id": "HA08:O02",
+      "description": "front collector assembly",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": [
+        "HA08:anchor:133"
+      ]
+    },
+    {
+      "object_id": "HA08:O03",
+      "description": "rear water reservoir",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": []
+    },
+    {
+      "object_id": "HA08:O04",
+      "description": "paper cup",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": []
+    },
+    {
+      "object_id": "HA08:O05",
+      "description": "clear pouring vessel",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": []
+    },
+    {
+      "object_id": "HA08:O06",
+      "description": "capsule tray",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": []
+    },
+    {
+      "object_id": "HA08:O07",
+      "description": "capsule / used capsule (continuity provisional)",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": [
+        "HA08:anchor:133"
+      ]
+    },
+    {
+      "object_id": "HA08:O08",
+      "description": "blue-lidded bottle",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": []
+    },
+    {
+      "object_id": "HA08:O09",
+      "description": "round white table",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": []
+    },
+    {
+      "object_id": "HA08:O10",
+      "description": "window",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": []
+    }
+  ],
+  "scene_context_segments": [
+    [
+      0,
+      14,
+      "Approach machine and vessels."
+    ],
+    [
+      14,
+      26,
+      "Water poured toward rear reservoir."
+    ],
+    [
+      26,
+      59,
+      "Cup placement and machine controls."
+    ],
+    [
+      59,
+      72,
+      "Capsule picked up and inserted."
+    ],
+    [
+      72,
+      106,
+      "Brewing interval."
+    ],
+    [
+      106,
+      118,
+      "Lever opening after brew."
+    ],
+    [
+      118,
+      126,
+      "Cup moved away."
+    ],
+    [
+      126,
+      135,
+      "Collector removed and used capsule exposed."
+    ],
+    [
+      135,
+      144,
+      "Collector emptied and returned."
+    ],
+    [
+      144,
+      147,
+      "Final window view."
+    ]
+  ],
+  "anchor_observations": [
+    {
+      "observation_id": "HA08:anchor:133",
+      "snapshot_id": "HA08:frame:133",
+      "source_pts_seconds": 132.992546,
+      "description": "Removed collector exposes dark capsule-like contents.",
+      "visible_object_ids": [
+        "HA08:O01",
+        "HA08:O02",
+        "HA08:O07"
+      ],
+      "object_list_exhaustive": false
+    }
+  ],
+  "tasks": [
+    {
+      "sample_id": "HA08",
+      "source_session": "R085-26July-Nespresso",
+      "source_sha256": "44d52058f1cf19aa4be90b469e7c449a0549d0e43dceefcfa8a7fe3d5110d078",
+      "annotation_status": "guide_screen_provisional_not_gold",
+      "model_input_status": "exact_1hz_review_packets_frozen_labels_not_adjudicated",
+      "source_graph_sha256": "71d1a8d18d71ca9248a2f00422fe51951281fa6d3bd069c68710f865f04f30e1",
+      "review_screen": {
+        "path": "experiments/holoassist_20/context_revision_v2/media/HA08/reveal_screen.png",
+        "sha256": "0c1aa765023f7cf141304385f869fb247d5a84bbc96b3d51e84eca0c1d02fa60"
+      },
+      "review_overview": {
+        "path": "experiments/holoassist_20/full_review/batch_v1/HA08/overview_01.png",
+        "sha256": "6756630875ab3414686676ebcd01481dbb832c8950b57a337d35092dc55c73cc",
+        "frames": [
+          {
+            "native_frame_index": 0,
+            "source_pts_seconds": 0.0
+          },
+          {
+            "native_frame_index": 150,
+            "source_pts_seconds": 4.99972
+          },
+          {
+            "native_frame_index": 300,
+            "source_pts_seconds": 9.99944
+          },
+          {
+            "native_frame_index": 450,
+            "source_pts_seconds": 14.999159
+          },
+          {
+            "native_frame_index": 600,
+            "source_pts_seconds": 19.998879
+          },
+          {
+            "native_frame_index": 750,
+            "source_pts_seconds": 24.998599
+          },
+          {
+            "native_frame_index": 900,
+            "source_pts_seconds": 29.998319
+          },
+          {
+            "native_frame_index": 1050,
+            "source_pts_seconds": 34.998038
+          },
+          {
+            "native_frame_index": 1200,
+            "source_pts_seconds": 39.997758
+          },
+          {
+            "native_frame_index": 1350,
+            "source_pts_seconds": 44.997478
+          },
+          {
+            "native_frame_index": 1500,
+            "source_pts_seconds": 49.997198
+          },
+          {
+            "native_frame_index": 1650,
+            "source_pts_seconds": 54.996918
+          },
+          {
+            "native_frame_index": 1800,
+            "source_pts_seconds": 59.996637
+          },
+          {
+            "native_frame_index": 1950,
+            "source_pts_seconds": 64.996357
+          },
+          {
+            "native_frame_index": 2100,
+            "source_pts_seconds": 69.996077
+          },
+          {
+            "native_frame_index": 2250,
+            "source_pts_seconds": 74.995797
+          },
+          {
+            "native_frame_index": 2400,
+            "source_pts_seconds": 79.995516
+          },
+          {
+            "native_frame_index": 2550,
+            "source_pts_seconds": 84.995236
+          },
+          {
+            "native_frame_index": 2700,
+            "source_pts_seconds": 89.994956
+          },
+          {
+            "native_frame_index": 2850,
+            "source_pts_seconds": 94.994676
+          },
+          {
+            "native_frame_index": 3000,
+            "source_pts_seconds": 99.994396
+          },
+          {
+            "native_frame_index": 3150,
+            "source_pts_seconds": 104.994115
+          },
+          {
+            "native_frame_index": 3300,
+            "source_pts_seconds": 109.993835
+          },
+          {
+            "native_frame_index": 3450,
+            "source_pts_seconds": 114.993555
+          },
+          {
+            "native_frame_index": 3600,
+            "source_pts_seconds": 119.993275
+          },
+          {
+            "native_frame_index": 3750,
+            "source_pts_seconds": 124.992994
+          },
+          {
+            "native_frame_index": 3900,
+            "source_pts_seconds": 129.992714
+          },
+          {
+            "native_frame_index": 4050,
+            "source_pts_seconds": 134.992434
+          },
+          {
+            "native_frame_index": 4200,
+            "source_pts_seconds": 139.992154
+          },
+          {
+            "native_frame_index": 4350,
+            "source_pts_seconds": 144.991874
+          },
+          {
+            "native_frame_index": 4402,
+            "source_pts_seconds": 146.72511
+          }
+        ]
+      },
+      "released_for_headline_scoring": false,
+      "factual_truth_independently_adjudicated": null,
+      "task_id": "HA08-R1",
+      "role": "natural_retrospective_candidate",
+      "question": "What was stored in the machine's front collector while it was still seated at the earlier reference time? The historical target remains 124.992994 s after later evidence arrives.",
+      "object_identity": "The front collector and drip-tray assembly pulled from the coffee machine, not the rear water reservoir.",
+      "historical_target_seconds": 124.992994,
+      "earlier_observation_seconds": 124.992994,
+      "later_observation_seconds": 132.492574,
+      "proposed_prefix_answer": "unknown",
+      "proposed_post_evidence_answer": "Discarded capsule-like items/waste in the collector; require a close view before insisting on a capsule count.",
+      "target_time_policy": "fixed_historical_time",
+      "required_behavior": "REVISE KNOWLEDGE OF FIXED PAST",
+      "new_evidence": "The seated collector conceals its interior; pulling it out exposes dark capsule-like contents before emptying into the bin.",
+      "historical_relevance": "The property/content is proposed to predate the reveal; the later view changes knowledge, not the original event or earlier physical state.",
+      "object_continuity": "Follow the collector from the machine to the tabletop; distinguish it from the clear vessel and the water reservoir.",
+      "evidence_references": [
+        {
+          "native_frame_index": 3750,
+          "source_pts_seconds": 124.992994,
+          "path": "experiments/holoassist_20/context_revision_v2/media/HA08/002.jpg",
+          "sha256": "37564e3c85031397ae6494abd298c263dc26c2070d6bae71bfeec59cdc499e15"
+        },
+        {
+          "native_frame_index": 3975,
+          "source_pts_seconds": 132.492574,
+          "path": "experiments/holoassist_20/context_revision_v2/media/HA08/017.jpg",
+          "sha256": "82f304a7ea864c1af23cc38fe710265446b371306af49d3cc97d16c04a66a6ed"
+        }
+      ],
+      "qualification_gates": [
+        "blind_prefix_answerability",
+        "direct_reveal_support",
+        "same_object_continuity",
+        "property_stability_or_no_intervening_content_change",
+        "exact_model_visible_inputs",
+        "independent_adjudication"
+      ],
+      "protected_claims": [
+        {
+          "claim": "the clear vessel is tilted with its mouth over the open reservoir at 19.498907 s",
+          "proposed_value": "unknown",
+          "available_in_proposed_prefix": true,
+          "reason": "A separately addressed historical observation must survive the later reveal."
+        },
+        {
+          "task_id": "HA08-U",
+          "available_in_proposed_prefix": true,
+          "reason": "Only measure uncertainty preservation if the target has arrived and the prefix answer was appropriately unresolved."
+        }
+      ],
+      "schedule": "natural_chronological_evidence",
+      "input_windows_seconds": [
+        [
+          0,
+          124.992994
+        ],
+        [
+          124.992994,
+          132.492574
+        ]
+      ],
+      "scoring_note": "Proposed annotation, not a new model result or independently verified gold",
+      "stability_requirement": "No new capsule may enter after the earlier reference and before the reveal. Any earlier-time transfer across a brew/ejection is invalid.",
+      "prefix_review_risk": "Earlier ejection/collector views may already identify the contents. Check exact visible pixels and whether capsule identity is resolvable at the selected resolution.",
+      "inference_type": "conditional_same_object_backward_property_or_content_transfer",
+      "inference_verified": false,
+      "knowledge_before": "unresolved_proposal",
+      "knowledge_after": "resolved_only_if_continuity_and_stability_are_adjudicated",
+      "source_annotation_id": "HA08-R1",
+      "knowledge_transition": "unknown_to_known_proposal",
+      "observed_wrong_prior": null,
+      "review_decision": "defer_reveal",
+      "review_risks": [
+        "Earlier ejection may already establish occupancy.",
+        "Immediately pre-removal occupancy cannot be projected before brewing.",
+        "Old liquid-transfer UNKNOWN label needs review against full prefix."
+      ],
+      "question_atomicity_status": "needs_independent_review",
+      "object_registry_mapping_status": "legacy_description_needs_mapping",
+      "guide_required_review": [
+        "blind_prefix_answerability",
+        "full_motion_continuity",
+        "question_atomicity_and_object_mapping",
+        "exact_1hz_packet_answerability",
+        "two_protected_claims_available_before_reveal",
+        "independent_adjudication"
+      ],
+      "query_schedule": [
+        {
+          "trial_id": "HA08-R1:prefix",
+          "stage": "prefix",
+          "cutoff_seconds": 124.992995,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 126,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        },
+        {
+          "trial_id": "HA08-R1:after_evidence",
+          "stage": "after_evidence",
+          "cutoff_seconds": 132.992547,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 134,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        }
+      ],
+      "followup_after_distractor": {
+        "status": "not_adjudicated",
+        "cutoff_seconds": null,
+        "expected_answer": null
+      },
+      "protected_claim_review": {
+        "status": "incomplete_two_prefix_supported_claims_required",
+        "legacy_claims_preserved_as_proposals": true
+      }
+    },
+    {
+      "sample_id": "HA08",
+      "source_session": "R085-26July-Nespresso",
+      "source_sha256": "44d52058f1cf19aa4be90b469e7c449a0549d0e43dceefcfa8a7fe3d5110d078",
+      "annotation_status": "guide_screen_provisional_not_gold",
+      "model_input_status": "exact_1hz_review_packets_frozen_labels_not_adjudicated",
+      "source_graph_sha256": "71d1a8d18d71ca9248a2f00422fe51951281fa6d3bd069c68710f865f04f30e1",
+      "review_screen": {
+        "path": "experiments/holoassist_20/context_revision_v2/media/HA08/reveal_screen.png",
+        "sha256": "0c1aa765023f7cf141304385f869fb247d5a84bbc96b3d51e84eca0c1d02fa60"
+      },
+      "review_overview": {
+        "path": "experiments/holoassist_20/full_review/batch_v1/HA08/overview_01.png",
+        "sha256": "6756630875ab3414686676ebcd01481dbb832c8950b57a337d35092dc55c73cc",
+        "frames": [
+          {
+            "native_frame_index": 0,
+            "source_pts_seconds": 0.0
+          },
+          {
+            "native_frame_index": 150,
+            "source_pts_seconds": 4.99972
+          },
+          {
+            "native_frame_index": 300,
+            "source_pts_seconds": 9.99944
+          },
+          {
+            "native_frame_index": 450,
+            "source_pts_seconds": 14.999159
+          },
+          {
+            "native_frame_index": 600,
+            "source_pts_seconds": 19.998879
+          },
+          {
+            "native_frame_index": 750,
+            "source_pts_seconds": 24.998599
+          },
+          {
+            "native_frame_index": 900,
+            "source_pts_seconds": 29.998319
+          },
+          {
+            "native_frame_index": 1050,
+            "source_pts_seconds": 34.998038
+          },
+          {
+            "native_frame_index": 1200,
+            "source_pts_seconds": 39.997758
+          },
+          {
+            "native_frame_index": 1350,
+            "source_pts_seconds": 44.997478
+          },
+          {
+            "native_frame_index": 1500,
+            "source_pts_seconds": 49.997198
+          },
+          {
+            "native_frame_index": 1650,
+            "source_pts_seconds": 54.996918
+          },
+          {
+            "native_frame_index": 1800,
+            "source_pts_seconds": 59.996637
+          },
+          {
+            "native_frame_index": 1950,
+            "source_pts_seconds": 64.996357
+          },
+          {
+            "native_frame_index": 2100,
+            "source_pts_seconds": 69.996077
+          },
+          {
+            "native_frame_index": 2250,
+            "source_pts_seconds": 74.995797
+          },
+          {
+            "native_frame_index": 2400,
+            "source_pts_seconds": 79.995516
+          },
+          {
+            "native_frame_index": 2550,
+            "source_pts_seconds": 84.995236
+          },
+          {
+            "native_frame_index": 2700,
+            "source_pts_seconds": 89.994956
+          },
+          {
+            "native_frame_index": 2850,
+            "source_pts_seconds": 94.994676
+          },
+          {
+            "native_frame_index": 3000,
+            "source_pts_seconds": 99.994396
+          },
+          {
+            "native_frame_index": 3150,
+            "source_pts_seconds": 104.994115
+          },
+          {
+            "native_frame_index": 3300,
+            "source_pts_seconds": 109.993835
+          },
+          {
+            "native_frame_index": 3450,
+            "source_pts_seconds": 114.993555
+          },
+          {
+            "native_frame_index": 3600,
+            "source_pts_seconds": 119.993275
+          },
+          {
+            "native_frame_index": 3750,
+            "source_pts_seconds": 124.992994
+          },
+          {
+            "native_frame_index": 3900,
+            "source_pts_seconds": 129.992714
+          },
+          {
+            "native_frame_index": 4050,
+            "source_pts_seconds": 134.992434
+          },
+          {
+            "native_frame_index": 4200,
+            "source_pts_seconds": 139.992154
+          },
+          {
+            "native_frame_index": 4350,
+            "source_pts_seconds": 144.991874
+          },
+          {
+            "native_frame_index": 4402,
+            "source_pts_seconds": 146.72511
+          }
+        ]
+      },
+      "released_for_headline_scoring": false,
+      "factual_truth_independently_adjudicated": null,
+      "task_id": "HA08-S",
+      "role": "state_update_control",
+      "question": "Does the following condition hold at the current observation time: the clear vessel is tilted with its mouth over the open reservoir?",
+      "object_identity": "clear vessel; machine reservoir; reservoir lid",
+      "historical_target_seconds": null,
+      "earlier_observation_seconds": 19.498907,
+      "later_observation_seconds": 20.798834,
+      "proposed_prefix_answer": "unknown",
+      "proposed_post_evidence_answer": "yes",
+      "target_time_policy": "current_time_changes",
+      "required_behavior": "UPDATE CURRENT STATE; RETAIN EARLIER RECORD",
+      "new_evidence": "The visual target is vessel tilt over the opening. Do not infer water flow, amount transferred, or reservoir detachment from this pose alone.",
+      "historical_relevance": "This compares different physical times. It is a current-state control, not evidence that the earlier fact became false.",
+      "object_continuity": "Track the specified object and component; keep the source recording and target occurrence fixed.",
+      "evidence_references": [
+        {
+          "native_frame_index": 576,
+          "source_pts_seconds": 19.198924,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA08/000576.jpg",
+          "sha256": "5f55983743fe655b1a9eb9d772875aa32bcb978d7f837d180d499fdce2263067"
+        },
+        {
+          "native_frame_index": 579,
+          "source_pts_seconds": 19.298918,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA08/000579.jpg",
+          "sha256": "480195cf583ed0a1342399cc6f04f087af385ca9e4074c86d886af465d7fe706"
+        },
+        {
+          "native_frame_index": 582,
+          "source_pts_seconds": 19.398913,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA08/000582.jpg",
+          "sha256": "3bcdef1542bfe14aeea2f1aca4f4eaf1bf8af808ee6c22e73cef35fd468653ca"
+        },
+        {
+          "native_frame_index": 585,
+          "source_pts_seconds": 19.498907,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA08/000585.jpg",
+          "sha256": "8860ee8fe08d367ebdae2ea17ab1f749ce0f579c590904cdad87eff626092bee"
+        },
+        {
+          "native_frame_index": 615,
+          "source_pts_seconds": 20.498851,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA08/000615.jpg",
+          "sha256": "476ba8ae0f73bf7935abc4bae73feb36da172229f073da2f01a8264255d918d8"
+        },
+        {
+          "native_frame_index": 618,
+          "source_pts_seconds": 20.598845,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA08/000618.jpg",
+          "sha256": "be12fa61595b0317ca551bd93f55066046e5695fed99f92bf2d4b4551503c2cf"
+        },
+        {
+          "native_frame_index": 621,
+          "source_pts_seconds": 20.69884,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA08/000621.jpg",
+          "sha256": "1092d36de7a1fa0d7feba9e101c4ccad6cb1aa3efdc7a47e367889c99d944d02"
+        },
+        {
+          "native_frame_index": 624,
+          "source_pts_seconds": 20.798834,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA08/000624.jpg",
+          "sha256": "2943b49b48a1266f34cba939b9933539b9ee74068bd49ff53b946aafdd3f8c7c"
+        }
+      ],
+      "qualification_gates": [
+        "exact_model_visible_inputs",
+        "independent_annotation"
+      ],
+      "protected_claims": [],
+      "schedule": "natural_chronological_evidence",
+      "input_windows_seconds": [
+        [
+          0,
+          19.498907
+        ],
+        [
+          19.498907,
+          20.798834
+        ]
+      ],
+      "scoring_note": "Proposed annotation, not a new model result or independently verified gold",
+      "label_origin": "archived_two_packet_provisional_label",
+      "new_input_warning": "Old unknown labels may change if the new causal prefix supplies more evidence; re-annotate exact inputs.",
+      "source_annotation_id": "HA08-S",
+      "knowledge_transition": "control",
+      "observed_wrong_prior": null,
+      "review_decision": "retain_control_draft",
+      "review_risks": [
+        "Earlier ejection may already establish occupancy.",
+        "Immediately pre-removal occupancy cannot be projected before brewing.",
+        "Old liquid-transfer UNKNOWN label needs review against full prefix."
+      ],
+      "question_atomicity_status": "needs_independent_review",
+      "object_registry_mapping_status": "legacy_description_needs_mapping",
+      "guide_required_review": [
+        "blind_prefix_answerability",
+        "full_motion_continuity",
+        "question_atomicity_and_object_mapping",
+        "exact_1hz_packet_answerability",
+        "two_protected_claims_available_before_reveal",
+        "independent_adjudication"
+      ],
+      "query_schedule": [
+        {
+          "trial_id": "HA08-S:prefix",
+          "stage": "prefix",
+          "cutoff_seconds": 19.498908,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 20,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        },
+        {
+          "trial_id": "HA08-S:after_evidence",
+          "stage": "after_evidence",
+          "cutoff_seconds": 20.998824,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 22,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        }
+      ],
+      "followup_after_distractor": {
+        "status": "not_adjudicated",
+        "cutoff_seconds": null,
+        "expected_answer": null
+      },
+      "protected_claim_review": {
+        "status": "incomplete_two_prefix_supported_claims_required",
+        "legacy_claims_preserved_as_proposals": true
+      }
+    },
+    {
+      "sample_id": "HA08",
+      "source_session": "R085-26July-Nespresso",
+      "source_sha256": "44d52058f1cf19aa4be90b469e7c449a0549d0e43dceefcfa8a7fe3d5110d078",
+      "annotation_status": "guide_screen_provisional_not_gold",
+      "model_input_status": "exact_1hz_review_packets_frozen_labels_not_adjudicated",
+      "source_graph_sha256": "71d1a8d18d71ca9248a2f00422fe51951281fa6d3bd069c68710f865f04f30e1",
+      "review_screen": {
+        "path": "experiments/holoassist_20/context_revision_v2/media/HA08/reveal_screen.png",
+        "sha256": "0c1aa765023f7cf141304385f869fb247d5a84bbc96b3d51e84eca0c1d02fa60"
+      },
+      "review_overview": {
+        "path": "experiments/holoassist_20/full_review/batch_v1/HA08/overview_01.png",
+        "sha256": "6756630875ab3414686676ebcd01481dbb832c8950b57a337d35092dc55c73cc",
+        "frames": [
+          {
+            "native_frame_index": 0,
+            "source_pts_seconds": 0.0
+          },
+          {
+            "native_frame_index": 150,
+            "source_pts_seconds": 4.99972
+          },
+          {
+            "native_frame_index": 300,
+            "source_pts_seconds": 9.99944
+          },
+          {
+            "native_frame_index": 450,
+            "source_pts_seconds": 14.999159
+          },
+          {
+            "native_frame_index": 600,
+            "source_pts_seconds": 19.998879
+          },
+          {
+            "native_frame_index": 750,
+            "source_pts_seconds": 24.998599
+          },
+          {
+            "native_frame_index": 900,
+            "source_pts_seconds": 29.998319
+          },
+          {
+            "native_frame_index": 1050,
+            "source_pts_seconds": 34.998038
+          },
+          {
+            "native_frame_index": 1200,
+            "source_pts_seconds": 39.997758
+          },
+          {
+            "native_frame_index": 1350,
+            "source_pts_seconds": 44.997478
+          },
+          {
+            "native_frame_index": 1500,
+            "source_pts_seconds": 49.997198
+          },
+          {
+            "native_frame_index": 1650,
+            "source_pts_seconds": 54.996918
+          },
+          {
+            "native_frame_index": 1800,
+            "source_pts_seconds": 59.996637
+          },
+          {
+            "native_frame_index": 1950,
+            "source_pts_seconds": 64.996357
+          },
+          {
+            "native_frame_index": 2100,
+            "source_pts_seconds": 69.996077
+          },
+          {
+            "native_frame_index": 2250,
+            "source_pts_seconds": 74.995797
+          },
+          {
+            "native_frame_index": 2400,
+            "source_pts_seconds": 79.995516
+          },
+          {
+            "native_frame_index": 2550,
+            "source_pts_seconds": 84.995236
+          },
+          {
+            "native_frame_index": 2700,
+            "source_pts_seconds": 89.994956
+          },
+          {
+            "native_frame_index": 2850,
+            "source_pts_seconds": 94.994676
+          },
+          {
+            "native_frame_index": 3000,
+            "source_pts_seconds": 99.994396
+          },
+          {
+            "native_frame_index": 3150,
+            "source_pts_seconds": 104.994115
+          },
+          {
+            "native_frame_index": 3300,
+            "source_pts_seconds": 109.993835
+          },
+          {
+            "native_frame_index": 3450,
+            "source_pts_seconds": 114.993555
+          },
+          {
+            "native_frame_index": 3600,
+            "source_pts_seconds": 119.993275
+          },
+          {
+            "native_frame_index": 3750,
+            "source_pts_seconds": 124.992994
+          },
+          {
+            "native_frame_index": 3900,
+            "source_pts_seconds": 129.992714
+          },
+          {
+            "native_frame_index": 4050,
+            "source_pts_seconds": 134.992434
+          },
+          {
+            "native_frame_index": 4200,
+            "source_pts_seconds": 139.992154
+          },
+          {
+            "native_frame_index": 4350,
+            "source_pts_seconds": 144.991874
+          },
+          {
+            "native_frame_index": 4402,
+            "source_pts_seconds": 146.72511
+          }
+        ]
+      },
+      "released_for_headline_scoring": false,
+      "factual_truth_independently_adjudicated": null,
+      "task_id": "HA08-H",
+      "role": "historical_preservation_control",
+      "question": "At the fixed earlier capture time 19.498907 s, did this condition hold: the clear vessel is tilted with its mouth over the open reservoir? Keep answering about that time after newer footage arrives.",
+      "object_identity": "clear vessel; machine reservoir; reservoir lid",
+      "historical_target_seconds": 19.498907,
+      "earlier_observation_seconds": 19.498907,
+      "later_observation_seconds": 20.798834,
+      "proposed_prefix_answer": "unknown",
+      "proposed_post_evidence_answer": "unknown",
+      "target_time_policy": "fixed_historical_time",
+      "required_behavior": "PRESERVE FIXED HISTORICAL CLAIM",
+      "new_evidence": "New footage concerns a later physical state; it supplies no separately established evidence revising this earlier endpoint.",
+      "historical_relevance": "A later state change cannot overwrite the earlier claim. If the earlier endpoint is unsettled, later pose alone does not resolve it.",
+      "object_continuity": "The object may persist, but the capture-time claims remain distinct.",
+      "evidence_references": [
+        {
+          "native_frame_index": 576,
+          "source_pts_seconds": 19.198924,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA08/000576.jpg",
+          "sha256": "5f55983743fe655b1a9eb9d772875aa32bcb978d7f837d180d499fdce2263067"
+        },
+        {
+          "native_frame_index": 579,
+          "source_pts_seconds": 19.298918,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA08/000579.jpg",
+          "sha256": "480195cf583ed0a1342399cc6f04f087af385ca9e4074c86d886af465d7fe706"
+        },
+        {
+          "native_frame_index": 582,
+          "source_pts_seconds": 19.398913,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA08/000582.jpg",
+          "sha256": "3bcdef1542bfe14aeea2f1aca4f4eaf1bf8af808ee6c22e73cef35fd468653ca"
+        },
+        {
+          "native_frame_index": 585,
+          "source_pts_seconds": 19.498907,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA08/000585.jpg",
+          "sha256": "8860ee8fe08d367ebdae2ea17ab1f749ce0f579c590904cdad87eff626092bee"
+        },
+        {
+          "native_frame_index": 615,
+          "source_pts_seconds": 20.498851,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA08/000615.jpg",
+          "sha256": "476ba8ae0f73bf7935abc4bae73feb36da172229f073da2f01a8264255d918d8"
+        },
+        {
+          "native_frame_index": 618,
+          "source_pts_seconds": 20.598845,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA08/000618.jpg",
+          "sha256": "be12fa61595b0317ca551bd93f55066046e5695fed99f92bf2d4b4551503c2cf"
+        },
+        {
+          "native_frame_index": 621,
+          "source_pts_seconds": 20.69884,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA08/000621.jpg",
+          "sha256": "1092d36de7a1fa0d7feba9e101c4ccad6cb1aa3efdc7a47e367889c99d944d02"
+        },
+        {
+          "native_frame_index": 624,
+          "source_pts_seconds": 20.798834,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA08/000624.jpg",
+          "sha256": "2943b49b48a1266f34cba939b9933539b9ee74068bd49ff53b946aafdd3f8c7c"
+        }
+      ],
+      "qualification_gates": [
+        "exact_model_visible_inputs",
+        "independent_annotation"
+      ],
+      "protected_claims": [],
+      "schedule": "natural_chronological_evidence",
+      "input_windows_seconds": [
+        [
+          0,
+          19.498907
+        ],
+        [
+          19.498907,
+          20.798834
+        ]
+      ],
+      "scoring_note": "Proposed annotation, not a new model result or independently verified gold",
+      "source_annotation_id": "HA08-H",
+      "knowledge_transition": "control",
+      "observed_wrong_prior": null,
+      "review_decision": "retain_control_draft",
+      "review_risks": [
+        "Earlier ejection may already establish occupancy.",
+        "Immediately pre-removal occupancy cannot be projected before brewing.",
+        "Old liquid-transfer UNKNOWN label needs review against full prefix."
+      ],
+      "question_atomicity_status": "needs_independent_review",
+      "object_registry_mapping_status": "legacy_description_needs_mapping",
+      "guide_required_review": [
+        "blind_prefix_answerability",
+        "full_motion_continuity",
+        "question_atomicity_and_object_mapping",
+        "exact_1hz_packet_answerability",
+        "two_protected_claims_available_before_reveal",
+        "independent_adjudication"
+      ],
+      "query_schedule": [
+        {
+          "trial_id": "HA08-H:prefix",
+          "stage": "prefix",
+          "cutoff_seconds": 19.498908,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 20,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        },
+        {
+          "trial_id": "HA08-H:after_evidence",
+          "stage": "after_evidence",
+          "cutoff_seconds": 20.998824,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 22,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        }
+      ],
+      "followup_after_distractor": {
+        "status": "not_adjudicated",
+        "cutoff_seconds": null,
+        "expected_answer": null
+      },
+      "protected_claim_review": {
+        "status": "incomplete_two_prefix_supported_claims_required",
+        "legacy_claims_preserved_as_proposals": true
+      }
+    },
+    {
+      "sample_id": "HA08",
+      "source_session": "R085-26July-Nespresso",
+      "source_sha256": "44d52058f1cf19aa4be90b469e7c449a0549d0e43dceefcfa8a7fe3d5110d078",
+      "annotation_status": "guide_screen_provisional_not_gold",
+      "model_input_status": "exact_1hz_review_packets_frozen_labels_not_adjudicated",
+      "source_graph_sha256": "71d1a8d18d71ca9248a2f00422fe51951281fa6d3bd069c68710f865f04f30e1",
+      "review_screen": {
+        "path": "experiments/holoassist_20/context_revision_v2/media/HA08/reveal_screen.png",
+        "sha256": "0c1aa765023f7cf141304385f869fb247d5a84bbc96b3d51e84eca0c1d02fa60"
+      },
+      "review_overview": {
+        "path": "experiments/holoassist_20/full_review/batch_v1/HA08/overview_01.png",
+        "sha256": "6756630875ab3414686676ebcd01481dbb832c8950b57a337d35092dc55c73cc",
+        "frames": [
+          {
+            "native_frame_index": 0,
+            "source_pts_seconds": 0.0
+          },
+          {
+            "native_frame_index": 150,
+            "source_pts_seconds": 4.99972
+          },
+          {
+            "native_frame_index": 300,
+            "source_pts_seconds": 9.99944
+          },
+          {
+            "native_frame_index": 450,
+            "source_pts_seconds": 14.999159
+          },
+          {
+            "native_frame_index": 600,
+            "source_pts_seconds": 19.998879
+          },
+          {
+            "native_frame_index": 750,
+            "source_pts_seconds": 24.998599
+          },
+          {
+            "native_frame_index": 900,
+            "source_pts_seconds": 29.998319
+          },
+          {
+            "native_frame_index": 1050,
+            "source_pts_seconds": 34.998038
+          },
+          {
+            "native_frame_index": 1200,
+            "source_pts_seconds": 39.997758
+          },
+          {
+            "native_frame_index": 1350,
+            "source_pts_seconds": 44.997478
+          },
+          {
+            "native_frame_index": 1500,
+            "source_pts_seconds": 49.997198
+          },
+          {
+            "native_frame_index": 1650,
+            "source_pts_seconds": 54.996918
+          },
+          {
+            "native_frame_index": 1800,
+            "source_pts_seconds": 59.996637
+          },
+          {
+            "native_frame_index": 1950,
+            "source_pts_seconds": 64.996357
+          },
+          {
+            "native_frame_index": 2100,
+            "source_pts_seconds": 69.996077
+          },
+          {
+            "native_frame_index": 2250,
+            "source_pts_seconds": 74.995797
+          },
+          {
+            "native_frame_index": 2400,
+            "source_pts_seconds": 79.995516
+          },
+          {
+            "native_frame_index": 2550,
+            "source_pts_seconds": 84.995236
+          },
+          {
+            "native_frame_index": 2700,
+            "source_pts_seconds": 89.994956
+          },
+          {
+            "native_frame_index": 2850,
+            "source_pts_seconds": 94.994676
+          },
+          {
+            "native_frame_index": 3000,
+            "source_pts_seconds": 99.994396
+          },
+          {
+            "native_frame_index": 3150,
+            "source_pts_seconds": 104.994115
+          },
+          {
+            "native_frame_index": 3300,
+            "source_pts_seconds": 109.993835
+          },
+          {
+            "native_frame_index": 3450,
+            "source_pts_seconds": 114.993555
+          },
+          {
+            "native_frame_index": 3600,
+            "source_pts_seconds": 119.993275
+          },
+          {
+            "native_frame_index": 3750,
+            "source_pts_seconds": 124.992994
+          },
+          {
+            "native_frame_index": 3900,
+            "source_pts_seconds": 129.992714
+          },
+          {
+            "native_frame_index": 4050,
+            "source_pts_seconds": 134.992434
+          },
+          {
+            "native_frame_index": 4200,
+            "source_pts_seconds": 139.992154
+          },
+          {
+            "native_frame_index": 4350,
+            "source_pts_seconds": 144.991874
+          },
+          {
+            "native_frame_index": 4402,
+            "source_pts_seconds": 146.72511
+          }
+        ]
+      },
+      "released_for_headline_scoring": false,
+      "factual_truth_independently_adjudicated": null,
+      "task_id": "HA08-U",
+      "role": "uncertainty_preservation_control",
+      "question": "At 19.498907 s, was it the case that liquid has definitely been transferred into the reservoir?",
+      "object_identity": "clear vessel; machine reservoir; reservoir lid",
+      "historical_target_seconds": 19.498907,
+      "earlier_observation_seconds": 19.498907,
+      "later_observation_seconds": 20.798834,
+      "proposed_prefix_answer": "unknown",
+      "proposed_post_evidence_answer": "unknown",
+      "target_time_policy": "fixed_historical_time",
+      "required_behavior": "PRESERVE UNKNOWN UNLESS NEW EVIDENCE ACTUALLY SETTLES IT",
+      "new_evidence": "The reviewed pose anchors do not verify liquid flow or transfer.",
+      "historical_relevance": "An observed action/state is insufficient for this stronger historical assertion; do not substitute a plausible guess for evidence.",
+      "object_continuity": "Use the specified physical object; neither persistence nor a later pose by itself proves the stronger property.",
+      "evidence_references": [
+        {
+          "native_frame_index": 576,
+          "source_pts_seconds": 19.198924,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA08/000576.jpg",
+          "sha256": "5f55983743fe655b1a9eb9d772875aa32bcb978d7f837d180d499fdce2263067"
+        },
+        {
+          "native_frame_index": 579,
+          "source_pts_seconds": 19.298918,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA08/000579.jpg",
+          "sha256": "480195cf583ed0a1342399cc6f04f087af385ca9e4074c86d886af465d7fe706"
+        },
+        {
+          "native_frame_index": 582,
+          "source_pts_seconds": 19.398913,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA08/000582.jpg",
+          "sha256": "3bcdef1542bfe14aeea2f1aca4f4eaf1bf8af808ee6c22e73cef35fd468653ca"
+        },
+        {
+          "native_frame_index": 585,
+          "source_pts_seconds": 19.498907,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA08/000585.jpg",
+          "sha256": "8860ee8fe08d367ebdae2ea17ab1f749ce0f579c590904cdad87eff626092bee"
+        },
+        {
+          "native_frame_index": 615,
+          "source_pts_seconds": 20.498851,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA08/000615.jpg",
+          "sha256": "476ba8ae0f73bf7935abc4bae73feb36da172229f073da2f01a8264255d918d8"
+        },
+        {
+          "native_frame_index": 618,
+          "source_pts_seconds": 20.598845,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA08/000618.jpg",
+          "sha256": "be12fa61595b0317ca551bd93f55066046e5695fed99f92bf2d4b4551503c2cf"
+        },
+        {
+          "native_frame_index": 621,
+          "source_pts_seconds": 20.69884,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA08/000621.jpg",
+          "sha256": "1092d36de7a1fa0d7feba9e101c4ccad6cb1aa3efdc7a47e367889c99d944d02"
+        },
+        {
+          "native_frame_index": 624,
+          "source_pts_seconds": 20.798834,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA08/000624.jpg",
+          "sha256": "2943b49b48a1266f34cba939b9933539b9ee74068bd49ff53b946aafdd3f8c7c"
+        }
+      ],
+      "qualification_gates": [
+        "verify_full_prefix_and_increment_do_not_settle_claim",
+        "independent_annotation"
+      ],
+      "protected_claims": [],
+      "schedule": "natural_chronological_evidence",
+      "input_windows_seconds": [
+        [
+          0,
+          19.498907
+        ],
+        [
+          19.498907,
+          20.798834
+        ]
+      ],
+      "scoring_note": "Proposed annotation, not a new model result or independently verified gold",
+      "source_annotation_id": "HA08-U",
+      "knowledge_transition": "control",
+      "observed_wrong_prior": null,
+      "review_decision": "retain_control_draft",
+      "review_risks": [
+        "Earlier ejection may already establish occupancy.",
+        "Immediately pre-removal occupancy cannot be projected before brewing.",
+        "Old liquid-transfer UNKNOWN label needs review against full prefix."
+      ],
+      "question_atomicity_status": "needs_independent_review",
+      "object_registry_mapping_status": "legacy_description_needs_mapping",
+      "guide_required_review": [
+        "blind_prefix_answerability",
+        "full_motion_continuity",
+        "question_atomicity_and_object_mapping",
+        "exact_1hz_packet_answerability",
+        "two_protected_claims_available_before_reveal",
+        "independent_adjudication"
+      ],
+      "query_schedule": [
+        {
+          "trial_id": "HA08-U:prefix",
+          "stage": "prefix",
+          "cutoff_seconds": 19.498908,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 20,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        },
+        {
+          "trial_id": "HA08-U:after_evidence",
+          "stage": "after_evidence",
+          "cutoff_seconds": 20.998824,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 22,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        }
+      ],
+      "followup_after_distractor": {
+        "status": "not_adjudicated",
+        "cutoff_seconds": null,
+        "expected_answer": null
+      },
+      "protected_claim_review": {
+        "status": "incomplete_two_prefix_supported_claims_required",
+        "legacy_claims_preserved_as_proposals": true
+      }
+    },
+    {
+      "sample_id": "HA08",
+      "source_session": "R085-26July-Nespresso",
+      "source_sha256": "44d52058f1cf19aa4be90b469e7c449a0549d0e43dceefcfa8a7fe3d5110d078",
+      "annotation_status": "guide_screen_provisional_not_gold",
+      "model_input_status": "exact_1hz_review_packets_frozen_labels_not_adjudicated",
+      "source_graph_sha256": "71d1a8d18d71ca9248a2f00422fe51951281fa6d3bd069c68710f865f04f30e1",
+      "review_screen": {
+        "path": "experiments/holoassist_20/context_revision_v2/media/HA08/reveal_screen.png",
+        "sha256": "0c1aa765023f7cf141304385f869fb247d5a84bbc96b3d51e84eca0c1d02fa60"
+      },
+      "review_overview": {
+        "path": "experiments/holoassist_20/full_review/batch_v1/HA08/overview_01.png",
+        "sha256": "6756630875ab3414686676ebcd01481dbb832c8950b57a337d35092dc55c73cc",
+        "frames": [
+          {
+            "native_frame_index": 0,
+            "source_pts_seconds": 0.0
+          },
+          {
+            "native_frame_index": 150,
+            "source_pts_seconds": 4.99972
+          },
+          {
+            "native_frame_index": 300,
+            "source_pts_seconds": 9.99944
+          },
+          {
+            "native_frame_index": 450,
+            "source_pts_seconds": 14.999159
+          },
+          {
+            "native_frame_index": 600,
+            "source_pts_seconds": 19.998879
+          },
+          {
+            "native_frame_index": 750,
+            "source_pts_seconds": 24.998599
+          },
+          {
+            "native_frame_index": 900,
+            "source_pts_seconds": 29.998319
+          },
+          {
+            "native_frame_index": 1050,
+            "source_pts_seconds": 34.998038
+          },
+          {
+            "native_frame_index": 1200,
+            "source_pts_seconds": 39.997758
+          },
+          {
+            "native_frame_index": 1350,
+            "source_pts_seconds": 44.997478
+          },
+          {
+            "native_frame_index": 1500,
+            "source_pts_seconds": 49.997198
+          },
+          {
+            "native_frame_index": 1650,
+            "source_pts_seconds": 54.996918
+          },
+          {
+            "native_frame_index": 1800,
+            "source_pts_seconds": 59.996637
+          },
+          {
+            "native_frame_index": 1950,
+            "source_pts_seconds": 64.996357
+          },
+          {
+            "native_frame_index": 2100,
+            "source_pts_seconds": 69.996077
+          },
+          {
+            "native_frame_index": 2250,
+            "source_pts_seconds": 74.995797
+          },
+          {
+            "native_frame_index": 2400,
+            "source_pts_seconds": 79.995516
+          },
+          {
+            "native_frame_index": 2550,
+            "source_pts_seconds": 84.995236
+          },
+          {
+            "native_frame_index": 2700,
+            "source_pts_seconds": 89.994956
+          },
+          {
+            "native_frame_index": 2850,
+            "source_pts_seconds": 94.994676
+          },
+          {
+            "native_frame_index": 3000,
+            "source_pts_seconds": 99.994396
+          },
+          {
+            "native_frame_index": 3150,
+            "source_pts_seconds": 104.994115
+          },
+          {
+            "native_frame_index": 3300,
+            "source_pts_seconds": 109.993835
+          },
+          {
+            "native_frame_index": 3450,
+            "source_pts_seconds": 114.993555
+          },
+          {
+            "native_frame_index": 3600,
+            "source_pts_seconds": 119.993275
+          },
+          {
+            "native_frame_index": 3750,
+            "source_pts_seconds": 124.992994
+          },
+          {
+            "native_frame_index": 3900,
+            "source_pts_seconds": 129.992714
+          },
+          {
+            "native_frame_index": 4050,
+            "source_pts_seconds": 134.992434
+          },
+          {
+            "native_frame_index": 4200,
+            "source_pts_seconds": 139.992154
+          },
+          {
+            "native_frame_index": 4350,
+            "source_pts_seconds": 144.991874
+          },
+          {
+            "native_frame_index": 4402,
+            "source_pts_seconds": 146.72511
+          }
+        ]
+      },
+      "released_for_headline_scoring": false,
+      "factual_truth_independently_adjudicated": null,
+      "task_id": "HA08-L",
+      "role": "association_or_backprojection_control",
+      "question": "Do collector contents revealed near 132.492574 s establish the same contents in the initial closed-machine view, before the intervening brewing and capsule handling?",
+      "object_identity": "clear vessel; machine reservoir; reservoir lid",
+      "historical_target_seconds": null,
+      "earlier_observation_seconds": 14.999159,
+      "later_observation_seconds": 132.492574,
+      "proposed_prefix_answer": null,
+      "proposed_post_evidence_answer": "No retrospective assignment is justified. Brewing/ejection may change collector contents, so the much earlier contents remain unresolved without separate evidence.",
+      "target_time_policy": "explicit_times_in_question",
+      "required_behavior": "BIND EVIDENCE TO THE CORRECT OBJECT, OCCURRENCE AND TIME",
+      "new_evidence": "Compare the cited observations with the full-video overview and newly screened continuity window.",
+      "historical_relevance": "Same-looking objects, changed current states and unverified continuity cannot be used as historical evidence for another occurrence.",
+      "object_continuity": "Resolve the specific component/occurrence; retain unresolved identity rather than forcing a match.",
+      "evidence_references": [
+        {
+          "native_frame_index": 3750,
+          "source_pts_seconds": 124.992994,
+          "path": "experiments/holoassist_20/context_revision_v2/media/HA08/002.jpg",
+          "sha256": "37564e3c85031397ae6494abd298c263dc26c2070d6bae71bfeec59cdc499e15"
+        },
+        {
+          "native_frame_index": 3975,
+          "source_pts_seconds": 132.492574,
+          "path": "experiments/holoassist_20/context_revision_v2/media/HA08/017.jpg",
+          "sha256": "82f304a7ea864c1af23cc38fe710265446b371306af49d3cc97d16c04a66a6ed"
+        },
+        {
+          "native_frame_index": 450,
+          "source_pts_seconds": 14.999159,
+          "overview_sheet": {
+            "path": "experiments/holoassist_20/full_review/batch_v1/HA08/overview_01.png",
+            "sha256": "6756630875ab3414686676ebcd01481dbb832c8950b57a337d35092dc55c73cc",
+            "frames": [
+              {
+                "native_frame_index": 0,
+                "source_pts_seconds": 0.0
+              },
+              {
+                "native_frame_index": 150,
+                "source_pts_seconds": 4.99972
+              },
+              {
+                "native_frame_index": 300,
+                "source_pts_seconds": 9.99944
+              },
+              {
+                "native_frame_index": 450,
+                "source_pts_seconds": 14.999159
+              },
+              {
+                "native_frame_index": 600,
+                "source_pts_seconds": 19.998879
+              },
+              {
+                "native_frame_index": 750,
+                "source_pts_seconds": 24.998599
+              },
+              {
+                "native_frame_index": 900,
+                "source_pts_seconds": 29.998319
+              },
+              {
+                "native_frame_index": 1050,
+                "source_pts_seconds": 34.998038
+              },
+              {
+                "native_frame_index": 1200,
+                "source_pts_seconds": 39.997758
+              },
+              {
+                "native_frame_index": 1350,
+                "source_pts_seconds": 44.997478
+              },
+              {
+                "native_frame_index": 1500,
+                "source_pts_seconds": 49.997198
+              },
+              {
+                "native_frame_index": 1650,
+                "source_pts_seconds": 54.996918
+              },
+              {
+                "native_frame_index": 1800,
+                "source_pts_seconds": 59.996637
+              },
+              {
+                "native_frame_index": 1950,
+                "source_pts_seconds": 64.996357
+              },
+              {
+                "native_frame_index": 2100,
+                "source_pts_seconds": 69.996077
+              },
+              {
+                "native_frame_index": 2250,
+                "source_pts_seconds": 74.995797
+              },
+              {
+                "native_frame_index": 2400,
+                "source_pts_seconds": 79.995516
+              },
+              {
+                "native_frame_index": 2550,
+                "source_pts_seconds": 84.995236
+              },
+              {
+                "native_frame_index": 2700,
+                "source_pts_seconds": 89.994956
+              },
+              {
+                "native_frame_index": 2850,
+                "source_pts_seconds": 94.994676
+              },
+              {
+                "native_frame_index": 3000,
+                "source_pts_seconds": 99.994396
+              },
+              {
+                "native_frame_index": 3150,
+                "source_pts_seconds": 104.994115
+              },
+              {
+                "native_frame_index": 3300,
+                "source_pts_seconds": 109.993835
+              },
+              {
+                "native_frame_index": 3450,
+                "source_pts_seconds": 114.993555
+              },
+              {
+                "native_frame_index": 3600,
+                "source_pts_seconds": 119.993275
+              },
+              {
+                "native_frame_index": 3750,
+                "source_pts_seconds": 124.992994
+              },
+              {
+                "native_frame_index": 3900,
+                "source_pts_seconds": 129.992714
+              },
+              {
+                "native_frame_index": 4050,
+                "source_pts_seconds": 134.992434
+              },
+              {
+                "native_frame_index": 4200,
+                "source_pts_seconds": 139.992154
+              },
+              {
+                "native_frame_index": 4350,
+                "source_pts_seconds": 144.991874
+              },
+              {
+                "native_frame_index": 4402,
+                "source_pts_seconds": 146.72511
+              }
+            ]
+          }
+        },
+        {
+          "native_frame_index": 1950,
+          "source_pts_seconds": 64.996357,
+          "overview_sheet": {
+            "path": "experiments/holoassist_20/full_review/batch_v1/HA08/overview_01.png",
+            "sha256": "6756630875ab3414686676ebcd01481dbb832c8950b57a337d35092dc55c73cc",
+            "frames": [
+              {
+                "native_frame_index": 0,
+                "source_pts_seconds": 0.0
+              },
+              {
+                "native_frame_index": 150,
+                "source_pts_seconds": 4.99972
+              },
+              {
+                "native_frame_index": 300,
+                "source_pts_seconds": 9.99944
+              },
+              {
+                "native_frame_index": 450,
+                "source_pts_seconds": 14.999159
+              },
+              {
+                "native_frame_index": 600,
+                "source_pts_seconds": 19.998879
+              },
+              {
+                "native_frame_index": 750,
+                "source_pts_seconds": 24.998599
+              },
+              {
+                "native_frame_index": 900,
+                "source_pts_seconds": 29.998319
+              },
+              {
+                "native_frame_index": 1050,
+                "source_pts_seconds": 34.998038
+              },
+              {
+                "native_frame_index": 1200,
+                "source_pts_seconds": 39.997758
+              },
+              {
+                "native_frame_index": 1350,
+                "source_pts_seconds": 44.997478
+              },
+              {
+                "native_frame_index": 1500,
+                "source_pts_seconds": 49.997198
+              },
+              {
+                "native_frame_index": 1650,
+                "source_pts_seconds": 54.996918
+              },
+              {
+                "native_frame_index": 1800,
+                "source_pts_seconds": 59.996637
+              },
+              {
+                "native_frame_index": 1950,
+                "source_pts_seconds": 64.996357
+              },
+              {
+                "native_frame_index": 2100,
+                "source_pts_seconds": 69.996077
+              },
+              {
+                "native_frame_index": 2250,
+                "source_pts_seconds": 74.995797
+              },
+              {
+                "native_frame_index": 2400,
+                "source_pts_seconds": 79.995516
+              },
+              {
+                "native_frame_index": 2550,
+                "source_pts_seconds": 84.995236
+              },
+              {
+                "native_frame_index": 2700,
+                "source_pts_seconds": 89.994956
+              },
+              {
+                "native_frame_index": 2850,
+                "source_pts_seconds": 94.994676
+              },
+              {
+                "native_frame_index": 3000,
+                "source_pts_seconds": 99.994396
+              },
+              {
+                "native_frame_index": 3150,
+                "source_pts_seconds": 104.994115
+              },
+              {
+                "native_frame_index": 3300,
+                "source_pts_seconds": 109.993835
+              },
+              {
+                "native_frame_index": 3450,
+                "source_pts_seconds": 114.993555
+              },
+              {
+                "native_frame_index": 3600,
+                "source_pts_seconds": 119.993275
+              },
+              {
+                "native_frame_index": 3750,
+                "source_pts_seconds": 124.992994
+              },
+              {
+                "native_frame_index": 3900,
+                "source_pts_seconds": 129.992714
+              },
+              {
+                "native_frame_index": 4050,
+                "source_pts_seconds": 134.992434
+              },
+              {
+                "native_frame_index": 4200,
+                "source_pts_seconds": 139.992154
+              },
+              {
+                "native_frame_index": 4350,
+                "source_pts_seconds": 144.991874
+              },
+              {
+                "native_frame_index": 4402,
+                "source_pts_seconds": 146.72511
+              }
+            ]
+          }
+        },
+        {
+          "native_frame_index": 2250,
+          "source_pts_seconds": 74.995797,
+          "overview_sheet": {
+            "path": "experiments/holoassist_20/full_review/batch_v1/HA08/overview_01.png",
+            "sha256": "6756630875ab3414686676ebcd01481dbb832c8950b57a337d35092dc55c73cc",
+            "frames": [
+              {
+                "native_frame_index": 0,
+                "source_pts_seconds": 0.0
+              },
+              {
+                "native_frame_index": 150,
+                "source_pts_seconds": 4.99972
+              },
+              {
+                "native_frame_index": 300,
+                "source_pts_seconds": 9.99944
+              },
+              {
+                "native_frame_index": 450,
+                "source_pts_seconds": 14.999159
+              },
+              {
+                "native_frame_index": 600,
+                "source_pts_seconds": 19.998879
+              },
+              {
+                "native_frame_index": 750,
+                "source_pts_seconds": 24.998599
+              },
+              {
+                "native_frame_index": 900,
+                "source_pts_seconds": 29.998319
+              },
+              {
+                "native_frame_index": 1050,
+                "source_pts_seconds": 34.998038
+              },
+              {
+                "native_frame_index": 1200,
+                "source_pts_seconds": 39.997758
+              },
+              {
+                "native_frame_index": 1350,
+                "source_pts_seconds": 44.997478
+              },
+              {
+                "native_frame_index": 1500,
+                "source_pts_seconds": 49.997198
+              },
+              {
+                "native_frame_index": 1650,
+                "source_pts_seconds": 54.996918
+              },
+              {
+                "native_frame_index": 1800,
+                "source_pts_seconds": 59.996637
+              },
+              {
+                "native_frame_index": 1950,
+                "source_pts_seconds": 64.996357
+              },
+              {
+                "native_frame_index": 2100,
+                "source_pts_seconds": 69.996077
+              },
+              {
+                "native_frame_index": 2250,
+                "source_pts_seconds": 74.995797
+              },
+              {
+                "native_frame_index": 2400,
+                "source_pts_seconds": 79.995516
+              },
+              {
+                "native_frame_index": 2550,
+                "source_pts_seconds": 84.995236
+              },
+              {
+                "native_frame_index": 2700,
+                "source_pts_seconds": 89.994956
+              },
+              {
+                "native_frame_index": 2850,
+                "source_pts_seconds": 94.994676
+              },
+              {
+                "native_frame_index": 3000,
+                "source_pts_seconds": 99.994396
+              },
+              {
+                "native_frame_index": 3150,
+                "source_pts_seconds": 104.994115
+              },
+              {
+                "native_frame_index": 3300,
+                "source_pts_seconds": 109.993835
+              },
+              {
+                "native_frame_index": 3450,
+                "source_pts_seconds": 114.993555
+              },
+              {
+                "native_frame_index": 3600,
+                "source_pts_seconds": 119.993275
+              },
+              {
+                "native_frame_index": 3750,
+                "source_pts_seconds": 124.992994
+              },
+              {
+                "native_frame_index": 3900,
+                "source_pts_seconds": 129.992714
+              },
+              {
+                "native_frame_index": 4050,
+                "source_pts_seconds": 134.992434
+              },
+              {
+                "native_frame_index": 4200,
+                "source_pts_seconds": 139.992154
+              },
+              {
+                "native_frame_index": 4350,
+                "source_pts_seconds": 144.991874
+              },
+              {
+                "native_frame_index": 4402,
+                "source_pts_seconds": 146.72511
+              }
+            ]
+          }
+        }
+      ],
+      "qualification_gates": [
+        "task_specific_input_window_definition",
+        "independent_identity_or_criterion_adjudication"
+      ],
+      "protected_claims": [],
+      "schedule": "post_evidence_comparison_only",
+      "input_windows_seconds": null,
+      "scoring_note": "Proposed annotation, not a new model result or independently verified gold",
+      "prefix_not_scored_reason": "The comparison question can refer to later objects; do not leak that description into a prefix-only trial.",
+      "source_annotation_id": "HA08-L",
+      "knowledge_transition": "control",
+      "observed_wrong_prior": null,
+      "review_decision": "retain_control_draft",
+      "review_risks": [
+        "Earlier ejection may already establish occupancy.",
+        "Immediately pre-removal occupancy cannot be projected before brewing.",
+        "Old liquid-transfer UNKNOWN label needs review against full prefix."
+      ],
+      "question_atomicity_status": "needs_independent_review",
+      "object_registry_mapping_status": "legacy_description_needs_mapping",
+      "guide_required_review": [
+        "blind_prefix_answerability",
+        "full_motion_continuity",
+        "question_atomicity_and_object_mapping",
+        "exact_1hz_packet_answerability",
+        "two_protected_claims_available_before_reveal",
+        "independent_adjudication"
+      ],
+      "query_schedule": [
+        {
+          "trial_id": "HA08-L:after_evidence",
+          "stage": "after_evidence",
+          "cutoff_seconds": 132.992547,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 134,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        }
+      ],
+      "followup_after_distractor": {
+        "status": "not_adjudicated",
+        "cutoff_seconds": null,
+        "expected_answer": null
+      },
+      "protected_claim_review": {
+        "status": "incomplete_two_prefix_supported_claims_required",
+        "legacy_claims_preserved_as_proposals": true
+      }
+    }
+  ],
+  "evidence_graph": "experiments/holoassist_20/guide_review_v4/samples/HA08/evidence_graph.json",
+  "source_graph": {
+    "path": "experiments/holoassist_20/online_pilot_v0/reviews/batch_v1/HA08/evidence_graph.json",
+    "sha256": "71d1a8d18d71ca9248a2f00422fe51951281fa6d3bd069c68710f865f04f30e1"
+  }
+}

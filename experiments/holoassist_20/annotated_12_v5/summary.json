@@ -1,0 +1,61 @@
+{
+  "schema_version": "annotated_12_v5",
+  "review_date": "2026-12-11",
+  "review_status": "screened",
+  "pilot_ready": true,
+  "independently_admitted_cases": 0,
+  "headline_scoring_allowed": false,
+  "counts": {
+    "videos": 12,
+    "episodes": 13,
+    "annotated_snapshots": 1616,
+    "native_continuity_frames": 2155,
+    "reviewed_contact_sheets": 43,
+    "claims": 65,
+    "protected_claims": 26,
+    "tracked_object_ids": 343,
+    "prefix_alias_pairs": 10,
+    "independent_prefix_reviews": 0,
+    "nonblind_prefix_reviews": 13,
+    "requests": 91,
+    "episode_annotated_snapshots": 441,
+    "episode_tracked_object_ids": 230,
+    "full_recording_action_phases": 179
+  },
+  "provenance": {
+    "build.py": "549b4c531fd47b50f1ca6d0678c38fbb19757e6d582fd86ee392b9fa02f4c573",
+    "evaluate.py": "44c4a1d553d727bbbefc37bec8c123070118de54f1fee2f4f01d10c7354a6b60",
+    "prepare_review_media.py": "ed420b99a94aad73c75900497d82b4cc114b4ec45c1a096fc1ba55735ed3ec1d",
+    "case_notes.py": "1cd453bf88628b1e3a1de6c8dafab9d52e9d3864620497df45917de92bfd4f9e",
+    "track_notes.py": "a60a725d43e13b44ca656ed2fb2c9679d8dc64646aff65e5855b6d562235d7b8",
+    "review_provenance.json": "eb85904e0d6f494b14e44b7bf8cd1f3015eae717ce78225ac01f6fd26407579c",
+    "review_media_manifest.json": "5e8865b4de3201738a5110bb294bfe6ac8f795426475bbfbc81aec939028f2d1",
+    "evaluation_media_manifest.json": "7f650826ac77a4423d6382499507cd34190fa09bc4deef1342698b8584c75ff8",
+    "processor_audit.json": "fb33c59de73fca5a71d0d8bcb926ecb030eb25457af86f71034c16b37e7a2841",
+    "checkpoint_reference.json": "49fea75b45a359042c871e5cfcc6bb9429f99be10024ed43a002b3ea287eca16",
+    "full_video_notes.py": "d8c5874fbe8e4fe09c5ad57c66d10e524677021af12ec2ba549252d9d63e0cf2",
+    "build_full_tracking.py": "204a67d10d55582e4cb32db51ef083c03bf1329c4a42b7b22b5a881394a2be0f",
+    "integrate_full_tracking.py": "19b05cc3e4345e996fedb90d9362f9e4ef0ba4cf564c19071949c03cade40d64",
+    "full_tracking_status": "7089efb9b950b97609f831a0bbf1935018bd0747a6fa478816671afb9f798b1a"
+  },
+  "guide_sha256": "e87f0db54ea72f2ddb3667a02c4581a64e88a3d3eacd016cb221837c24f4537f",
+  "scope": "12 entire recordings tracked at 1 Hz; 13 fixed evaluation episodes",
+  "protocol": {
+    "seed": 20261211,
+    "sampling": "latest native frame at or before each requested source second",
+    "input_resolution": [
+      448,
+      252
+    ],
+    "audio": false,
+    "overlay": false,
+    "temporal_padding": "repeat last frame for odd-sized packets; capture PTS unchanged",
+    "memory": "verbatim previous model response only; incremental visual delta, no retained past images",
+    "reference": "joint full-excerpt-history through same checkpoint",
+    "replay": "same last prefix capture, repeated; no new information",
+    "perception": "one designated sufficient reveal image, temporally padded once",
+    "model_visible_graph": false,
+    "model_visible_gold": false,
+    "scoring_tier": "screened provisional only; independent admission remains separate"
+  }
+}

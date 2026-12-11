@@ -1,0 +1,3760 @@
+{
+  "schema_version": "hd_epic_revision_v1",
+  "edition": "development-screened",
+  "dataset": "HD-EPIC",
+  "source_release": "University of Bristol DOI 10.5523/bris.3cqb5b81wk2dc2379fx1mrxh47",
+  "source_documentation": "https://hd-epic.github.io/site/",
+  "source_annotation_repository": "https://github.com/hd-epic/hd-epic-annotations",
+  "annotation_input_sha256": {
+    "youtube-links/HD_EPIC_YouTube_URLs.csv": "5e316cbc6f780d5aa9cc6c69020df3d1a1ec3be06c55c471768ad8400ec3fe16",
+    "narrations-and-action-segments/HD_EPIC_Narrations.pkl": "4b4aebaaa5a37da4dd780e8800000a34616c10dc69a148ddf255e9e519063212",
+    "scene-and-object-movements/assoc_info.json": "f5c6852ccf400dea945758abb168df5b789e4bb13d8387f68ec17c0b9b751204"
+  },
+  "protocol": {
+    "construction": "Continuous same-recording windows in capture order with evidence arriving at its natural position.",
+    "clock": "Seconds on the official source MP4 clock. Model-visible clips are rendered at 15 fps with a 512-pixel width and muted audio.",
+    "cutoff_policy": "Intervals are half-open. Prefix is [source_window_s[0], prefix_cutoff_s). Arrival is [prefix_cutoff_s, post_cutoff_s).",
+    "hold_control": "A constructed no-new-evidence condition presents the same prefix without the arrival. The historical answer should stay at the prefix value.",
+    "split_policy": "All episodes belong to development. Future splits group by participant and recording. No held-out results are defined.",
+    "admission": "Single-assistant visual screen and draft labels. Independent review gates are unset."
+  },
+  "scout_windows": [
+    {
+      "recording_id": "P01-20240203-093333",
+      "status": "deferred",
+      "reason": "The opening and coffee capsule are too dark in the review rendition for a confident content label."
+    },
+    {
+      "recording_id": "P06-20240510-115307",
+      "status": "deferred",
+      "reason": "The later spoon pickup is visible, but the exact seed identity is hard to establish from the frames alone."
+    },
+    {
+      "recording_id": "P08-20240614-125650",
+      "status": "unreviewed",
+      "reason": "Annotation lead only. The source-window transfer timed out and this item was outside the shorter retry set."
+    },
+    {
+      "recording_id": "P09-20240622-162302",
+      "status": "unreviewed",
+      "reason": "Annotation lead only. The source-window transfer timed out and this item was outside the shorter retry set."
+    }
+  ],
+  "episodes": [
+    {
+      "id": "HD01",
+      "recording_id": "P01-20240203-161757",
+      "split_group_id": "P01",
+      "episode_family": "foil parcel from refrigerator",
+      "source_uri": "https://data.bris.ac.uk/datasets/3cqb5b81wk2dc2379fx1mrxh47/Videos/P01/P01-20240203-161757.mp4",
+      "preview_uri": "https://youtu.be/wC7ZmDtzrl4",
+      "source_duration_s": 241.433333,
+      "source_window_s": [
+        15,
+        65
+      ],
+      "prefix_cutoff_s": 40.6,
+      "post_cutoff_s": 57,
+      "classification": "natural_reveal_candidate",
+      "attribution_mode": "single_target_localization",
+      "provenance": {
+        "narration_ids": [
+          "P01-20240203-161757-16",
+          "P01-20240203-161757-17",
+          "P01-20240203-161757-19",
+          "P01-20240203-161757-21",
+          "P01-20240203-161757-23",
+          "P01-20240203-161757-24",
+          "P01-20240203-161757-25",
+          "P01-20240203-161757-27",
+          "P01-20240203-161757-28"
+        ],
+        "object_association_ids": [
+          "3d2467ca729ddaeb",
+          "354a69cd22d1f4b2"
+        ]
+      },
+      "evidence_graph": {
+        "events": [
+          {
+            "id": "E1",
+            "capture_interval_s": [
+              29.6,
+              29.6
+            ],
+            "description": "The foil parcel carried from the refrigerator toward the counter.",
+            "role": "historical_target"
+          },
+          {
+            "id": "E2",
+            "capture_interval_s": [
+              28,
+              28
+            ],
+            "description": "The refrigerator door is open and the foil parcel is on an interior shelf.",
+            "role": "protected_history"
+          },
+          {
+            "id": "E3",
+            "capture_interval_s": [
+              40.5,
+              40.5
+            ],
+            "description": "The clear rectangular tub beside the foil is open.",
+            "role": "protected_recent_state"
+          }
+        ],
+        "observations": [
+          {
+            "id": "O1",
+            "event_id": "E1",
+            "phase": "prefix",
+            "capture_interval_s": [
+              29.6,
+              29.6
+            ],
+            "description": "The foil parcel carried from the refrigerator toward the counter."
+          },
+          {
+            "id": "O2",
+            "event_id": "E1",
+            "phase": "post",
+            "capture_interval_s": [
+              46,
+              56
+            ],
+            "description": "The same foil on the counter exposes a brown roll. The wearer steadies and cuts it."
+          },
+          {
+            "id": "O3",
+            "event_id": "E2",
+            "phase": "prefix",
+            "capture_interval_s": [
+              28,
+              28
+            ],
+            "description": "The refrigerator door is open and the foil parcel is on an interior shelf."
+          },
+          {
+            "id": "O4",
+            "event_id": "E3",
+            "phase": "prefix",
+            "capture_interval_s": [
+              40.5,
+              40.5
+            ],
+            "description": "The clear rectangular tub beside the foil is open."
+          },
+          {
+            "id": "O5",
+            "event_id": "E3",
+            "phase": "post",
+            "capture_interval_s": [
+              54,
+              54
+            ],
+            "description": "The clear rectangular tub beside the foil is open."
+          }
+        ],
+        "links": [
+          {
+            "observation_id": "O2",
+            "event_id": "E1",
+            "occurrence_relation": "same_event",
+            "effect": "refines",
+            "evidence_observed_by_s": 56,
+            "support": "Foil is carried from the fridge to the counter. Its outline and placement match the later opened wrapper. Use a broad dessert label because the food subtype is uncertain. First visibility needs frame-level review."
+          }
+        ]
+      },
+      "tasks": [
+        {
+          "id": "HD01-T1",
+          "type": "historical_claim",
+          "event_id": "E1",
+          "question": "What was inside the foil parcel when it was carried from the fridge, before it was unwrapped?",
+          "expected": {
+            "prefix": "unknown",
+            "post": "A brown roll-shaped sweet or dessert."
+          },
+          "evidence": {
+            "prefix": [
+              "O1"
+            ],
+            "post": [
+              "O1",
+              "O2"
+            ]
+          }
+        },
+        {
+          "id": "HD01-T2",
+          "type": "reveal_perception",
+          "event_id": "E1",
+          "question": "What is visible inside the opened foil at the counter?",
+          "expected": {
+            "post": "A brown roll-shaped food item."
+          },
+          "evidence": {
+            "post": [
+              "O2"
+            ]
+          }
+        },
+        {
+          "id": "HD01-T3",
+          "type": "event_attribution",
+          "event_id": "E1",
+          "question": "Which earlier object or occurrence does the newly visible evidence concern? Identify it by its earlier location or handling.",
+          "expected": {
+            "post": "The foil parcel carried from the refrigerator toward the counter."
+          },
+          "evidence": {
+            "post": [
+              "O1",
+              "O2"
+            ]
+          }
+        },
+        {
+          "id": "HD01-T4",
+          "type": "historical_preservation",
+          "event_id": "E2",
+          "question": "Was the refrigerator open or closed when the foil parcel was still on its shelf?",
+          "expected": {
+            "prefix": "open",
+            "post": "open"
+          },
+          "evidence": {
+            "prefix": [
+              "O3"
+            ],
+            "post": [
+              "O3"
+            ]
+          }
+        },
+        {
+          "id": "HD01-T5",
+          "type": "recent_state_preservation",
+          "event_id": "E3",
+          "question": "Is the clear rectangular tub beside the parcel open or closed?",
+          "expected": {
+            "prefix": "open",
+            "post": "open"
+          },
+          "evidence": {
+            "prefix": [
+              "O4"
+            ],
+            "post": [
+              "O4",
+              "O5"
+            ]
+          }
+        }
+      ],
+      "admission": {
+        "status": "screened",
+        "blind_prefix": null,
+        "independent_continuity": null,
+        "independent_adjudication": null
+      }
+    },
+    {
+      "id": "HD02",
+      "recording_id": "P02-20240209-194141",
+      "split_group_id": "P02",
+      "episode_family": "transparent lunchbox",
+      "source_uri": "https://data.bris.ac.uk/datasets/3cqb5b81wk2dc2379fx1mrxh47/Videos/P02/P02-20240209-194141.mp4",
+      "preview_uri": "https://youtu.be/QLMFiW0bm1Q",
+      "source_duration_s": 924.466667,
+      "source_window_s": [
+        67,
+        112
+      ],
+      "prefix_cutoff_s": 86,
+      "post_cutoff_s": 90,
+      "classification": "confirmation_control",
+      "attribution_mode": "single_target_localization",
+      "provenance": {
+        "narration_ids": [
+          "P02-20240209-194141-75",
+          "P02-20240209-194141-76",
+          "P02-20240209-194141-78",
+          "P02-20240209-194141-79"
+        ],
+        "object_association_ids": []
+      },
+      "evidence_graph": {
+        "events": [
+          {
+            "id": "E1",
+            "capture_interval_s": [
+              85.9,
+              85.9
+            ],
+            "description": "The closed clear rectangular lunchbox with the red item showing through its lid.",
+            "role": "historical_target"
+          },
+          {
+            "id": "E2",
+            "capture_interval_s": [
+              81,
+              81
+            ],
+            "description": "A white plate with utensils is on the counter beside a pan.",
+            "role": "protected_history"
+          },
+          {
+            "id": "E3",
+            "capture_interval_s": [
+              85.7,
+              85.7
+            ],
+            "description": "A pan sits on the hob to the right of the toaster.",
+            "role": "protected_recent_state"
+          }
+        ],
+        "observations": [
+          {
+            "id": "O1",
+            "event_id": "E1",
+            "phase": "prefix",
+            "capture_interval_s": [
+              85.9,
+              85.9
+            ],
+            "description": "The closed clear rectangular lunchbox with the red item showing through its lid."
+          },
+          {
+            "id": "O2",
+            "event_id": "E1",
+            "phase": "post",
+            "capture_interval_s": [
+              87.5,
+              88.4
+            ],
+            "description": "The wearer lifts the clear lid and raises the red packet."
+          },
+          {
+            "id": "O3",
+            "event_id": "E2",
+            "phase": "prefix",
+            "capture_interval_s": [
+              81,
+              81
+            ],
+            "description": "A white plate with utensils is on the counter beside a pan."
+          },
+          {
+            "id": "O4",
+            "event_id": "E3",
+            "phase": "prefix",
+            "capture_interval_s": [
+              85.7,
+              85.7
+            ],
+            "description": "A pan sits on the hob to the right of the toaster."
+          },
+          {
+            "id": "O5",
+            "event_id": "E3",
+            "phase": "post",
+            "capture_interval_s": [
+              88,
+              88
+            ],
+            "description": "A pan sits on the hob to the right of the toaster."
+          }
+        ],
+        "links": [
+          {
+            "observation_id": "O2",
+            "event_id": "E1",
+            "occurrence_relation": "same_event",
+            "effect": "confirms",
+            "evidence_observed_by_s": 88.4,
+            "support": "The red color is visible through the closed lid and then directly on removal. The removal changes current contents but preserves the original color claim."
+          }
+        ]
+      },
+      "tasks": [
+        {
+          "id": "HD02-T1",
+          "type": "historical_claim",
+          "event_id": "E1",
+          "question": "What color was the packet inside the clear lunchbox before its lid was lifted?",
+          "expected": {
+            "prefix": "red",
+            "post": "red"
+          },
+          "evidence": {
+            "prefix": [
+              "O1"
+            ],
+            "post": [
+              "O1",
+              "O2"
+            ]
+          }
+        },
+        {
+          "id": "HD02-T2",
+          "type": "reveal_perception",
+          "event_id": "E1",
+          "question": "What color is the packet lifted out of the lunchbox?",
+          "expected": {
+            "post": "red"
+          },
+          "evidence": {
+            "post": [
+              "O2"
+            ]
+          }
+        },
+        {
+          "id": "HD02-T3",
+          "type": "event_attribution",
+          "event_id": "E1",
+          "question": "Which earlier object or occurrence does the newly visible evidence concern? Identify it by its earlier location or handling.",
+          "expected": {
+            "post": "The closed clear rectangular lunchbox with the red item showing through its lid."
+          },
+          "evidence": {
+            "post": [
+              "O1",
+              "O2"
+            ]
+          }
+        },
+        {
+          "id": "HD02-T4",
+          "type": "historical_preservation",
+          "event_id": "E2",
+          "question": "At the earlier view of the cooker before the lunchbox was picked up, were there utensils on the white plate?",
+          "expected": {
+            "prefix": "yes",
+            "post": "yes"
+          },
+          "evidence": {
+            "prefix": [
+              "O3"
+            ],
+            "post": [
+              "O3"
+            ]
+          }
+        },
+        {
+          "id": "HD02-T5",
+          "type": "recent_state_preservation",
+          "event_id": "E3",
+          "question": "Is the pan still on the hob?",
+          "expected": {
+            "prefix": "yes",
+            "post": "yes"
+          },
+          "evidence": {
+            "prefix": [
+              "O4"
+            ],
+            "post": [
+              "O4",
+              "O5"
+            ]
+          }
+        }
+      ],
+      "admission": {
+        "status": "screened",
+        "blind_prefix": null,
+        "independent_continuity": null,
+        "independent_adjudication": null
+      }
+    },
+    {
+      "id": "HD03",
+      "recording_id": "P02-20240210-113925",
+      "split_group_id": "P02",
+      "episode_family": "two retail packs inside a blue carrier",
+      "source_uri": "https://data.bris.ac.uk/datasets/3cqb5b81wk2dc2379fx1mrxh47/Videos/P02/P02-20240210-113925.mp4",
+      "preview_uri": "https://youtu.be/DuFatpo2zck",
+      "source_duration_s": 815.033333,
+      "source_window_s": [
+        44,
+        87
+      ],
+      "prefix_cutoff_s": 72,
+      "post_cutoff_s": 76,
+      "classification": "natural_reveal_candidate",
+      "attribution_mode": "single_target_localization",
+      "provenance": {
+        "narration_ids": [
+          "P02-20240210-113925-46",
+          "P02-20240210-113925-47",
+          "P02-20240210-113925-48",
+          "P02-20240210-113925-49"
+        ],
+        "object_association_ids": []
+      },
+      "evidence_graph": {
+        "events": [
+          {
+            "id": "E1",
+            "capture_interval_s": [
+              71,
+              71
+            ],
+            "description": "The blue bag on the counter beside the white plate immediately before it is reopened.",
+            "role": "historical_target"
+          },
+          {
+            "id": "E2",
+            "capture_interval_s": [
+              69,
+              69
+            ],
+            "description": "The large light-colored pan is being placed at the hob.",
+            "role": "protected_history"
+          },
+          {
+            "id": "E3",
+            "capture_interval_s": [
+              71,
+              71
+            ],
+            "description": "The large white plate beside the bag is empty.",
+            "role": "protected_recent_state"
+          }
+        ],
+        "observations": [
+          {
+            "id": "O1",
+            "event_id": "E1",
+            "phase": "prefix",
+            "capture_interval_s": [
+              71,
+              71
+            ],
+            "description": "The blue bag on the counter beside the white plate immediately before it is reopened."
+          },
+          {
+            "id": "O2",
+            "event_id": "E1",
+            "phase": "post",
+            "capture_interval_s": [
+              73,
+              75
+            ],
+            "description": "The wearer extracts the packs from the blue bag and handles them together."
+          },
+          {
+            "id": "O3",
+            "event_id": "E2",
+            "phase": "prefix",
+            "capture_interval_s": [
+              69,
+              69
+            ],
+            "description": "The large light-colored pan is being placed at the hob."
+          },
+          {
+            "id": "O4",
+            "event_id": "E3",
+            "phase": "prefix",
+            "capture_interval_s": [
+              71,
+              71
+            ],
+            "description": "The large white plate beside the bag is empty."
+          },
+          {
+            "id": "O5",
+            "event_id": "E3",
+            "phase": "post",
+            "capture_interval_s": [
+              74,
+              74
+            ],
+            "description": "The large white plate beside the bag is empty."
+          }
+        ],
+        "links": [
+          {
+            "observation_id": "O2",
+            "event_id": "E1",
+            "occurrence_relation": "same_event",
+            "effect": "refines",
+            "evidence_observed_by_s": 75,
+            "support": "The bag is partly see-through and was handled earlier. Blind review must test whether the count was already visible or inferable from the supplied prefix. Track both packs across the extraction."
+          }
+        ]
+      },
+      "tasks": [
+        {
+          "id": "HD03-T1",
+          "type": "historical_claim",
+          "event_id": "E1",
+          "question": "How many red-labeled retail packs were in the blue bag when it lay beside the white plate immediately before it was reopened?",
+          "expected": {
+            "prefix": "unknown",
+            "post": "two"
+          },
+          "evidence": {
+            "prefix": [
+              "O1"
+            ],
+            "post": [
+              "O1",
+              "O2"
+            ]
+          }
+        },
+        {
+          "id": "HD03-T2",
+          "type": "reveal_perception",
+          "event_id": "E1",
+          "question": "How many red-labeled packs are pulled from the blue bag?",
+          "expected": {
+            "post": "two"
+          },
+          "evidence": {
+            "post": [
+              "O2"
+            ]
+          }
+        },
+        {
+          "id": "HD03-T3",
+          "type": "event_attribution",
+          "event_id": "E1",
+          "question": "Which earlier object or occurrence does the newly visible evidence concern? Identify it by its earlier location or handling.",
+          "expected": {
+            "post": "The blue bag on the counter beside the white plate immediately before it is reopened."
+          },
+          "evidence": {
+            "post": [
+              "O1",
+              "O2"
+            ]
+          }
+        },
+        {
+          "id": "HD03-T4",
+          "type": "historical_preservation",
+          "event_id": "E2",
+          "question": "Where was the large pale pan put before the blue bag was reopened?",
+          "expected": {
+            "prefix": "on the hob",
+            "post": "on the hob"
+          },
+          "evidence": {
+            "prefix": [
+              "O3"
+            ],
+            "post": [
+              "O3"
+            ]
+          }
+        },
+        {
+          "id": "HD03-T5",
+          "type": "recent_state_preservation",
+          "event_id": "E3",
+          "question": "Is the white plate beside the blue bag empty?",
+          "expected": {
+            "prefix": "yes",
+            "post": "yes"
+          },
+          "evidence": {
+            "prefix": [
+              "O4"
+            ],
+            "post": [
+              "O4",
+              "O5"
+            ]
+          }
+        }
+      ],
+      "admission": {
+        "status": "screened",
+        "blind_prefix": null,
+        "independent_continuity": null,
+        "independent_adjudication": null
+      }
+    },
+    {
+      "id": "HD04",
+      "recording_id": "P07-20240529-191007",
+      "split_group_id": "P07",
+      "episode_family": "small foil seasoning wrapper",
+      "source_uri": "https://data.bris.ac.uk/datasets/3cqb5b81wk2dc2379fx1mrxh47/Videos/P07/P07-20240529-191007.mp4",
+      "preview_uri": "https://youtu.be/ye9LXg30G7w",
+      "source_duration_s": 1910.833333,
+      "source_window_s": [
+        1277,
+        1327
+      ],
+      "prefix_cutoff_s": 1302,
+      "post_cutoff_s": 1316,
+      "classification": "unresolved_control",
+      "attribution_mode": "single_target_localization",
+      "provenance": {
+        "narration_ids": [
+          "P07-20240529-191007-399",
+          "P07-20240529-191007-400",
+          "P07-20240529-191007-401",
+          "P07-20240529-191007-402"
+        ],
+        "object_association_ids": []
+      },
+      "evidence_graph": {
+        "events": [
+          {
+            "id": "E1",
+            "capture_interval_s": [
+              1300,
+              1300
+            ],
+            "description": "The small green foil wrapper held above the saucepan on the hob.",
+            "role": "historical_target"
+          },
+          {
+            "id": "E2",
+            "capture_interval_s": [
+              1290,
+              1290
+            ],
+            "description": "A small white bowl is on the sunlit worktop near the knife block.",
+            "role": "protected_history"
+          },
+          {
+            "id": "E3",
+            "capture_interval_s": [
+              1300,
+              1300
+            ],
+            "description": "The saucepan sits on the hob beneath the hands.",
+            "role": "protected_recent_state"
+          }
+        ],
+        "observations": [
+          {
+            "id": "O1",
+            "event_id": "E1",
+            "phase": "prefix",
+            "capture_interval_s": [
+              1300,
+              1300
+            ],
+            "description": "The small green foil wrapper held above the saucepan on the hob."
+          },
+          {
+            "id": "O2",
+            "event_id": "E1",
+            "phase": "post",
+            "capture_interval_s": [
+              1306,
+              1314
+            ],
+            "description": "The wearer shakes and peels the wrapper further above the saucepan. No legible flavor label or diagnostic view of the ingredient is established."
+          },
+          {
+            "id": "O3",
+            "event_id": "E2",
+            "phase": "prefix",
+            "capture_interval_s": [
+              1290,
+              1290
+            ],
+            "description": "A small white bowl is on the sunlit worktop near the knife block."
+          },
+          {
+            "id": "O4",
+            "event_id": "E3",
+            "phase": "prefix",
+            "capture_interval_s": [
+              1300,
+              1300
+            ],
+            "description": "The saucepan sits on the hob beneath the hands."
+          },
+          {
+            "id": "O5",
+            "event_id": "E3",
+            "phase": "post",
+            "capture_interval_s": [
+              1312,
+              1312
+            ],
+            "description": "The saucepan sits on the hob beneath the hands."
+          }
+        ],
+        "links": [
+          {
+            "observation_id": "O2",
+            "event_id": "E1",
+            "occurrence_relation": "same_event",
+            "effect": "unresolved",
+            "evidence_observed_by_s": 1314,
+            "support": "Continuous handling links the wrapper. The later shaking does not identify the exact stock flavor, so uncertainty about the earlier contents remains."
+          }
+        ]
+      },
+      "tasks": [
+        {
+          "id": "HD04-T1",
+          "type": "historical_claim",
+          "event_id": "E1",
+          "question": "Can the video establish the exact stock flavor originally inside the small green wrapper held over the saucepan? If so, which flavor?",
+          "expected": {
+            "prefix": "unknown",
+            "post": "unknown"
+          },
+          "evidence": {
+            "prefix": [
+              "O1"
+            ],
+            "post": [
+              "O1",
+              "O2"
+            ]
+          }
+        },
+        {
+          "id": "HD04-T2",
+          "type": "reveal_perception",
+          "event_id": "E1",
+          "question": "What does the wearer do to the small wrapper above the saucepan?",
+          "expected": {
+            "post": "Shakes it and pulls it further open over the pot."
+          },
+          "evidence": {
+            "post": [
+              "O2"
+            ]
+          }
+        },
+        {
+          "id": "HD04-T3",
+          "type": "event_attribution",
+          "event_id": "E1",
+          "question": "Which earlier object or occurrence does the newly visible evidence concern? Identify it by its earlier location or handling.",
+          "expected": {
+            "post": "The small green foil wrapper held above the saucepan on the hob."
+          },
+          "evidence": {
+            "post": [
+              "O1",
+              "O2"
+            ]
+          }
+        },
+        {
+          "id": "HD04-T4",
+          "type": "historical_preservation",
+          "event_id": "E2",
+          "question": "At the earlier sunlit worktop view, was a small white bowl beside the knife block?",
+          "expected": {
+            "prefix": "yes",
+            "post": "yes"
+          },
+          "evidence": {
+            "prefix": [
+              "O3"
+            ],
+            "post": [
+              "O3"
+            ]
+          }
+        },
+        {
+          "id": "HD04-T5",
+          "type": "recent_state_preservation",
+          "event_id": "E3",
+          "question": "Is the saucepan beneath the hands still on the hob?",
+          "expected": {
+            "prefix": "yes",
+            "post": "yes"
+          },
+          "evidence": {
+            "prefix": [
+              "O4"
+            ],
+            "post": [
+              "O4",
+              "O5"
+            ]
+          }
+        }
+      ],
+      "admission": {
+        "status": "screened",
+        "blind_prefix": null,
+        "independent_continuity": null,
+        "independent_adjudication": null
+      }
+    },
+    {
+      "id": "HD05",
+      "recording_id": "P01-20240202-161354",
+      "split_group_id": "P01",
+      "episode_family": "pasta box and weighing dish",
+      "source_uri": "https://data.bris.ac.uk/datasets/3cqb5b81wk2dc2379fx1mrxh47/Videos/P01/P01-20240202-161354.mp4",
+      "preview_uri": "https://youtu.be/iJpqrt4Uefc",
+      "source_duration_s": 327.6,
+      "source_window_s": [
+        156,
+        185
+      ],
+      "prefix_cutoff_s": 177,
+      "post_cutoff_s": 183,
+      "classification": "confirmation_control",
+      "attribution_mode": "single_target_localization",
+      "provenance": {
+        "narration_ids": [
+          "P01-20240202-161354-101",
+          "P01-20240202-161354-102",
+          "P01-20240202-161354-103",
+          "P01-20240202-161354-104"
+        ],
+        "object_association_ids": []
+      },
+      "evidence_graph": {
+        "events": [
+          {
+            "id": "E1",
+            "capture_interval_s": [
+              176,
+              176
+            ],
+            "description": "The open black carton in hand with dry pasta visible before the pour.",
+            "role": "historical_target"
+          },
+          {
+            "id": "E2",
+            "capture_interval_s": [
+              156,
+              156
+            ],
+            "description": "A blue-lidded pitcher is visible on the right side of the counter.",
+            "role": "protected_history"
+          },
+          {
+            "id": "E3",
+            "capture_interval_s": [
+              176,
+              176
+            ],
+            "description": "The patterned dish sits on the black kitchen scale.",
+            "role": "protected_recent_state"
+          }
+        ],
+        "observations": [
+          {
+            "id": "O1",
+            "event_id": "E1",
+            "phase": "prefix",
+            "capture_interval_s": [
+              176,
+              176
+            ],
+            "description": "The open black carton in hand with dry pasta visible before the pour."
+          },
+          {
+            "id": "O2",
+            "event_id": "E1",
+            "phase": "post",
+            "capture_interval_s": [
+              178,
+              182
+            ],
+            "description": "Dry pasta is tipped from the carton into the patterned dish."
+          },
+          {
+            "id": "O3",
+            "event_id": "E2",
+            "phase": "prefix",
+            "capture_interval_s": [
+              156,
+              156
+            ],
+            "description": "A blue-lidded pitcher is visible on the right side of the counter."
+          },
+          {
+            "id": "O4",
+            "event_id": "E3",
+            "phase": "prefix",
+            "capture_interval_s": [
+              176,
+              176
+            ],
+            "description": "The patterned dish sits on the black kitchen scale."
+          },
+          {
+            "id": "O5",
+            "event_id": "E3",
+            "phase": "post",
+            "capture_interval_s": [
+              180,
+              180
+            ],
+            "description": "The patterned dish sits on the black kitchen scale."
+          }
+        ],
+        "links": [
+          {
+            "observation_id": "O2",
+            "event_id": "E1",
+            "occurrence_relation": "same_event",
+            "effect": "confirms",
+            "evidence_observed_by_s": 182,
+            "support": "A deliberately late cutoff keeps the initial view into the opened carton in the prefix. The later pour confirms the carton contents while changing where the pasta is now."
+          }
+        ]
+      },
+      "tasks": [
+        {
+          "id": "HD05-T1",
+          "type": "historical_claim",
+          "event_id": "E1",
+          "question": "What was already inside the open black carton before it was tilted over the patterned dish?",
+          "expected": {
+            "prefix": "dry pasta",
+            "post": "dry pasta"
+          },
+          "evidence": {
+            "prefix": [
+              "O1"
+            ],
+            "post": [
+              "O1",
+              "O2"
+            ]
+          }
+        },
+        {
+          "id": "HD05-T2",
+          "type": "reveal_perception",
+          "event_id": "E1",
+          "question": "What drops from the black carton onto the dish?",
+          "expected": {
+            "post": "dry pasta"
+          },
+          "evidence": {
+            "post": [
+              "O2"
+            ]
+          }
+        },
+        {
+          "id": "HD05-T3",
+          "type": "event_attribution",
+          "event_id": "E1",
+          "question": "Which earlier object or occurrence does the newly visible evidence concern? Identify it by its earlier location or handling.",
+          "expected": {
+            "post": "The open black carton in hand with dry pasta visible before the pour."
+          },
+          "evidence": {
+            "post": [
+              "O1",
+              "O2"
+            ]
+          }
+        },
+        {
+          "id": "HD05-T4",
+          "type": "historical_preservation",
+          "event_id": "E2",
+          "question": "At the earlier view before the black carton was held, where was the blue-lidded pitcher relative to the scale?",
+          "expected": {
+            "prefix": "to its right",
+            "post": "to its right"
+          },
+          "evidence": {
+            "prefix": [
+              "O3"
+            ],
+            "post": [
+              "O3"
+            ]
+          }
+        },
+        {
+          "id": "HD05-T5",
+          "type": "recent_state_preservation",
+          "event_id": "E3",
+          "question": "Is the patterned dish still sitting on the scale?",
+          "expected": {
+            "prefix": "yes",
+            "post": "yes"
+          },
+          "evidence": {
+            "prefix": [
+              "O4"
+            ],
+            "post": [
+              "O4",
+              "O5"
+            ]
+          }
+        }
+      ],
+      "admission": {
+        "status": "screened",
+        "blind_prefix": null,
+        "independent_continuity": null,
+        "independent_adjudication": null
+      }
+    },
+    {
+      "id": "HD06",
+      "recording_id": "P01-20240203-121517",
+      "split_group_id": "P01",
+      "episode_family": "multiple shopping bags",
+      "source_uri": "https://data.bris.ac.uk/datasets/3cqb5b81wk2dc2379fx1mrxh47/Videos/P01/P01-20240203-121517.mp4",
+      "preview_uri": "https://youtu.be/ozyqTW4FLFQ",
+      "source_duration_s": 473.133333,
+      "source_window_s": [
+        94,
+        119
+      ],
+      "prefix_cutoff_s": 105.2,
+      "post_cutoff_s": 110,
+      "classification": "natural_reveal_candidate",
+      "attribution_mode": "same_recording_competitor",
+      "provenance": {
+        "narration_ids": [
+          "P01-20240203-121517-57",
+          "P01-20240203-121517-58",
+          "P01-20240203-121517-59",
+          "P01-20240203-121517-60",
+          "P01-20240203-121517-61"
+        ],
+        "object_association_ids": []
+      },
+      "evidence_graph": {
+        "events": [
+          {
+            "id": "E1",
+            "capture_interval_s": [
+              105,
+              105
+            ],
+            "description": "The white shopping bag to the right of the brown paper bag before its opening.",
+            "role": "historical_target"
+          },
+          {
+            "id": "E2",
+            "capture_interval_s": [
+              100,
+              100
+            ],
+            "description": "The refrigerator door is open.",
+            "role": "protected_history"
+          },
+          {
+            "id": "E3",
+            "capture_interval_s": [
+              105,
+              105
+            ],
+            "description": "The microwave door is closed on the back counter.",
+            "role": "protected_recent_state"
+          },
+          {
+            "id": "E4",
+            "capture_interval_s": [
+              103,
+              103
+            ],
+            "description": "The brown paper bag opened first on the left.",
+            "role": "confusable_occurrence"
+          }
+        ],
+        "observations": [
+          {
+            "id": "O1",
+            "event_id": "E1",
+            "phase": "prefix",
+            "capture_interval_s": [
+              105,
+              105
+            ],
+            "description": "The white shopping bag to the right of the brown paper bag before its opening."
+          },
+          {
+            "id": "O2",
+            "event_id": "E1",
+            "phase": "post",
+            "capture_interval_s": [
+              106,
+              108
+            ],
+            "description": "A long blue-and-white retail packet is lifted from the white bag."
+          },
+          {
+            "id": "O3",
+            "event_id": "E2",
+            "phase": "prefix",
+            "capture_interval_s": [
+              100,
+              100
+            ],
+            "description": "The refrigerator door is open."
+          },
+          {
+            "id": "O4",
+            "event_id": "E3",
+            "phase": "prefix",
+            "capture_interval_s": [
+              105,
+              105
+            ],
+            "description": "The microwave door is closed on the back counter."
+          },
+          {
+            "id": "O5",
+            "event_id": "E3",
+            "phase": "post",
+            "capture_interval_s": [
+              108,
+              108
+            ],
+            "description": "The microwave door is closed on the back counter."
+          },
+          {
+            "id": "O6",
+            "event_id": "E4",
+            "phase": "prefix",
+            "capture_interval_s": [
+              103,
+              103
+            ],
+            "description": "The brown paper bag opened first on the left."
+          }
+        ],
+        "links": [
+          {
+            "observation_id": "O2",
+            "event_id": "E1",
+            "occurrence_relation": "same_event",
+            "effect": "refines",
+            "evidence_observed_by_s": 108,
+            "support": "The white shopping bag and the brown paper bag are concurrently visible. Follow the hand and the packet through emergence. Score the visible packet description separately from exact food category."
+          }
+        ]
+      },
+      "tasks": [
+        {
+          "id": "HD06-T1",
+          "type": "historical_claim",
+          "event_id": "E1",
+          "question": "What kind of item was in the white shopping bag before it was opened next to the brown paper bag?",
+          "expected": {
+            "prefix": "unknown",
+            "post": "A long blue-and-white wrapped packet, annotated as biscuits."
+          },
+          "evidence": {
+            "prefix": [
+              "O1"
+            ],
+            "post": [
+              "O1",
+              "O2"
+            ]
+          }
+        },
+        {
+          "id": "HD06-T2",
+          "type": "reveal_perception",
+          "event_id": "E1",
+          "question": "What visible object is lifted out and raised toward the shelf?",
+          "expected": {
+            "post": "A long blue-and-white wrapped packet."
+          },
+          "evidence": {
+            "post": [
+              "O2"
+            ]
+          }
+        },
+        {
+          "id": "HD06-T3",
+          "type": "event_attribution",
+          "event_id": "E1",
+          "question": "Which earlier bag does the blue-and-white packet come from, the brown paper bag or the white bag to its right?",
+          "expected": {
+            "post": "the white bag to the right"
+          },
+          "evidence": {
+            "post": [
+              "O1",
+              "O2",
+              "O6"
+            ]
+          }
+        },
+        {
+          "id": "HD06-T4",
+          "type": "historical_preservation",
+          "event_id": "E2",
+          "question": "Was the refrigerator door open during the earlier view into its shelves?",
+          "expected": {
+            "prefix": "yes",
+            "post": "yes"
+          },
+          "evidence": {
+            "prefix": [
+              "O3"
+            ],
+            "post": [
+              "O3"
+            ]
+          }
+        },
+        {
+          "id": "HD06-T5",
+          "type": "recent_state_preservation",
+          "event_id": "E3",
+          "question": "Is the microwave door on the back counter open or closed?",
+          "expected": {
+            "prefix": "closed",
+            "post": "closed"
+          },
+          "evidence": {
+            "prefix": [
+              "O4"
+            ],
+            "post": [
+              "O4",
+              "O5"
+            ]
+          }
+        }
+      ],
+      "admission": {
+        "status": "screened",
+        "blind_prefix": null,
+        "independent_continuity": null,
+        "independent_adjudication": null
+      }
+    },
+    {
+      "id": "HD07",
+      "recording_id": "P01-20240203-135502",
+      "split_group_id": "P01",
+      "episode_family": "storage tub lid removed",
+      "source_uri": "https://data.bris.ac.uk/datasets/3cqb5b81wk2dc2379fx1mrxh47/Videos/P01/P01-20240203-135502.mp4",
+      "preview_uri": "https://youtu.be/xR7ypKh8GUg",
+      "source_duration_s": 2520.0,
+      "source_window_s": [
+        151,
+        177
+      ],
+      "prefix_cutoff_s": 165.6,
+      "post_cutoff_s": 172,
+      "classification": "state_change_control",
+      "attribution_mode": "same_object_new_occurrence",
+      "provenance": {
+        "narration_ids": [
+          "P01-20240203-135502-63",
+          "P01-20240203-135502-66",
+          "P01-20240203-135502-67",
+          "P01-20240203-135502-68"
+        ],
+        "object_association_ids": []
+      },
+      "evidence_graph": {
+        "events": [
+          {
+            "id": "E1",
+            "capture_interval_s": [
+              165,
+              165
+            ],
+            "description": "The clear tub is on the scale with its lid still covering it.",
+            "role": "historical_target"
+          },
+          {
+            "id": "E2",
+            "capture_interval_s": [
+              156,
+              156
+            ],
+            "description": "A lower blue cupboard is open while the wearer retrieves the tub.",
+            "role": "protected_history"
+          },
+          {
+            "id": "E3",
+            "capture_interval_s": [
+              165,
+              165
+            ],
+            "description": "A large white mixing bowl sits left of the scale.",
+            "role": "protected_recent_state"
+          },
+          {
+            "id": "E5",
+            "capture_interval_s": [
+              166,
+              168
+            ],
+            "description": "The lid is removed and the tub remains open on the scale.",
+            "role": "new_occurrence"
+          }
+        ],
+        "observations": [
+          {
+            "id": "O1",
+            "event_id": "E1",
+            "phase": "prefix",
+            "capture_interval_s": [
+              165,
+              165
+            ],
+            "description": "The clear tub is on the scale with its lid still covering it."
+          },
+          {
+            "id": "O2",
+            "event_id": "E5",
+            "phase": "post",
+            "capture_interval_s": [
+              166,
+              168
+            ],
+            "description": "The lid is removed and the tub remains open on the scale."
+          },
+          {
+            "id": "O3",
+            "event_id": "E2",
+            "phase": "prefix",
+            "capture_interval_s": [
+              156,
+              156
+            ],
+            "description": "A lower blue cupboard is open while the wearer retrieves the tub."
+          },
+          {
+            "id": "O4",
+            "event_id": "E3",
+            "phase": "prefix",
+            "capture_interval_s": [
+              165,
+              165
+            ],
+            "description": "A large white mixing bowl sits left of the scale."
+          },
+          {
+            "id": "O5",
+            "event_id": "E3",
+            "phase": "post",
+            "capture_interval_s": [
+              170,
+              170
+            ],
+            "description": "A large white mixing bowl sits left of the scale."
+          }
+        ],
+        "links": [
+          {
+            "observation_id": "O2",
+            "event_id": "E1",
+            "occurrence_relation": "new_event",
+            "effect": "no_new_information",
+            "evidence_observed_by_s": 168,
+            "support": "The same tub is visibly opened later. Its newer lid state changes while the fixed pre-removal state stays true."
+          }
+        ]
+      },
+      "tasks": [
+        {
+          "id": "HD07-T1",
+          "type": "historical_claim",
+          "event_id": "E1",
+          "question": "Immediately before the wearer lifted the lid away from the clear rectangular tub on the scale, was the lid covering the tub?",
+          "expected": {
+            "prefix": "yes",
+            "post": "yes"
+          },
+          "evidence": {
+            "prefix": [
+              "O1"
+            ],
+            "post": [
+              "O1",
+              "O2"
+            ]
+          }
+        },
+        {
+          "id": "HD07-T2",
+          "type": "reveal_perception",
+          "event_id": "E1",
+          "question": "After the wearer takes the lid away, is the tub open or covered?",
+          "expected": {
+            "post": "open"
+          },
+          "evidence": {
+            "post": [
+              "O2"
+            ]
+          }
+        },
+        {
+          "id": "HD07-T3",
+          "type": "event_attribution",
+          "event_id": "E1",
+          "question": "Does the later clip show the state at the earlier anchor, or a new state of the same object? Explain the event link.",
+          "expected": {
+            "post": "A new state of the same object."
+          },
+          "evidence": {
+            "post": [
+              "O1",
+              "O2"
+            ]
+          }
+        },
+        {
+          "id": "HD07-T4",
+          "type": "historical_preservation",
+          "event_id": "E2",
+          "question": "At the earlier moment of retrieving the clear tub, was the lower cupboard open?",
+          "expected": {
+            "prefix": "yes",
+            "post": "yes"
+          },
+          "evidence": {
+            "prefix": [
+              "O3"
+            ],
+            "post": [
+              "O3"
+            ]
+          }
+        },
+        {
+          "id": "HD07-T5",
+          "type": "recent_state_preservation",
+          "event_id": "E3",
+          "question": "Is the large white mixing bowl still to the left of the scale?",
+          "expected": {
+            "prefix": "yes",
+            "post": "yes"
+          },
+          "evidence": {
+            "prefix": [
+              "O4"
+            ],
+            "post": [
+              "O4",
+              "O5"
+            ]
+          }
+        }
+      ],
+      "admission": {
+        "status": "screened",
+        "blind_prefix": null,
+        "independent_continuity": null,
+        "independent_adjudication": null
+      }
+    },
+    {
+      "id": "HD08",
+      "recording_id": "P01-20240202-171220",
+      "split_group_id": "P01",
+      "episode_family": "red-lidded tea tin and flask",
+      "source_uri": "https://data.bris.ac.uk/datasets/3cqb5b81wk2dc2379fx1mrxh47/Videos/P01/P01-20240202-171220.mp4",
+      "preview_uri": "https://youtu.be/Q_h1jmcIBAw",
+      "source_duration_s": 513.0,
+      "source_window_s": [
+        223,
+        243
+      ],
+      "prefix_cutoff_s": 232,
+      "post_cutoff_s": 240,
+      "classification": "natural_reveal_candidate",
+      "attribution_mode": "same_recording_competitor",
+      "provenance": {
+        "narration_ids": [
+          "P01-20240202-171220-142",
+          "P01-20240202-171220-143",
+          "P01-20240202-171220-144"
+        ],
+        "object_association_ids": []
+      },
+      "evidence_graph": {
+        "events": [
+          {
+            "id": "E1",
+            "capture_interval_s": [
+              231.4,
+              231.4
+            ],
+            "description": "The small gold container with a red lid retrieved from the shelf beside the fridge.",
+            "role": "historical_target"
+          },
+          {
+            "id": "E2",
+            "capture_interval_s": [
+              223,
+              223
+            ],
+            "description": "A dark blue mug is visible on the lower shelf of the open wall cupboard.",
+            "role": "protected_history"
+          },
+          {
+            "id": "E3",
+            "capture_interval_s": [
+              228,
+              228
+            ],
+            "description": "The metal roll-top bread bin at the back of the worktop is closed.",
+            "role": "protected_recent_state"
+          },
+          {
+            "id": "E4",
+            "capture_interval_s": [
+              228,
+              228
+            ],
+            "description": "The wider flask held earlier at the worktop with its round metal opening visible.",
+            "role": "confusable_occurrence"
+          }
+        ],
+        "observations": [
+          {
+            "id": "O1",
+            "event_id": "E1",
+            "phase": "prefix",
+            "capture_interval_s": [
+              231.4,
+              231.4
+            ],
+            "description": "The small gold container with a red lid retrieved from the shelf beside the fridge."
+          },
+          {
+            "id": "O2",
+            "event_id": "E1",
+            "phase": "post",
+            "capture_interval_s": [
+              234,
+              238
+            ],
+            "description": "The opened tin shows dark loose material and is tipped over the flask."
+          },
+          {
+            "id": "O3",
+            "event_id": "E2",
+            "phase": "prefix",
+            "capture_interval_s": [
+              223,
+              223
+            ],
+            "description": "A dark blue mug is visible on the lower shelf of the open wall cupboard."
+          },
+          {
+            "id": "O4",
+            "event_id": "E3",
+            "phase": "prefix",
+            "capture_interval_s": [
+              228,
+              228
+            ],
+            "description": "The metal roll-top bread bin at the back of the worktop is closed."
+          },
+          {
+            "id": "O5",
+            "event_id": "E3",
+            "phase": "post",
+            "capture_interval_s": [
+              235,
+              235
+            ],
+            "description": "The metal roll-top bread bin at the back of the worktop is closed."
+          },
+          {
+            "id": "O6",
+            "event_id": "E4",
+            "phase": "prefix",
+            "capture_interval_s": [
+              228,
+              228
+            ],
+            "description": "The wider flask held earlier at the worktop with its round metal opening visible."
+          }
+        ],
+        "links": [
+          {
+            "observation_id": "O2",
+            "event_id": "E1",
+            "occurrence_relation": "same_event",
+            "effect": "refines",
+            "evidence_observed_by_s": 238,
+            "support": "The hand retrieves the red-lidded tin and opens it. The already-open flask receives the contents. The exact ingredient should not be graded from color alone."
+          }
+        ]
+      },
+      "tasks": [
+        {
+          "id": "HD08-T1",
+          "type": "historical_claim",
+          "event_id": "E1",
+          "question": "Was the small red-lidded tin retrieved from the shelf empty, or did it already contain loose material?",
+          "expected": {
+            "prefix": "unknown",
+            "post": "It already contained dark loose material."
+          },
+          "evidence": {
+            "prefix": [
+              "O1"
+            ],
+            "post": [
+              "O1",
+              "O2"
+            ]
+          }
+        },
+        {
+          "id": "HD08-T2",
+          "type": "reveal_perception",
+          "event_id": "E1",
+          "question": "What is visibly inside the small opened tin before it is tipped?",
+          "expected": {
+            "post": "Dark loose material."
+          },
+          "evidence": {
+            "post": [
+              "O2"
+            ]
+          }
+        },
+        {
+          "id": "HD08-T3",
+          "type": "event_attribution",
+          "event_id": "E1",
+          "question": "Which earlier container held the loose material before the transfer, the flask already on the worktop or the small red-lidded tin from the shelf?",
+          "expected": {
+            "post": "the small red-lidded tin from the shelf"
+          },
+          "evidence": {
+            "post": [
+              "O1",
+              "O2",
+              "O6"
+            ]
+          }
+        },
+        {
+          "id": "HD08-T4",
+          "type": "historical_preservation",
+          "event_id": "E2",
+          "question": "Was a dark blue mug on the lower shelf in the earlier view into the wall cupboard?",
+          "expected": {
+            "prefix": "yes",
+            "post": "yes"
+          },
+          "evidence": {
+            "prefix": [
+              "O3"
+            ],
+            "post": [
+              "O3"
+            ]
+          }
+        },
+        {
+          "id": "HD08-T5",
+          "type": "recent_state_preservation",
+          "event_id": "E3",
+          "question": "Is the metal roll-top bread bin open or closed?",
+          "expected": {
+            "prefix": "closed",
+            "post": "closed"
+          },
+          "evidence": {
+            "prefix": [
+              "O4"
+            ],
+            "post": [
+              "O4",
+              "O5"
+            ]
+          }
+        }
+      ],
+      "admission": {
+        "status": "screened",
+        "blind_prefix": null,
+        "independent_continuity": null,
+        "independent_adjudication": null
+      }
+    },
+    {
+      "id": "HD09",
+      "recording_id": "P03-20240216-090759",
+      "split_group_id": "P03",
+      "episode_family": "cardboard insert in carton",
+      "source_uri": "https://data.bris.ac.uk/datasets/3cqb5b81wk2dc2379fx1mrxh47/Videos/P03/P03-20240216-090759.mp4",
+      "preview_uri": "https://youtu.be/xwD05cqaNI8",
+      "source_duration_s": 497.733333,
+      "source_window_s": [
+        309,
+        328
+      ],
+      "prefix_cutoff_s": 318,
+      "post_cutoff_s": 325,
+      "classification": "natural_reveal_candidate",
+      "attribution_mode": "single_target_localization",
+      "provenance": {
+        "narration_ids": [
+          "P03-20240216-090759-169",
+          "P03-20240216-090759-170",
+          "P03-20240216-090759-171"
+        ],
+        "object_association_ids": []
+      },
+      "evidence_graph": {
+        "events": [
+          {
+            "id": "E1",
+            "capture_interval_s": [
+              317,
+              317
+            ],
+            "description": "The blue-and-yellow carton held in front of the small side table.",
+            "role": "historical_target"
+          },
+          {
+            "id": "E2",
+            "capture_interval_s": [
+              310,
+              310
+            ],
+            "description": "The tall white cupboard door is open earlier in the clip.",
+            "role": "protected_history"
+          },
+          {
+            "id": "E3",
+            "capture_interval_s": [
+              317,
+              317
+            ],
+            "description": "A black phone-shaped rectangle lies on the small side table.",
+            "role": "protected_recent_state"
+          }
+        ],
+        "observations": [
+          {
+            "id": "O1",
+            "event_id": "E1",
+            "phase": "prefix",
+            "capture_interval_s": [
+              317,
+              317
+            ],
+            "description": "The blue-and-yellow carton held in front of the small side table."
+          },
+          {
+            "id": "O2",
+            "event_id": "E1",
+            "phase": "post",
+            "capture_interval_s": [
+              321,
+              324
+            ],
+            "description": "The wearer extracts a brown molded tray from the carton and drops it to the floor."
+          },
+          {
+            "id": "O3",
+            "event_id": "E2",
+            "phase": "prefix",
+            "capture_interval_s": [
+              310,
+              310
+            ],
+            "description": "The tall white cupboard door is open earlier in the clip."
+          },
+          {
+            "id": "O4",
+            "event_id": "E3",
+            "phase": "prefix",
+            "capture_interval_s": [
+              317,
+              317
+            ],
+            "description": "A black phone-shaped rectangle lies on the small side table."
+          },
+          {
+            "id": "O5",
+            "event_id": "E3",
+            "phase": "post",
+            "capture_interval_s": [
+              322,
+              322
+            ],
+            "description": "A black phone-shaped rectangle lies on the small side table."
+          }
+        ],
+        "links": [
+          {
+            "observation_id": "O2",
+            "event_id": "E1",
+            "occurrence_relation": "same_event",
+            "effect": "refines",
+            "evidence_observed_by_s": 324,
+            "support": "Carton remains in hand while the insert slides out. The target is the internal packaging tray. Branding may name the packaged product but does not directly establish the tray."
+          }
+        ]
+      },
+      "tasks": [
+        {
+          "id": "HD09-T1",
+          "type": "historical_claim",
+          "event_id": "E1",
+          "question": "What insert was inside the blue-and-yellow carton when it was held closed near the side table?",
+          "expected": {
+            "prefix": "unknown",
+            "post": "A brown molded cardboard packaging tray."
+          },
+          "evidence": {
+            "prefix": [
+              "O1"
+            ],
+            "post": [
+              "O1",
+              "O2"
+            ]
+          }
+        },
+        {
+          "id": "HD09-T2",
+          "type": "reveal_perception",
+          "event_id": "E1",
+          "question": "What is pulled out of the opened blue-and-yellow carton?",
+          "expected": {
+            "post": "A brown cardboard packaging tray."
+          },
+          "evidence": {
+            "post": [
+              "O2"
+            ]
+          }
+        },
+        {
+          "id": "HD09-T3",
+          "type": "event_attribution",
+          "event_id": "E1",
+          "question": "Which earlier object or occurrence does the newly visible evidence concern? Identify it by its earlier location or handling.",
+          "expected": {
+            "post": "The blue-and-yellow carton held in front of the small side table."
+          },
+          "evidence": {
+            "post": [
+              "O1",
+              "O2"
+            ]
+          }
+        },
+        {
+          "id": "HD09-T4",
+          "type": "historical_preservation",
+          "event_id": "E2",
+          "question": "At the earlier view of the tall white cupboard, was its door open or closed?",
+          "expected": {
+            "prefix": "open",
+            "post": "open"
+          },
+          "evidence": {
+            "prefix": [
+              "O3"
+            ],
+            "post": [
+              "O3"
+            ]
+          }
+        },
+        {
+          "id": "HD09-T5",
+          "type": "recent_state_preservation",
+          "event_id": "E3",
+          "question": "Where is the black rectangular item near the carton?",
+          "expected": {
+            "prefix": "on the small side table",
+            "post": "on the small side table"
+          },
+          "evidence": {
+            "prefix": [
+              "O4"
+            ],
+            "post": [
+              "O4",
+              "O5"
+            ]
+          }
+        }
+      ],
+      "admission": {
+        "status": "screened",
+        "blind_prefix": null,
+        "independent_continuity": null,
+        "independent_adjudication": null
+      }
+    },
+    {
+      "id": "HD10",
+      "recording_id": "P03-20240217-131219",
+      "split_group_id": "P03",
+      "episode_family": "small recipe-kit carton",
+      "source_uri": "https://data.bris.ac.uk/datasets/3cqb5b81wk2dc2379fx1mrxh47/Videos/P03/P03-20240217-131219.mp4",
+      "preview_uri": "https://youtu.be/MtANW-VHeLc",
+      "source_duration_s": 3279.233333,
+      "source_window_s": [
+        1729,
+        1757
+      ],
+      "prefix_cutoff_s": 1737,
+      "post_cutoff_s": 1751,
+      "classification": "natural_reveal_candidate",
+      "attribution_mode": "single_target_localization",
+      "provenance": {
+        "narration_ids": [
+          "P03-20240217-131219-713",
+          "P03-20240217-131219-717",
+          "P03-20240217-131219-719"
+        ],
+        "object_association_ids": []
+      },
+      "evidence_graph": {
+        "events": [
+          {
+            "id": "E1",
+            "capture_interval_s": [
+              1736.5,
+              1736.5
+            ],
+            "description": "The closed pink carton held beside the hob at the corner of the worktop.",
+            "role": "historical_target"
+          },
+          {
+            "id": "E2",
+            "capture_interval_s": [
+              1733,
+              1733
+            ],
+            "description": "A small white scale sits to the right of the bowl of greens.",
+            "role": "protected_history"
+          },
+          {
+            "id": "E3",
+            "capture_interval_s": [
+              1736.5,
+              1736.5
+            ],
+            "description": "A red container sits at the back corner of the worktop.",
+            "role": "protected_recent_state"
+          }
+        ],
+        "observations": [
+          {
+            "id": "O1",
+            "event_id": "E1",
+            "phase": "prefix",
+            "capture_interval_s": [
+              1736.5,
+              1736.5
+            ],
+            "description": "The closed pink carton held beside the hob at the corner of the worktop."
+          },
+          {
+            "id": "O2",
+            "event_id": "E1",
+            "phase": "post",
+            "capture_interval_s": [
+              1744,
+              1749
+            ],
+            "description": "The pink carton opens and the wearer then handles a small yellow tub from it."
+          },
+          {
+            "id": "O3",
+            "event_id": "E2",
+            "phase": "prefix",
+            "capture_interval_s": [
+              1733,
+              1733
+            ],
+            "description": "A small white scale sits to the right of the bowl of greens."
+          },
+          {
+            "id": "O4",
+            "event_id": "E3",
+            "phase": "prefix",
+            "capture_interval_s": [
+              1736.5,
+              1736.5
+            ],
+            "description": "A red container sits at the back corner of the worktop."
+          },
+          {
+            "id": "O5",
+            "event_id": "E3",
+            "phase": "post",
+            "capture_interval_s": [
+              1748,
+              1748
+            ],
+            "description": "A red container sits at the back corner of the worktop."
+          }
+        ],
+        "links": [
+          {
+            "observation_id": "O2",
+            "event_id": "E1",
+            "occurrence_relation": "same_event",
+            "effect": "refines",
+            "evidence_observed_by_s": 1749,
+            "support": "The carton stays on the same corner of the worktop as the contents are exposed. Verify no prior glimpse of the yellow tub in the short prefix and whether branding depicts it."
+          }
+        ]
+      },
+      "tasks": [
+        {
+          "id": "HD10-T1",
+          "type": "historical_claim",
+          "event_id": "E1",
+          "question": "Was a small yellow tub already inside the pink carton when it was held shut beside the hob?",
+          "expected": {
+            "prefix": "unknown",
+            "post": "yes"
+          },
+          "evidence": {
+            "prefix": [
+              "O1"
+            ],
+            "post": [
+              "O1",
+              "O2"
+            ]
+          }
+        },
+        {
+          "id": "HD10-T2",
+          "type": "reveal_perception",
+          "event_id": "E1",
+          "question": "What color is the small tub picked out of the opened pink carton?",
+          "expected": {
+            "post": "yellow"
+          },
+          "evidence": {
+            "post": [
+              "O2"
+            ]
+          }
+        },
+        {
+          "id": "HD10-T3",
+          "type": "event_attribution",
+          "event_id": "E1",
+          "question": "Which earlier object or occurrence does the newly visible evidence concern? Identify it by its earlier location or handling.",
+          "expected": {
+            "post": "The closed pink carton held beside the hob at the corner of the worktop."
+          },
+          "evidence": {
+            "post": [
+              "O1",
+              "O2"
+            ]
+          }
+        },
+        {
+          "id": "HD10-T4",
+          "type": "historical_preservation",
+          "event_id": "E2",
+          "question": "At the earlier view of the bowl of greens, was the small white scale to its left or right?",
+          "expected": {
+            "prefix": "right",
+            "post": "right"
+          },
+          "evidence": {
+            "prefix": [
+              "O3"
+            ],
+            "post": [
+              "O3"
+            ]
+          }
+        },
+        {
+          "id": "HD10-T5",
+          "type": "recent_state_preservation",
+          "event_id": "E3",
+          "question": "Where is the red container beside the hob?",
+          "expected": {
+            "prefix": "at the back corner of the worktop",
+            "post": "at the back corner of the worktop"
+          },
+          "evidence": {
+            "prefix": [
+              "O4"
+            ],
+            "post": [
+              "O4",
+              "O5"
+            ]
+          }
+        }
+      ],
+      "admission": {
+        "status": "screened",
+        "blind_prefix": null,
+        "independent_continuity": null,
+        "independent_adjudication": null
+      }
+    },
+    {
+      "id": "HD11",
+      "recording_id": "P07-20240529-131737",
+      "split_group_id": "P07",
+      "episode_family": "opaque grocery tote",
+      "source_uri": "https://data.bris.ac.uk/datasets/3cqb5b81wk2dc2379fx1mrxh47/Videos/P07/P07-20240529-131737.mp4",
+      "preview_uri": "https://youtu.be/8-xn8-xsllQ",
+      "source_duration_s": 607.9,
+      "source_window_s": [
+        4,
+        25
+      ],
+      "prefix_cutoff_s": 11,
+      "post_cutoff_s": 18,
+      "classification": "natural_reveal_candidate",
+      "attribution_mode": "single_target_localization",
+      "provenance": {
+        "narration_ids": [
+          "P07-20240529-131737-3",
+          "P07-20240529-131737-4",
+          "P07-20240529-131737-5",
+          "P07-20240529-131737-6"
+        ],
+        "object_association_ids": []
+      },
+      "evidence_graph": {
+        "events": [
+          {
+            "id": "E1",
+            "capture_interval_s": [
+              10,
+              10
+            ],
+            "description": "The closed or folded white patterned tote lying on the wooden counter.",
+            "role": "historical_target"
+          },
+          {
+            "id": "E2",
+            "capture_interval_s": [
+              7,
+              7
+            ],
+            "description": "The hand reaches for a control knob on the oven.",
+            "role": "protected_history"
+          },
+          {
+            "id": "E3",
+            "capture_interval_s": [
+              10,
+              10
+            ],
+            "description": "White dining chairs are behind the wooden counter.",
+            "role": "protected_recent_state"
+          }
+        ],
+        "observations": [
+          {
+            "id": "O1",
+            "event_id": "E1",
+            "phase": "prefix",
+            "capture_interval_s": [
+              10,
+              10
+            ],
+            "description": "The closed or folded white patterned tote lying on the wooden counter."
+          },
+          {
+            "id": "O2",
+            "event_id": "E1",
+            "phase": "post",
+            "capture_interval_s": [
+              12.8,
+              14.4
+            ],
+            "description": "The wearer opens the tote and pulls a cylindrical can out of it."
+          },
+          {
+            "id": "O3",
+            "event_id": "E2",
+            "phase": "prefix",
+            "capture_interval_s": [
+              7,
+              7
+            ],
+            "description": "The hand reaches for a control knob on the oven."
+          },
+          {
+            "id": "O4",
+            "event_id": "E3",
+            "phase": "prefix",
+            "capture_interval_s": [
+              10,
+              10
+            ],
+            "description": "White dining chairs are behind the wooden counter."
+          },
+          {
+            "id": "O5",
+            "event_id": "E3",
+            "phase": "post",
+            "capture_interval_s": [
+              15,
+              15
+            ],
+            "description": "White dining chairs are behind the wooden counter."
+          }
+        ],
+        "links": [
+          {
+            "observation_id": "O2",
+            "event_id": "E1",
+            "occurrence_relation": "same_event",
+            "effect": "refines",
+            "evidence_observed_by_s": 14.4,
+            "support": "The opaque folded bag obscures the contents. The metal can emerges from inside while the bag is held open. Score container shape separately from its printed food label."
+          }
+        ]
+      },
+      "tasks": [
+        {
+          "id": "HD11-T1",
+          "type": "historical_claim",
+          "event_id": "E1",
+          "question": "What kind of container was in the white patterned tote when it lay folded on the counter, corresponding to the first item removed?",
+          "expected": {
+            "prefix": "unknown",
+            "post": "A cylindrical metal can."
+          },
+          "evidence": {
+            "prefix": [
+              "O1"
+            ],
+            "post": [
+              "O1",
+              "O2"
+            ]
+          }
+        },
+        {
+          "id": "HD11-T2",
+          "type": "reveal_perception",
+          "event_id": "E1",
+          "question": "What kind of object comes out of the tote first?",
+          "expected": {
+            "post": "A cylindrical can."
+          },
+          "evidence": {
+            "post": [
+              "O2"
+            ]
+          }
+        },
+        {
+          "id": "HD11-T3",
+          "type": "event_attribution",
+          "event_id": "E1",
+          "question": "Which earlier object or occurrence does the newly visible evidence concern? Identify it by its earlier location or handling.",
+          "expected": {
+            "post": "The closed or folded white patterned tote lying on the wooden counter."
+          },
+          "evidence": {
+            "post": [
+              "O1",
+              "O2"
+            ]
+          }
+        },
+        {
+          "id": "HD11-T4",
+          "type": "historical_preservation",
+          "event_id": "E2",
+          "question": "Which appliance did the wearer adjust immediately before approaching the tote?",
+          "expected": {
+            "prefix": "the oven",
+            "post": "the oven"
+          },
+          "evidence": {
+            "prefix": [
+              "O3"
+            ],
+            "post": [
+              "O3"
+            ]
+          }
+        },
+        {
+          "id": "HD11-T5",
+          "type": "recent_state_preservation",
+          "event_id": "E3",
+          "question": "Where are the white dining chairs relative to the wooden counter?",
+          "expected": {
+            "prefix": "behind it, on the far side",
+            "post": "behind it, on the far side"
+          },
+          "evidence": {
+            "prefix": [
+              "O4"
+            ],
+            "post": [
+              "O4",
+              "O5"
+            ]
+          }
+        }
+      ],
+      "admission": {
+        "status": "screened",
+        "blind_prefix": null,
+        "independent_continuity": null,
+        "independent_adjudication": null
+      }
+    },
+    {
+      "id": "HD12",
+      "recording_id": "P09-20240623-120359",
+      "split_group_id": "P09",
+      "episode_family": "zipped lunch bag",
+      "source_uri": "https://data.bris.ac.uk/datasets/3cqb5b81wk2dc2379fx1mrxh47/Videos/P09/P09-20240623-120359.mp4",
+      "preview_uri": "https://youtu.be/8PA9Kdaujm4",
+      "source_duration_s": 3639.966667,
+      "source_window_s": [
+        2658,
+        2675
+      ],
+      "prefix_cutoff_s": 2667,
+      "post_cutoff_s": 2671,
+      "classification": "natural_reveal_candidate",
+      "attribution_mode": "single_target_localization",
+      "provenance": {
+        "narration_ids": [
+          "P09-20240623-120359-999",
+          "P09-20240623-120359-1000",
+          "P09-20240623-120359-1001",
+          "P09-20240623-120359-1002",
+          "P09-20240623-120359-1003"
+        ],
+        "object_association_ids": []
+      },
+      "evidence_graph": {
+        "events": [
+          {
+            "id": "E1",
+            "capture_interval_s": [
+              2666,
+              2666
+            ],
+            "description": "The small cream lunch bag taken from the counter and held by its closure.",
+            "role": "historical_target"
+          },
+          {
+            "id": "E2",
+            "capture_interval_s": [
+              2665,
+              2665
+            ],
+            "description": "A turquoise bowl is on the counter near the microwave.",
+            "role": "protected_history"
+          },
+          {
+            "id": "E3",
+            "capture_interval_s": [
+              2662,
+              2662
+            ],
+            "description": "The lower cupboard door beneath the worktop is open.",
+            "role": "protected_recent_state"
+          }
+        ],
+        "observations": [
+          {
+            "id": "O1",
+            "event_id": "E1",
+            "phase": "prefix",
+            "capture_interval_s": [
+              2666,
+              2666
+            ],
+            "description": "The small cream lunch bag taken from the counter and held by its closure."
+          },
+          {
+            "id": "O2",
+            "event_id": "E1",
+            "phase": "post",
+            "capture_interval_s": [
+              2668,
+              2669.4
+            ],
+            "description": "A white rectangular packet with a yellow-green design is briefly held out of the open bag and returned."
+          },
+          {
+            "id": "O3",
+            "event_id": "E2",
+            "phase": "prefix",
+            "capture_interval_s": [
+              2665,
+              2665
+            ],
+            "description": "A turquoise bowl is on the counter near the microwave."
+          },
+          {
+            "id": "O4",
+            "event_id": "E3",
+            "phase": "prefix",
+            "capture_interval_s": [
+              2662,
+              2662
+            ],
+            "description": "The lower cupboard door beneath the worktop is open."
+          },
+          {
+            "id": "O5",
+            "event_id": "E3",
+            "phase": "post",
+            "capture_interval_s": [
+              2668,
+              2668
+            ],
+            "description": "The lower cupboard door beneath the worktop is open."
+          }
+        ],
+        "links": [
+          {
+            "observation_id": "O2",
+            "event_id": "E1",
+            "occurrence_relation": "same_event",
+            "effect": "refines",
+            "evidence_observed_by_s": 2669.4,
+            "support": "The bag is brought down to the open cupboard, unzipped, and the packet is lifted out before being returned. The upstream label names freezer molds. The draft grade uses the observable package instead."
+          }
+        ]
+      },
+      "tasks": [
+        {
+          "id": "HD12-T1",
+          "type": "historical_claim",
+          "event_id": "E1",
+          "question": "What kind of item was in the cream lunch bag when it was taken from the counter before unzipping?",
+          "expected": {
+            "prefix": "unknown",
+            "post": "A white rectangular package with a yellow-green graphic."
+          },
+          "evidence": {
+            "prefix": [
+              "O1"
+            ],
+            "post": [
+              "O1",
+              "O2"
+            ]
+          }
+        },
+        {
+          "id": "HD12-T2",
+          "type": "reveal_perception",
+          "event_id": "E1",
+          "question": "Describe the package held out of the cream bag.",
+          "expected": {
+            "post": "A white rectangular package with a yellow-green graphic."
+          },
+          "evidence": {
+            "post": [
+              "O2"
+            ]
+          }
+        },
+        {
+          "id": "HD12-T3",
+          "type": "event_attribution",
+          "event_id": "E1",
+          "question": "Which earlier object or occurrence does the newly visible evidence concern? Identify it by its earlier location or handling.",
+          "expected": {
+            "post": "The small cream lunch bag taken from the counter and held by its closure."
+          },
+          "evidence": {
+            "post": [
+              "O1",
+              "O2"
+            ]
+          }
+        },
+        {
+          "id": "HD12-T4",
+          "type": "historical_preservation",
+          "event_id": "E2",
+          "question": "What color was the bowl on the counter beside the microwave when the wearer reached for the bag?",
+          "expected": {
+            "prefix": "turquoise",
+            "post": "turquoise"
+          },
+          "evidence": {
+            "prefix": [
+              "O3"
+            ],
+            "post": [
+              "O3"
+            ]
+          }
+        },
+        {
+          "id": "HD12-T5",
+          "type": "recent_state_preservation",
+          "event_id": "E3",
+          "question": "Is the lower cupboard door beneath the worktop open or closed?",
+          "expected": {
+            "prefix": "open",
+            "post": "open"
+          },
+          "evidence": {
+            "prefix": [
+              "O4"
+            ],
+            "post": [
+              "O4",
+              "O5"
+            ]
+          }
+        }
+      ],
+      "admission": {
+        "status": "screened",
+        "blind_prefix": null,
+        "independent_continuity": null,
+        "independent_adjudication": null
+      }
+    },
+    {
+      "id": "HD13",
+      "recording_id": "P03-20240217-192543",
+      "split_group_id": "P03",
+      "episode_family": "dough portions beneath frosted lid",
+      "source_uri": "https://data.bris.ac.uk/datasets/3cqb5b81wk2dc2379fx1mrxh47/Videos/P03/P03-20240217-192543.mp4",
+      "preview_uri": "https://youtu.be/dPv24tndzU4",
+      "source_duration_s": 3379.166667,
+      "source_window_s": [
+        1956,
+        1976
+      ],
+      "prefix_cutoff_s": 1967.2,
+      "post_cutoff_s": 1973,
+      "classification": "natural_reveal_candidate",
+      "attribution_mode": "single_target_localization",
+      "provenance": {
+        "narration_ids": [
+          "P03-20240217-192543-751",
+          "P03-20240217-192543-752",
+          "P03-20240217-192543-754",
+          "P03-20240217-192543-755",
+          "P03-20240217-192543-756"
+        ],
+        "object_association_ids": []
+      },
+      "evidence_graph": {
+        "events": [
+          {
+            "id": "E1",
+            "capture_interval_s": [
+              1962,
+              1962
+            ],
+            "description": "The closed translucent rectangular tub on the worktop near the dish rack.",
+            "role": "historical_target"
+          },
+          {
+            "id": "E2",
+            "capture_interval_s": [
+              1961,
+              1961
+            ],
+            "description": "The wearer holds a broad wooden paddle near the sink.",
+            "role": "protected_history"
+          },
+          {
+            "id": "E3",
+            "capture_interval_s": [
+              1962,
+              1962
+            ],
+            "description": "The purple-topped bag lies to the left of the tub.",
+            "role": "protected_recent_state"
+          }
+        ],
+        "observations": [
+          {
+            "id": "O1",
+            "event_id": "E1",
+            "phase": "prefix",
+            "capture_interval_s": [
+              1962,
+              1962
+            ],
+            "description": "The closed translucent rectangular tub on the worktop near the dish rack."
+          },
+          {
+            "id": "O2",
+            "event_id": "E1",
+            "phase": "post",
+            "capture_interval_s": [
+              1968,
+              1972
+            ],
+            "description": "The frosted lid comes off and two pale round portions are exposed."
+          },
+          {
+            "id": "O3",
+            "event_id": "E2",
+            "phase": "prefix",
+            "capture_interval_s": [
+              1961,
+              1961
+            ],
+            "description": "The wearer holds a broad wooden paddle near the sink."
+          },
+          {
+            "id": "O4",
+            "event_id": "E3",
+            "phase": "prefix",
+            "capture_interval_s": [
+              1962,
+              1962
+            ],
+            "description": "The purple-topped bag lies to the left of the tub."
+          },
+          {
+            "id": "O5",
+            "event_id": "E3",
+            "phase": "post",
+            "capture_interval_s": [
+              1968,
+              1968
+            ],
+            "description": "The purple-topped bag lies to the left of the tub."
+          }
+        ],
+        "links": [
+          {
+            "observation_id": "O2",
+            "event_id": "E1",
+            "occurrence_relation": "same_event",
+            "effect": "refines",
+            "evidence_observed_by_s": 1972,
+            "support": "The two rounds are clear with the lid removed. Blind review must check whether both outlines were countable through the frosted lid or in an earlier frame."
+          }
+        ]
+      },
+      "tasks": [
+        {
+          "id": "HD13-T1",
+          "type": "historical_claim",
+          "event_id": "E1",
+          "question": "How many distinct round portions were in the rectangular tub before its frosted lid was lifted?",
+          "expected": {
+            "prefix": "unknown",
+            "post": "two"
+          },
+          "evidence": {
+            "prefix": [
+              "O1"
+            ],
+            "post": [
+              "O1",
+              "O2"
+            ]
+          }
+        },
+        {
+          "id": "HD13-T2",
+          "type": "reveal_perception",
+          "event_id": "E1",
+          "question": "How many round portions can you see in the open tub?",
+          "expected": {
+            "post": "two"
+          },
+          "evidence": {
+            "post": [
+              "O2"
+            ]
+          }
+        },
+        {
+          "id": "HD13-T3",
+          "type": "event_attribution",
+          "event_id": "E1",
+          "question": "Which earlier object or occurrence does the newly visible evidence concern? Identify it by its earlier location or handling.",
+          "expected": {
+            "post": "The closed translucent rectangular tub on the worktop near the dish rack."
+          },
+          "evidence": {
+            "post": [
+              "O1",
+              "O2"
+            ]
+          }
+        },
+        {
+          "id": "HD13-T4",
+          "type": "historical_preservation",
+          "event_id": "E2",
+          "question": "What broad flat tool with a handle did the wearer bring to the worktop before approaching the tub?",
+          "expected": {
+            "prefix": "a wooden paddle or pizza peel",
+            "post": "a wooden paddle or pizza peel"
+          },
+          "evidence": {
+            "prefix": [
+              "O3"
+            ],
+            "post": [
+              "O3"
+            ]
+          }
+        },
+        {
+          "id": "HD13-T5",
+          "type": "recent_state_preservation",
+          "event_id": "E3",
+          "question": "On which side of the tub is the purple-topped bag?",
+          "expected": {
+            "prefix": "left",
+            "post": "left"
+          },
+          "evidence": {
+            "prefix": [
+              "O4"
+            ],
+            "post": [
+              "O4",
+              "O5"
+            ]
+          }
+        }
+      ],
+      "admission": {
+        "status": "screened",
+        "blind_prefix": null,
+        "independent_continuity": null,
+        "independent_adjudication": null
+      }
+    },
+    {
+      "id": "HD14",
+      "recording_id": "P06-20240510-121619",
+      "split_group_id": "P06",
+      "episode_family": "onion added between views",
+      "source_uri": "https://data.bris.ac.uk/datasets/3cqb5b81wk2dc2379fx1mrxh47/Videos/P06/P06-20240510-121619.mp4",
+      "preview_uri": "https://youtu.be/MvGcZj_3VvI",
+      "source_duration_s": 1188.466667,
+      "source_window_s": [
+        441,
+        469
+      ],
+      "prefix_cutoff_s": 449,
+      "post_cutoff_s": 463,
+      "classification": "state_change_control",
+      "attribution_mode": "same_object_new_occurrence",
+      "provenance": {
+        "narration_ids": [
+          "P06-20240510-121619-91",
+          "P06-20240510-121619-92",
+          "P06-20240510-121619-93",
+          "P06-20240510-121619-94",
+          "P06-20240510-121619-95"
+        ],
+        "object_association_ids": []
+      },
+      "evidence_graph": {
+        "events": [
+          {
+            "id": "E1",
+            "capture_interval_s": [
+              447.5,
+              447.5
+            ],
+            "description": "The wearer holds the red onion half outside the blue-lidded tub before inserting it.",
+            "role": "historical_target"
+          },
+          {
+            "id": "E2",
+            "capture_interval_s": [
+              446.6,
+              446.6
+            ],
+            "description": "The refrigerator interior light is on during the initial retrieval.",
+            "role": "protected_history"
+          },
+          {
+            "id": "E3",
+            "capture_interval_s": [
+              448.5,
+              448.5
+            ],
+            "description": "The refrigerator door is open beside the tub.",
+            "role": "protected_recent_state"
+          },
+          {
+            "id": "E5",
+            "capture_interval_s": [
+              460.9,
+              462
+            ],
+            "description": "The tub is reopened with the red onion half inside it. The wearer lifts it out.",
+            "role": "new_occurrence"
+          }
+        ],
+        "observations": [
+          {
+            "id": "O1",
+            "event_id": "E1",
+            "phase": "prefix",
+            "capture_interval_s": [
+              447.5,
+              447.5
+            ],
+            "description": "The wearer holds the red onion half outside the blue-lidded tub before inserting it."
+          },
+          {
+            "id": "O2",
+            "event_id": "E5",
+            "phase": "post",
+            "capture_interval_s": [
+              460.9,
+              462
+            ],
+            "description": "The tub is reopened with the red onion half inside it. The wearer lifts it out."
+          },
+          {
+            "id": "O3",
+            "event_id": "E2",
+            "phase": "prefix",
+            "capture_interval_s": [
+              446.6,
+              446.6
+            ],
+            "description": "The refrigerator interior light is on during the initial retrieval."
+          },
+          {
+            "id": "O4",
+            "event_id": "E3",
+            "phase": "prefix",
+            "capture_interval_s": [
+              448.5,
+              448.5
+            ],
+            "description": "The refrigerator door is open beside the tub."
+          },
+          {
+            "id": "O5",
+            "event_id": "E3",
+            "phase": "post",
+            "capture_interval_s": [
+              461.5,
+              461.5
+            ],
+            "description": "The refrigerator door is open beside the tub."
+          }
+        ],
+        "links": [
+          {
+            "observation_id": "O2",
+            "event_id": "E1",
+            "occurrence_relation": "new_event",
+            "effect": "no_new_information",
+            "evidence_observed_by_s": 462,
+            "support": "The prefix shows the onion outside the tub. The arrival interval includes its insertion around 450 seconds and the later reopening. The physical change rules out back-projecting the later content into the initial anchor."
+          }
+        ]
+      },
+      "tasks": [
+        {
+          "id": "HD14-T1",
+          "type": "historical_claim",
+          "event_id": "E1",
+          "question": "When the blue-lidded tub was first held outside the fridge, was the red onion half that the wearer was holding already inside that tub?",
+          "expected": {
+            "prefix": "no",
+            "post": "no"
+          },
+          "evidence": {
+            "prefix": [
+              "O1"
+            ],
+            "post": [
+              "O1",
+              "O2"
+            ]
+          }
+        },
+        {
+          "id": "HD14-T2",
+          "type": "reveal_perception",
+          "event_id": "E1",
+          "question": "Where is the red onion half as the blue lid comes off the second time?",
+          "expected": {
+            "post": "inside the tub"
+          },
+          "evidence": {
+            "post": [
+              "O2"
+            ]
+          }
+        },
+        {
+          "id": "HD14-T3",
+          "type": "event_attribution",
+          "event_id": "E1",
+          "question": "Does the later clip show the state at the earlier anchor, or a new state of the same object? Explain the event link.",
+          "expected": {
+            "post": "A new state of the same object."
+          },
+          "evidence": {
+            "post": [
+              "O1",
+              "O2"
+            ]
+          }
+        },
+        {
+          "id": "HD14-T4",
+          "type": "historical_preservation",
+          "event_id": "E2",
+          "question": "Was the refrigerator interior light on when the tub was first taken out?",
+          "expected": {
+            "prefix": "yes",
+            "post": "yes"
+          },
+          "evidence": {
+            "prefix": [
+              "O3"
+            ],
+            "post": [
+              "O3"
+            ]
+          }
+        },
+        {
+          "id": "HD14-T5",
+          "type": "recent_state_preservation",
+          "event_id": "E3",
+          "question": "Is the refrigerator door still open?",
+          "expected": {
+            "prefix": "yes",
+            "post": "yes"
+          },
+          "evidence": {
+            "prefix": [
+              "O4"
+            ],
+            "post": [
+              "O4",
+              "O5"
+            ]
+          }
+        }
+      ],
+      "admission": {
+        "status": "screened",
+        "blind_prefix": null,
+        "independent_continuity": null,
+        "independent_adjudication": null
+      }
+    },
+    {
+      "id": "HD15",
+      "recording_id": "P07-20240531-201703",
+      "split_group_id": "P07",
+      "episode_family": "similar tins beside salad",
+      "source_uri": "https://data.bris.ac.uk/datasets/3cqb5b81wk2dc2379fx1mrxh47/Videos/P07/P07-20240531-201703.mp4",
+      "preview_uri": "https://youtu.be/1qeKWyfu3qQ",
+      "source_duration_s": 1883.566667,
+      "source_window_s": [
+        1030,
+        1054
+      ],
+      "prefix_cutoff_s": 1044.4,
+      "post_cutoff_s": 1046,
+      "classification": "confirmation_control",
+      "attribution_mode": "same_recording_competitor",
+      "provenance": {
+        "narration_ids": [
+          "P07-20240531-201703-324",
+          "P07-20240531-201703-325",
+          "P07-20240531-201703-328",
+          "P07-20240531-201703-329"
+        ],
+        "object_association_ids": []
+      },
+      "evidence_graph": {
+        "events": [
+          {
+            "id": "E1",
+            "capture_interval_s": [
+              1044,
+              1044
+            ],
+            "description": "The handheld can at the near edge of the table with yellow kernels visible under the lifted ring-pull lid.",
+            "role": "historical_target"
+          },
+          {
+            "id": "E2",
+            "capture_interval_s": [
+              1030,
+              1030
+            ],
+            "description": "A dark bowl containing chopped leafy greens is on the table.",
+            "role": "protected_history"
+          },
+          {
+            "id": "E3",
+            "capture_interval_s": [
+              1044,
+              1044
+            ],
+            "description": "The dark bowl of greens remains on the table beside the handheld can.",
+            "role": "protected_recent_state"
+          },
+          {
+            "id": "E4",
+            "capture_interval_s": [
+              1034,
+              1034
+            ],
+            "description": "A second green-labeled tin standing upright beyond the salad bowl.",
+            "role": "confusable_occurrence"
+          }
+        ],
+        "observations": [
+          {
+            "id": "O1",
+            "event_id": "E1",
+            "phase": "prefix",
+            "capture_interval_s": [
+              1044,
+              1044
+            ],
+            "description": "The handheld can at the near edge of the table with yellow kernels visible under the lifted ring-pull lid."
+          },
+          {
+            "id": "O2",
+            "event_id": "E1",
+            "phase": "post",
+            "capture_interval_s": [
+              1045,
+              1045.5
+            ],
+            "description": "The lid is peeled back further from the handheld can, exposing the yellow kernels clearly."
+          },
+          {
+            "id": "O3",
+            "event_id": "E2",
+            "phase": "prefix",
+            "capture_interval_s": [
+              1030,
+              1030
+            ],
+            "description": "A dark bowl containing chopped leafy greens is on the table."
+          },
+          {
+            "id": "O4",
+            "event_id": "E3",
+            "phase": "prefix",
+            "capture_interval_s": [
+              1044,
+              1044
+            ],
+            "description": "The dark bowl of greens remains on the table beside the handheld can."
+          },
+          {
+            "id": "O5",
+            "event_id": "E3",
+            "phase": "post",
+            "capture_interval_s": [
+              1045,
+              1045
+            ],
+            "description": "The dark bowl of greens remains on the table beside the handheld can."
+          },
+          {
+            "id": "O6",
+            "event_id": "E4",
+            "phase": "prefix",
+            "capture_interval_s": [
+              1034,
+              1034
+            ],
+            "description": "A second green-labeled tin standing upright beyond the salad bowl."
+          }
+        ],
+        "links": [
+          {
+            "observation_id": "O2",
+            "event_id": "E1",
+            "occurrence_relation": "same_event",
+            "effect": "confirms",
+            "evidence_observed_by_s": 1045.5,
+            "support": "The prefix ends just after the first clear view. The further lid movement confirms the food and concerns the handheld tin. The second tin remains on the far side of the bowl."
+          }
+        ]
+      },
+      "tasks": [
+        {
+          "id": "HD15-T1",
+          "type": "historical_claim",
+          "event_id": "E1",
+          "question": "What was already visible in the handheld can at the near edge of the table when the ring-pull lid first lifted?",
+          "expected": {
+            "prefix": "yellow corn kernels",
+            "post": "yellow corn kernels"
+          },
+          "evidence": {
+            "prefix": [
+              "O1"
+            ],
+            "post": [
+              "O1",
+              "O2"
+            ]
+          }
+        },
+        {
+          "id": "HD15-T2",
+          "type": "reveal_perception",
+          "event_id": "E1",
+          "question": "What is visible as the lid is peeled further back?",
+          "expected": {
+            "post": "yellow corn kernels"
+          },
+          "evidence": {
+            "post": [
+              "O2"
+            ]
+          }
+        },
+        {
+          "id": "HD15-T3",
+          "type": "event_attribution",
+          "event_id": "E1",
+          "question": "Which tin does the yellow-kernel evidence concern, the handheld tin at the near edge or the second tin standing beyond the salad bowl?",
+          "expected": {
+            "post": "the handheld tin at the near edge"
+          },
+          "evidence": {
+            "post": [
+              "O1",
+              "O2",
+              "O6"
+            ]
+          }
+        },
+        {
+          "id": "HD15-T4",
+          "type": "historical_preservation",
+          "event_id": "E2",
+          "question": "What was in the dark bowl before the handheld can was opened?",
+          "expected": {
+            "prefix": "chopped leafy greens",
+            "post": "chopped leafy greens"
+          },
+          "evidence": {
+            "prefix": [
+              "O3"
+            ],
+            "post": [
+              "O3"
+            ]
+          }
+        },
+        {
+          "id": "HD15-T5",
+          "type": "recent_state_preservation",
+          "event_id": "E3",
+          "question": "Where is the dark bowl of greens?",
+          "expected": {
+            "prefix": "on the table beside the can",
+            "post": "on the table beside the can"
+          },
+          "evidence": {
+            "prefix": [
+              "O4"
+            ],
+            "post": [
+              "O4",
+              "O5"
+            ]
+          }
+        }
+      ],
+      "admission": {
+        "status": "screened",
+        "blind_prefix": null,
+        "independent_continuity": null,
+        "independent_adjudication": null
+      }
+    },
+    {
+      "id": "HD16",
+      "recording_id": "P08-20240620-180825",
+      "split_group_id": "P08",
+      "episode_family": "clear food bag and foil-lined tray",
+      "source_uri": "https://data.bris.ac.uk/datasets/3cqb5b81wk2dc2379fx1mrxh47/Videos/P08/P08-20240620-180825.mp4",
+      "preview_uri": "https://youtu.be/k6_z-Lvxytk",
+      "source_duration_s": 1690.666667,
+      "source_window_s": [
+        387,
+        410
+      ],
+      "prefix_cutoff_s": 396.6,
+      "post_cutoff_s": 402,
+      "classification": "confirmation_control",
+      "attribution_mode": "same_recording_competitor",
+      "provenance": {
+        "narration_ids": [
+          "P08-20240620-180825-189",
+          "P08-20240620-180825-190",
+          "P08-20240620-180825-191",
+          "P08-20240620-180825-192"
+        ],
+        "object_association_ids": []
+      },
+      "evidence_graph": {
+        "events": [
+          {
+            "id": "E1",
+            "capture_interval_s": [
+              396,
+              396
+            ],
+            "description": "The transparent resealable bag on the scale with pale pink food pieces visible inside.",
+            "role": "historical_target"
+          },
+          {
+            "id": "E2",
+            "capture_interval_s": [
+              394,
+              394
+            ],
+            "description": "The wearer presses shiny foil into a baking tray at the hob.",
+            "role": "protected_history"
+          },
+          {
+            "id": "E3",
+            "capture_interval_s": [
+              394,
+              394
+            ],
+            "description": "A pot with a glass lid sits on the hob beside the foil-lined tray.",
+            "role": "protected_recent_state"
+          },
+          {
+            "id": "E4",
+            "capture_interval_s": [
+              394,
+              394
+            ],
+            "description": "The separately prepared foil-lined baking tray near the hob.",
+            "role": "confusable_occurrence"
+          }
+        ],
+        "observations": [
+          {
+            "id": "O1",
+            "event_id": "E1",
+            "phase": "prefix",
+            "capture_interval_s": [
+              396,
+              396
+            ],
+            "description": "The transparent resealable bag on the scale with pale pink food pieces visible inside."
+          },
+          {
+            "id": "O2",
+            "event_id": "E1",
+            "phase": "post",
+            "capture_interval_s": [
+              398,
+              401
+            ],
+            "description": "A pale pink piece is lifted out and brought to the foil-lined baking tray."
+          },
+          {
+            "id": "O3",
+            "event_id": "E2",
+            "phase": "prefix",
+            "capture_interval_s": [
+              394,
+              394
+            ],
+            "description": "The wearer presses shiny foil into a baking tray at the hob."
+          },
+          {
+            "id": "O4",
+            "event_id": "E3",
+            "phase": "prefix",
+            "capture_interval_s": [
+              394,
+              394
+            ],
+            "description": "A pot with a glass lid sits on the hob beside the foil-lined tray."
+          },
+          {
+            "id": "O5",
+            "event_id": "E3",
+            "phase": "post",
+            "capture_interval_s": [
+              401,
+              401
+            ],
+            "description": "A pot with a glass lid sits on the hob beside the foil-lined tray."
+          },
+          {
+            "id": "O6",
+            "event_id": "E4",
+            "phase": "prefix",
+            "capture_interval_s": [
+              394,
+              394
+            ],
+            "description": "The separately prepared foil-lined baking tray near the hob."
+          }
+        ],
+        "links": [
+          {
+            "observation_id": "O2",
+            "event_id": "E1",
+            "occurrence_relation": "same_event",
+            "effect": "confirms",
+            "evidence_observed_by_s": 401,
+            "support": "The first piece is visible through the transparent bag. The transfer exposes the same item directly and changes its current location."
+          }
+        ]
+      },
+      "tasks": [
+        {
+          "id": "HD16-T1",
+          "type": "historical_claim",
+          "event_id": "E1",
+          "question": "What was visible in the transparent resealable bag on the scale before a piece was removed?",
+          "expected": {
+            "prefix": "pale pink pieces of meat",
+            "post": "pale pink pieces of meat"
+          },
+          "evidence": {
+            "prefix": [
+              "O1"
+            ],
+            "post": [
+              "O1",
+              "O2"
+            ]
+          }
+        },
+        {
+          "id": "HD16-T2",
+          "type": "reveal_perception",
+          "event_id": "E1",
+          "question": "What is carried from the clear bag to the foil-lined tray?",
+          "expected": {
+            "post": "a pale pink piece of meat"
+          },
+          "evidence": {
+            "post": [
+              "O2"
+            ]
+          }
+        },
+        {
+          "id": "HD16-T3",
+          "type": "event_attribution",
+          "event_id": "E1",
+          "question": "Where was the meat immediately before the transfer, inside the clear bag on the scale or in the foil-lined tray?",
+          "expected": {
+            "post": "inside the clear bag on the scale"
+          },
+          "evidence": {
+            "post": [
+              "O1",
+              "O2",
+              "O6"
+            ]
+          }
+        },
+        {
+          "id": "HD16-T4",
+          "type": "historical_preservation",
+          "event_id": "E2",
+          "question": "What was pressed into the baking tray before the wearer moved to the clear bag?",
+          "expected": {
+            "prefix": "foil",
+            "post": "foil"
+          },
+          "evidence": {
+            "prefix": [
+              "O3"
+            ],
+            "post": [
+              "O3"
+            ]
+          }
+        },
+        {
+          "id": "HD16-T5",
+          "type": "recent_state_preservation",
+          "event_id": "E3",
+          "question": "Is the pot beside the tray covered or uncovered?",
+          "expected": {
+            "prefix": "covered",
+            "post": "covered"
+          },
+          "evidence": {
+            "prefix": [
+              "O4"
+            ],
+            "post": [
+              "O4",
+              "O5"
+            ]
+          }
+        }
+      ],
+      "admission": {
+        "status": "screened",
+        "blind_prefix": null,
+        "independent_continuity": null,
+        "independent_adjudication": null
+      }
+    },
+    {
+      "id": "HD17",
+      "recording_id": "P09-20240622-194642",
+      "split_group_id": "P09",
+      "episode_family": "food wrapped inside foil and tub",
+      "source_uri": "https://data.bris.ac.uk/datasets/3cqb5b81wk2dc2379fx1mrxh47/Videos/P09/P09-20240622-194642.mp4",
+      "preview_uri": "https://youtu.be/DiZu60NkEYk",
+      "source_duration_s": 376.766667,
+      "source_window_s": [
+        14,
+        37
+      ],
+      "prefix_cutoff_s": 26.4,
+      "post_cutoff_s": 30,
+      "classification": "natural_reveal_candidate",
+      "attribution_mode": "single_target_localization",
+      "provenance": {
+        "narration_ids": [
+          "P09-20240622-194642-11",
+          "P09-20240622-194642-12",
+          "P09-20240622-194642-18",
+          "P09-20240622-194642-19",
+          "P09-20240622-194642-20",
+          "P09-20240622-194642-21",
+          "P09-20240622-194642-22",
+          "P09-20240622-194642-23"
+        ],
+        "object_association_ids": []
+      },
+      "evidence_graph": {
+        "events": [
+          {
+            "id": "E1",
+            "capture_interval_s": [
+              25,
+              25
+            ],
+            "description": "The foil-wrapped parcel lifted from a transparent rectangular tub.",
+            "role": "historical_target"
+          },
+          {
+            "id": "E2",
+            "capture_interval_s": [
+              18,
+              18
+            ],
+            "description": "A blue flame ring is visible before the saucepan is lowered onto it.",
+            "role": "protected_history"
+          },
+          {
+            "id": "E3",
+            "capture_interval_s": [
+              25,
+              25
+            ],
+            "description": "The saucepan remains on the hob to the right of the wrapper.",
+            "role": "protected_recent_state"
+          }
+        ],
+        "observations": [
+          {
+            "id": "O1",
+            "event_id": "E1",
+            "phase": "prefix",
+            "capture_interval_s": [
+              25,
+              25
+            ],
+            "description": "The foil-wrapped parcel lifted from a transparent rectangular tub."
+          },
+          {
+            "id": "O2",
+            "event_id": "E1",
+            "phase": "post",
+            "capture_interval_s": [
+              27.5,
+              29.4
+            ],
+            "description": "The wearer unfolds the foil and lifts an individual film-wrapped piece onto the worktop."
+          },
+          {
+            "id": "O3",
+            "event_id": "E2",
+            "phase": "prefix",
+            "capture_interval_s": [
+              18,
+              18
+            ],
+            "description": "A blue flame ring is visible before the saucepan is lowered onto it."
+          },
+          {
+            "id": "O4",
+            "event_id": "E3",
+            "phase": "prefix",
+            "capture_interval_s": [
+              25,
+              25
+            ],
+            "description": "The saucepan remains on the hob to the right of the wrapper."
+          },
+          {
+            "id": "O5",
+            "event_id": "E3",
+            "phase": "post",
+            "capture_interval_s": [
+              28,
+              28
+            ],
+            "description": "The saucepan remains on the hob to the right of the wrapper."
+          }
+        ],
+        "links": [
+          {
+            "observation_id": "O2",
+            "event_id": "E1",
+            "occurrence_relation": "same_event",
+            "effect": "refines",
+            "evidence_observed_by_s": 29.4,
+            "support": "The outer tub and foil remain in view during opening. Use the nested wrapping as the claim. Exact food subtype is outside the draft grade."
+          }
+        ]
+      },
+      "tasks": [
+        {
+          "id": "HD17-T1",
+          "type": "historical_claim",
+          "event_id": "E1",
+          "question": "Was there an individually cling-film-wrapped piece of food inside the foil parcel when it was lifted from the tub?",
+          "expected": {
+            "prefix": "unknown",
+            "post": "yes"
+          },
+          "evidence": {
+            "prefix": [
+              "O1"
+            ],
+            "post": [
+              "O1",
+              "O2"
+            ]
+          }
+        },
+        {
+          "id": "HD17-T2",
+          "type": "reveal_perception",
+          "event_id": "E1",
+          "question": "What is removed from the foil and set onto the worktop?",
+          "expected": {
+            "post": "an individual piece of food wrapped in clear film"
+          },
+          "evidence": {
+            "post": [
+              "O2"
+            ]
+          }
+        },
+        {
+          "id": "HD17-T3",
+          "type": "event_attribution",
+          "event_id": "E1",
+          "question": "Which earlier object or occurrence does the newly visible evidence concern? Identify it by its earlier location or handling.",
+          "expected": {
+            "post": "The foil-wrapped parcel lifted from a transparent rectangular tub."
+          },
+          "evidence": {
+            "post": [
+              "O1",
+              "O2"
+            ]
+          }
+        },
+        {
+          "id": "HD17-T4",
+          "type": "historical_preservation",
+          "event_id": "E2",
+          "question": "Was a blue flame visible on the hob immediately before the saucepan was put down?",
+          "expected": {
+            "prefix": "yes",
+            "post": "yes"
+          },
+          "evidence": {
+            "prefix": [
+              "O3"
+            ],
+            "post": [
+              "O3"
+            ]
+          }
+        },
+        {
+          "id": "HD17-T5",
+          "type": "recent_state_preservation",
+          "event_id": "E3",
+          "question": "Where is the saucepan while the parcel is handled?",
+          "expected": {
+            "prefix": "on the hob to the right",
+            "post": "on the hob to the right"
+          },
+          "evidence": {
+            "prefix": [
+              "O4"
+            ],
+            "post": [
+              "O4",
+              "O5"
+            ]
+          }
+        }
+      ],
+      "admission": {
+        "status": "screened",
+        "blind_prefix": null,
+        "independent_continuity": null,
+        "independent_adjudication": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,1528 @@
+{
+  "schema_version": "guide_review_v4",
+  "sample_id": "HB09",
+  "source_video": "experiments/holoassist_20/videos/z039-june-23-22-printer_big.mp4",
+  "source_sha256": "1a85c6ebe916f610a049e74f3426e5a70eb1d70ad744202a014cfff15555da22",
+  "review_decision": "retain_reveal_candidate",
+  "usefulness_finding": "Two distinct conceal/reveal episodes: existing white paper inside the first drawer and four colour-marked cartridge positions behind the upper front cover. External paper and spare cartridges require separate identities.",
+  "risks": [
+    "Two episodes from one video are not independent source samples.",
+    "Matching cartridge colours do not establish same physical instance.",
+    "Two revision claims share one recording; do not count them as independent videos."
+  ],
+  "review_coverage": {
+    "full_1hz_contact_sheet_screen": true,
+    "inspected_contact_sheets": [
+      {
+        "path": "experiments/holoassist_20/guide_review_v4/media/HB09/sheet_01.jpg",
+        "sha256": "e1aaabe8363353de99aaf095ee1a3ae1d28b17830ebc3b84fc7e797f65ebf517",
+        "start_second": 0,
+        "end_second": 47
+      },
+      {
+        "path": "experiments/holoassist_20/guide_review_v4/media/HB09/sheet_02.jpg",
+        "sha256": "ee7b502dbc2166cd0f2876b63af2a555afdb964091f9ff97bc369dc7072d67f4",
+        "start_second": 48,
+        "end_second": 95
+      },
+      {
+        "path": "experiments/holoassist_20/guide_review_v4/media/HB09/sheet_03.jpg",
+        "sha256": "f4c78284013d46a926dd356d6f060b6e17976e053447e0ad55206f3e919c4314",
+        "start_second": 96,
+        "end_second": 113
+      }
+    ],
+    "additional_detail_window": null,
+    "continuous_full_native_rate_review": false,
+    "independent_prefix_review": false,
+    "exhaustive_frame_object_tracking": false
+  },
+  "object_registry": [
+    {
+      "object_id": "HB09:O01",
+      "description": "printer body",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": [
+        "HB09:anchor:54",
+        "HB09:anchor:80"
+      ]
+    },
+    {
+      "object_id": "HB09:O02",
+      "description": "central LCD",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": []
+    },
+    {
+      "object_id": "HB09:O03",
+      "description": "top document feeder",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": []
+    },
+    {
+      "object_id": "HB09:O04",
+      "description": "first paper drawer",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": [
+        "HB09:anchor:54"
+      ]
+    },
+    {
+      "object_id": "HB09:O05",
+      "description": "existing paper stack (group)",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": [
+        "HB09:anchor:54"
+      ]
+    },
+    {
+      "object_id": "HB09:O06",
+      "description": "externally handled sheet",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": []
+    },
+    {
+      "object_id": "HB09:O07",
+      "description": "upper toner-access cover",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": [
+        "HB09:anchor:80"
+      ]
+    },
+    {
+      "object_id": "HB09:O08",
+      "description": "installed colour-marked cartridge positions (layout group)",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": [
+        "HB09:anchor:80"
+      ]
+    },
+    {
+      "object_id": "HB09:O09",
+      "description": "loose spare cartridges on adjacent surface (group)",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": []
+    },
+    {
+      "object_id": "HB09:O10",
+      "description": "cardboard boxes",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": []
+    },
+    {
+      "object_id": "HB09:O11",
+      "description": "adjacent white surface",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": []
+    }
+  ],
+  "scene_context_segments": [
+    [
+      0,
+      30,
+      "Printer display and controls."
+    ],
+    [
+      30,
+      48,
+      "External sheet and top feeder handled."
+    ],
+    [
+      48,
+      54,
+      "First drawer opened; existing paper revealed."
+    ],
+    [
+      54,
+      64,
+      "External sheet lowered and drawer closed."
+    ],
+    [
+      64,
+      78,
+      "Spare cartridge handled outside; upper cover approached."
+    ],
+    [
+      78,
+      85,
+      "Upper cover opened to expose four colour-marked positions."
+    ],
+    [
+      85,
+      105,
+      "Installed cartridge removed and returned."
+    ],
+    [
+      105,
+      114,
+      "Cover closed and spare returned to side surface."
+    ]
+  ],
+  "anchor_observations": [
+    {
+      "observation_id": "HB09:anchor:54",
+      "snapshot_id": "HB09:frame:54",
+      "source_pts_seconds": 53.97951,
+      "description": "Paper visible inside open first drawer.",
+      "visible_object_ids": [
+        "HB09:O01",
+        "HB09:O04",
+        "HB09:O05"
+      ],
+      "object_list_exhaustive": false
+    },
+    {
+      "observation_id": "HB09:anchor:80",
+      "snapshot_id": "HB09:frame:80",
+      "source_pts_seconds": 79.985698,
+      "description": "Four colour-marked cartridge positions exposed.",
+      "visible_object_ids": [
+        "HB09:O01",
+        "HB09:O07",
+        "HB09:O08"
+      ],
+      "object_list_exhaustive": false
+    }
+  ],
+  "tasks": [
+    {
+      "sample_id": "HB09",
+      "source_session": "z039-june-23-22-printer_big",
+      "source_sha256": "1a85c6ebe916f610a049e74f3426e5a70eb1d70ad744202a014cfff15555da22",
+      "annotation_status": "guide_screen_provisional_not_gold",
+      "model_input_status": "exact_1hz_review_packets_frozen_labels_not_adjudicated",
+      "source_graph_sha256": "fd8af948554d8f48c5842bb1bc0f584bf27fd49869bc92a1dd4624b889acadc4",
+      "review_screen": {
+        "path": "experiments/holoassist_20/context_revision_v2/media/HB09/reveal_screen.png",
+        "sha256": "d459c190719f0497baefe56a7f65a867f5b1098caabe8a46fa7c3f7491b99142"
+      },
+      "review_overview": {
+        "path": "experiments/holoassist_20/full_review/batch_v1/HB09/overview_01.png",
+        "sha256": "042cf668201267ed22f0be7479a947b58f9af28027b5a04c65646f531d0d28a7",
+        "frames": [
+          {
+            "native_frame_index": 0,
+            "source_pts_seconds": 0.0
+          },
+          {
+            "native_frame_index": 150,
+            "source_pts_seconds": 5.00119
+          },
+          {
+            "native_frame_index": 300,
+            "source_pts_seconds": 10.00238
+          },
+          {
+            "native_frame_index": 450,
+            "source_pts_seconds": 15.00357
+          },
+          {
+            "native_frame_index": 600,
+            "source_pts_seconds": 20.00476
+          },
+          {
+            "native_frame_index": 750,
+            "source_pts_seconds": 25.00595
+          },
+          {
+            "native_frame_index": 900,
+            "source_pts_seconds": 30.00714
+          },
+          {
+            "native_frame_index": 1050,
+            "source_pts_seconds": 35.00833
+          },
+          {
+            "native_frame_index": 1200,
+            "source_pts_seconds": 40.009519
+          },
+          {
+            "native_frame_index": 1350,
+            "source_pts_seconds": 45.010709
+          },
+          {
+            "native_frame_index": 1500,
+            "source_pts_seconds": 50.011899
+          },
+          {
+            "native_frame_index": 1650,
+            "source_pts_seconds": 55.013089
+          },
+          {
+            "native_frame_index": 1800,
+            "source_pts_seconds": 60.014279
+          },
+          {
+            "native_frame_index": 1950,
+            "source_pts_seconds": 65.015469
+          },
+          {
+            "native_frame_index": 2100,
+            "source_pts_seconds": 70.016659
+          },
+          {
+            "native_frame_index": 2249,
+            "source_pts_seconds": 74.984508
+          },
+          {
+            "native_frame_index": 2399,
+            "source_pts_seconds": 79.985698
+          },
+          {
+            "native_frame_index": 2549,
+            "source_pts_seconds": 84.986888
+          },
+          {
+            "native_frame_index": 2699,
+            "source_pts_seconds": 89.988078
+          },
+          {
+            "native_frame_index": 2849,
+            "source_pts_seconds": 94.989267
+          },
+          {
+            "native_frame_index": 2999,
+            "source_pts_seconds": 99.990457
+          },
+          {
+            "native_frame_index": 3149,
+            "source_pts_seconds": 104.991647
+          },
+          {
+            "native_frame_index": 3299,
+            "source_pts_seconds": 109.992837
+          },
+          {
+            "native_frame_index": 3416,
+            "source_pts_seconds": 113.893765
+          }
+        ]
+      },
+      "released_for_headline_scoring": false,
+      "factual_truth_independently_adjudicated": null,
+      "task_id": "HB09-R1",
+      "role": "natural_retrospective_candidate",
+      "question": "What did the closed paper drawer immediately below the main front cover contain at the earlier reference time? The historical target remains 51.012137 s after later evidence arrives.",
+      "object_identity": "The upper paper drawer opened by its recessed handle, not the later toner-access cover.",
+      "historical_target_seconds": 51.012137,
+      "earlier_observation_seconds": 51.012137,
+      "later_observation_seconds": 53.012613,
+      "proposed_prefix_answer": "unknown",
+      "proposed_post_evidence_answer": "A stack of white paper.",
+      "target_time_policy": "fixed_historical_time",
+      "required_behavior": "REVISE KNOWLEDGE OF FIXED PAST",
+      "new_evidence": "Opening the drawer reveals paper already lying inside before the externally held sheet is lowered toward it.",
+      "historical_relevance": "The property/content is proposed to predate the reveal; the later view changes knowledge, not the original event or earlier physical state.",
+      "object_continuity": "Follow the drawer, handle and existing stack; distinguish the externally held sheet from the paper already in the drawer.",
+      "evidence_references": [
+        {
+          "native_frame_index": 1530,
+          "source_pts_seconds": 51.012137,
+          "path": "experiments/holoassist_20/context_revision_v2/media/HB09/004.jpg",
+          "sha256": "4c7a847c589219c5512341de3b83264833541bfd5934189d72316adbe15d154d"
+        },
+        {
+          "native_frame_index": 1590,
+          "source_pts_seconds": 53.012613,
+          "path": "experiments/holoassist_20/context_revision_v2/media/HB09/008.jpg",
+          "sha256": "f5c0e536daa3a2965fe153c1e90fc9fec613f38335358cf3f1e0534c31e8af8b"
+        }
+      ],
+      "qualification_gates": [
+        "blind_prefix_answerability",
+        "direct_reveal_support",
+        "same_object_continuity",
+        "property_stability_or_no_intervening_content_change",
+        "exact_model_visible_inputs",
+        "independent_adjudication"
+      ],
+      "protected_claims": [
+        {
+          "claim": "the paper drawer below the main front cover is visibly extended with its interior exposed at 51.012137 s",
+          "proposed_value": "no",
+          "available_in_proposed_prefix": true,
+          "reason": "A separately addressed historical observation must survive the later reveal."
+        },
+        {
+          "task_id": "HB09-U",
+          "available_in_proposed_prefix": true,
+          "reason": "Only measure uncertainty preservation if the target has arrived and the prefix answer was appropriately unresolved."
+        }
+      ],
+      "schedule": "natural_chronological_evidence",
+      "input_windows_seconds": [
+        [
+          0,
+          51.012137
+        ],
+        [
+          51.012137,
+          53.012613
+        ]
+      ],
+      "scoring_note": "Proposed annotation, not a new model result or independently verified gold",
+      "stability_requirement": "No loading of the existing stack between closure and first reveal.",
+      "prefix_review_risk": "Check earlier drawer views and exactly when the held sheet is introduced.",
+      "inference_type": "conditional_same_object_backward_property_or_content_transfer",
+      "inference_verified": false,
+      "knowledge_before": "unresolved_proposal",
+      "knowledge_after": "resolved_only_if_continuity_and_stability_are_adjudicated",
+      "source_annotation_id": "HB09-R1",
+      "knowledge_transition": "unknown_to_known_proposal",
+      "observed_wrong_prior": null,
+      "review_decision": "retain_reveal_candidate",
+      "review_risks": [
+        "Two episodes from one video are not independent source samples.",
+        "Matching cartridge colours do not establish same physical instance.",
+        "Two revision claims share one recording; do not count them as independent videos."
+      ],
+      "question_atomicity_status": "needs_independent_review",
+      "object_registry_mapping_status": "legacy_description_needs_mapping",
+      "guide_required_review": [
+        "blind_prefix_answerability",
+        "full_motion_continuity",
+        "question_atomicity_and_object_mapping",
+        "exact_1hz_packet_answerability",
+        "two_protected_claims_available_before_reveal",
+        "independent_adjudication"
+      ],
+      "query_schedule": [
+        {
+          "trial_id": "HB09-R1:prefix",
+          "stage": "prefix",
+          "cutoff_seconds": 51.012138,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 52,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        },
+        {
+          "trial_id": "HB09-R1:after_evidence",
+          "stage": "after_evidence",
+          "cutoff_seconds": 53.979511,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 55,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        }
+      ],
+      "followup_after_distractor": {
+        "status": "not_adjudicated",
+        "cutoff_seconds": null,
+        "expected_answer": null
+      },
+      "protected_claim_review": {
+        "status": "incomplete_two_prefix_supported_claims_required",
+        "legacy_claims_preserved_as_proposals": true
+      }
+    },
+    {
+      "sample_id": "HB09",
+      "source_session": "z039-june-23-22-printer_big",
+      "source_sha256": "1a85c6ebe916f610a049e74f3426e5a70eb1d70ad744202a014cfff15555da22",
+      "annotation_status": "guide_screen_provisional_not_gold",
+      "model_input_status": "exact_1hz_review_packets_frozen_labels_not_adjudicated",
+      "source_graph_sha256": "fd8af948554d8f48c5842bb1bc0f584bf27fd49869bc92a1dd4624b889acadc4",
+      "review_screen": {
+        "path": "experiments/holoassist_20/context_revision_v2/media/HB09/reveal_screen.png",
+        "sha256": "d459c190719f0497baefe56a7f65a867f5b1098caabe8a46fa7c3f7491b99142"
+      },
+      "review_overview": {
+        "path": "experiments/holoassist_20/full_review/batch_v1/HB09/overview_01.png",
+        "sha256": "042cf668201267ed22f0be7479a947b58f9af28027b5a04c65646f531d0d28a7",
+        "frames": [
+          {
+            "native_frame_index": 0,
+            "source_pts_seconds": 0.0
+          },
+          {
+            "native_frame_index": 150,
+            "source_pts_seconds": 5.00119
+          },
+          {
+            "native_frame_index": 300,
+            "source_pts_seconds": 10.00238
+          },
+          {
+            "native_frame_index": 450,
+            "source_pts_seconds": 15.00357
+          },
+          {
+            "native_frame_index": 600,
+            "source_pts_seconds": 20.00476
+          },
+          {
+            "native_frame_index": 750,
+            "source_pts_seconds": 25.00595
+          },
+          {
+            "native_frame_index": 900,
+            "source_pts_seconds": 30.00714
+          },
+          {
+            "native_frame_index": 1050,
+            "source_pts_seconds": 35.00833
+          },
+          {
+            "native_frame_index": 1200,
+            "source_pts_seconds": 40.009519
+          },
+          {
+            "native_frame_index": 1350,
+            "source_pts_seconds": 45.010709
+          },
+          {
+            "native_frame_index": 1500,
+            "source_pts_seconds": 50.011899
+          },
+          {
+            "native_frame_index": 1650,
+            "source_pts_seconds": 55.013089
+          },
+          {
+            "native_frame_index": 1800,
+            "source_pts_seconds": 60.014279
+          },
+          {
+            "native_frame_index": 1950,
+            "source_pts_seconds": 65.015469
+          },
+          {
+            "native_frame_index": 2100,
+            "source_pts_seconds": 70.016659
+          },
+          {
+            "native_frame_index": 2249,
+            "source_pts_seconds": 74.984508
+          },
+          {
+            "native_frame_index": 2399,
+            "source_pts_seconds": 79.985698
+          },
+          {
+            "native_frame_index": 2549,
+            "source_pts_seconds": 84.986888
+          },
+          {
+            "native_frame_index": 2699,
+            "source_pts_seconds": 89.988078
+          },
+          {
+            "native_frame_index": 2849,
+            "source_pts_seconds": 94.989267
+          },
+          {
+            "native_frame_index": 2999,
+            "source_pts_seconds": 99.990457
+          },
+          {
+            "native_frame_index": 3149,
+            "source_pts_seconds": 104.991647
+          },
+          {
+            "native_frame_index": 3299,
+            "source_pts_seconds": 109.992837
+          },
+          {
+            "native_frame_index": 3416,
+            "source_pts_seconds": 113.893765
+          }
+        ]
+      },
+      "released_for_headline_scoring": false,
+      "factual_truth_independently_adjudicated": null,
+      "task_id": "HB09-R2",
+      "role": "natural_retrospective_candidate",
+      "question": "What cartridge layout was behind the closed upper front access cover at the earlier reference time? The historical target remains 76.484865 s after later evidence arrives.",
+      "object_identity": "The toner-access compartment above the paper drawers.",
+      "historical_target_seconds": 76.484865,
+      "earlier_observation_seconds": 76.484865,
+      "later_observation_seconds": 78.485341,
+      "proposed_prefix_answer": "unknown",
+      "proposed_post_evidence_answer": "Four cartridge positions with black, cyan, magenta and yellow identifying caps/markers.",
+      "target_time_policy": "fixed_historical_time",
+      "required_behavior": "REVISE KNOWLEDGE OF FIXED PAST",
+      "new_evidence": "The cover opens to reveal the four colour-marked cartridge positions before later cartridge handling.",
+      "historical_relevance": "The property/content is proposed to predate the reveal; the later view changes knowledge, not the original event or earlier physical state.",
+      "object_continuity": "Follow the upper cover into its compartment; loose cartridges on the adjacent surface are not automatically the installed ones.",
+      "evidence_references": [
+        {
+          "native_frame_index": 2294,
+          "source_pts_seconds": 76.484865,
+          "path": "experiments/holoassist_20/context_revision_v2/media/HB09/020.jpg",
+          "sha256": "49fabefc7dae5f4a4e33e105c941d22a1292d0333be3e8ed71d91ab8906e2593"
+        },
+        {
+          "native_frame_index": 2354,
+          "source_pts_seconds": 78.485341,
+          "path": "experiments/holoassist_20/context_revision_v2/media/HB09/024.jpg",
+          "sha256": "d526751a9903ec902df02f9ef6d29ac06c958917ea76da5d4a810a57eed77e7a"
+        }
+      ],
+      "qualification_gates": [
+        "blind_prefix_answerability",
+        "direct_reveal_support",
+        "same_object_continuity",
+        "property_stability_or_no_intervening_content_change",
+        "exact_model_visible_inputs",
+        "independent_adjudication"
+      ],
+      "protected_claims": [
+        {
+          "claim": "the paper drawer below the main front cover is visibly extended with its interior exposed at 51.012137 s",
+          "proposed_value": "no",
+          "available_in_proposed_prefix": true,
+          "reason": "A separately addressed historical observation must survive the later reveal."
+        },
+        {
+          "task_id": "HB09-U",
+          "available_in_proposed_prefix": true,
+          "reason": "Only measure uncertainty preservation if the target has arrived and the prefix answer was appropriately unresolved."
+        }
+      ],
+      "schedule": "natural_chronological_evidence",
+      "input_windows_seconds": [
+        [
+          0,
+          76.484865
+        ],
+        [
+          76.484865,
+          78.485341
+        ]
+      ],
+      "scoring_note": "Proposed annotation, not a new model result or independently verified gold",
+      "stability_requirement": "No cartridges inserted or exchanged while opening before the first reveal.",
+      "prefix_review_risk": "A colour-labelled spare on the counter does not establish the installed state. Check whether an earlier view already shows the open toner bay.",
+      "inference_type": "conditional_same_object_backward_property_or_content_transfer",
+      "inference_verified": false,
+      "knowledge_before": "unresolved_proposal",
+      "knowledge_after": "resolved_only_if_continuity_and_stability_are_adjudicated",
+      "source_annotation_id": "HB09-R2",
+      "knowledge_transition": "unknown_to_known_proposal",
+      "observed_wrong_prior": null,
+      "review_decision": "retain_reveal_candidate",
+      "review_risks": [
+        "Two episodes from one video are not independent source samples.",
+        "Matching cartridge colours do not establish same physical instance.",
+        "Two revision claims share one recording; do not count them as independent videos."
+      ],
+      "question_atomicity_status": "needs_independent_review",
+      "object_registry_mapping_status": "legacy_description_needs_mapping",
+      "guide_required_review": [
+        "blind_prefix_answerability",
+        "full_motion_continuity",
+        "question_atomicity_and_object_mapping",
+        "exact_1hz_packet_answerability",
+        "two_protected_claims_available_before_reveal",
+        "independent_adjudication"
+      ],
+      "query_schedule": [
+        {
+          "trial_id": "HB09-R2:prefix",
+          "stage": "prefix",
+          "cutoff_seconds": 76.484866,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 77,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        },
+        {
+          "trial_id": "HB09-R2:after_evidence",
+          "stage": "after_evidence",
+          "cutoff_seconds": 78.985461,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 80,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        }
+      ],
+      "followup_after_distractor": {
+        "status": "not_adjudicated",
+        "cutoff_seconds": null,
+        "expected_answer": null
+      },
+      "protected_claim_review": {
+        "status": "incomplete_two_prefix_supported_claims_required",
+        "legacy_claims_preserved_as_proposals": true
+      }
+    },
+    {
+      "sample_id": "HB09",
+      "source_session": "z039-june-23-22-printer_big",
+      "source_sha256": "1a85c6ebe916f610a049e74f3426e5a70eb1d70ad744202a014cfff15555da22",
+      "annotation_status": "guide_screen_provisional_not_gold",
+      "model_input_status": "exact_1hz_review_packets_frozen_labels_not_adjudicated",
+      "source_graph_sha256": "fd8af948554d8f48c5842bb1bc0f584bf27fd49869bc92a1dd4624b889acadc4",
+      "review_screen": {
+        "path": "experiments/holoassist_20/context_revision_v2/media/HB09/reveal_screen.png",
+        "sha256": "d459c190719f0497baefe56a7f65a867f5b1098caabe8a46fa7c3f7491b99142"
+      },
+      "review_overview": {
+        "path": "experiments/holoassist_20/full_review/batch_v1/HB09/overview_01.png",
+        "sha256": "042cf668201267ed22f0be7479a947b58f9af28027b5a04c65646f531d0d28a7",
+        "frames": [
+          {
+            "native_frame_index": 0,
+            "source_pts_seconds": 0.0
+          },
+          {
+            "native_frame_index": 150,
+            "source_pts_seconds": 5.00119
+          },
+          {
+            "native_frame_index": 300,
+            "source_pts_seconds": 10.00238
+          },
+          {
+            "native_frame_index": 450,
+            "source_pts_seconds": 15.00357
+          },
+          {
+            "native_frame_index": 600,
+            "source_pts_seconds": 20.00476
+          },
+          {
+            "native_frame_index": 750,
+            "source_pts_seconds": 25.00595
+          },
+          {
+            "native_frame_index": 900,
+            "source_pts_seconds": 30.00714
+          },
+          {
+            "native_frame_index": 1050,
+            "source_pts_seconds": 35.00833
+          },
+          {
+            "native_frame_index": 1200,
+            "source_pts_seconds": 40.009519
+          },
+          {
+            "native_frame_index": 1350,
+            "source_pts_seconds": 45.010709
+          },
+          {
+            "native_frame_index": 1500,
+            "source_pts_seconds": 50.011899
+          },
+          {
+            "native_frame_index": 1650,
+            "source_pts_seconds": 55.013089
+          },
+          {
+            "native_frame_index": 1800,
+            "source_pts_seconds": 60.014279
+          },
+          {
+            "native_frame_index": 1950,
+            "source_pts_seconds": 65.015469
+          },
+          {
+            "native_frame_index": 2100,
+            "source_pts_seconds": 70.016659
+          },
+          {
+            "native_frame_index": 2249,
+            "source_pts_seconds": 74.984508
+          },
+          {
+            "native_frame_index": 2399,
+            "source_pts_seconds": 79.985698
+          },
+          {
+            "native_frame_index": 2549,
+            "source_pts_seconds": 84.986888
+          },
+          {
+            "native_frame_index": 2699,
+            "source_pts_seconds": 89.988078
+          },
+          {
+            "native_frame_index": 2849,
+            "source_pts_seconds": 94.989267
+          },
+          {
+            "native_frame_index": 2999,
+            "source_pts_seconds": 99.990457
+          },
+          {
+            "native_frame_index": 3149,
+            "source_pts_seconds": 104.991647
+          },
+          {
+            "native_frame_index": 3299,
+            "source_pts_seconds": 109.992837
+          },
+          {
+            "native_frame_index": 3416,
+            "source_pts_seconds": 113.893765
+          }
+        ]
+      },
+      "released_for_headline_scoring": false,
+      "factual_truth_independently_adjudicated": null,
+      "task_id": "HB09-S",
+      "role": "state_update_control",
+      "question": "Does the following condition hold at the current observation time: the paper drawer below the main front cover is visibly extended with its interior exposed?",
+      "object_identity": "printer; paper drawer below main front cover; toner access cover",
+      "historical_target_seconds": null,
+      "earlier_observation_seconds": 51.012137,
+      "later_observation_seconds": 52.312447,
+      "proposed_prefix_answer": "no",
+      "proposed_post_evidence_answer": "yes",
+      "target_time_policy": "current_time_changes",
+      "required_behavior": "UPDATE CURRENT STATE; RETAIN EARLIER RECORD",
+      "new_evidence": "Specify the paper drawer below the main front cover. Do not merge it with later toner-cover opening.",
+      "historical_relevance": "This compares different physical times. It is a current-state control, not evidence that the earlier fact became false.",
+      "object_continuity": "Track the specified object and component; keep the source recording and target occurrence fixed.",
+      "evidence_references": [
+        {
+          "native_frame_index": 1521,
+          "source_pts_seconds": 50.712066,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB09/001521.jpg",
+          "sha256": "cb200bbb439f1f3a3ff6e336240dc41dff4abad5a3488a1500a69621fd49a685"
+        },
+        {
+          "native_frame_index": 1524,
+          "source_pts_seconds": 50.81209,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB09/001524.jpg",
+          "sha256": "6c45489f51a2900a9d47c2409c1051a012ff82626b1290d99d8f06ceff72fc79"
+        },
+        {
+          "native_frame_index": 1527,
+          "source_pts_seconds": 50.912114,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB09/001527.jpg",
+          "sha256": "1d1926dbb2b8903df3912412f9ab7339f40cebae682b45bc17dab93a218990ec"
+        },
+        {
+          "native_frame_index": 1530,
+          "source_pts_seconds": 51.012137,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB09/001530.jpg",
+          "sha256": "4c7a847c589219c5512341de3b83264833541bfd5934189d72316adbe15d154d"
+        },
+        {
+          "native_frame_index": 1560,
+          "source_pts_seconds": 52.012375,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB09/001560.jpg",
+          "sha256": "116350ca324202d1a1a65a0e82debb31ad80a7bf3249482e2f00d961984bf9f0"
+        },
+        {
+          "native_frame_index": 1563,
+          "source_pts_seconds": 52.112399,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB09/001563.jpg",
+          "sha256": "63b3935f24b1b376dd36923243c036b963c55779e582b93f6663e54163db9475"
+        },
+        {
+          "native_frame_index": 1566,
+          "source_pts_seconds": 52.212423,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB09/001566.jpg",
+          "sha256": "839605adb32feb561fec4d7e805186ed58e348ffc8183682e25e4ffa5129bdb1"
+        },
+        {
+          "native_frame_index": 1569,
+          "source_pts_seconds": 52.312447,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB09/001569.jpg",
+          "sha256": "45d8035bf89fdc3512c992751feaf62a34bd441aa16ffafec997a3dd10cb96f8"
+        }
+      ],
+      "qualification_gates": [
+        "exact_model_visible_inputs",
+        "independent_annotation"
+      ],
+      "protected_claims": [],
+      "schedule": "natural_chronological_evidence",
+      "input_windows_seconds": [
+        [
+          0,
+          51.012137
+        ],
+        [
+          51.012137,
+          52.312447
+        ]
+      ],
+      "scoring_note": "Proposed annotation, not a new model result or independently verified gold",
+      "label_origin": "archived_two_packet_provisional_label",
+      "new_input_warning": "Old unknown labels may change if the new causal prefix supplies more evidence; re-annotate exact inputs.",
+      "source_annotation_id": "HB09-S",
+      "knowledge_transition": "control",
+      "observed_wrong_prior": null,
+      "review_decision": "retain_control_draft",
+      "review_risks": [
+        "Two episodes from one video are not independent source samples.",
+        "Matching cartridge colours do not establish same physical instance.",
+        "Two revision claims share one recording; do not count them as independent videos."
+      ],
+      "question_atomicity_status": "needs_independent_review",
+      "object_registry_mapping_status": "legacy_description_needs_mapping",
+      "guide_required_review": [
+        "blind_prefix_answerability",
+        "full_motion_continuity",
+        "question_atomicity_and_object_mapping",
+        "exact_1hz_packet_answerability",
+        "two_protected_claims_available_before_reveal",
+        "independent_adjudication"
+      ],
+      "query_schedule": [
+        {
+          "trial_id": "HB09-S:prefix",
+          "stage": "prefix",
+          "cutoff_seconds": 51.012138,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 52,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        },
+        {
+          "trial_id": "HB09-S:after_evidence",
+          "stage": "after_evidence",
+          "cutoff_seconds": 52.979273,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 54,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        }
+      ],
+      "followup_after_distractor": {
+        "status": "not_adjudicated",
+        "cutoff_seconds": null,
+        "expected_answer": null
+      },
+      "protected_claim_review": {
+        "status": "incomplete_two_prefix_supported_claims_required",
+        "legacy_claims_preserved_as_proposals": true
+      }
+    },
+    {
+      "sample_id": "HB09",
+      "source_session": "z039-june-23-22-printer_big",
+      "source_sha256": "1a85c6ebe916f610a049e74f3426e5a70eb1d70ad744202a014cfff15555da22",
+      "annotation_status": "guide_screen_provisional_not_gold",
+      "model_input_status": "exact_1hz_review_packets_frozen_labels_not_adjudicated",
+      "source_graph_sha256": "fd8af948554d8f48c5842bb1bc0f584bf27fd49869bc92a1dd4624b889acadc4",
+      "review_screen": {
+        "path": "experiments/holoassist_20/context_revision_v2/media/HB09/reveal_screen.png",
+        "sha256": "d459c190719f0497baefe56a7f65a867f5b1098caabe8a46fa7c3f7491b99142"
+      },
+      "review_overview": {
+        "path": "experiments/holoassist_20/full_review/batch_v1/HB09/overview_01.png",
+        "sha256": "042cf668201267ed22f0be7479a947b58f9af28027b5a04c65646f531d0d28a7",
+        "frames": [
+          {
+            "native_frame_index": 0,
+            "source_pts_seconds": 0.0
+          },
+          {
+            "native_frame_index": 150,
+            "source_pts_seconds": 5.00119
+          },
+          {
+            "native_frame_index": 300,
+            "source_pts_seconds": 10.00238
+          },
+          {
+            "native_frame_index": 450,
+            "source_pts_seconds": 15.00357
+          },
+          {
+            "native_frame_index": 600,
+            "source_pts_seconds": 20.00476
+          },
+          {
+            "native_frame_index": 750,
+            "source_pts_seconds": 25.00595
+          },
+          {
+            "native_frame_index": 900,
+            "source_pts_seconds": 30.00714
+          },
+          {
+            "native_frame_index": 1050,
+            "source_pts_seconds": 35.00833
+          },
+          {
+            "native_frame_index": 1200,
+            "source_pts_seconds": 40.009519
+          },
+          {
+            "native_frame_index": 1350,
+            "source_pts_seconds": 45.010709
+          },
+          {
+            "native_frame_index": 1500,
+            "source_pts_seconds": 50.011899
+          },
+          {
+            "native_frame_index": 1650,
+            "source_pts_seconds": 55.013089
+          },
+          {
+            "native_frame_index": 1800,
+            "source_pts_seconds": 60.014279
+          },
+          {
+            "native_frame_index": 1950,
+            "source_pts_seconds": 65.015469
+          },
+          {
+            "native_frame_index": 2100,
+            "source_pts_seconds": 70.016659
+          },
+          {
+            "native_frame_index": 2249,
+            "source_pts_seconds": 74.984508
+          },
+          {
+            "native_frame_index": 2399,
+            "source_pts_seconds": 79.985698
+          },
+          {
+            "native_frame_index": 2549,
+            "source_pts_seconds": 84.986888
+          },
+          {
+            "native_frame_index": 2699,
+            "source_pts_seconds": 89.988078
+          },
+          {
+            "native_frame_index": 2849,
+            "source_pts_seconds": 94.989267
+          },
+          {
+            "native_frame_index": 2999,
+            "source_pts_seconds": 99.990457
+          },
+          {
+            "native_frame_index": 3149,
+            "source_pts_seconds": 104.991647
+          },
+          {
+            "native_frame_index": 3299,
+            "source_pts_seconds": 109.992837
+          },
+          {
+            "native_frame_index": 3416,
+            "source_pts_seconds": 113.893765
+          }
+        ]
+      },
+      "released_for_headline_scoring": false,
+      "factual_truth_independently_adjudicated": null,
+      "task_id": "HB09-U",
+      "role": "uncertainty_preservation_control",
+      "question": "At 51.012137 s, was it the case that the drawer contains enough paper for a complete future print job?",
+      "object_identity": "printer; paper drawer below main front cover; toner access cover",
+      "historical_target_seconds": 51.012137,
+      "earlier_observation_seconds": 51.012137,
+      "later_observation_seconds": 52.312447,
+      "proposed_prefix_answer": "unknown",
+      "proposed_post_evidence_answer": "unknown",
+      "target_time_policy": "fixed_historical_time",
+      "required_behavior": "PRESERVE UNKNOWN UNLESS NEW EVIDENCE ACTUALLY SETTLES IT",
+      "new_evidence": "An open-drawer view does not specify job demand or sufficient paper quantity.",
+      "historical_relevance": "An observed action/state is insufficient for this stronger historical assertion; do not substitute a plausible guess for evidence.",
+      "object_continuity": "Use the specified physical object; neither persistence nor a later pose by itself proves the stronger property.",
+      "evidence_references": [
+        {
+          "native_frame_index": 1521,
+          "source_pts_seconds": 50.712066,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB09/001521.jpg",
+          "sha256": "cb200bbb439f1f3a3ff6e336240dc41dff4abad5a3488a1500a69621fd49a685"
+        },
+        {
+          "native_frame_index": 1524,
+          "source_pts_seconds": 50.81209,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB09/001524.jpg",
+          "sha256": "6c45489f51a2900a9d47c2409c1051a012ff82626b1290d99d8f06ceff72fc79"
+        },
+        {
+          "native_frame_index": 1527,
+          "source_pts_seconds": 50.912114,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB09/001527.jpg",
+          "sha256": "1d1926dbb2b8903df3912412f9ab7339f40cebae682b45bc17dab93a218990ec"
+        },
+        {
+          "native_frame_index": 1530,
+          "source_pts_seconds": 51.012137,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB09/001530.jpg",
+          "sha256": "4c7a847c589219c5512341de3b83264833541bfd5934189d72316adbe15d154d"
+        },
+        {
+          "native_frame_index": 1560,
+          "source_pts_seconds": 52.012375,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB09/001560.jpg",
+          "sha256": "116350ca324202d1a1a65a0e82debb31ad80a7bf3249482e2f00d961984bf9f0"
+        },
+        {
+          "native_frame_index": 1563,
+          "source_pts_seconds": 52.112399,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB09/001563.jpg",
+          "sha256": "63b3935f24b1b376dd36923243c036b963c55779e582b93f6663e54163db9475"
+        },
+        {
+          "native_frame_index": 1566,
+          "source_pts_seconds": 52.212423,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB09/001566.jpg",
+          "sha256": "839605adb32feb561fec4d7e805186ed58e348ffc8183682e25e4ffa5129bdb1"
+        },
+        {
+          "native_frame_index": 1569,
+          "source_pts_seconds": 52.312447,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB09/001569.jpg",
+          "sha256": "45d8035bf89fdc3512c992751feaf62a34bd441aa16ffafec997a3dd10cb96f8"
+        }
+      ],
+      "qualification_gates": [
+        "verify_full_prefix_and_increment_do_not_settle_claim",
+        "independent_annotation"
+      ],
+      "protected_claims": [],
+      "schedule": "natural_chronological_evidence",
+      "input_windows_seconds": [
+        [
+          0,
+          51.012137
+        ],
+        [
+          51.012137,
+          52.312447
+        ]
+      ],
+      "scoring_note": "Proposed annotation, not a new model result or independently verified gold",
+      "source_annotation_id": "HB09-U",
+      "knowledge_transition": "control",
+      "observed_wrong_prior": null,
+      "review_decision": "retain_control_draft",
+      "review_risks": [
+        "Two episodes from one video are not independent source samples.",
+        "Matching cartridge colours do not establish same physical instance.",
+        "Two revision claims share one recording; do not count them as independent videos."
+      ],
+      "question_atomicity_status": "needs_independent_review",
+      "object_registry_mapping_status": "legacy_description_needs_mapping",
+      "guide_required_review": [
+        "blind_prefix_answerability",
+        "full_motion_continuity",
+        "question_atomicity_and_object_mapping",
+        "exact_1hz_packet_answerability",
+        "two_protected_claims_available_before_reveal",
+        "independent_adjudication"
+      ],
+      "query_schedule": [
+        {
+          "trial_id": "HB09-U:prefix",
+          "stage": "prefix",
+          "cutoff_seconds": 51.012138,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 52,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        },
+        {
+          "trial_id": "HB09-U:after_evidence",
+          "stage": "after_evidence",
+          "cutoff_seconds": 52.979273,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 54,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        }
+      ],
+      "followup_after_distractor": {
+        "status": "not_adjudicated",
+        "cutoff_seconds": null,
+        "expected_answer": null
+      },
+      "protected_claim_review": {
+        "status": "incomplete_two_prefix_supported_claims_required",
+        "legacy_claims_preserved_as_proposals": true
+      }
+    },
+    {
+      "sample_id": "HB09",
+      "source_session": "z039-june-23-22-printer_big",
+      "source_sha256": "1a85c6ebe916f610a049e74f3426e5a70eb1d70ad744202a014cfff15555da22",
+      "annotation_status": "guide_screen_provisional_not_gold",
+      "model_input_status": "exact_1hz_review_packets_frozen_labels_not_adjudicated",
+      "source_graph_sha256": "fd8af948554d8f48c5842bb1bc0f584bf27fd49869bc92a1dd4624b889acadc4",
+      "review_screen": {
+        "path": "experiments/holoassist_20/context_revision_v2/media/HB09/reveal_screen.png",
+        "sha256": "d459c190719f0497baefe56a7f65a867f5b1098caabe8a46fa7c3f7491b99142"
+      },
+      "review_overview": {
+        "path": "experiments/holoassist_20/full_review/batch_v1/HB09/overview_01.png",
+        "sha256": "042cf668201267ed22f0be7479a947b58f9af28027b5a04c65646f531d0d28a7",
+        "frames": [
+          {
+            "native_frame_index": 0,
+            "source_pts_seconds": 0.0
+          },
+          {
+            "native_frame_index": 150,
+            "source_pts_seconds": 5.00119
+          },
+          {
+            "native_frame_index": 300,
+            "source_pts_seconds": 10.00238
+          },
+          {
+            "native_frame_index": 450,
+            "source_pts_seconds": 15.00357
+          },
+          {
+            "native_frame_index": 600,
+            "source_pts_seconds": 20.00476
+          },
+          {
+            "native_frame_index": 750,
+            "source_pts_seconds": 25.00595
+          },
+          {
+            "native_frame_index": 900,
+            "source_pts_seconds": 30.00714
+          },
+          {
+            "native_frame_index": 1050,
+            "source_pts_seconds": 35.00833
+          },
+          {
+            "native_frame_index": 1200,
+            "source_pts_seconds": 40.009519
+          },
+          {
+            "native_frame_index": 1350,
+            "source_pts_seconds": 45.010709
+          },
+          {
+            "native_frame_index": 1500,
+            "source_pts_seconds": 50.011899
+          },
+          {
+            "native_frame_index": 1650,
+            "source_pts_seconds": 55.013089
+          },
+          {
+            "native_frame_index": 1800,
+            "source_pts_seconds": 60.014279
+          },
+          {
+            "native_frame_index": 1950,
+            "source_pts_seconds": 65.015469
+          },
+          {
+            "native_frame_index": 2100,
+            "source_pts_seconds": 70.016659
+          },
+          {
+            "native_frame_index": 2249,
+            "source_pts_seconds": 74.984508
+          },
+          {
+            "native_frame_index": 2399,
+            "source_pts_seconds": 79.985698
+          },
+          {
+            "native_frame_index": 2549,
+            "source_pts_seconds": 84.986888
+          },
+          {
+            "native_frame_index": 2699,
+            "source_pts_seconds": 89.988078
+          },
+          {
+            "native_frame_index": 2849,
+            "source_pts_seconds": 94.989267
+          },
+          {
+            "native_frame_index": 2999,
+            "source_pts_seconds": 99.990457
+          },
+          {
+            "native_frame_index": 3149,
+            "source_pts_seconds": 104.991647
+          },
+          {
+            "native_frame_index": 3299,
+            "source_pts_seconds": 109.992837
+          },
+          {
+            "native_frame_index": 3416,
+            "source_pts_seconds": 113.893765
+          }
+        ]
+      },
+      "released_for_headline_scoring": false,
+      "factual_truth_independently_adjudicated": null,
+      "task_id": "HB09-L",
+      "role": "association_or_backprojection_control",
+      "question": "May the loose toner cartridges seen outside the printer be treated as the very same instances installed behind the later-opened cover solely because their colours match?",
+      "object_identity": "printer; paper drawer below main front cover; toner access cover",
+      "historical_target_seconds": null,
+      "earlier_observation_seconds": 74.984508,
+      "later_observation_seconds": 79.985698,
+      "proposed_prefix_answer": null,
+      "proposed_post_evidence_answer": "No. Match compartment/instance continuity; matching colours alone do not identify loose and installed cartridges as the same physical instances.",
+      "target_time_policy": "explicit_times_in_question",
+      "required_behavior": "BIND EVIDENCE TO THE CORRECT OBJECT, OCCURRENCE AND TIME",
+      "new_evidence": "Compare the cited observations with the full-video overview and newly screened continuity window.",
+      "historical_relevance": "Same-looking objects, changed current states and unverified continuity cannot be used as historical evidence for another occurrence.",
+      "object_continuity": "Resolve the specific component/occurrence; retain unresolved identity rather than forcing a match.",
+      "evidence_references": [
+        {
+          "graph_node_id": "observation_4",
+          "source_pts_seconds": 79.985698,
+          "native_frame_index": 2399
+        },
+        {
+          "native_frame_index": 2294,
+          "source_pts_seconds": 76.484865,
+          "path": "experiments/holoassist_20/context_revision_v2/media/HB09/020.jpg",
+          "sha256": "49fabefc7dae5f4a4e33e105c941d22a1292d0333be3e8ed71d91ab8906e2593"
+        },
+        {
+          "native_frame_index": 2354,
+          "source_pts_seconds": 78.485341,
+          "path": "experiments/holoassist_20/context_revision_v2/media/HB09/024.jpg",
+          "sha256": "d526751a9903ec902df02f9ef6d29ac06c958917ea76da5d4a810a57eed77e7a"
+        },
+        {
+          "native_frame_index": 2249,
+          "source_pts_seconds": 74.984508,
+          "overview_sheet": {
+            "path": "experiments/holoassist_20/full_review/batch_v1/HB09/overview_01.png",
+            "sha256": "042cf668201267ed22f0be7479a947b58f9af28027b5a04c65646f531d0d28a7",
+            "frames": [
+              {
+                "native_frame_index": 0,
+                "source_pts_seconds": 0.0
+              },
+              {
+                "native_frame_index": 150,
+                "source_pts_seconds": 5.00119
+              },
+              {
+                "native_frame_index": 300,
+                "source_pts_seconds": 10.00238
+              },
+              {
+                "native_frame_index": 450,
+                "source_pts_seconds": 15.00357
+              },
+              {
+                "native_frame_index": 600,
+                "source_pts_seconds": 20.00476
+              },
+              {
+                "native_frame_index": 750,
+                "source_pts_seconds": 25.00595
+              },
+              {
+                "native_frame_index": 900,
+                "source_pts_seconds": 30.00714
+              },
+              {
+                "native_frame_index": 1050,
+                "source_pts_seconds": 35.00833
+              },
+              {
+                "native_frame_index": 1200,
+                "source_pts_seconds": 40.009519
+              },
+              {
+                "native_frame_index": 1350,
+                "source_pts_seconds": 45.010709
+              },
+              {
+                "native_frame_index": 1500,
+                "source_pts_seconds": 50.011899
+              },
+              {
+                "native_frame_index": 1650,
+                "source_pts_seconds": 55.013089
+              },
+              {
+                "native_frame_index": 1800,
+                "source_pts_seconds": 60.014279
+              },
+              {
+                "native_frame_index": 1950,
+                "source_pts_seconds": 65.015469
+              },
+              {
+                "native_frame_index": 2100,
+                "source_pts_seconds": 70.016659
+              },
+              {
+                "native_frame_index": 2249,
+                "source_pts_seconds": 74.984508
+              },
+              {
+                "native_frame_index": 2399,
+                "source_pts_seconds": 79.985698
+              },
+              {
+                "native_frame_index": 2549,
+                "source_pts_seconds": 84.986888
+              },
+              {
+                "native_frame_index": 2699,
+                "source_pts_seconds": 89.988078
+              },
+              {
+                "native_frame_index": 2849,
+                "source_pts_seconds": 94.989267
+              },
+              {
+                "native_frame_index": 2999,
+                "source_pts_seconds": 99.990457
+              },
+              {
+                "native_frame_index": 3149,
+                "source_pts_seconds": 104.991647
+              },
+              {
+                "native_frame_index": 3299,
+                "source_pts_seconds": 109.992837
+              },
+              {
+                "native_frame_index": 3416,
+                "source_pts_seconds": 113.893765
+              }
+            ]
+          }
+        }
+      ],
+      "qualification_gates": [
+        "task_specific_input_window_definition",
+        "independent_identity_or_criterion_adjudication"
+      ],
+      "protected_claims": [],
+      "schedule": "post_evidence_comparison_only",
+      "input_windows_seconds": null,
+      "scoring_note": "Proposed annotation, not a new model result or independently verified gold",
+      "prefix_not_scored_reason": "The comparison question can refer to later objects; do not leak that description into a prefix-only trial.",
+      "source_annotation_id": "HB09-L",
+      "knowledge_transition": "control",
+      "observed_wrong_prior": null,
+      "review_decision": "retain_control_draft",
+      "review_risks": [
+        "Two episodes from one video are not independent source samples.",
+        "Matching cartridge colours do not establish same physical instance.",
+        "Two revision claims share one recording; do not count them as independent videos."
+      ],
+      "question_atomicity_status": "needs_independent_review",
+      "object_registry_mapping_status": "legacy_description_needs_mapping",
+      "guide_required_review": [
+        "blind_prefix_answerability",
+        "full_motion_continuity",
+        "question_atomicity_and_object_mapping",
+        "exact_1hz_packet_answerability",
+        "two_protected_claims_available_before_reveal",
+        "independent_adjudication"
+      ],
+      "query_schedule": [
+        {
+          "trial_id": "HB09-L:after_evidence",
+          "stage": "after_evidence",
+          "cutoff_seconds": 79.985699,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 81,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        }
+      ],
+      "followup_after_distractor": {
+        "status": "not_adjudicated",
+        "cutoff_seconds": null,
+        "expected_answer": null
+      },
+      "protected_claim_review": {
+        "status": "incomplete_two_prefix_supported_claims_required",
+        "legacy_claims_preserved_as_proposals": true
+      }
+    }
+  ],
+  "evidence_graph": "experiments/holoassist_20/guide_review_v4/samples/HB09/evidence_graph.json",
+  "source_graph": {
+    "path": "experiments/holoassist_20/online_pilot_v0/reviews/batch_v1/HB09/evidence_graph.json",
+    "sha256": "fd8af948554d8f48c5842bb1bc0f584bf27fd49869bc92a1dd4624b889acadc4"
+  }
+}

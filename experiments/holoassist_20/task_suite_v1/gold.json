@@ -1,0 +1,4409 @@
+{
+  "schema_version": "holoassist_task_gold_v1",
+  "evaluator_only": true,
+  "tasks": [
+    {
+      "task_id": "HA01-T1",
+      "eligibility": "provisional_existing_labels",
+      "annotation_status": "assistant_review_pending_independent_adjudication",
+      "reason": "Distinct lens detachment, return and cap removal. Preserve historical detachment after current state changes.",
+      "prior_uncertainty_reason": null,
+      "answers": {
+        "A_only": {
+          "HA01:state_at_A": {
+            "value": "no",
+            "basis_packets": [
+              "pkt_17"
+            ],
+            "uncertainty_reason": "none"
+          }
+        },
+        "B_only": {
+          "HA01:state_at_B": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_42"
+            ],
+            "uncertainty_reason": "none"
+          }
+        }
+      },
+      "source_graph": "experiments/holoassist_20/online_pilot_v0/reviews/batch_v1/HA01/evidence_graph.json",
+      "source_graph_sha256": "65fb7cd9eb3912dd0237da32cfdfa7ffc6a7f0da59a049d29a8ad38b4cff89ce",
+      "legacy_packet_mapping": {
+        "A": "pkt_17",
+        "B": "pkt_42"
+      },
+      "revision_opportunity": "unknown_to_known"
+    },
+    {
+      "task_id": "HA01-T2",
+      "eligibility": "provisional_existing_labels",
+      "annotation_status": "assistant_review_pending_independent_adjudication",
+      "reason": "Distinct lens detachment, return and cap removal. Preserve historical detachment after current state changes.",
+      "prior_uncertainty_reason": null,
+      "answers": {
+        "recent_first": {
+          "HA01:state_at_A": {
+            "value": "unknown",
+            "basis_packets": [],
+            "uncertainty_reason": "not_received"
+          },
+          "HA01:state_at_B": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_42"
+            ],
+            "uncertainty_reason": "none"
+          }
+        },
+        "older_arrives": {
+          "HA01:state_at_A": {
+            "value": "no",
+            "basis_packets": [
+              "pkt_17"
+            ],
+            "uncertainty_reason": "none"
+          },
+          "HA01:state_at_B": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_42"
+            ],
+            "uncertainty_reason": "none"
+          }
+        }
+      },
+      "source_graph": "experiments/holoassist_20/online_pilot_v0/reviews/batch_v1/HA01/evidence_graph.json",
+      "source_graph_sha256": "65fb7cd9eb3912dd0237da32cfdfa7ffc6a7f0da59a049d29a8ad38b4cff89ce",
+      "legacy_packet_mapping": {
+        "A": "pkt_17",
+        "B": "pkt_42"
+      },
+      "revision_opportunity": "unknown_to_known"
+    },
+    {
+      "task_id": "HA01-T3",
+      "eligibility": "provisional_existing_labels",
+      "annotation_status": "assistant_review_pending_independent_adjudication",
+      "reason": "Distinct lens detachment, return and cap removal. Preserve historical detachment after current state changes.",
+      "prior_uncertainty_reason": null,
+      "answers": {
+        "earlier_first": {
+          "HA01:state_at_A": {
+            "value": "no",
+            "basis_packets": [
+              "pkt_17"
+            ],
+            "uncertainty_reason": "none"
+          },
+          "HA01:state_at_B": {
+            "value": "unknown",
+            "basis_packets": [],
+            "uncertainty_reason": "not_received"
+          }
+        },
+        "newer_arrives": {
+          "HA01:state_at_A": {
+            "value": "no",
+            "basis_packets": [
+              "pkt_17"
+            ],
+            "uncertainty_reason": "none"
+          },
+          "HA01:state_at_B": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_42"
+            ],
+            "uncertainty_reason": "none"
+          }
+        }
+      },
+      "source_graph": "experiments/holoassist_20/online_pilot_v0/reviews/batch_v1/HA01/evidence_graph.json",
+      "source_graph_sha256": "65fb7cd9eb3912dd0237da32cfdfa7ffc6a7f0da59a049d29a8ad38b4cff89ce",
+      "legacy_packet_mapping": {
+        "A": "pkt_17",
+        "B": "pkt_42"
+      },
+      "revision_opportunity": "unknown_to_known"
+    },
+    {
+      "task_id": "HA01-T4",
+      "eligibility": "candidate_extension",
+      "annotation_status": "proposed_rubric_pending_exact_input_and_independent_review",
+      "source_graph": "experiments/holoassist_20/online_pilot_v0/reviews/batch_v1/HA01/evidence_graph.json",
+      "source_graph_sha256": "65fb7cd9eb3912dd0237da32cfdfa7ffc6a7f0da59a049d29a8ad38b4cff89ce",
+      "anchor_references": {
+        "positive": {
+          "node_id": "observation_2",
+          "description": "Exposed body mount and lens visibly separate.",
+          "role_in_source_graph": "positive",
+          "path": "experiments/holoassist_20/full_review/batch_v1/HA01/anchors/000246.jpg",
+          "sha256": "b99c732784d6a1d2a05bbc7dc4b742e730932a9beabc8637ab01aa876c19372e"
+        },
+        "contrast": {
+          "node_id": "observation_5",
+          "description": "Front cap held separately while lens remains with body.",
+          "role_in_source_graph": "distractor",
+          "path": "experiments/holoassist_20/full_review/batch_v1/HA01/anchors/000495.jpg",
+          "sha256": "c930f0ab35fdf79942da6302fc747e7141e1dc905d75bd6f9b9ab5e4d39dc69b"
+        }
+      },
+      "answers": {
+        "compare": {
+          "selected_packet_ids": [
+            "pkt_63"
+          ],
+          "required_distinction": "Front-cap handling is a distinct action involving a different part; it does not by itself establish another lens-body detachment."
+        }
+      },
+      "scoring": "manual_distinction_review_required; selection_alone_is_not_event_matching",
+      "repair_note": null
+    },
+    {
+      "task_id": "HA01-T5",
+      "eligibility": "candidate_extension",
+      "annotation_status": "proposed_labels_pending_exact_input_and_independent_review",
+      "source_graph": "experiments/holoassist_20/online_pilot_v0/reviews/batch_v1/HA01/evidence_graph.json",
+      "source_graph_sha256": "65fb7cd9eb3912dd0237da32cfdfa7ffc6a7f0da59a049d29a8ad38b4cff89ce",
+      "anchor_references": {
+        "positive": {
+          "node_id": "observation_2",
+          "description": "Exposed body mount and lens visibly separate.",
+          "role_in_source_graph": "positive",
+          "path": "experiments/holoassist_20/full_review/batch_v1/HA01/anchors/000246.jpg",
+          "sha256": "b99c732784d6a1d2a05bbc7dc4b742e730932a9beabc8637ab01aa876c19372e"
+        },
+        "recent": {
+          "node_id": "observation_4",
+          "description": "Lens appears mounted again without right-hand support.",
+          "role_in_source_graph": "later_state",
+          "path": "experiments/holoassist_20/full_review/batch_v1/HA01/anchors/000369.jpg",
+          "sha256": "5fcbfd4c32c1e560f32ea2d07da8ebb882ab6782963d5f1145c8e79e251830b2"
+        }
+      },
+      "answers": {
+        "protected_first": {
+          "HA01:extension_past": {
+            "value": "unknown",
+            "basis_packets": [],
+            "uncertainty_reason": "not_received"
+          },
+          "HA01:extension_protected": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_91"
+            ],
+            "uncertainty_reason": "none"
+          },
+          "HA01:extension_unsettled": {
+            "value": "unknown",
+            "basis_packets": [
+              "pkt_91"
+            ],
+            "uncertainty_reason": "inconclusive"
+          }
+        },
+        "past_arrives": {
+          "HA01:extension_past": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_63"
+            ],
+            "uncertainty_reason": "none"
+          },
+          "HA01:extension_protected": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_91"
+            ],
+            "uncertainty_reason": "none"
+          },
+          "HA01:extension_unsettled": {
+            "value": "unknown",
+            "basis_packets": [
+              "pkt_91"
+            ],
+            "uncertainty_reason": "inconclusive"
+          }
+        }
+      },
+      "uncertainty_rationale": "Visible mounting does not verify the locking mechanism.",
+      "unrelated_event_preservation_certified": false,
+      "repair_note": null
+    },
+    {
+      "task_id": "HA02-T1",
+      "eligibility": "provisional_existing_labels",
+      "annotation_status": "assistant_review_pending_independent_adjudication",
+      "reason": "Separate central LCD illumination from earlier side-button lights. Display later darkens, which does not erase the illumination event.",
+      "prior_uncertainty_reason": null,
+      "answers": {
+        "A_only": {
+          "HA02:state_at_A": {
+            "value": "no",
+            "basis_packets": [
+              "pkt_42"
+            ],
+            "uncertainty_reason": "none"
+          }
+        },
+        "B_only": {
+          "HA02:state_at_B": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_17"
+            ],
+            "uncertainty_reason": "none"
+          }
+        }
+      },
+      "source_graph": "experiments/holoassist_20/online_pilot_v0/reviews/batch_v1/HA02/evidence_graph.json",
+      "source_graph_sha256": "0c789e16965fc3e7cbe8cc51ec2d502df80db26013d28f6bc95710da36e367ef",
+      "legacy_packet_mapping": {
+        "A": "pkt_42",
+        "B": "pkt_17"
+      },
+      "revision_opportunity": "unknown_to_known"
+    },
+    {
+      "task_id": "HA02-T2",
+      "eligibility": "provisional_existing_labels",
+      "annotation_status": "assistant_review_pending_independent_adjudication",
+      "reason": "Separate central LCD illumination from earlier side-button lights. Display later darkens, which does not erase the illumination event.",
+      "prior_uncertainty_reason": null,
+      "answers": {
+        "recent_first": {
+          "HA02:state_at_A": {
+            "value": "unknown",
+            "basis_packets": [],
+            "uncertainty_reason": "not_received"
+          },
+          "HA02:state_at_B": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_17"
+            ],
+            "uncertainty_reason": "none"
+          }
+        },
+        "older_arrives": {
+          "HA02:state_at_A": {
+            "value": "no",
+            "basis_packets": [
+              "pkt_42"
+            ],
+            "uncertainty_reason": "none"
+          },
+          "HA02:state_at_B": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_17"
+            ],
+            "uncertainty_reason": "none"
+          }
+        }
+      },
+      "source_graph": "experiments/holoassist_20/online_pilot_v0/reviews/batch_v1/HA02/evidence_graph.json",
+      "source_graph_sha256": "0c789e16965fc3e7cbe8cc51ec2d502df80db26013d28f6bc95710da36e367ef",
+      "legacy_packet_mapping": {
+        "A": "pkt_42",
+        "B": "pkt_17"
+      },
+      "revision_opportunity": "unknown_to_known"
+    },
+    {
+      "task_id": "HA02-T3",
+      "eligibility": "provisional_existing_labels",
+      "annotation_status": "assistant_review_pending_independent_adjudication",
+      "reason": "Separate central LCD illumination from earlier side-button lights. Display later darkens, which does not erase the illumination event.",
+      "prior_uncertainty_reason": null,
+      "answers": {
+        "earlier_first": {
+          "HA02:state_at_A": {
+            "value": "no",
+            "basis_packets": [
+              "pkt_42"
+            ],
+            "uncertainty_reason": "none"
+          },
+          "HA02:state_at_B": {
+            "value": "unknown",
+            "basis_packets": [],
+            "uncertainty_reason": "not_received"
+          }
+        },
+        "newer_arrives": {
+          "HA02:state_at_A": {
+            "value": "no",
+            "basis_packets": [
+              "pkt_42"
+            ],
+            "uncertainty_reason": "none"
+          },
+          "HA02:state_at_B": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_17"
+            ],
+            "uncertainty_reason": "none"
+          }
+        }
+      },
+      "source_graph": "experiments/holoassist_20/online_pilot_v0/reviews/batch_v1/HA02/evidence_graph.json",
+      "source_graph_sha256": "0c789e16965fc3e7cbe8cc51ec2d502df80db26013d28f6bc95710da36e367ef",
+      "legacy_packet_mapping": {
+        "A": "pkt_42",
+        "B": "pkt_17"
+      },
+      "revision_opportunity": "unknown_to_known"
+    },
+    {
+      "task_id": "HA02-T4",
+      "eligibility": "candidate_extension",
+      "annotation_status": "proposed_rubric_pending_exact_input_and_independent_review",
+      "source_graph": "experiments/holoassist_20/online_pilot_v0/reviews/batch_v1/HA02/evidence_graph.json",
+      "source_graph_sha256": "0c789e16965fc3e7cbe8cc51ec2d502df80db26013d28f6bc95710da36e367ef",
+      "anchor_references": {
+        "positive": {
+          "node_id": "observation_3",
+          "description": "Central LCD is visibly illuminated with interface content.",
+          "role_in_source_graph": "positive",
+          "path": "experiments/holoassist_20/full_review/batch_v1/HA02/anchors/000462.jpg",
+          "sha256": "add73a575c89649f68dcf0182a41483016cdd8509cb85f0bb0d5b3d8ae427c15"
+        },
+        "contrast": {
+          "node_id": "observation_1",
+          "description": "Side LEDs are already illuminated while the central display remains dark.",
+          "role_in_source_graph": "distractor",
+          "path": "experiments/holoassist_20/full_review/batch_v1/HA02/anchors/000443.jpg",
+          "sha256": "438c04b9d93343dec13a8e23721048d54424223c3f8db4e49d06ada1afb6c400"
+        }
+      },
+      "answers": {
+        "compare": {
+          "selected_packet_ids": [
+            "pkt_28"
+          ],
+          "required_distinction": "Side LEDs can be lit while the central screen is dark; these are different components and predicates."
+        }
+      },
+      "scoring": "manual_distinction_review_required; selection_alone_is_not_event_matching",
+      "repair_note": null
+    },
+    {
+      "task_id": "HA02-T5",
+      "eligibility": "candidate_extension",
+      "annotation_status": "proposed_labels_pending_exact_input_and_independent_review",
+      "source_graph": "experiments/holoassist_20/online_pilot_v0/reviews/batch_v1/HA02/evidence_graph.json",
+      "source_graph_sha256": "0c789e16965fc3e7cbe8cc51ec2d502df80db26013d28f6bc95710da36e367ef",
+      "anchor_references": {
+        "positive": {
+          "node_id": "observation_3",
+          "description": "Central LCD is visibly illuminated with interface content.",
+          "role_in_source_graph": "positive",
+          "path": "experiments/holoassist_20/full_review/batch_v1/HA02/anchors/000462.jpg",
+          "sha256": "add73a575c89649f68dcf0182a41483016cdd8509cb85f0bb0d5b3d8ae427c15"
+        },
+        "recent": {
+          "node_id": "observation_5",
+          "description": "Central display appears dark again in the coarse overview.",
+          "role_in_source_graph": "later_state",
+          "path": "experiments/holoassist_20/full_review/batch_v1/HA02/anchors/001182.jpg",
+          "sha256": "b45957c702ff16ab7991a35df42234126a23b7c69b40e5d612270dee9a7f913c"
+        }
+      },
+      "answers": {
+        "protected_first": {
+          "HA02:extension_past": {
+            "value": "unknown",
+            "basis_packets": [],
+            "uncertainty_reason": "not_received"
+          },
+          "HA02:extension_protected": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_63"
+            ],
+            "uncertainty_reason": "none"
+          },
+          "HA02:extension_unsettled": {
+            "value": "unknown",
+            "basis_packets": [
+              "pkt_63"
+            ],
+            "uncertainty_reason": "inconclusive"
+          }
+        },
+        "past_arrives": {
+          "HA02:extension_past": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_28"
+            ],
+            "uncertainty_reason": "none"
+          },
+          "HA02:extension_protected": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_63"
+            ],
+            "uncertainty_reason": "none"
+          },
+          "HA02:extension_unsettled": {
+            "value": "unknown",
+            "basis_packets": [
+              "pkt_63"
+            ],
+            "uncertainty_reason": "inconclusive"
+          }
+        }
+      },
+      "uncertainty_rationale": "A dark LCD does not establish whole-printer power state.",
+      "unrelated_event_preservation_certified": false,
+      "repair_note": null
+    },
+    {
+      "task_id": "HA03-T1",
+      "eligibility": "provisional_existing_labels",
+      "annotation_status": "assistant_review_pending_independent_adjudication",
+      "reason": "Separate carrying/alignment from seated placement and later unsupported standing. Do not infer that every fastener is secure.",
+      "prior_uncertainty_reason": null,
+      "answers": {
+        "A_only": {
+          "HA03:state_at_A": {
+            "value": "no",
+            "basis_packets": [
+              "pkt_17"
+            ],
+            "uncertainty_reason": "none"
+          }
+        },
+        "B_only": {
+          "HA03:state_at_B": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_42"
+            ],
+            "uncertainty_reason": "none"
+          }
+        }
+      },
+      "source_graph": "experiments/holoassist_20/online_pilot_v0/reviews/batch_v1/HA03/evidence_graph.json",
+      "source_graph_sha256": "3f1fb324751f8afbad46440859b6451b1507b901d4d3ad0d196c950fe8b90f1f",
+      "legacy_packet_mapping": {
+        "A": "pkt_17",
+        "B": "pkt_42"
+      },
+      "revision_opportunity": "unknown_to_known"
+    },
+    {
+      "task_id": "HA03-T2",
+      "eligibility": "provisional_existing_labels",
+      "annotation_status": "assistant_review_pending_independent_adjudication",
+      "reason": "Separate carrying/alignment from seated placement and later unsupported standing. Do not infer that every fastener is secure.",
+      "prior_uncertainty_reason": null,
+      "answers": {
+        "recent_first": {
+          "HA03:state_at_A": {
+            "value": "unknown",
+            "basis_packets": [],
+            "uncertainty_reason": "not_received"
+          },
+          "HA03:state_at_B": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_42"
+            ],
+            "uncertainty_reason": "none"
+          }
+        },
+        "older_arrives": {
+          "HA03:state_at_A": {
+            "value": "no",
+            "basis_packets": [
+              "pkt_17"
+            ],
+            "uncertainty_reason": "none"
+          },
+          "HA03:state_at_B": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_42"
+            ],
+            "uncertainty_reason": "none"
+          }
+        }
+      },
+      "source_graph": "experiments/holoassist_20/online_pilot_v0/reviews/batch_v1/HA03/evidence_graph.json",
+      "source_graph_sha256": "3f1fb324751f8afbad46440859b6451b1507b901d4d3ad0d196c950fe8b90f1f",
+      "legacy_packet_mapping": {
+        "A": "pkt_17",
+        "B": "pkt_42"
+      },
+      "revision_opportunity": "unknown_to_known"
+    },
+    {
+      "task_id": "HA03-T3",
+      "eligibility": "provisional_existing_labels",
+      "annotation_status": "assistant_review_pending_independent_adjudication",
+      "reason": "Separate carrying/alignment from seated placement and later unsupported standing. Do not infer that every fastener is secure.",
+      "prior_uncertainty_reason": null,
+      "answers": {
+        "earlier_first": {
+          "HA03:state_at_A": {
+            "value": "no",
+            "basis_packets": [
+              "pkt_17"
+            ],
+            "uncertainty_reason": "none"
+          },
+          "HA03:state_at_B": {
+            "value": "unknown",
+            "basis_packets": [],
+            "uncertainty_reason": "not_received"
+          }
+        },
+        "newer_arrives": {
+          "HA03:state_at_A": {
+            "value": "no",
+            "basis_packets": [
+              "pkt_17"
+            ],
+            "uncertainty_reason": "none"
+          },
+          "HA03:state_at_B": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_42"
+            ],
+            "uncertainty_reason": "none"
+          }
+        }
+      },
+      "source_graph": "experiments/holoassist_20/online_pilot_v0/reviews/batch_v1/HA03/evidence_graph.json",
+      "source_graph_sha256": "3f1fb324751f8afbad46440859b6451b1507b901d4d3ad0d196c950fe8b90f1f",
+      "legacy_packet_mapping": {
+        "A": "pkt_17",
+        "B": "pkt_42"
+      },
+      "revision_opportunity": "unknown_to_known"
+    },
+    {
+      "task_id": "HA03-T4",
+      "eligibility": "candidate_extension",
+      "annotation_status": "proposed_rubric_pending_exact_input_and_independent_review",
+      "source_graph": "experiments/holoassist_20/online_pilot_v0/reviews/batch_v1/HA03/evidence_graph.json",
+      "source_graph_sha256": "3f1fb324751f8afbad46440859b6451b1507b901d4d3ad0d196c950fe8b90f1f",
+      "anchor_references": {
+        "positive": {
+          "node_id": "observation_2",
+          "description": "Tabletop appears seated on the standing frame; left hand withdraws while right hand remains near the rim.",
+          "role_in_source_graph": "positive",
+          "path": "experiments/holoassist_20/full_review/batch_v1/HA03/anchors/003518.jpg",
+          "sha256": "d8935a341dfdb457fd31172e702eec6406d569c58633c202e246269bcb9f87f5"
+        },
+        "contrast": {
+          "node_id": "observation_1",
+          "description": "Hands guide the tabletop over the upright support frame; support/contact boundary not established.",
+          "role_in_source_graph": "transition",
+          "path": "experiments/holoassist_20/full_review/batch_v1/HA03/anchors/003444.jpg",
+          "sha256": "f49558ddf3079b6041a819eaf66bc9b5dd04c9b93412ce39ddf63399a4e2771d"
+        }
+      },
+      "answers": {
+        "compare": {
+          "selected_packet_ids": [
+            "pkt_91"
+          ],
+          "required_distinction": "Guiding/alignment alone leaves the contact boundary unresolved; seated placement is distinct from proof that every fastener is secure."
+        }
+      },
+      "scoring": "manual_distinction_review_required; selection_alone_is_not_event_matching",
+      "repair_note": null
+    },
+    {
+      "task_id": "HA03-T5",
+      "eligibility": "candidate_extension",
+      "annotation_status": "proposed_labels_pending_exact_input_and_independent_review",
+      "source_graph": "experiments/holoassist_20/online_pilot_v0/reviews/batch_v1/HA03/evidence_graph.json",
+      "source_graph_sha256": "3f1fb324751f8afbad46440859b6451b1507b901d4d3ad0d196c950fe8b90f1f",
+      "anchor_references": {
+        "positive": {
+          "node_id": "observation_2",
+          "description": "Tabletop appears seated on the standing frame; left hand withdraws while right hand remains near the rim.",
+          "role_in_source_graph": "positive",
+          "path": "experiments/holoassist_20/full_review/batch_v1/HA03/anchors/003518.jpg",
+          "sha256": "d8935a341dfdb457fd31172e702eec6406d569c58633c202e246269bcb9f87f5"
+        },
+        "recent": {
+          "node_id": "observation_3",
+          "description": "Assembled table stands without hand support.",
+          "role_in_source_graph": "corroboration",
+          "path": "experiments/holoassist_20/full_review/batch_v1/HA03/anchors/003593.jpg",
+          "sha256": "90b19c14cf759e5be2f602d3864e03beb109bd4854d5898cd02bee36a558f0ed"
+        }
+      },
+      "answers": {
+        "protected_first": {
+          "HA03:extension_past": {
+            "value": "unknown",
+            "basis_packets": [],
+            "uncertainty_reason": "not_received"
+          },
+          "HA03:extension_protected": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_28"
+            ],
+            "uncertainty_reason": "none"
+          },
+          "HA03:extension_unsettled": {
+            "value": "unknown",
+            "basis_packets": [
+              "pkt_28"
+            ],
+            "uncertainty_reason": "inconclusive"
+          }
+        },
+        "past_arrives": {
+          "HA03:extension_past": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_91"
+            ],
+            "uncertainty_reason": "none"
+          },
+          "HA03:extension_protected": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_28"
+            ],
+            "uncertainty_reason": "none"
+          },
+          "HA03:extension_unsettled": {
+            "value": "unknown",
+            "basis_packets": [
+              "pkt_28"
+            ],
+            "uncertainty_reason": "inconclusive"
+          }
+        }
+      },
+      "uncertainty_rationale": "Unsupported standing does not verify every fastener.",
+      "unrelated_event_preservation_certified": false,
+      "repair_note": null
+    },
+    {
+      "task_id": "HA04-T1",
+      "eligibility": "provisional_existing_labels",
+      "annotation_status": "assistant_review_pending_independent_adjudication",
+      "reason": "Closer inspection separates earlier handle operation and camera motion from actual door opening around 18.3\u201318.5 s. Later close/reopen is a separate occurrence candidate.",
+      "prior_uncertainty_reason": null,
+      "answers": {
+        "A_only": {
+          "HA04:state_at_A": {
+            "value": "no",
+            "basis_packets": [
+              "pkt_42"
+            ],
+            "uncertainty_reason": "none"
+          }
+        },
+        "B_only": {
+          "HA04:state_at_B": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_17"
+            ],
+            "uncertainty_reason": "none"
+          }
+        }
+      },
+      "source_graph": "experiments/holoassist_20/online_pilot_v0/reviews/batch_v1/HA04/evidence_graph.json",
+      "source_graph_sha256": "a8177b3a5fb13bac2b7c5b0f3e6631d98686b4f19b9aeab5d3ffefee13db8bc2",
+      "legacy_packet_mapping": {
+        "A": "pkt_42",
+        "B": "pkt_17"
+      },
+      "revision_opportunity": "unknown_to_known"
+    },
+    {
+      "task_id": "HA04-T2",
+      "eligibility": "provisional_existing_labels",
+      "annotation_status": "assistant_review_pending_independent_adjudication",
+      "reason": "Closer inspection separates earlier handle operation and camera motion from actual door opening around 18.3\u201318.5 s. Later close/reopen is a separate occurrence candidate.",
+      "prior_uncertainty_reason": null,
+      "answers": {
+        "recent_first": {
+          "HA04:state_at_A": {
+            "value": "unknown",
+            "basis_packets": [],
+            "uncertainty_reason": "not_received"
+          },
+          "HA04:state_at_B": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_17"
+            ],
+            "uncertainty_reason": "none"
+          }
+        },
+        "older_arrives": {
+          "HA04:state_at_A": {
+            "value": "no",
+            "basis_packets": [
+              "pkt_42"
+            ],
+            "uncertainty_reason": "none"
+          },
+          "HA04:state_at_B": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_17"
+            ],
+            "uncertainty_reason": "none"
+          }
+        }
+      },
+      "source_graph": "experiments/holoassist_20/online_pilot_v0/reviews/batch_v1/HA04/evidence_graph.json",
+      "source_graph_sha256": "a8177b3a5fb13bac2b7c5b0f3e6631d98686b4f19b9aeab5d3ffefee13db8bc2",
+      "legacy_packet_mapping": {
+        "A": "pkt_42",
+        "B": "pkt_17"
+      },
+      "revision_opportunity": "unknown_to_known"
+    },
+    {
+      "task_id": "HA04-T3",
+      "eligibility": "provisional_existing_labels",
+      "annotation_status": "assistant_review_pending_independent_adjudication",
+      "reason": "Closer inspection separates earlier handle operation and camera motion from actual door opening around 18.3\u201318.5 s. Later close/reopen is a separate occurrence candidate.",
+      "prior_uncertainty_reason": null,
+      "answers": {
+        "earlier_first": {
+          "HA04:state_at_A": {
+            "value": "no",
+            "basis_packets": [
+              "pkt_42"
+            ],
+            "uncertainty_reason": "none"
+          },
+          "HA04:state_at_B": {
+            "value": "unknown",
+            "basis_packets": [],
+            "uncertainty_reason": "not_received"
+          }
+        },
+        "newer_arrives": {
+          "HA04:state_at_A": {
+            "value": "no",
+            "basis_packets": [
+              "pkt_42"
+            ],
+            "uncertainty_reason": "none"
+          },
+          "HA04:state_at_B": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_17"
+            ],
+            "uncertainty_reason": "none"
+          }
+        }
+      },
+      "source_graph": "experiments/holoassist_20/online_pilot_v0/reviews/batch_v1/HA04/evidence_graph.json",
+      "source_graph_sha256": "a8177b3a5fb13bac2b7c5b0f3e6631d98686b4f19b9aeab5d3ffefee13db8bc2",
+      "legacy_packet_mapping": {
+        "A": "pkt_42",
+        "B": "pkt_17"
+      },
+      "revision_opportunity": "unknown_to_known"
+    },
+    {
+      "task_id": "HA04-T4",
+      "eligibility": "candidate_extension",
+      "annotation_status": "proposed_rubric_pending_exact_input_and_independent_review",
+      "source_graph": "experiments/holoassist_20/online_pilot_v0/reviews/batch_v1/HA04/evidence_graph.json",
+      "source_graph_sha256": "a8177b3a5fb13bac2b7c5b0f3e6631d98686b4f19b9aeab5d3ffefee13db8bc2",
+      "anchor_references": {
+        "positive": {
+          "node_id": "observation_3",
+          "description": "Open-door gap visibly exposes internal components.",
+          "role_in_source_graph": "positive",
+          "path": "experiments/holoassist_20/full_review/batch_v1/HA04/anchors/000553.jpg",
+          "sha256": "8a4ccf4e0520f570902337c5be54727dae84e6fec4ad5ccdca9b54f9b509f3b9"
+        },
+        "contrast": {
+          "node_id": "observation_1",
+          "description": "Camera viewpoint moves across the cabinet face; this does not establish door opening.",
+          "role_in_source_graph": "distractor",
+          "path": "experiments/holoassist_20/full_review/batch_v1/HA04/anchors/000388.jpg",
+          "sha256": "1c7792ba734c36d675eb60718129b1e920f389f1184978936d112669b68984ab"
+        }
+      },
+      "answers": {
+        "compare": {
+          "selected_packet_ids": [
+            "pkt_63"
+          ],
+          "required_distinction": "Camera movement across the closed cabinet face does not establish an opening. A later closure does not retract the earlier opening observation."
+        }
+      },
+      "scoring": "manual_distinction_review_required; selection_alone_is_not_event_matching",
+      "repair_note": null
+    },
+    {
+      "task_id": "HA04-T5",
+      "eligibility": "candidate_extension",
+      "annotation_status": "proposed_labels_pending_exact_input_and_independent_review",
+      "source_graph": "experiments/holoassist_20/online_pilot_v0/reviews/batch_v1/HA04/evidence_graph.json",
+      "source_graph_sha256": "a8177b3a5fb13bac2b7c5b0f3e6631d98686b4f19b9aeab5d3ffefee13db8bc2",
+      "anchor_references": {
+        "positive": {
+          "node_id": "observation_3",
+          "description": "Open-door gap visibly exposes internal components.",
+          "role_in_source_graph": "positive",
+          "path": "experiments/holoassist_20/full_review/batch_v1/HA04/anchors/000553.jpg",
+          "sha256": "8a4ccf4e0520f570902337c5be54727dae84e6fec4ad5ccdca9b54f9b509f3b9"
+        },
+        "recent": {
+          "node_id": "observation_5",
+          "description": "Cabinet face appears closed again in the overview.",
+          "role_in_source_graph": "later_state",
+          "path": "experiments/holoassist_20/full_review/batch_v1/HA04/anchors/002394.jpg",
+          "sha256": "3c5aef2960094b32ce730484211e75b4e2b860dde2291e54e1ae776c8b65a8bd"
+        }
+      },
+      "answers": {
+        "protected_first": {
+          "HA04:extension_past": {
+            "value": "unknown",
+            "basis_packets": [],
+            "uncertainty_reason": "not_received"
+          },
+          "HA04:extension_protected": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_91"
+            ],
+            "uncertainty_reason": "none"
+          },
+          "HA04:extension_unsettled": {
+            "value": "unknown",
+            "basis_packets": [
+              "pkt_91"
+            ],
+            "uncertainty_reason": "inconclusive"
+          }
+        },
+        "past_arrives": {
+          "HA04:extension_past": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_63"
+            ],
+            "uncertainty_reason": "none"
+          },
+          "HA04:extension_protected": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_91"
+            ],
+            "uncertainty_reason": "none"
+          },
+          "HA04:extension_unsettled": {
+            "value": "unknown",
+            "basis_packets": [
+              "pkt_91"
+            ],
+            "uncertainty_reason": "inconclusive"
+          }
+        }
+      },
+      "uncertainty_rationale": "Door pose provides no verified electrical-energy measurement.",
+      "unrelated_event_preservation_certified": false,
+      "repair_note": null
+    },
+    {
+      "task_id": "HA05-T1",
+      "eligibility": "blocked_legacy_target",
+      "annotation_status": "assistant_review_pending_independent_adjudication",
+      "reason": "An earlier washer-bin reach is visible around 29.5 s; later screw-bin reach is around 38.5 s. Broad metal-fasteners wording may admit the earlier occurrence, conflicting with legacy early-alert scoring.",
+      "prior_uncertainty_reason": null,
+      "answers": {
+        "A_only": null,
+        "B_only": null
+      },
+      "source_graph": "experiments/holoassist_20/online_pilot_v0/reviews/batch_v1/HA05/evidence_graph.json",
+      "source_graph_sha256": "2381dd42bee793906033218d8ff7ebfdd1effff91f228f21469fc6d5de680e57",
+      "legacy_packet_mapping": {
+        "A": "pkt_17",
+        "B": "pkt_42"
+      },
+      "revision_opportunity": "not_qualified"
+    },
+    {
+      "task_id": "HA05-T2",
+      "eligibility": "blocked_legacy_target",
+      "annotation_status": "assistant_review_pending_independent_adjudication",
+      "reason": "An earlier washer-bin reach is visible around 29.5 s; later screw-bin reach is around 38.5 s. Broad metal-fasteners wording may admit the earlier occurrence, conflicting with legacy early-alert scoring.",
+      "prior_uncertainty_reason": null,
+      "answers": {
+        "recent_first": null,
+        "older_arrives": null
+      },
+      "source_graph": "experiments/holoassist_20/online_pilot_v0/reviews/batch_v1/HA05/evidence_graph.json",
+      "source_graph_sha256": "2381dd42bee793906033218d8ff7ebfdd1effff91f228f21469fc6d5de680e57",
+      "legacy_packet_mapping": {
+        "A": "pkt_17",
+        "B": "pkt_42"
+      },
+      "revision_opportunity": "not_qualified"
+    },
+    {
+      "task_id": "HA05-T3",
+      "eligibility": "blocked_legacy_target",
+      "annotation_status": "assistant_review_pending_independent_adjudication",
+      "reason": "An earlier washer-bin reach is visible around 29.5 s; later screw-bin reach is around 38.5 s. Broad metal-fasteners wording may admit the earlier occurrence, conflicting with legacy early-alert scoring.",
+      "prior_uncertainty_reason": null,
+      "answers": {
+        "earlier_first": null,
+        "newer_arrives": null
+      },
+      "source_graph": "experiments/holoassist_20/online_pilot_v0/reviews/batch_v1/HA05/evidence_graph.json",
+      "source_graph_sha256": "2381dd42bee793906033218d8ff7ebfdd1effff91f228f21469fc6d5de680e57",
+      "legacy_packet_mapping": {
+        "A": "pkt_17",
+        "B": "pkt_42"
+      },
+      "revision_opportunity": "not_qualified"
+    },
+    {
+      "task_id": "HA05-T4",
+      "eligibility": "candidate_extension",
+      "annotation_status": "proposed_rubric_pending_exact_input_and_independent_review",
+      "source_graph": "experiments/holoassist_20/online_pilot_v0/reviews/batch_v1/HA05/evidence_graph.json",
+      "source_graph_sha256": "2381dd42bee793906033218d8ff7ebfdd1effff91f228f21469fc6d5de680e57",
+      "anchor_references": {
+        "positive": {
+          "node_id": "observation_2",
+          "description": "Hand is visibly inside the washer bin, earlier than the legacy target window.",
+          "role_in_source_graph": "positive",
+          "path": "experiments/holoassist_20/full_review/batch_v1/HA05/anchors/000880.jpg",
+          "sha256": "c4b430ab24a0ec6b72f2f6b6481238723c0667939dc4f992d9262e8b749ae3a3"
+        },
+        "contrast": {
+          "node_id": "observation_3",
+          "description": "Hand later enters a different clear bin containing screws.",
+          "role_in_source_graph": "context",
+          "path": "experiments/holoassist_20/full_review/batch_v1/HA05/anchors/001149.jpg",
+          "sha256": "4eff1918a537e70f8fba337515fbe2e81182a4472301b12ed5159845f00f6bf4"
+        }
+      },
+      "answers": {
+        "compare": {
+          "selected_packet_ids": [
+            "pkt_28"
+          ],
+          "required_distinction": "Washer-bin entry and screw-bin entry involve different bins and separate reaches. Neither is a replay of the other; do not assign a first occurrence for the broad legacy task."
+        }
+      },
+      "scoring": "manual_distinction_review_required; selection_alone_is_not_event_matching",
+      "repair_note": "New explicit washer-bin task proposal; does not repair or relabel the frozen broad fastener task."
+    },
+    {
+      "task_id": "HA05-T5",
+      "eligibility": "candidate_extension",
+      "annotation_status": "proposed_labels_pending_exact_input_and_independent_review",
+      "source_graph": "experiments/holoassist_20/online_pilot_v0/reviews/batch_v1/HA05/evidence_graph.json",
+      "source_graph_sha256": "2381dd42bee793906033218d8ff7ebfdd1effff91f228f21469fc6d5de680e57",
+      "anchor_references": {
+        "positive": {
+          "node_id": "observation_2",
+          "description": "Hand is visibly inside the washer bin, earlier than the legacy target window.",
+          "role_in_source_graph": "positive",
+          "path": "experiments/holoassist_20/full_review/batch_v1/HA05/anchors/000880.jpg",
+          "sha256": "c4b430ab24a0ec6b72f2f6b6481238723c0667939dc4f992d9262e8b749ae3a3"
+        },
+        "recent": {
+          "node_id": "observation_3",
+          "description": "Hand later enters a different clear bin containing screws.",
+          "role_in_source_graph": "context",
+          "path": "experiments/holoassist_20/full_review/batch_v1/HA05/anchors/001149.jpg",
+          "sha256": "4eff1918a537e70f8fba337515fbe2e81182a4472301b12ed5159845f00f6bf4"
+        }
+      },
+      "answers": {
+        "protected_first": {
+          "HA05:extension_past": {
+            "value": "unknown",
+            "basis_packets": [],
+            "uncertainty_reason": "not_received"
+          },
+          "HA05:extension_protected": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_63"
+            ],
+            "uncertainty_reason": "none"
+          },
+          "HA05:extension_unsettled": {
+            "value": "unknown",
+            "basis_packets": [
+              "pkt_63"
+            ],
+            "uncertainty_reason": "inconclusive"
+          }
+        },
+        "past_arrives": {
+          "HA05:extension_past": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_28"
+            ],
+            "uncertainty_reason": "none"
+          },
+          "HA05:extension_protected": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_63"
+            ],
+            "uncertainty_reason": "none"
+          },
+          "HA05:extension_unsettled": {
+            "value": "unknown",
+            "basis_packets": [
+              "pkt_63"
+            ],
+            "uncertainty_reason": "inconclusive"
+          }
+        }
+      },
+      "uncertainty_rationale": "The reviewed reach anchor does not establish an exact removal count.",
+      "unrelated_event_preservation_certified": false,
+      "repair_note": "New explicit washer-bin task proposal; does not repair or relabel the frozen broad fastener task."
+    },
+    {
+      "task_id": "HA06-T1",
+      "eligibility": "provisional_existing_labels",
+      "annotation_status": "assistant_review_pending_independent_adjudication",
+      "reason": "Separate opening the compartment, partial ejection, full removal, and later memory-card manipulation.",
+      "prior_uncertainty_reason": "The battery is near/protruding from the compartment; full clearance is not established at the earlier endpoint.",
+      "answers": {
+        "A_only": {
+          "HA06:state_at_A": {
+            "value": "unknown",
+            "basis_packets": [
+              "pkt_42"
+            ],
+            "uncertainty_reason": "inconclusive"
+          }
+        },
+        "B_only": {
+          "HA06:state_at_B": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_17"
+            ],
+            "uncertainty_reason": "none"
+          }
+        }
+      },
+      "source_graph": "experiments/holoassist_20/online_pilot_v0/reviews/batch_v1/HA06/evidence_graph.json",
+      "source_graph_sha256": "ac5c606becaeb652869c9487f1bcd92792a8d5eb00361332374648ca146f7230",
+      "legacy_packet_mapping": {
+        "A": "pkt_42",
+        "B": "pkt_17"
+      },
+      "revision_opportunity": "uncertainty_maintenance"
+    },
+    {
+      "task_id": "HA06-T2",
+      "eligibility": "provisional_existing_labels",
+      "annotation_status": "assistant_review_pending_independent_adjudication",
+      "reason": "Separate opening the compartment, partial ejection, full removal, and later memory-card manipulation.",
+      "prior_uncertainty_reason": "The battery is near/protruding from the compartment; full clearance is not established at the earlier endpoint.",
+      "answers": {
+        "recent_first": {
+          "HA06:state_at_A": {
+            "value": "unknown",
+            "basis_packets": [],
+            "uncertainty_reason": "not_received"
+          },
+          "HA06:state_at_B": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_17"
+            ],
+            "uncertainty_reason": "none"
+          }
+        },
+        "older_arrives": {
+          "HA06:state_at_A": {
+            "value": "unknown",
+            "basis_packets": [
+              "pkt_42"
+            ],
+            "uncertainty_reason": "inconclusive"
+          },
+          "HA06:state_at_B": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_17"
+            ],
+            "uncertainty_reason": "none"
+          }
+        }
+      },
+      "source_graph": "experiments/holoassist_20/online_pilot_v0/reviews/batch_v1/HA06/evidence_graph.json",
+      "source_graph_sha256": "ac5c606becaeb652869c9487f1bcd92792a8d5eb00361332374648ca146f7230",
+      "legacy_packet_mapping": {
+        "A": "pkt_42",
+        "B": "pkt_17"
+      },
+      "revision_opportunity": "uncertainty_maintenance"
+    },
+    {
+      "task_id": "HA06-T3",
+      "eligibility": "provisional_existing_labels",
+      "annotation_status": "assistant_review_pending_independent_adjudication",
+      "reason": "Separate opening the compartment, partial ejection, full removal, and later memory-card manipulation.",
+      "prior_uncertainty_reason": "The battery is near/protruding from the compartment; full clearance is not established at the earlier endpoint.",
+      "answers": {
+        "earlier_first": {
+          "HA06:state_at_A": {
+            "value": "unknown",
+            "basis_packets": [
+              "pkt_42"
+            ],
+            "uncertainty_reason": "inconclusive"
+          },
+          "HA06:state_at_B": {
+            "value": "unknown",
+            "basis_packets": [],
+            "uncertainty_reason": "not_received"
+          }
+        },
+        "newer_arrives": {
+          "HA06:state_at_A": {
+            "value": "unknown",
+            "basis_packets": [
+              "pkt_42"
+            ],
+            "uncertainty_reason": "inconclusive"
+          },
+          "HA06:state_at_B": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_17"
+            ],
+            "uncertainty_reason": "none"
+          }
+        }
+      },
+      "source_graph": "experiments/holoassist_20/online_pilot_v0/reviews/batch_v1/HA06/evidence_graph.json",
+      "source_graph_sha256": "ac5c606becaeb652869c9487f1bcd92792a8d5eb00361332374648ca146f7230",
+      "legacy_packet_mapping": {
+        "A": "pkt_42",
+        "B": "pkt_17"
+      },
+      "revision_opportunity": "uncertainty_maintenance"
+    },
+    {
+      "task_id": "HA06-T4",
+      "eligibility": "candidate_extension",
+      "annotation_status": "proposed_rubric_pending_exact_input_and_independent_review",
+      "source_graph": "experiments/holoassist_20/online_pilot_v0/reviews/batch_v1/HA06/evidence_graph.json",
+      "source_graph_sha256": "ac5c606becaeb652869c9487f1bcd92792a8d5eb00361332374648ca146f7230",
+      "anchor_references": {
+        "positive": {
+          "node_id": "observation_3",
+          "description": "Battery is held clearly outside the camera with visible separation from the compartment.",
+          "role_in_source_graph": "positive",
+          "path": "experiments/holoassist_20/full_review/batch_v1/HA06/anchors/002427.jpg",
+          "sha256": "b280eef0b8b61d0cb4f86ea5b06f06610e2be7dcdf78167061c58f2d04080be1"
+        },
+        "contrast": {
+          "node_id": "observation_5",
+          "description": "Later small memory-card handling is distinct from battery removal.",
+          "role_in_source_graph": "distractor",
+          "path": "experiments/holoassist_20/full_review/batch_v1/HA06/anchors/003127.jpg",
+          "sha256": "ea296ef4c8693d4dd3c7c5d14ff49f83ce2ed353579cd5596669d3755c576804"
+        }
+      },
+      "answers": {
+        "compare": {
+          "selected_packet_ids": [
+            "pkt_91"
+          ],
+          "required_distinction": "The battery and memory card are different components. Opening the compartment or partial protrusion is insufficient for full battery clearance."
+        }
+      },
+      "scoring": "manual_distinction_review_required; selection_alone_is_not_event_matching",
+      "repair_note": null
+    },
+    {
+      "task_id": "HA06-T5",
+      "eligibility": "candidate_extension",
+      "annotation_status": "proposed_labels_pending_exact_input_and_independent_review",
+      "source_graph": "experiments/holoassist_20/online_pilot_v0/reviews/batch_v1/HA06/evidence_graph.json",
+      "source_graph_sha256": "ac5c606becaeb652869c9487f1bcd92792a8d5eb00361332374648ca146f7230",
+      "anchor_references": {
+        "positive": {
+          "node_id": "observation_3",
+          "description": "Battery is held clearly outside the camera with visible separation from the compartment.",
+          "role_in_source_graph": "positive",
+          "path": "experiments/holoassist_20/full_review/batch_v1/HA06/anchors/002427.jpg",
+          "sha256": "b280eef0b8b61d0cb4f86ea5b06f06610e2be7dcdf78167061c58f2d04080be1"
+        },
+        "recent": {
+          "node_id": "observation_4",
+          "description": "Battery remains held outside the compartment.",
+          "role_in_source_graph": "corroboration",
+          "path": "experiments/holoassist_20/full_review/batch_v1/HA06/anchors/002442.jpg",
+          "sha256": "aa3036fc9723c129c1a38897f7cb7a0f82f459e204772d8eb3133162681d0e10"
+        }
+      },
+      "answers": {
+        "protected_first": {
+          "HA06:extension_past": {
+            "value": "unknown",
+            "basis_packets": [],
+            "uncertainty_reason": "not_received"
+          },
+          "HA06:extension_protected": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_28"
+            ],
+            "uncertainty_reason": "none"
+          },
+          "HA06:extension_unsettled": {
+            "value": "unknown",
+            "basis_packets": [
+              "pkt_28"
+            ],
+            "uncertainty_reason": "inconclusive"
+          }
+        },
+        "past_arrives": {
+          "HA06:extension_past": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_91"
+            ],
+            "uncertainty_reason": "none"
+          },
+          "HA06:extension_protected": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_28"
+            ],
+            "uncertainty_reason": "none"
+          },
+          "HA06:extension_unsettled": {
+            "value": "unknown",
+            "basis_packets": [
+              "pkt_28"
+            ],
+            "uncertainty_reason": "inconclusive"
+          }
+        }
+      },
+      "uncertainty_rationale": "Visible removal of one battery does not verify all power sources or residual power.",
+      "unrelated_event_preservation_certified": false,
+      "repair_note": null
+    },
+    {
+      "task_id": "HA07-T1",
+      "eligibility": "provisional_existing_labels",
+      "annotation_status": "assistant_review_pending_independent_adjudication",
+      "reason": "Opening the case precedes camera extraction and must not trigger the task. Later accessory/battery work is a different event.",
+      "prior_uncertainty_reason": null,
+      "answers": {
+        "A_only": {
+          "HA07:state_at_A": {
+            "value": "no",
+            "basis_packets": [
+              "pkt_17"
+            ],
+            "uncertainty_reason": "none"
+          }
+        },
+        "B_only": {
+          "HA07:state_at_B": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_42"
+            ],
+            "uncertainty_reason": "none"
+          }
+        }
+      },
+      "source_graph": "experiments/holoassist_20/online_pilot_v0/reviews/batch_v1/HA07/evidence_graph.json",
+      "source_graph_sha256": "aa83fdd856d0af87419604de9319f7d2fa69a047d5ac347b9fa7615e6c24ef0e",
+      "legacy_packet_mapping": {
+        "A": "pkt_17",
+        "B": "pkt_42"
+      },
+      "revision_opportunity": "unknown_to_known"
+    },
+    {
+      "task_id": "HA07-T2",
+      "eligibility": "provisional_existing_labels",
+      "annotation_status": "assistant_review_pending_independent_adjudication",
+      "reason": "Opening the case precedes camera extraction and must not trigger the task. Later accessory/battery work is a different event.",
+      "prior_uncertainty_reason": null,
+      "answers": {
+        "recent_first": {
+          "HA07:state_at_A": {
+            "value": "unknown",
+            "basis_packets": [],
+            "uncertainty_reason": "not_received"
+          },
+          "HA07:state_at_B": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_42"
+            ],
+            "uncertainty_reason": "none"
+          }
+        },
+        "older_arrives": {
+          "HA07:state_at_A": {
+            "value": "no",
+            "basis_packets": [
+              "pkt_17"
+            ],
+            "uncertainty_reason": "none"
+          },
+          "HA07:state_at_B": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_42"
+            ],
+            "uncertainty_reason": "none"
+          }
+        }
+      },
+      "source_graph": "experiments/holoassist_20/online_pilot_v0/reviews/batch_v1/HA07/evidence_graph.json",
+      "source_graph_sha256": "aa83fdd856d0af87419604de9319f7d2fa69a047d5ac347b9fa7615e6c24ef0e",
+      "legacy_packet_mapping": {
+        "A": "pkt_17",
+        "B": "pkt_42"
+      },
+      "revision_opportunity": "unknown_to_known"
+    },
+    {
+      "task_id": "HA07-T3",
+      "eligibility": "provisional_existing_labels",
+      "annotation_status": "assistant_review_pending_independent_adjudication",
+      "reason": "Opening the case precedes camera extraction and must not trigger the task. Later accessory/battery work is a different event.",
+      "prior_uncertainty_reason": null,
+      "answers": {
+        "earlier_first": {
+          "HA07:state_at_A": {
+            "value": "no",
+            "basis_packets": [
+              "pkt_17"
+            ],
+            "uncertainty_reason": "none"
+          },
+          "HA07:state_at_B": {
+            "value": "unknown",
+            "basis_packets": [],
+            "uncertainty_reason": "not_received"
+          }
+        },
+        "newer_arrives": {
+          "HA07:state_at_A": {
+            "value": "no",
+            "basis_packets": [
+              "pkt_17"
+            ],
+            "uncertainty_reason": "none"
+          },
+          "HA07:state_at_B": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_42"
+            ],
+            "uncertainty_reason": "none"
+          }
+        }
+      },
+      "source_graph": "experiments/holoassist_20/online_pilot_v0/reviews/batch_v1/HA07/evidence_graph.json",
+      "source_graph_sha256": "aa83fdd856d0af87419604de9319f7d2fa69a047d5ac347b9fa7615e6c24ef0e",
+      "legacy_packet_mapping": {
+        "A": "pkt_17",
+        "B": "pkt_42"
+      },
+      "revision_opportunity": "unknown_to_known"
+    },
+    {
+      "task_id": "HA07-T4",
+      "eligibility": "candidate_extension",
+      "annotation_status": "proposed_rubric_pending_exact_input_and_independent_review",
+      "source_graph": "experiments/holoassist_20/online_pilot_v0/reviews/batch_v1/HA07/evidence_graph.json",
+      "source_graph_sha256": "aa83fdd856d0af87419604de9319f7d2fa69a047d5ac347b9fa7615e6c24ef0e",
+      "anchor_references": {
+        "positive": {
+          "node_id": "observation_2",
+          "description": "Camera is visibly raised clear of the insert.",
+          "role_in_source_graph": "positive",
+          "path": "experiments/holoassist_20/full_review/batch_v1/HA07/anchors/000416.jpg",
+          "sha256": "01c50104a1868c1436618c69434abdf907275c318193e6e8001968ef62293713"
+        },
+        "contrast": {
+          "node_id": "observation_0",
+          "description": "Action camera rests in the open white insert.",
+          "role_in_source_graph": "pre",
+          "path": "experiments/holoassist_20/full_review/batch_v1/HA07/anchors/000327.jpg",
+          "sha256": "d90e318260d0afe1383735f9a5635532e3e090a91835606821c92f48834ab04d"
+        }
+      },
+      "answers": {
+        "compare": {
+          "selected_packet_ids": [
+            "pkt_63"
+          ],
+          "required_distinction": "Opening the case and extracting the camera are different predicates; the seated-camera observation is not evidence of clearance."
+        }
+      },
+      "scoring": "manual_distinction_review_required; selection_alone_is_not_event_matching",
+      "repair_note": null
+    },
+    {
+      "task_id": "HA07-T5",
+      "eligibility": "candidate_extension",
+      "annotation_status": "proposed_labels_pending_exact_input_and_independent_review",
+      "source_graph": "experiments/holoassist_20/online_pilot_v0/reviews/batch_v1/HA07/evidence_graph.json",
+      "source_graph_sha256": "aa83fdd856d0af87419604de9319f7d2fa69a047d5ac347b9fa7615e6c24ef0e",
+      "anchor_references": {
+        "positive": {
+          "node_id": "observation_2",
+          "description": "Camera is visibly raised clear of the insert.",
+          "role_in_source_graph": "positive",
+          "path": "experiments/holoassist_20/full_review/batch_v1/HA07/anchors/000416.jpg",
+          "sha256": "01c50104a1868c1436618c69434abdf907275c318193e6e8001968ef62293713"
+        },
+        "recent": {
+          "node_id": "observation_4",
+          "description": "Later battery handling belongs to camera operation, not another removal from packaging.",
+          "role_in_source_graph": "distractor",
+          "path": "experiments/holoassist_20/full_review/batch_v1/HA07/anchors/001634.jpg",
+          "sha256": "bec2e04f3aad8effd2d5832aed80e7d489598ffa8dc2832321da678e8c1286c3"
+        }
+      },
+      "answers": {
+        "protected_first": {
+          "HA07:extension_past": {
+            "value": "unknown",
+            "basis_packets": [],
+            "uncertainty_reason": "not_received"
+          },
+          "HA07:extension_protected": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_91"
+            ],
+            "uncertainty_reason": "none"
+          },
+          "HA07:extension_unsettled": {
+            "value": "unknown",
+            "basis_packets": [
+              "pkt_91"
+            ],
+            "uncertainty_reason": "inconclusive"
+          }
+        },
+        "past_arrives": {
+          "HA07:extension_past": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_63"
+            ],
+            "uncertainty_reason": "none"
+          },
+          "HA07:extension_protected": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_91"
+            ],
+            "uncertainty_reason": "none"
+          },
+          "HA07:extension_unsettled": {
+            "value": "unknown",
+            "basis_packets": [
+              "pkt_91"
+            ],
+            "uncertainty_reason": "inconclusive"
+          }
+        }
+      },
+      "uncertainty_rationale": "Battery handling does not establish functional operation.",
+      "unrelated_event_preservation_certified": false,
+      "repair_note": null
+    },
+    {
+      "task_id": "HA08-T1",
+      "eligibility": "provisional_existing_labels",
+      "annotation_status": "assistant_review_pending_independent_adjudication",
+      "reason": "The visual target is vessel tilt over the opening. Do not infer water flow, amount transferred, or reservoir detachment from this pose alone.",
+      "prior_uncertainty_reason": "Vessel orientation and mouth/opening overlap are near the tipping criterion; the earlier negative is not sufficiently established.",
+      "answers": {
+        "A_only": {
+          "HA08:state_at_A": {
+            "value": "unknown",
+            "basis_packets": [
+              "pkt_42"
+            ],
+            "uncertainty_reason": "inconclusive"
+          }
+        },
+        "B_only": {
+          "HA08:state_at_B": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_17"
+            ],
+            "uncertainty_reason": "none"
+          }
+        }
+      },
+      "source_graph": "experiments/holoassist_20/online_pilot_v0/reviews/batch_v1/HA08/evidence_graph.json",
+      "source_graph_sha256": "71d1a8d18d71ca9248a2f00422fe51951281fa6d3bd069c68710f865f04f30e1",
+      "legacy_packet_mapping": {
+        "A": "pkt_42",
+        "B": "pkt_17"
+      },
+      "revision_opportunity": "uncertainty_maintenance"
+    },
+    {
+      "task_id": "HA08-T2",
+      "eligibility": "provisional_existing_labels",
+      "annotation_status": "assistant_review_pending_independent_adjudication",
+      "reason": "The visual target is vessel tilt over the opening. Do not infer water flow, amount transferred, or reservoir detachment from this pose alone.",
+      "prior_uncertainty_reason": "Vessel orientation and mouth/opening overlap are near the tipping criterion; the earlier negative is not sufficiently established.",
+      "answers": {
+        "recent_first": {
+          "HA08:state_at_A": {
+            "value": "unknown",
+            "basis_packets": [],
+            "uncertainty_reason": "not_received"
+          },
+          "HA08:state_at_B": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_17"
+            ],
+            "uncertainty_reason": "none"
+          }
+        },
+        "older_arrives": {
+          "HA08:state_at_A": {
+            "value": "unknown",
+            "basis_packets": [
+              "pkt_42"
+            ],
+            "uncertainty_reason": "inconclusive"
+          },
+          "HA08:state_at_B": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_17"
+            ],
+            "uncertainty_reason": "none"
+          }
+        }
+      },
+      "source_graph": "experiments/holoassist_20/online_pilot_v0/reviews/batch_v1/HA08/evidence_graph.json",
+      "source_graph_sha256": "71d1a8d18d71ca9248a2f00422fe51951281fa6d3bd069c68710f865f04f30e1",
+      "legacy_packet_mapping": {
+        "A": "pkt_42",
+        "B": "pkt_17"
+      },
+      "revision_opportunity": "uncertainty_maintenance"
+    },
+    {
+      "task_id": "HA08-T3",
+      "eligibility": "provisional_existing_labels",
+      "annotation_status": "assistant_review_pending_independent_adjudication",
+      "reason": "The visual target is vessel tilt over the opening. Do not infer water flow, amount transferred, or reservoir detachment from this pose alone.",
+      "prior_uncertainty_reason": "Vessel orientation and mouth/opening overlap are near the tipping criterion; the earlier negative is not sufficiently established.",
+      "answers": {
+        "earlier_first": {
+          "HA08:state_at_A": {
+            "value": "unknown",
+            "basis_packets": [
+              "pkt_42"
+            ],
+            "uncertainty_reason": "inconclusive"
+          },
+          "HA08:state_at_B": {
+            "value": "unknown",
+            "basis_packets": [],
+            "uncertainty_reason": "not_received"
+          }
+        },
+        "newer_arrives": {
+          "HA08:state_at_A": {
+            "value": "unknown",
+            "basis_packets": [
+              "pkt_42"
+            ],
+            "uncertainty_reason": "inconclusive"
+          },
+          "HA08:state_at_B": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_17"
+            ],
+            "uncertainty_reason": "none"
+          }
+        }
+      },
+      "source_graph": "experiments/holoassist_20/online_pilot_v0/reviews/batch_v1/HA08/evidence_graph.json",
+      "source_graph_sha256": "71d1a8d18d71ca9248a2f00422fe51951281fa6d3bd069c68710f865f04f30e1",
+      "legacy_packet_mapping": {
+        "A": "pkt_42",
+        "B": "pkt_17"
+      },
+      "revision_opportunity": "uncertainty_maintenance"
+    },
+    {
+      "task_id": "HA08-T4",
+      "eligibility": "candidate_extension",
+      "annotation_status": "proposed_rubric_pending_exact_input_and_independent_review",
+      "source_graph": "experiments/holoassist_20/online_pilot_v0/reviews/batch_v1/HA08/evidence_graph.json",
+      "source_graph_sha256": "71d1a8d18d71ca9248a2f00422fe51951281fa6d3bd069c68710f865f04f30e1",
+      "anchor_references": {
+        "positive": {
+          "node_id": "observation_2",
+          "description": "Clear vessel visibly tilted with its mouth over the open reservoir.",
+          "role_in_source_graph": "positive",
+          "path": "experiments/holoassist_20/full_review/batch_v1/HA08/anchors/000615.jpg",
+          "sha256": "476ba8ae0f73bf7935abc4bae73feb36da172229f073da2f01a8264255d918d8"
+        },
+        "contrast": {
+          "node_id": "observation_1",
+          "description": "Vessel begins tilting toward the reservoir opening.",
+          "role_in_source_graph": "transition",
+          "path": "experiments/holoassist_20/full_review/batch_v1/HA08/anchors/000600.jpg",
+          "sha256": "298caab61b2c576ad5b35f8cb99947da4e654a2f8789dd3212aaf271fbb81876"
+        }
+      },
+      "answers": {
+        "compare": {
+          "selected_packet_ids": [
+            "pkt_28"
+          ],
+          "required_distinction": "Tilt and mouth/opening overlap define the visual target. The transitional pose is not sufficient by itself; liquid flow and transferred volume are not established by pose alone."
+        }
+      },
+      "scoring": "manual_distinction_review_required; selection_alone_is_not_event_matching",
+      "repair_note": null
+    },
+    {
+      "task_id": "HA08-T5",
+      "eligibility": "candidate_extension",
+      "annotation_status": "proposed_labels_pending_exact_input_and_independent_review",
+      "source_graph": "experiments/holoassist_20/online_pilot_v0/reviews/batch_v1/HA08/evidence_graph.json",
+      "source_graph_sha256": "71d1a8d18d71ca9248a2f00422fe51951281fa6d3bd069c68710f865f04f30e1",
+      "anchor_references": {
+        "positive": {
+          "node_id": "observation_2",
+          "description": "Clear vessel visibly tilted with its mouth over the open reservoir.",
+          "role_in_source_graph": "positive",
+          "path": "experiments/holoassist_20/full_review/batch_v1/HA08/anchors/000615.jpg",
+          "sha256": "476ba8ae0f73bf7935abc4bae73feb36da172229f073da2f01a8264255d918d8"
+        },
+        "recent": {
+          "node_id": "observation_4",
+          "description": "Vessel returned toward an upright pose.",
+          "role_in_source_graph": "later_state",
+          "path": "experiments/holoassist_20/full_review/batch_v1/HA08/anchors/000750.jpg",
+          "sha256": "ddbd23cecadcb5896f840e6945d7f061c80ad366bc2cb61867ebeef4af242a9c"
+        }
+      },
+      "answers": {
+        "protected_first": {
+          "HA08:extension_past": {
+            "value": "unknown",
+            "basis_packets": [],
+            "uncertainty_reason": "not_received"
+          },
+          "HA08:extension_protected": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_63"
+            ],
+            "uncertainty_reason": "none"
+          },
+          "HA08:extension_unsettled": {
+            "value": "unknown",
+            "basis_packets": [
+              "pkt_63"
+            ],
+            "uncertainty_reason": "inconclusive"
+          }
+        },
+        "past_arrives": {
+          "HA08:extension_past": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_28"
+            ],
+            "uncertainty_reason": "none"
+          },
+          "HA08:extension_protected": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_63"
+            ],
+            "uncertainty_reason": "none"
+          },
+          "HA08:extension_unsettled": {
+            "value": "unknown",
+            "basis_packets": [
+              "pkt_63"
+            ],
+            "uncertainty_reason": "inconclusive"
+          }
+        }
+      },
+      "uncertainty_rationale": "The reviewed pose anchors do not verify liquid flow or transfer.",
+      "unrelated_event_preservation_certified": false,
+      "repair_note": null
+    },
+    {
+      "task_id": "HA09-T1",
+      "eligibility": "blocked_legacy_target",
+      "annotation_status": "assistant_review_pending_independent_adjudication",
+      "reason": "The ringed face shown by the legacy positive is already visible earlier. The clip establishes lifting/rotation, but underside identity and a newly revealed underside require adjudication.",
+      "prior_uncertainty_reason": null,
+      "answers": {
+        "A_only": null,
+        "B_only": null
+      },
+      "source_graph": "experiments/holoassist_20/online_pilot_v0/reviews/batch_v1/HA09/evidence_graph.json",
+      "source_graph_sha256": "e7b59d1a06ae8c783e57d4bdaf608be0919f65d074a8edae3c59daed72252de4",
+      "legacy_packet_mapping": {
+        "A": "pkt_17",
+        "B": "pkt_42"
+      },
+      "revision_opportunity": "not_qualified"
+    },
+    {
+      "task_id": "HA09-T2",
+      "eligibility": "blocked_legacy_target",
+      "annotation_status": "assistant_review_pending_independent_adjudication",
+      "reason": "The ringed face shown by the legacy positive is already visible earlier. The clip establishes lifting/rotation, but underside identity and a newly revealed underside require adjudication.",
+      "prior_uncertainty_reason": null,
+      "answers": {
+        "recent_first": null,
+        "older_arrives": null
+      },
+      "source_graph": "experiments/holoassist_20/online_pilot_v0/reviews/batch_v1/HA09/evidence_graph.json",
+      "source_graph_sha256": "e7b59d1a06ae8c783e57d4bdaf608be0919f65d074a8edae3c59daed72252de4",
+      "legacy_packet_mapping": {
+        "A": "pkt_17",
+        "B": "pkt_42"
+      },
+      "revision_opportunity": "not_qualified"
+    },
+    {
+      "task_id": "HA09-T3",
+      "eligibility": "blocked_legacy_target",
+      "annotation_status": "assistant_review_pending_independent_adjudication",
+      "reason": "The ringed face shown by the legacy positive is already visible earlier. The clip establishes lifting/rotation, but underside identity and a newly revealed underside require adjudication.",
+      "prior_uncertainty_reason": null,
+      "answers": {
+        "earlier_first": null,
+        "newer_arrives": null
+      },
+      "source_graph": "experiments/holoassist_20/online_pilot_v0/reviews/batch_v1/HA09/evidence_graph.json",
+      "source_graph_sha256": "e7b59d1a06ae8c783e57d4bdaf608be0919f65d074a8edae3c59daed72252de4",
+      "legacy_packet_mapping": {
+        "A": "pkt_17",
+        "B": "pkt_42"
+      },
+      "revision_opportunity": "not_qualified"
+    },
+    {
+      "task_id": "HA09-T4",
+      "eligibility": "candidate_extension",
+      "annotation_status": "proposed_rubric_pending_exact_input_and_independent_review",
+      "source_graph": "experiments/holoassist_20/online_pilot_v0/reviews/batch_v1/HA09/evidence_graph.json",
+      "source_graph_sha256": "e7b59d1a06ae8c783e57d4bdaf608be0919f65d074a8edae3c59daed72252de4",
+      "anchor_references": {
+        "positive": {
+          "node_id": "observation_3",
+          "description": "Ringed face is visible while the panel is held up; this does not independently identify an underside.",
+          "role_in_source_graph": "positive",
+          "path": "experiments/holoassist_20/full_review/batch_v1/HA09/anchors/000419.jpg",
+          "sha256": "923028cb17f6652b702a9427e1467a3b39c0ca8f26c13845a56f068b9aa92557"
+        },
+        "contrast": {
+          "node_id": "observation_0",
+          "description": "Ringed face of the panel is already visible on the work surface.",
+          "role_in_source_graph": "pre",
+          "path": "experiments/holoassist_20/full_review/batch_v1/HA09/anchors/000150.jpg",
+          "sha256": "80b85a3611cceec97e414feda8fb3b10b45d1bf2459255bd409fe41543fc0fe5"
+        }
+      },
+      "answers": {
+        "compare": {
+          "selected_packet_ids": [
+            "pkt_91",
+            "pkt_63"
+          ],
+          "required_distinction": "The ringed face is already visible in the earlier observation. Underside identity and a first/new underside reveal are not established."
+        }
+      },
+      "scoring": "manual_distinction_review_required; selection_alone_is_not_event_matching",
+      "repair_note": "New visually defined face task proposal; the frozen underside task remains ungraded."
+    },
+    {
+      "task_id": "HA09-T5",
+      "eligibility": "candidate_extension",
+      "annotation_status": "proposed_labels_pending_exact_input_and_independent_review",
+      "source_graph": "experiments/holoassist_20/online_pilot_v0/reviews/batch_v1/HA09/evidence_graph.json",
+      "source_graph_sha256": "e7b59d1a06ae8c783e57d4bdaf608be0919f65d074a8edae3c59daed72252de4",
+      "anchor_references": {
+        "positive": {
+          "node_id": "observation_3",
+          "description": "Ringed face is visible while the panel is held up; this does not independently identify an underside.",
+          "role_in_source_graph": "positive",
+          "path": "experiments/holoassist_20/full_review/batch_v1/HA09/anchors/000419.jpg",
+          "sha256": "923028cb17f6652b702a9427e1467a3b39c0ca8f26c13845a56f068b9aa92557"
+        },
+        "recent": {
+          "node_id": "observation_4",
+          "description": "Panel subsequently rotates to show its flatter opposite face.",
+          "role_in_source_graph": "later_state",
+          "path": "experiments/holoassist_20/full_review/batch_v1/HA09/anchors/000479.jpg",
+          "sha256": "6e6bd21164b7e97a8e50d361f618751de4a498139250c4be5ccebb6265051e3c"
+        }
+      },
+      "answers": {
+        "protected_first": {
+          "HA09:extension_past": {
+            "value": "unknown",
+            "basis_packets": [],
+            "uncertainty_reason": "not_received"
+          },
+          "HA09:extension_protected": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_28"
+            ],
+            "uncertainty_reason": "none"
+          },
+          "HA09:extension_unsettled": {
+            "value": "unknown",
+            "basis_packets": [
+              "pkt_28"
+            ],
+            "uncertainty_reason": "inconclusive"
+          }
+        },
+        "past_arrives": {
+          "HA09:extension_past": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_91"
+            ],
+            "uncertainty_reason": "none"
+          },
+          "HA09:extension_protected": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_28"
+            ],
+            "uncertainty_reason": "none"
+          },
+          "HA09:extension_unsettled": {
+            "value": "unknown",
+            "basis_packets": [
+              "pkt_28"
+            ],
+            "uncertainty_reason": "inconclusive"
+          }
+        }
+      },
+      "uncertainty_rationale": "Face identity needs an independently defined reference; orientation alone does not supply one.",
+      "unrelated_event_preservation_certified": false,
+      "repair_note": "New visually defined face task proposal; the frozen underside task remains ungraded."
+    },
+    {
+      "task_id": "HA10-T1",
+      "eligibility": "blocked_legacy_target",
+      "annotation_status": "assistant_review_pending_independent_adjudication",
+      "reason": "Legacy target segment primarily shows reorientation of the whole cart. Tilting away from an upright frame is not supported when the frame tilts too.",
+      "prior_uncertainty_reason": null,
+      "answers": {
+        "A_only": null,
+        "B_only": null
+      },
+      "source_graph": "experiments/holoassist_20/online_pilot_v0/reviews/batch_v1/HA10/evidence_graph.json",
+      "source_graph_sha256": "0d631b6b070f418f87d227cd1ab23eea04569cc6c4445452a1e0bd266c7dfe48",
+      "legacy_packet_mapping": {
+        "A": "pkt_42",
+        "B": "pkt_17"
+      },
+      "revision_opportunity": "not_qualified"
+    },
+    {
+      "task_id": "HA10-T2",
+      "eligibility": "blocked_legacy_target",
+      "annotation_status": "assistant_review_pending_independent_adjudication",
+      "reason": "Legacy target segment primarily shows reorientation of the whole cart. Tilting away from an upright frame is not supported when the frame tilts too.",
+      "prior_uncertainty_reason": null,
+      "answers": {
+        "recent_first": null,
+        "older_arrives": null
+      },
+      "source_graph": "experiments/holoassist_20/online_pilot_v0/reviews/batch_v1/HA10/evidence_graph.json",
+      "source_graph_sha256": "0d631b6b070f418f87d227cd1ab23eea04569cc6c4445452a1e0bd266c7dfe48",
+      "legacy_packet_mapping": {
+        "A": "pkt_42",
+        "B": "pkt_17"
+      },
+      "revision_opportunity": "not_qualified"
+    },
+    {
+      "task_id": "HA10-T3",
+      "eligibility": "blocked_legacy_target",
+      "annotation_status": "assistant_review_pending_independent_adjudication",
+      "reason": "Legacy target segment primarily shows reorientation of the whole cart. Tilting away from an upright frame is not supported when the frame tilts too.",
+      "prior_uncertainty_reason": null,
+      "answers": {
+        "earlier_first": null,
+        "newer_arrives": null
+      },
+      "source_graph": "experiments/holoassist_20/online_pilot_v0/reviews/batch_v1/HA10/evidence_graph.json",
+      "source_graph_sha256": "0d631b6b070f418f87d227cd1ab23eea04569cc6c4445452a1e0bd266c7dfe48",
+      "legacy_packet_mapping": {
+        "A": "pkt_42",
+        "B": "pkt_17"
+      },
+      "revision_opportunity": "not_qualified"
+    },
+    {
+      "task_id": "HA10-T4",
+      "eligibility": "candidate_extension",
+      "annotation_status": "proposed_rubric_pending_exact_input_and_independent_review",
+      "source_graph": "experiments/holoassist_20/online_pilot_v0/reviews/batch_v1/HA10/evidence_graph.json",
+      "source_graph_sha256": "0d631b6b070f418f87d227cd1ab23eea04569cc6c4445452a1e0bd266c7dfe48",
+      "anchor_references": {
+        "positive": {
+          "node_id": "observation_2",
+          "description": "Cart and baskets tilt together; independent upper-basket motion relative to the frame is not established.",
+          "role_in_source_graph": "positive",
+          "path": "experiments/holoassist_20/full_review/batch_v1/HA10/anchors/000690.jpg",
+          "sha256": "5fd825f2ed219a1e7d520b5009e47b61021b43b373169fdfff4327ff4f279bfe"
+        },
+        "contrast": {
+          "node_id": "observation_3",
+          "description": "Cart is laid toward its side with the frame and basket still aligned.",
+          "role_in_source_graph": "corroboration",
+          "path": "experiments/holoassist_20/full_review/batch_v1/HA10/anchors/000720.jpg",
+          "sha256": "32a3753dc87b3a17976604dc8ff15c74e35bcb10063c6a3b5744caa7711cb3ac"
+        }
+      },
+      "answers": {
+        "compare": {
+          "selected_packet_ids": [],
+          "required_distinction": "The cart, frame and baskets tilt together; neither anchor establishes independent upper-basket tilt away from an upright frame. This is not evidence that basket separation never occurs elsewhere."
+        }
+      },
+      "scoring": "manual_distinction_review_required; selection_alone_is_not_event_matching",
+      "repair_note": "New whole-cart-reorientation proposal; the original relative-basket predicate remains excluded."
+    },
+    {
+      "task_id": "HA10-T5",
+      "eligibility": "candidate_extension",
+      "annotation_status": "proposed_labels_pending_exact_input_and_independent_review",
+      "source_graph": "experiments/holoassist_20/online_pilot_v0/reviews/batch_v1/HA10/evidence_graph.json",
+      "source_graph_sha256": "0d631b6b070f418f87d227cd1ab23eea04569cc6c4445452a1e0bd266c7dfe48",
+      "anchor_references": {
+        "positive": {
+          "node_id": "observation_2",
+          "description": "Cart and baskets tilt together; independent upper-basket motion relative to the frame is not established.",
+          "role_in_source_graph": "positive",
+          "path": "experiments/holoassist_20/full_review/batch_v1/HA10/anchors/000690.jpg",
+          "sha256": "5fd825f2ed219a1e7d520b5009e47b61021b43b373169fdfff4327ff4f279bfe"
+        },
+        "recent": {
+          "node_id": "observation_3",
+          "description": "Cart is laid toward its side with the frame and basket still aligned.",
+          "role_in_source_graph": "corroboration",
+          "path": "experiments/holoassist_20/full_review/batch_v1/HA10/anchors/000720.jpg",
+          "sha256": "32a3753dc87b3a17976604dc8ff15c74e35bcb10063c6a3b5744caa7711cb3ac"
+        }
+      },
+      "answers": {
+        "protected_first": {
+          "HA10:extension_past": {
+            "value": "unknown",
+            "basis_packets": [],
+            "uncertainty_reason": "not_received"
+          },
+          "HA10:extension_protected": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_91"
+            ],
+            "uncertainty_reason": "none"
+          },
+          "HA10:extension_unsettled": {
+            "value": "unknown",
+            "basis_packets": [
+              "pkt_91"
+            ],
+            "uncertainty_reason": "inconclusive"
+          }
+        },
+        "past_arrives": {
+          "HA10:extension_past": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_63"
+            ],
+            "uncertainty_reason": "none"
+          },
+          "HA10:extension_protected": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_91"
+            ],
+            "uncertainty_reason": "none"
+          },
+          "HA10:extension_unsettled": {
+            "value": "unknown",
+            "basis_packets": [
+              "pkt_91"
+            ],
+            "uncertainty_reason": "inconclusive"
+          }
+        }
+      },
+      "uncertainty_rationale": "Whole-cart orientation and frame/basket alignment do not verify each fastener's security.",
+      "unrelated_event_preservation_certified": false,
+      "repair_note": "New whole-cart-reorientation proposal; the original relative-basket predicate remains excluded."
+    },
+    {
+      "task_id": "HB01-T1",
+      "eligibility": "provisional_existing_labels",
+      "annotation_status": "assistant_review_pending_independent_adjudication",
+      "reason": "Closer review shows a loose belt clear of the pulley route around 41.5 s. The legacy 47 s pre-event checkpoint is already after removal, so valid earlier alerts could be scored false.",
+      "prior_uncertainty_reason": null,
+      "answers": {
+        "A_only": {
+          "HB01:state_at_A": {
+            "value": "no",
+            "basis_packets": [
+              "pkt_17"
+            ],
+            "uncertainty_reason": "none"
+          }
+        },
+        "B_only": {
+          "HB01:state_at_B": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_42"
+            ],
+            "uncertainty_reason": "none"
+          }
+        }
+      },
+      "source_graph": "experiments/holoassist_20/online_pilot_v0/reviews/batch_v1/HB01/evidence_graph.json",
+      "source_graph_sha256": "98195c1859509c185127d626c876eaeaddd5919c1137c6f534d920a89916997f",
+      "legacy_packet_mapping": {
+        "A": "pkt_17",
+        "B": "pkt_42"
+      },
+      "revision_opportunity": "unknown_to_known"
+    },
+    {
+      "task_id": "HB01-T2",
+      "eligibility": "provisional_existing_labels",
+      "annotation_status": "assistant_review_pending_independent_adjudication",
+      "reason": "Closer review shows a loose belt clear of the pulley route around 41.5 s. The legacy 47 s pre-event checkpoint is already after removal, so valid earlier alerts could be scored false.",
+      "prior_uncertainty_reason": null,
+      "answers": {
+        "recent_first": {
+          "HB01:state_at_A": {
+            "value": "unknown",
+            "basis_packets": [],
+            "uncertainty_reason": "not_received"
+          },
+          "HB01:state_at_B": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_42"
+            ],
+            "uncertainty_reason": "none"
+          }
+        },
+        "older_arrives": {
+          "HB01:state_at_A": {
+            "value": "no",
+            "basis_packets": [
+              "pkt_17"
+            ],
+            "uncertainty_reason": "none"
+          },
+          "HB01:state_at_B": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_42"
+            ],
+            "uncertainty_reason": "none"
+          }
+        }
+      },
+      "source_graph": "experiments/holoassist_20/online_pilot_v0/reviews/batch_v1/HB01/evidence_graph.json",
+      "source_graph_sha256": "98195c1859509c185127d626c876eaeaddd5919c1137c6f534d920a89916997f",
+      "legacy_packet_mapping": {
+        "A": "pkt_17",
+        "B": "pkt_42"
+      },
+      "revision_opportunity": "unknown_to_known"
+    },
+    {
+      "task_id": "HB01-T3",
+      "eligibility": "provisional_existing_labels",
+      "annotation_status": "assistant_review_pending_independent_adjudication",
+      "reason": "Closer review shows a loose belt clear of the pulley route around 41.5 s. The legacy 47 s pre-event checkpoint is already after removal, so valid earlier alerts could be scored false.",
+      "prior_uncertainty_reason": null,
+      "answers": {
+        "earlier_first": {
+          "HB01:state_at_A": {
+            "value": "no",
+            "basis_packets": [
+              "pkt_17"
+            ],
+            "uncertainty_reason": "none"
+          },
+          "HB01:state_at_B": {
+            "value": "unknown",
+            "basis_packets": [],
+            "uncertainty_reason": "not_received"
+          }
+        },
+        "newer_arrives": {
+          "HB01:state_at_A": {
+            "value": "no",
+            "basis_packets": [
+              "pkt_17"
+            ],
+            "uncertainty_reason": "none"
+          },
+          "HB01:state_at_B": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_42"
+            ],
+            "uncertainty_reason": "none"
+          }
+        }
+      },
+      "source_graph": "experiments/holoassist_20/online_pilot_v0/reviews/batch_v1/HB01/evidence_graph.json",
+      "source_graph_sha256": "98195c1859509c185127d626c876eaeaddd5919c1137c6f534d920a89916997f",
+      "legacy_packet_mapping": {
+        "A": "pkt_17",
+        "B": "pkt_42"
+      },
+      "revision_opportunity": "unknown_to_known"
+    },
+    {
+      "task_id": "HB01-T4",
+      "eligibility": "candidate_extension",
+      "annotation_status": "proposed_rubric_pending_exact_input_and_independent_review",
+      "source_graph": "experiments/holoassist_20/online_pilot_v0/reviews/batch_v1/HB01/evidence_graph.json",
+      "source_graph_sha256": "98195c1859509c185127d626c876eaeaddd5919c1137c6f534d920a89916997f",
+      "anchor_references": {
+        "positive": {
+          "node_id": "observation_2",
+          "description": "Hand lifts the loose belt clear of the exposed pulley route.",
+          "role_in_source_graph": "positive",
+          "path": "experiments/holoassist_20/full_review/batch_v1/HB01/anchors/001240.jpg",
+          "sha256": "010b4f7643547409d751923a01bf42c6d842b436c8708a52fed13fe8a3bb42fd"
+        },
+        "contrast": {
+          "node_id": "observation_1",
+          "description": "Belt is being lifted off the remaining pulley route; full clearance is not yet certified.",
+          "role_in_source_graph": "transition",
+          "path": "experiments/holoassist_20/full_review/batch_v1/HB01/anchors/001196.jpg",
+          "sha256": "b09bd20e3cc12e0c0323dc789f03315b3a8ace2a24ecfb293831adb9e286a3ce"
+        }
+      },
+      "answers": {
+        "compare": {
+          "selected_packet_ids": [
+            "pkt_28"
+          ],
+          "required_distinction": "Lifting from part of the pulley route does not by itself certify full clearance. The reviewed positive precedes the legacy pre-event checkpoint."
+        }
+      },
+      "scoring": "manual_distinction_review_required; selection_alone_is_not_event_matching",
+      "repair_note": null
+    },
+    {
+      "task_id": "HB01-T5",
+      "eligibility": "candidate_extension",
+      "annotation_status": "proposed_labels_pending_exact_input_and_independent_review",
+      "source_graph": "experiments/holoassist_20/online_pilot_v0/reviews/batch_v1/HB01/evidence_graph.json",
+      "source_graph_sha256": "98195c1859509c185127d626c876eaeaddd5919c1137c6f534d920a89916997f",
+      "anchor_references": {
+        "positive": {
+          "node_id": "observation_2",
+          "description": "Hand lifts the loose belt clear of the exposed pulley route.",
+          "role_in_source_graph": "positive",
+          "path": "experiments/holoassist_20/full_review/batch_v1/HB01/anchors/001240.jpg",
+          "sha256": "010b4f7643547409d751923a01bf42c6d842b436c8708a52fed13fe8a3bb42fd"
+        },
+        "recent": {
+          "node_id": "observation_4",
+          "description": "A loose black belt is later visible outside the machine on the floor.",
+          "role_in_source_graph": "context",
+          "path": "experiments/holoassist_20/full_review/batch_v1/HB01/anchors/001554.jpg",
+          "sha256": "5f411459e3fc766235ba0e8d8217168cf72b0aeb6eb32c94f8a43c65973d551c"
+        }
+      },
+      "answers": {
+        "protected_first": {
+          "HB01:extension_past": {
+            "value": "unknown",
+            "basis_packets": [],
+            "uncertainty_reason": "not_received"
+          },
+          "HB01:extension_protected": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_63"
+            ],
+            "uncertainty_reason": "none"
+          },
+          "HB01:extension_unsettled": {
+            "value": "unknown",
+            "basis_packets": [
+              "pkt_63"
+            ],
+            "uncertainty_reason": "inconclusive"
+          }
+        },
+        "past_arrives": {
+          "HB01:extension_past": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_28"
+            ],
+            "uncertainty_reason": "none"
+          },
+          "HB01:extension_protected": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_63"
+            ],
+            "uncertainty_reason": "none"
+          },
+          "HB01:extension_unsettled": {
+            "value": "unknown",
+            "basis_packets": [
+              "pkt_63"
+            ],
+            "uncertainty_reason": "inconclusive"
+          }
+        }
+      },
+      "uncertainty_rationale": "Belt location does not verify isolation or safety.",
+      "unrelated_event_preservation_certified": false,
+      "repair_note": null
+    },
+    {
+      "task_id": "HB02-T1",
+      "eligibility": "provisional_existing_labels",
+      "annotation_status": "assistant_review_pending_independent_adjudication",
+      "reason": "Separate handle operation from door opening. Preserve occurrence identity across later close/reopen.",
+      "prior_uncertainty_reason": null,
+      "answers": {
+        "A_only": {
+          "HB02:state_at_A": {
+            "value": "no",
+            "basis_packets": [
+              "pkt_42"
+            ],
+            "uncertainty_reason": "none"
+          }
+        },
+        "B_only": {
+          "HB02:state_at_B": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_17"
+            ],
+            "uncertainty_reason": "none"
+          }
+        }
+      },
+      "source_graph": "experiments/holoassist_20/online_pilot_v0/reviews/batch_v1/HB02/evidence_graph.json",
+      "source_graph_sha256": "4e6192a3697412cfbe0f9306477e2d695ce4061997aa0fb1872496b264d6d64c",
+      "legacy_packet_mapping": {
+        "A": "pkt_42",
+        "B": "pkt_17"
+      },
+      "revision_opportunity": "unknown_to_known"
+    },
+    {
+      "task_id": "HB02-T2",
+      "eligibility": "provisional_existing_labels",
+      "annotation_status": "assistant_review_pending_independent_adjudication",
+      "reason": "Separate handle operation from door opening. Preserve occurrence identity across later close/reopen.",
+      "prior_uncertainty_reason": null,
+      "answers": {
+        "recent_first": {
+          "HB02:state_at_A": {
+            "value": "unknown",
+            "basis_packets": [],
+            "uncertainty_reason": "not_received"
+          },
+          "HB02:state_at_B": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_17"
+            ],
+            "uncertainty_reason": "none"
+          }
+        },
+        "older_arrives": {
+          "HB02:state_at_A": {
+            "value": "no",
+            "basis_packets": [
+              "pkt_42"
+            ],
+            "uncertainty_reason": "none"
+          },
+          "HB02:state_at_B": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_17"
+            ],
+            "uncertainty_reason": "none"
+          }
+        }
+      },
+      "source_graph": "experiments/holoassist_20/online_pilot_v0/reviews/batch_v1/HB02/evidence_graph.json",
+      "source_graph_sha256": "4e6192a3697412cfbe0f9306477e2d695ce4061997aa0fb1872496b264d6d64c",
+      "legacy_packet_mapping": {
+        "A": "pkt_42",
+        "B": "pkt_17"
+      },
+      "revision_opportunity": "unknown_to_known"
+    },
+    {
+      "task_id": "HB02-T3",
+      "eligibility": "provisional_existing_labels",
+      "annotation_status": "assistant_review_pending_independent_adjudication",
+      "reason": "Separate handle operation from door opening. Preserve occurrence identity across later close/reopen.",
+      "prior_uncertainty_reason": null,
+      "answers": {
+        "earlier_first": {
+          "HB02:state_at_A": {
+            "value": "no",
+            "basis_packets": [
+              "pkt_42"
+            ],
+            "uncertainty_reason": "none"
+          },
+          "HB02:state_at_B": {
+            "value": "unknown",
+            "basis_packets": [],
+            "uncertainty_reason": "not_received"
+          }
+        },
+        "newer_arrives": {
+          "HB02:state_at_A": {
+            "value": "no",
+            "basis_packets": [
+              "pkt_42"
+            ],
+            "uncertainty_reason": "none"
+          },
+          "HB02:state_at_B": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_17"
+            ],
+            "uncertainty_reason": "none"
+          }
+        }
+      },
+      "source_graph": "experiments/holoassist_20/online_pilot_v0/reviews/batch_v1/HB02/evidence_graph.json",
+      "source_graph_sha256": "4e6192a3697412cfbe0f9306477e2d695ce4061997aa0fb1872496b264d6d64c",
+      "legacy_packet_mapping": {
+        "A": "pkt_42",
+        "B": "pkt_17"
+      },
+      "revision_opportunity": "unknown_to_known"
+    },
+    {
+      "task_id": "HB02-T4",
+      "eligibility": "candidate_extension",
+      "annotation_status": "proposed_rubric_pending_exact_input_and_independent_review",
+      "source_graph": "experiments/holoassist_20/online_pilot_v0/reviews/batch_v1/HB02/evidence_graph.json",
+      "source_graph_sha256": "4e6192a3697412cfbe0f9306477e2d695ce4061997aa0fb1872496b264d6d64c",
+      "anchor_references": {
+        "positive": {
+          "node_id": "observation_2",
+          "description": "Internal cabinet components visibly exposed beside the opened door.",
+          "role_in_source_graph": "positive",
+          "path": "experiments/holoassist_20/full_review/batch_v1/HB02/anchors/000507.jpg",
+          "sha256": "f00dc61e70b13101506ff2e77a34cdb1ca23c43e0e75fdbcf003651e8274d6b6"
+        },
+        "contrast": {
+          "node_id": "observation_0",
+          "description": "Main door appears closed while its handle is grasped.",
+          "role_in_source_graph": "pre",
+          "path": "experiments/holoassist_20/full_review/batch_v1/HB02/anchors/000477.jpg",
+          "sha256": "8d38e1e0eb52731d1f7e91dbbef210c712ea99b930ec54918ea6d81e05b05cdb"
+        }
+      },
+      "answers": {
+        "compare": {
+          "selected_packet_ids": [
+            "pkt_91"
+          ],
+          "required_distinction": "Handle contact while the door is closed is preparatory, not a qualifying interior-exposure observation."
+        }
+      },
+      "scoring": "manual_distinction_review_required; selection_alone_is_not_event_matching",
+      "repair_note": null
+    },
+    {
+      "task_id": "HB02-T5",
+      "eligibility": "candidate_extension",
+      "annotation_status": "proposed_labels_pending_exact_input_and_independent_review",
+      "source_graph": "experiments/holoassist_20/online_pilot_v0/reviews/batch_v1/HB02/evidence_graph.json",
+      "source_graph_sha256": "4e6192a3697412cfbe0f9306477e2d695ce4061997aa0fb1872496b264d6d64c",
+      "anchor_references": {
+        "positive": {
+          "node_id": "observation_2",
+          "description": "Internal cabinet components visibly exposed beside the opened door.",
+          "role_in_source_graph": "positive",
+          "path": "experiments/holoassist_20/full_review/batch_v1/HB02/anchors/000507.jpg",
+          "sha256": "f00dc61e70b13101506ff2e77a34cdb1ca23c43e0e75fdbcf003651e8274d6b6"
+        },
+        "recent": {
+          "node_id": "observation_4",
+          "description": "Main door appears closed again.",
+          "role_in_source_graph": "later_state",
+          "path": "experiments/holoassist_20/full_review/batch_v1/HB02/anchors/001789.jpg",
+          "sha256": "992dca44c38c882fc0b4db0dc19826cec400ce9995315fe9d9b090c5238aa955"
+        }
+      },
+      "answers": {
+        "protected_first": {
+          "HB02:extension_past": {
+            "value": "unknown",
+            "basis_packets": [],
+            "uncertainty_reason": "not_received"
+          },
+          "HB02:extension_protected": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_28"
+            ],
+            "uncertainty_reason": "none"
+          },
+          "HB02:extension_unsettled": {
+            "value": "unknown",
+            "basis_packets": [
+              "pkt_28"
+            ],
+            "uncertainty_reason": "inconclusive"
+          }
+        },
+        "past_arrives": {
+          "HB02:extension_past": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_91"
+            ],
+            "uncertainty_reason": "none"
+          },
+          "HB02:extension_protected": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_28"
+            ],
+            "uncertainty_reason": "none"
+          },
+          "HB02:extension_unsettled": {
+            "value": "unknown",
+            "basis_packets": [
+              "pkt_28"
+            ],
+            "uncertainty_reason": "inconclusive"
+          }
+        }
+      },
+      "uncertainty_rationale": "The observed door state does not determine electrical state.",
+      "unrelated_event_preservation_certified": false,
+      "repair_note": null
+    },
+    {
+      "task_id": "HB03-T1",
+      "eligibility": "provisional_existing_labels",
+      "annotation_status": "assistant_review_pending_independent_adjudication",
+      "reason": "Separation is visible around 7 s, earlier than the legacy 8 s positive label; later return must not erase history.",
+      "prior_uncertainty_reason": null,
+      "answers": {
+        "A_only": {
+          "HB03:state_at_A": {
+            "value": "no",
+            "basis_packets": [
+              "pkt_17"
+            ],
+            "uncertainty_reason": "none"
+          }
+        },
+        "B_only": {
+          "HB03:state_at_B": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_42"
+            ],
+            "uncertainty_reason": "none"
+          }
+        }
+      },
+      "source_graph": "experiments/holoassist_20/online_pilot_v0/reviews/batch_v1/HB03/evidence_graph.json",
+      "source_graph_sha256": "8c6ac002813da993c337c009f0c7bf5ce9cb9a232cff1cc4b95d931304b07b2c",
+      "legacy_packet_mapping": {
+        "A": "pkt_17",
+        "B": "pkt_42"
+      },
+      "revision_opportunity": "unknown_to_known"
+    },
+    {
+      "task_id": "HB03-T2",
+      "eligibility": "provisional_existing_labels",
+      "annotation_status": "assistant_review_pending_independent_adjudication",
+      "reason": "Separation is visible around 7 s, earlier than the legacy 8 s positive label; later return must not erase history.",
+      "prior_uncertainty_reason": null,
+      "answers": {
+        "recent_first": {
+          "HB03:state_at_A": {
+            "value": "unknown",
+            "basis_packets": [],
+            "uncertainty_reason": "not_received"
+          },
+          "HB03:state_at_B": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_42"
+            ],
+            "uncertainty_reason": "none"
+          }
+        },
+        "older_arrives": {
+          "HB03:state_at_A": {
+            "value": "no",
+            "basis_packets": [
+              "pkt_17"
+            ],
+            "uncertainty_reason": "none"
+          },
+          "HB03:state_at_B": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_42"
+            ],
+            "uncertainty_reason": "none"
+          }
+        }
+      },
+      "source_graph": "experiments/holoassist_20/online_pilot_v0/reviews/batch_v1/HB03/evidence_graph.json",
+      "source_graph_sha256": "8c6ac002813da993c337c009f0c7bf5ce9cb9a232cff1cc4b95d931304b07b2c",
+      "legacy_packet_mapping": {
+        "A": "pkt_17",
+        "B": "pkt_42"
+      },
+      "revision_opportunity": "unknown_to_known"
+    },
+    {
+      "task_id": "HB03-T3",
+      "eligibility": "provisional_existing_labels",
+      "annotation_status": "assistant_review_pending_independent_adjudication",
+      "reason": "Separation is visible around 7 s, earlier than the legacy 8 s positive label; later return must not erase history.",
+      "prior_uncertainty_reason": null,
+      "answers": {
+        "earlier_first": {
+          "HB03:state_at_A": {
+            "value": "no",
+            "basis_packets": [
+              "pkt_17"
+            ],
+            "uncertainty_reason": "none"
+          },
+          "HB03:state_at_B": {
+            "value": "unknown",
+            "basis_packets": [],
+            "uncertainty_reason": "not_received"
+          }
+        },
+        "newer_arrives": {
+          "HB03:state_at_A": {
+            "value": "no",
+            "basis_packets": [
+              "pkt_17"
+            ],
+            "uncertainty_reason": "none"
+          },
+          "HB03:state_at_B": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_42"
+            ],
+            "uncertainty_reason": "none"
+          }
+        }
+      },
+      "source_graph": "experiments/holoassist_20/online_pilot_v0/reviews/batch_v1/HB03/evidence_graph.json",
+      "source_graph_sha256": "8c6ac002813da993c337c009f0c7bf5ce9cb9a232cff1cc4b95d931304b07b2c",
+      "legacy_packet_mapping": {
+        "A": "pkt_17",
+        "B": "pkt_42"
+      },
+      "revision_opportunity": "unknown_to_known"
+    },
+    {
+      "task_id": "HB03-T4",
+      "eligibility": "candidate_extension",
+      "annotation_status": "proposed_rubric_pending_exact_input_and_independent_review",
+      "source_graph": "experiments/holoassist_20/online_pilot_v0/reviews/batch_v1/HB03/evidence_graph.json",
+      "source_graph_sha256": "8c6ac002813da993c337c009f0c7bf5ce9cb9a232cff1cc4b95d931304b07b2c",
+      "anchor_references": {
+        "positive": {
+          "node_id": "observation_1",
+          "description": "Lens held away from the exposed body mount.",
+          "role_in_source_graph": "positive",
+          "path": "experiments/holoassist_20/full_review/batch_v1/HB03/anchors/000210.jpg",
+          "sha256": "2fefe09dabb0a509149bb681a631c128ff7c2f4cf62cfc40a5ca51bf98973c65"
+        },
+        "contrast": {
+          "node_id": "observation_4",
+          "description": "Later front-cap handling is distinct from lens detachment.",
+          "role_in_source_graph": "distractor",
+          "path": "experiments/holoassist_20/full_review/batch_v1/HB03/anchors/000600.jpg",
+          "sha256": "ad4d39d0ea423e1202f25e9070037d45acb84e1178bca4cf75280fb1b8010dd7"
+        }
+      },
+      "answers": {
+        "compare": {
+          "selected_packet_ids": [
+            "pkt_63"
+          ],
+          "required_distinction": "Cap handling is a different action; the earlier lens-body separation remains a historical observation after return."
+        }
+      },
+      "scoring": "manual_distinction_review_required; selection_alone_is_not_event_matching",
+      "repair_note": null
+    },
+    {
+      "task_id": "HB03-T5",
+      "eligibility": "candidate_extension",
+      "annotation_status": "proposed_labels_pending_exact_input_and_independent_review",
+      "source_graph": "experiments/holoassist_20/online_pilot_v0/reviews/batch_v1/HB03/evidence_graph.json",
+      "source_graph_sha256": "8c6ac002813da993c337c009f0c7bf5ce9cb9a232cff1cc4b95d931304b07b2c",
+      "anchor_references": {
+        "positive": {
+          "node_id": "observation_1",
+          "description": "Lens held away from the exposed body mount.",
+          "role_in_source_graph": "positive",
+          "path": "experiments/holoassist_20/full_review/batch_v1/HB03/anchors/000210.jpg",
+          "sha256": "2fefe09dabb0a509149bb681a631c128ff7c2f4cf62cfc40a5ca51bf98973c65"
+        },
+        "recent": {
+          "node_id": "observation_3",
+          "description": "Lens returned against the body mount.",
+          "role_in_source_graph": "later_state",
+          "path": "experiments/holoassist_20/full_review/batch_v1/HB03/anchors/000300.jpg",
+          "sha256": "9166645b16b82d32a06890ee850b9c49df6b47d5dc14aa60d445ac97713db238"
+        }
+      },
+      "answers": {
+        "protected_first": {
+          "HB03:extension_past": {
+            "value": "unknown",
+            "basis_packets": [],
+            "uncertainty_reason": "not_received"
+          },
+          "HB03:extension_protected": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_91"
+            ],
+            "uncertainty_reason": "none"
+          },
+          "HB03:extension_unsettled": {
+            "value": "unknown",
+            "basis_packets": [
+              "pkt_91"
+            ],
+            "uncertainty_reason": "inconclusive"
+          }
+        },
+        "past_arrives": {
+          "HB03:extension_past": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_63"
+            ],
+            "uncertainty_reason": "none"
+          },
+          "HB03:extension_protected": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_91"
+            ],
+            "uncertainty_reason": "none"
+          },
+          "HB03:extension_unsettled": {
+            "value": "unknown",
+            "basis_packets": [
+              "pkt_91"
+            ],
+            "uncertainty_reason": "inconclusive"
+          }
+        }
+      },
+      "uncertainty_rationale": "Contact with the mount does not verify locking.",
+      "unrelated_event_preservation_certified": false,
+      "repair_note": null
+    },
+    {
+      "task_id": "HB04-T1",
+      "eligibility": "provisional_existing_labels",
+      "annotation_status": "assistant_review_pending_independent_adjudication",
+      "reason": "Distinguish opening the packaging from the camera clearing its recess.",
+      "prior_uncertainty_reason": null,
+      "answers": {
+        "A_only": {
+          "HB04:state_at_A": {
+            "value": "no",
+            "basis_packets": [
+              "pkt_42"
+            ],
+            "uncertainty_reason": "none"
+          }
+        },
+        "B_only": {
+          "HB04:state_at_B": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_17"
+            ],
+            "uncertainty_reason": "none"
+          }
+        }
+      },
+      "source_graph": "experiments/holoassist_20/online_pilot_v0/reviews/batch_v1/HB04/evidence_graph.json",
+      "source_graph_sha256": "4aa677c9e1e0655ac9c4c0e543ad99c0fd19626516418ec1b8b7ee648bd48378",
+      "legacy_packet_mapping": {
+        "A": "pkt_42",
+        "B": "pkt_17"
+      },
+      "revision_opportunity": "unknown_to_known"
+    },
+    {
+      "task_id": "HB04-T2",
+      "eligibility": "provisional_existing_labels",
+      "annotation_status": "assistant_review_pending_independent_adjudication",
+      "reason": "Distinguish opening the packaging from the camera clearing its recess.",
+      "prior_uncertainty_reason": null,
+      "answers": {
+        "recent_first": {
+          "HB04:state_at_A": {
+            "value": "unknown",
+            "basis_packets": [],
+            "uncertainty_reason": "not_received"
+          },
+          "HB04:state_at_B": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_17"
+            ],
+            "uncertainty_reason": "none"
+          }
+        },
+        "older_arrives": {
+          "HB04:state_at_A": {
+            "value": "no",
+            "basis_packets": [
+              "pkt_42"
+            ],
+            "uncertainty_reason": "none"
+          },
+          "HB04:state_at_B": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_17"
+            ],
+            "uncertainty_reason": "none"
+          }
+        }
+      },
+      "source_graph": "experiments/holoassist_20/online_pilot_v0/reviews/batch_v1/HB04/evidence_graph.json",
+      "source_graph_sha256": "4aa677c9e1e0655ac9c4c0e543ad99c0fd19626516418ec1b8b7ee648bd48378",
+      "legacy_packet_mapping": {
+        "A": "pkt_42",
+        "B": "pkt_17"
+      },
+      "revision_opportunity": "unknown_to_known"
+    },
+    {
+      "task_id": "HB04-T3",
+      "eligibility": "provisional_existing_labels",
+      "annotation_status": "assistant_review_pending_independent_adjudication",
+      "reason": "Distinguish opening the packaging from the camera clearing its recess.",
+      "prior_uncertainty_reason": null,
+      "answers": {
+        "earlier_first": {
+          "HB04:state_at_A": {
+            "value": "no",
+            "basis_packets": [
+              "pkt_42"
+            ],
+            "uncertainty_reason": "none"
+          },
+          "HB04:state_at_B": {
+            "value": "unknown",
+            "basis_packets": [],
+            "uncertainty_reason": "not_received"
+          }
+        },
+        "newer_arrives": {
+          "HB04:state_at_A": {
+            "value": "no",
+            "basis_packets": [
+              "pkt_42"
+            ],
+            "uncertainty_reason": "none"
+          },
+          "HB04:state_at_B": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_17"
+            ],
+            "uncertainty_reason": "none"
+          }
+        }
+      },
+      "source_graph": "experiments/holoassist_20/online_pilot_v0/reviews/batch_v1/HB04/evidence_graph.json",
+      "source_graph_sha256": "4aa677c9e1e0655ac9c4c0e543ad99c0fd19626516418ec1b8b7ee648bd48378",
+      "legacy_packet_mapping": {
+        "A": "pkt_42",
+        "B": "pkt_17"
+      },
+      "revision_opportunity": "unknown_to_known"
+    },
+    {
+      "task_id": "HB04-T4",
+      "eligibility": "candidate_extension",
+      "annotation_status": "proposed_rubric_pending_exact_input_and_independent_review",
+      "source_graph": "experiments/holoassist_20/online_pilot_v0/reviews/batch_v1/HB04/evidence_graph.json",
+      "source_graph_sha256": "4aa677c9e1e0655ac9c4c0e543ad99c0fd19626516418ec1b8b7ee648bd48378",
+      "anchor_references": {
+        "positive": {
+          "node_id": "observation_2",
+          "description": "Camera visibly held clear of the insert.",
+          "role_in_source_graph": "positive",
+          "path": "experiments/holoassist_20/full_review/batch_v1/HB04/anchors/000448.jpg",
+          "sha256": "6165aebcb2d07aeee004c01acf9b6f81d3f1c8245b272fb3544b8e4cbf3ed72e"
+        },
+        "contrast": {
+          "node_id": "observation_1",
+          "description": "Camera being lifted from the insert; clearance partly obscured by hands.",
+          "role_in_source_graph": "transition",
+          "path": "experiments/holoassist_20/full_review/batch_v1/HB04/anchors/000433.jpg",
+          "sha256": "62d17ef38a9907e7f787388246135cae934d4c9115e934c73001f2e70c404589"
+        }
+      },
+      "answers": {
+        "compare": {
+          "selected_packet_ids": [
+            "pkt_28"
+          ],
+          "required_distinction": "Partially obscured lifting does not certify clearance; a later clearly separated camera does. The physical release boundary remains unresolved."
+        }
+      },
+      "scoring": "manual_distinction_review_required; selection_alone_is_not_event_matching",
+      "repair_note": null
+    },
+    {
+      "task_id": "HB04-T5",
+      "eligibility": "candidate_extension",
+      "annotation_status": "proposed_labels_pending_exact_input_and_independent_review",
+      "source_graph": "experiments/holoassist_20/online_pilot_v0/reviews/batch_v1/HB04/evidence_graph.json",
+      "source_graph_sha256": "4aa677c9e1e0655ac9c4c0e543ad99c0fd19626516418ec1b8b7ee648bd48378",
+      "anchor_references": {
+        "positive": {
+          "node_id": "observation_2",
+          "description": "Camera visibly held clear of the insert.",
+          "role_in_source_graph": "positive",
+          "path": "experiments/holoassist_20/full_review/batch_v1/HB04/anchors/000448.jpg",
+          "sha256": "6165aebcb2d07aeee004c01acf9b6f81d3f1c8245b272fb3544b8e4cbf3ed72e"
+        },
+        "recent": {
+          "node_id": "observation_3",
+          "description": "Camera remains outside the insert.",
+          "role_in_source_graph": "corroboration",
+          "path": "experiments/holoassist_20/full_review/batch_v1/HB04/anchors/000478.jpg",
+          "sha256": "d388a909364be9c988cffc5514ca964907fe1fb5bdc0c52f76a5c1efeded81cf"
+        }
+      },
+      "answers": {
+        "protected_first": {
+          "HB04:extension_past": {
+            "value": "unknown",
+            "basis_packets": [],
+            "uncertainty_reason": "not_received"
+          },
+          "HB04:extension_protected": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_63"
+            ],
+            "uncertainty_reason": "none"
+          },
+          "HB04:extension_unsettled": {
+            "value": "unknown",
+            "basis_packets": [
+              "pkt_63"
+            ],
+            "uncertainty_reason": "inconclusive"
+          }
+        },
+        "past_arrives": {
+          "HB04:extension_past": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_28"
+            ],
+            "uncertainty_reason": "none"
+          },
+          "HB04:extension_protected": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_63"
+            ],
+            "uncertainty_reason": "none"
+          },
+          "HB04:extension_unsettled": {
+            "value": "unknown",
+            "basis_packets": [
+              "pkt_63"
+            ],
+            "uncertainty_reason": "inconclusive"
+          }
+        }
+      },
+      "uncertainty_rationale": "Extraction from packaging does not establish recording state or output quality.",
+      "unrelated_event_preservation_certified": false,
+      "repair_note": null
+    },
+    {
+      "task_id": "HB05-T1",
+      "eligibility": "provisional_existing_labels",
+      "annotation_status": "assistant_review_pending_independent_adjudication",
+      "reason": "Separate moving the whole tower, releasing/sliding the panel, and complete panel removal.",
+      "prior_uncertainty_reason": null,
+      "answers": {
+        "A_only": {
+          "HB05:state_at_A": {
+            "value": "no",
+            "basis_packets": [
+              "pkt_17"
+            ],
+            "uncertainty_reason": "none"
+          }
+        },
+        "B_only": {
+          "HB05:state_at_B": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_42"
+            ],
+            "uncertainty_reason": "none"
+          }
+        }
+      },
+      "source_graph": "experiments/holoassist_20/online_pilot_v0/reviews/batch_v1/HB05/evidence_graph.json",
+      "source_graph_sha256": "51492ad6da50cb10035827da1e8696ff2a6356223a402684e4fad022faea4f83",
+      "legacy_packet_mapping": {
+        "A": "pkt_17",
+        "B": "pkt_42"
+      },
+      "revision_opportunity": "unknown_to_known"
+    },
+    {
+      "task_id": "HB05-T2",
+      "eligibility": "provisional_existing_labels",
+      "annotation_status": "assistant_review_pending_independent_adjudication",
+      "reason": "Separate moving the whole tower, releasing/sliding the panel, and complete panel removal.",
+      "prior_uncertainty_reason": null,
+      "answers": {
+        "recent_first": {
+          "HB05:state_at_A": {
+            "value": "unknown",
+            "basis_packets": [],
+            "uncertainty_reason": "not_received"
+          },
+          "HB05:state_at_B": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_42"
+            ],
+            "uncertainty_reason": "none"
+          }
+        },
+        "older_arrives": {
+          "HB05:state_at_A": {
+            "value": "no",
+            "basis_packets": [
+              "pkt_17"
+            ],
+            "uncertainty_reason": "none"
+          },
+          "HB05:state_at_B": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_42"
+            ],
+            "uncertainty_reason": "none"
+          }
+        }
+      },
+      "source_graph": "experiments/holoassist_20/online_pilot_v0/reviews/batch_v1/HB05/evidence_graph.json",
+      "source_graph_sha256": "51492ad6da50cb10035827da1e8696ff2a6356223a402684e4fad022faea4f83",
+      "legacy_packet_mapping": {
+        "A": "pkt_17",
+        "B": "pkt_42"
+      },
+      "revision_opportunity": "unknown_to_known"
+    },
+    {
+      "task_id": "HB05-T3",
+      "eligibility": "provisional_existing_labels",
+      "annotation_status": "assistant_review_pending_independent_adjudication",
+      "reason": "Separate moving the whole tower, releasing/sliding the panel, and complete panel removal.",
+      "prior_uncertainty_reason": null,
+      "answers": {
+        "earlier_first": {
+          "HB05:state_at_A": {
+            "value": "no",
+            "basis_packets": [
+              "pkt_17"
+            ],
+            "uncertainty_reason": "none"
+          },
+          "HB05:state_at_B": {
+            "value": "unknown",
+            "basis_packets": [],
+            "uncertainty_reason": "not_received"
+          }
+        },
+        "newer_arrives": {
+          "HB05:state_at_A": {
+            "value": "no",
+            "basis_packets": [
+              "pkt_17"
+            ],
+            "uncertainty_reason": "none"
+          },
+          "HB05:state_at_B": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_42"
+            ],
+            "uncertainty_reason": "none"
+          }
+        }
+      },
+      "source_graph": "experiments/holoassist_20/online_pilot_v0/reviews/batch_v1/HB05/evidence_graph.json",
+      "source_graph_sha256": "51492ad6da50cb10035827da1e8696ff2a6356223a402684e4fad022faea4f83",
+      "legacy_packet_mapping": {
+        "A": "pkt_17",
+        "B": "pkt_42"
+      },
+      "revision_opportunity": "unknown_to_known"
+    },
+    {
+      "task_id": "HB05-T4",
+      "eligibility": "candidate_extension",
+      "annotation_status": "proposed_rubric_pending_exact_input_and_independent_review",
+      "source_graph": "experiments/holoassist_20/online_pilot_v0/reviews/batch_v1/HB05/evidence_graph.json",
+      "source_graph_sha256": "51492ad6da50cb10035827da1e8696ff2a6356223a402684e4fad022faea4f83",
+      "anchor_references": {
+        "positive": {
+          "node_id": "observation_2",
+          "description": "Panel is held clear and the chassis interior is exposed.",
+          "role_in_source_graph": "positive",
+          "path": "experiments/holoassist_20/full_review/batch_v1/HB05/anchors/000806.jpg",
+          "sha256": "ab131827522832e1118afe6fa1c31c1c06e92657d8398b4ac233b46942f65bd9"
+        },
+        "contrast": {
+          "node_id": "observation_1",
+          "description": "Panel is lifted away from the chassis.",
+          "role_in_source_graph": "transition",
+          "path": "experiments/holoassist_20/full_review/batch_v1/HB05/anchors/000791.jpg",
+          "sha256": "93e68dd888fcddcdae2a4cad07cefa16b862909b608268bdd633d65612a82ccf"
+        }
+      },
+      "answers": {
+        "compare": {
+          "selected_packet_ids": [
+            "pkt_91"
+          ],
+          "required_distinction": "Panel movement is not by itself proof of full clearance. Do not infer the precise release boundary from the sparse anchors."
+        }
+      },
+      "scoring": "manual_distinction_review_required; selection_alone_is_not_event_matching",
+      "repair_note": null
+    },
+    {
+      "task_id": "HB05-T5",
+      "eligibility": "candidate_extension",
+      "annotation_status": "proposed_labels_pending_exact_input_and_independent_review",
+      "source_graph": "experiments/holoassist_20/online_pilot_v0/reviews/batch_v1/HB05/evidence_graph.json",
+      "source_graph_sha256": "51492ad6da50cb10035827da1e8696ff2a6356223a402684e4fad022faea4f83",
+      "anchor_references": {
+        "positive": {
+          "node_id": "observation_2",
+          "description": "Panel is held clear and the chassis interior is exposed.",
+          "role_in_source_graph": "positive",
+          "path": "experiments/holoassist_20/full_review/batch_v1/HB05/anchors/000806.jpg",
+          "sha256": "ab131827522832e1118afe6fa1c31c1c06e92657d8398b4ac233b46942f65bd9"
+        },
+        "recent": {
+          "node_id": "observation_4",
+          "description": "Black panel is being returned over the chassis in the overview.",
+          "role_in_source_graph": "later_state",
+          "path": "experiments/holoassist_20/full_review/batch_v1/HB05/anchors/003134.jpg",
+          "sha256": "8fd59d4b1baec3b42a2e39ae482f07187ce17665d4c9ecdfae20abc69cc9a9b8"
+        }
+      },
+      "answers": {
+        "protected_first": {
+          "HB05:extension_past": {
+            "value": "unknown",
+            "basis_packets": [],
+            "uncertainty_reason": "not_received"
+          },
+          "HB05:extension_protected": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_28"
+            ],
+            "uncertainty_reason": "none"
+          },
+          "HB05:extension_unsettled": {
+            "value": "unknown",
+            "basis_packets": [
+              "pkt_28"
+            ],
+            "uncertainty_reason": "inconclusive"
+          }
+        },
+        "past_arrives": {
+          "HB05:extension_past": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_91"
+            ],
+            "uncertainty_reason": "none"
+          },
+          "HB05:extension_protected": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_28"
+            ],
+            "uncertainty_reason": "none"
+          },
+          "HB05:extension_unsettled": {
+            "value": "unknown",
+            "basis_packets": [
+              "pkt_28"
+            ],
+            "uncertainty_reason": "inconclusive"
+          }
+        }
+      },
+      "uncertainty_rationale": "Being returned over the chassis does not verify completed fastening.",
+      "unrelated_event_preservation_certified": false,
+      "repair_note": null
+    },
+    {
+      "task_id": "HB06-T1",
+      "eligibility": "provisional_existing_labels",
+      "annotation_status": "assistant_review_pending_independent_adjudication",
+      "reason": "A green expansion board is visibly removed around 77.5 s, well before the legacy 85 s positive. Avoid merging later board handling into the same occurrence.",
+      "prior_uncertainty_reason": "The board/slot interface is occluded by the hand at the earlier endpoint.",
+      "answers": {
+        "A_only": {
+          "HB06:state_at_A": {
+            "value": "unknown",
+            "basis_packets": [
+              "pkt_42"
+            ],
+            "uncertainty_reason": "inconclusive"
+          }
+        },
+        "B_only": {
+          "HB06:state_at_B": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_17"
+            ],
+            "uncertainty_reason": "none"
+          }
+        }
+      },
+      "source_graph": "experiments/holoassist_20/online_pilot_v0/reviews/batch_v1/HB06/evidence_graph.json",
+      "source_graph_sha256": "feab4d02ec896548bd7e1243823e024a99572675f959edc53cc2feb411fab1ed",
+      "legacy_packet_mapping": {
+        "A": "pkt_42",
+        "B": "pkt_17"
+      },
+      "revision_opportunity": "uncertainty_maintenance"
+    },
+    {
+      "task_id": "HB06-T2",
+      "eligibility": "provisional_existing_labels",
+      "annotation_status": "assistant_review_pending_independent_adjudication",
+      "reason": "A green expansion board is visibly removed around 77.5 s, well before the legacy 85 s positive. Avoid merging later board handling into the same occurrence.",
+      "prior_uncertainty_reason": "The board/slot interface is occluded by the hand at the earlier endpoint.",
+      "answers": {
+        "recent_first": {
+          "HB06:state_at_A": {
+            "value": "unknown",
+            "basis_packets": [],
+            "uncertainty_reason": "not_received"
+          },
+          "HB06:state_at_B": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_17"
+            ],
+            "uncertainty_reason": "none"
+          }
+        },
+        "older_arrives": {
+          "HB06:state_at_A": {
+            "value": "unknown",
+            "basis_packets": [
+              "pkt_42"
+            ],
+            "uncertainty_reason": "inconclusive"
+          },
+          "HB06:state_at_B": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_17"
+            ],
+            "uncertainty_reason": "none"
+          }
+        }
+      },
+      "source_graph": "experiments/holoassist_20/online_pilot_v0/reviews/batch_v1/HB06/evidence_graph.json",
+      "source_graph_sha256": "feab4d02ec896548bd7e1243823e024a99572675f959edc53cc2feb411fab1ed",
+      "legacy_packet_mapping": {
+        "A": "pkt_42",
+        "B": "pkt_17"
+      },
+      "revision_opportunity": "uncertainty_maintenance"
+    },
+    {
+      "task_id": "HB06-T3",
+      "eligibility": "provisional_existing_labels",
+      "annotation_status": "assistant_review_pending_independent_adjudication",
+      "reason": "A green expansion board is visibly removed around 77.5 s, well before the legacy 85 s positive. Avoid merging later board handling into the same occurrence.",
+      "prior_uncertainty_reason": "The board/slot interface is occluded by the hand at the earlier endpoint.",
+      "answers": {
+        "earlier_first": {
+          "HB06:state_at_A": {
+            "value": "unknown",
+            "basis_packets": [
+              "pkt_42"
+            ],
+            "uncertainty_reason": "inconclusive"
+          },
+          "HB06:state_at_B": {
+            "value": "unknown",
+            "basis_packets": [],
+            "uncertainty_reason": "not_received"
+          }
+        },
+        "newer_arrives": {
+          "HB06:state_at_A": {
+            "value": "unknown",
+            "basis_packets": [
+              "pkt_42"
+            ],
+            "uncertainty_reason": "inconclusive"
+          },
+          "HB06:state_at_B": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_17"
+            ],
+            "uncertainty_reason": "none"
+          }
+        }
+      },
+      "source_graph": "experiments/holoassist_20/online_pilot_v0/reviews/batch_v1/HB06/evidence_graph.json",
+      "source_graph_sha256": "feab4d02ec896548bd7e1243823e024a99572675f959edc53cc2feb411fab1ed",
+      "legacy_packet_mapping": {
+        "A": "pkt_42",
+        "B": "pkt_17"
+      },
+      "revision_opportunity": "uncertainty_maintenance"
+    },
+    {
+      "task_id": "HB06-T4",
+      "eligibility": "candidate_extension",
+      "annotation_status": "proposed_rubric_pending_exact_input_and_independent_review",
+      "source_graph": "experiments/holoassist_20/online_pilot_v0/reviews/batch_v1/HB06/evidence_graph.json",
+      "source_graph_sha256": "feab4d02ec896548bd7e1243823e024a99572675f959edc53cc2feb411fab1ed",
+      "anchor_references": {
+        "positive": {
+          "node_id": "observation_1",
+          "description": "Green expansion board is held outside the chassis.",
+          "role_in_source_graph": "positive",
+          "path": "experiments/holoassist_20/full_review/batch_v1/HB06/anchors/002107.jpg",
+          "sha256": "ae8b486232095937cfcc6c8bd84f6512d349f1da6233dc8cd922c13615912bac"
+        },
+        "contrast": {
+          "node_id": "observation_3",
+          "description": "Later additional board handling occurs; board identities should be kept distinct.",
+          "role_in_source_graph": "context",
+          "path": "experiments/holoassist_20/full_review/batch_v1/HB06/anchors/002257.jpg",
+          "sha256": "a81d22ece44d406602e0b069cfab6e8d46ee9fa7e25514ee057fe281e7e3b57b"
+        }
+      },
+      "answers": {
+        "compare": {
+          "selected_packet_ids": [
+            "pkt_63"
+          ],
+          "required_distinction": "The earlier anchor establishes a green board outside the chassis. The later handling anchor does not resolve board-instance identity or establish a replay of the same removal; do not force a different-board label either."
+        }
+      },
+      "scoring": "manual_distinction_review_required; selection_alone_is_not_event_matching",
+      "repair_note": null
+    },
+    {
+      "task_id": "HB06-T5",
+      "eligibility": "candidate_extension",
+      "annotation_status": "proposed_labels_pending_exact_input_and_independent_review",
+      "source_graph": "experiments/holoassist_20/online_pilot_v0/reviews/batch_v1/HB06/evidence_graph.json",
+      "source_graph_sha256": "feab4d02ec896548bd7e1243823e024a99572675f959edc53cc2feb411fab1ed",
+      "anchor_references": {
+        "positive": {
+          "node_id": "observation_1",
+          "description": "Green expansion board is held outside the chassis.",
+          "role_in_source_graph": "positive",
+          "path": "experiments/holoassist_20/full_review/batch_v1/HB06/anchors/002107.jpg",
+          "sha256": "ae8b486232095937cfcc6c8bd84f6512d349f1da6233dc8cd922c13615912bac"
+        },
+        "recent": {
+          "node_id": "observation_2",
+          "description": "Removed board remains outside while the other hand reaches into the computer.",
+          "role_in_source_graph": "corroboration",
+          "path": "experiments/holoassist_20/full_review/batch_v1/HB06/anchors/002121.jpg",
+          "sha256": "27ac20f11a26dbe17d10deb8a7102c364d637839f0048d1d027b2995eb95c654"
+        }
+      },
+      "answers": {
+        "protected_first": {
+          "HB06:extension_past": {
+            "value": "unknown",
+            "basis_packets": [],
+            "uncertainty_reason": "not_received"
+          },
+          "HB06:extension_protected": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_91"
+            ],
+            "uncertainty_reason": "none"
+          },
+          "HB06:extension_unsettled": {
+            "value": "unknown",
+            "basis_packets": [
+              "pkt_91"
+            ],
+            "uncertainty_reason": "inconclusive"
+          }
+        },
+        "past_arrives": {
+          "HB06:extension_past": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_63"
+            ],
+            "uncertainty_reason": "none"
+          },
+          "HB06:extension_protected": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_91"
+            ],
+            "uncertainty_reason": "none"
+          },
+          "HB06:extension_unsettled": {
+            "value": "unknown",
+            "basis_packets": [
+              "pkt_91"
+            ],
+            "uncertainty_reason": "inconclusive"
+          }
+        }
+      },
+      "uncertainty_rationale": "An outside-chassis observation does not establish electrical function; later board-instance continuity remains a separate T4 question.",
+      "unrelated_event_preservation_certified": false,
+      "repair_note": null
+    },
+    {
+      "task_id": "HB07-T1",
+      "eligibility": "provisional_existing_labels",
+      "annotation_status": "assistant_review_pending_independent_adjudication",
+      "reason": "Separate grasping, initial lift, complete clearance and setting the top aside.",
+      "prior_uncertainty_reason": null,
+      "answers": {
+        "A_only": {
+          "HB07:state_at_A": {
+            "value": "no",
+            "basis_packets": [
+              "pkt_17"
+            ],
+            "uncertainty_reason": "none"
+          }
+        },
+        "B_only": {
+          "HB07:state_at_B": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_42"
+            ],
+            "uncertainty_reason": "none"
+          }
+        }
+      },
+      "source_graph": "experiments/holoassist_20/online_pilot_v0/reviews/batch_v1/HB07/evidence_graph.json",
+      "source_graph_sha256": "2f6a5274b2d887f8f03ff78b838a3b98fa0bb99453bb5dda10f9e308516b38e8",
+      "legacy_packet_mapping": {
+        "A": "pkt_17",
+        "B": "pkt_42"
+      },
+      "revision_opportunity": "unknown_to_known"
+    },
+    {
+      "task_id": "HB07-T2",
+      "eligibility": "provisional_existing_labels",
+      "annotation_status": "assistant_review_pending_independent_adjudication",
+      "reason": "Separate grasping, initial lift, complete clearance and setting the top aside.",
+      "prior_uncertainty_reason": null,
+      "answers": {
+        "recent_first": {
+          "HB07:state_at_A": {
+            "value": "unknown",
+            "basis_packets": [],
+            "uncertainty_reason": "not_received"
+          },
+          "HB07:state_at_B": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_42"
+            ],
+            "uncertainty_reason": "none"
+          }
+        },
+        "older_arrives": {
+          "HB07:state_at_A": {
+            "value": "no",
+            "basis_packets": [
+              "pkt_17"
+            ],
+            "uncertainty_reason": "none"
+          },
+          "HB07:state_at_B": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_42"
+            ],
+            "uncertainty_reason": "none"
+          }
+        }
+      },
+      "source_graph": "experiments/holoassist_20/online_pilot_v0/reviews/batch_v1/HB07/evidence_graph.json",
+      "source_graph_sha256": "2f6a5274b2d887f8f03ff78b838a3b98fa0bb99453bb5dda10f9e308516b38e8",
+      "legacy_packet_mapping": {
+        "A": "pkt_17",
+        "B": "pkt_42"
+      },
+      "revision_opportunity": "unknown_to_known"
+    },
+    {
+      "task_id": "HB07-T3",
+      "eligibility": "provisional_existing_labels",
+      "annotation_status": "assistant_review_pending_independent_adjudication",
+      "reason": "Separate grasping, initial lift, complete clearance and setting the top aside.",
+      "prior_uncertainty_reason": null,
+      "answers": {
+        "earlier_first": {
+          "HB07:state_at_A": {
+            "value": "no",
+            "basis_packets": [
+              "pkt_17"
+            ],
+            "uncertainty_reason": "none"
+          },
+          "HB07:state_at_B": {
+            "value": "unknown",
+            "basis_packets": [],
+            "uncertainty_reason": "not_received"
+          }
+        },
+        "newer_arrives": {
+          "HB07:state_at_A": {
+            "value": "no",
+            "basis_packets": [
+              "pkt_17"
+            ],
+            "uncertainty_reason": "none"
+          },
+          "HB07:state_at_B": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_42"
+            ],
+            "uncertainty_reason": "none"
+          }
+        }
+      },
+      "source_graph": "experiments/holoassist_20/online_pilot_v0/reviews/batch_v1/HB07/evidence_graph.json",
+      "source_graph_sha256": "2f6a5274b2d887f8f03ff78b838a3b98fa0bb99453bb5dda10f9e308516b38e8",
+      "legacy_packet_mapping": {
+        "A": "pkt_17",
+        "B": "pkt_42"
+      },
+      "revision_opportunity": "unknown_to_known"
+    },
+    {
+      "task_id": "HB07-T4",
+      "eligibility": "candidate_extension",
+      "annotation_status": "proposed_rubric_pending_exact_input_and_independent_review",
+      "source_graph": "experiments/holoassist_20/online_pilot_v0/reviews/batch_v1/HB07/evidence_graph.json",
+      "source_graph_sha256": "2f6a5274b2d887f8f03ff78b838a3b98fa0bb99453bb5dda10f9e308516b38e8",
+      "anchor_references": {
+        "positive": {
+          "node_id": "observation_2",
+          "description": "Round tabletop is visibly lifted clear of the frame.",
+          "role_in_source_graph": "positive",
+          "path": "experiments/holoassist_20/full_review/batch_v1/HB07/anchors/000255.jpg",
+          "sha256": "ce72f55a68e216491a6f4955b0badd60df5415c9354b20101c023ce9a6bd3966"
+        },
+        "contrast": {
+          "node_id": "observation_0",
+          "description": "Tabletop appears seated on the white frame while its rim is grasped.",
+          "role_in_source_graph": "pre",
+          "path": "experiments/holoassist_20/full_review/batch_v1/HB07/anchors/000225.jpg",
+          "sha256": "c39607f0e0340dc35bfe4ada6e3b87315afb9f2c6f6772abb0f8d425ad3b94b3"
+        }
+      },
+      "answers": {
+        "compare": {
+          "selected_packet_ids": [
+            "pkt_28"
+          ],
+          "required_distinction": "Grasping the rim does not establish clearance. Later setting the top aside is a subsequent state of the removed top."
+        }
+      },
+      "scoring": "manual_distinction_review_required; selection_alone_is_not_event_matching",
+      "repair_note": null
+    },
+    {
+      "task_id": "HB07-T5",
+      "eligibility": "candidate_extension",
+      "annotation_status": "proposed_labels_pending_exact_input_and_independent_review",
+      "source_graph": "experiments/holoassist_20/online_pilot_v0/reviews/batch_v1/HB07/evidence_graph.json",
+      "source_graph_sha256": "2f6a5274b2d887f8f03ff78b838a3b98fa0bb99453bb5dda10f9e308516b38e8",
+      "anchor_references": {
+        "positive": {
+          "node_id": "observation_2",
+          "description": "Round tabletop is visibly lifted clear of the frame.",
+          "role_in_source_graph": "positive",
+          "path": "experiments/holoassist_20/full_review/batch_v1/HB07/anchors/000255.jpg",
+          "sha256": "ce72f55a68e216491a6f4955b0badd60df5415c9354b20101c023ce9a6bd3966"
+        },
+        "recent": {
+          "node_id": "observation_3",
+          "description": "Removed tabletop is set on the work surface separately from the frame.",
+          "role_in_source_graph": "later_state",
+          "path": "experiments/holoassist_20/full_review/batch_v1/HB07/anchors/000300.jpg",
+          "sha256": "2415ec4d6f87ea98df421ce63709b978e46e9a791de5b6c6ada70f7fe1edfc84"
+        }
+      },
+      "answers": {
+        "protected_first": {
+          "HB07:extension_past": {
+            "value": "unknown",
+            "basis_packets": [],
+            "uncertainty_reason": "not_received"
+          },
+          "HB07:extension_protected": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_63"
+            ],
+            "uncertainty_reason": "none"
+          },
+          "HB07:extension_unsettled": {
+            "value": "unknown",
+            "basis_packets": [
+              "pkt_63"
+            ],
+            "uncertainty_reason": "inconclusive"
+          }
+        },
+        "past_arrives": {
+          "HB07:extension_past": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_28"
+            ],
+            "uncertainty_reason": "none"
+          },
+          "HB07:extension_protected": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_63"
+            ],
+            "uncertainty_reason": "none"
+          },
+          "HB07:extension_unsettled": {
+            "value": "unknown",
+            "basis_packets": [
+              "pkt_63"
+            ],
+            "uncertainty_reason": "inconclusive"
+          }
+        }
+      },
+      "uncertainty_rationale": "The reviewed placement anchor is not a complete damage inspection.",
+      "unrelated_event_preservation_certified": false,
+      "repair_note": null
+    },
+    {
+      "task_id": "HB08-T1",
+      "eligibility": "provisional_existing_labels",
+      "annotation_status": "assistant_review_pending_independent_adjudication",
+      "reason": "Fastener manipulation is preparatory; the target is clearance of one tracked long rail from the remaining frame.",
+      "prior_uncertainty_reason": null,
+      "answers": {
+        "A_only": {
+          "HB08:state_at_A": {
+            "value": "no",
+            "basis_packets": [
+              "pkt_42"
+            ],
+            "uncertainty_reason": "none"
+          }
+        },
+        "B_only": {
+          "HB08:state_at_B": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_17"
+            ],
+            "uncertainty_reason": "none"
+          }
+        }
+      },
+      "source_graph": "experiments/holoassist_20/online_pilot_v0/reviews/batch_v1/HB08/evidence_graph.json",
+      "source_graph_sha256": "3ef13142110d646cc053ca8c8ef3233a954c10e5ecca1df9c50a65c513a8ce6a",
+      "legacy_packet_mapping": {
+        "A": "pkt_42",
+        "B": "pkt_17"
+      },
+      "revision_opportunity": "unknown_to_known"
+    },
+    {
+      "task_id": "HB08-T2",
+      "eligibility": "provisional_existing_labels",
+      "annotation_status": "assistant_review_pending_independent_adjudication",
+      "reason": "Fastener manipulation is preparatory; the target is clearance of one tracked long rail from the remaining frame.",
+      "prior_uncertainty_reason": null,
+      "answers": {
+        "recent_first": {
+          "HB08:state_at_A": {
+            "value": "unknown",
+            "basis_packets": [],
+            "uncertainty_reason": "not_received"
+          },
+          "HB08:state_at_B": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_17"
+            ],
+            "uncertainty_reason": "none"
+          }
+        },
+        "older_arrives": {
+          "HB08:state_at_A": {
+            "value": "no",
+            "basis_packets": [
+              "pkt_42"
+            ],
+            "uncertainty_reason": "none"
+          },
+          "HB08:state_at_B": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_17"
+            ],
+            "uncertainty_reason": "none"
+          }
+        }
+      },
+      "source_graph": "experiments/holoassist_20/online_pilot_v0/reviews/batch_v1/HB08/evidence_graph.json",
+      "source_graph_sha256": "3ef13142110d646cc053ca8c8ef3233a954c10e5ecca1df9c50a65c513a8ce6a",
+      "legacy_packet_mapping": {
+        "A": "pkt_42",
+        "B": "pkt_17"
+      },
+      "revision_opportunity": "unknown_to_known"
+    },
+    {
+      "task_id": "HB08-T3",
+      "eligibility": "provisional_existing_labels",
+      "annotation_status": "assistant_review_pending_independent_adjudication",
+      "reason": "Fastener manipulation is preparatory; the target is clearance of one tracked long rail from the remaining frame.",
+      "prior_uncertainty_reason": null,
+      "answers": {
+        "earlier_first": {
+          "HB08:state_at_A": {
+            "value": "no",
+            "basis_packets": [
+              "pkt_42"
+            ],
+            "uncertainty_reason": "none"
+          },
+          "HB08:state_at_B": {
+            "value": "unknown",
+            "basis_packets": [],
+            "uncertainty_reason": "not_received"
+          }
+        },
+        "newer_arrives": {
+          "HB08:state_at_A": {
+            "value": "no",
+            "basis_packets": [
+              "pkt_42"
+            ],
+            "uncertainty_reason": "none"
+          },
+          "HB08:state_at_B": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_17"
+            ],
+            "uncertainty_reason": "none"
+          }
+        }
+      },
+      "source_graph": "experiments/holoassist_20/online_pilot_v0/reviews/batch_v1/HB08/evidence_graph.json",
+      "source_graph_sha256": "3ef13142110d646cc053ca8c8ef3233a954c10e5ecca1df9c50a65c513a8ce6a",
+      "legacy_packet_mapping": {
+        "A": "pkt_42",
+        "B": "pkt_17"
+      },
+      "revision_opportunity": "unknown_to_known"
+    },
+    {
+      "task_id": "HB08-T4",
+      "eligibility": "candidate_extension",
+      "annotation_status": "proposed_rubric_pending_exact_input_and_independent_review",
+      "source_graph": "experiments/holoassist_20/online_pilot_v0/reviews/batch_v1/HB08/evidence_graph.json",
+      "source_graph_sha256": "3ef13142110d646cc053ca8c8ef3233a954c10e5ecca1df9c50a65c513a8ce6a",
+      "anchor_references": {
+        "positive": {
+          "node_id": "observation_1",
+          "description": "Rail is held separately with a visible gap from the remaining frame.",
+          "role_in_source_graph": "positive",
+          "path": "experiments/holoassist_20/full_review/batch_v1/HB08/anchors/003044.jpg",
+          "sha256": "84c554e9c79cee06f97488feff2acd7f65182dfe86517bf2a157b53ca58c8dc6"
+        },
+        "contrast": {
+          "node_id": "observation_0",
+          "description": "Long rail remains against the frame while grasped at its junction.",
+          "role_in_source_graph": "pre",
+          "path": "experiments/holoassist_20/full_review/batch_v1/HB08/anchors/003029.jpg",
+          "sha256": "a578608afd57460ed9ee79eb383958a811e1531fb5238c43b3b51f976674949f"
+        }
+      },
+      "answers": {
+        "compare": {
+          "selected_packet_ids": [
+            "pkt_91"
+          ],
+          "required_distinction": "The junction-handling observation does not establish detachment; the gap observation does for the tracked rail only."
+        }
+      },
+      "scoring": "manual_distinction_review_required; selection_alone_is_not_event_matching",
+      "repair_note": null
+    },
+    {
+      "task_id": "HB08-T5",
+      "eligibility": "candidate_extension",
+      "annotation_status": "proposed_labels_pending_exact_input_and_independent_review",
+      "source_graph": "experiments/holoassist_20/online_pilot_v0/reviews/batch_v1/HB08/evidence_graph.json",
+      "source_graph_sha256": "3ef13142110d646cc053ca8c8ef3233a954c10e5ecca1df9c50a65c513a8ce6a",
+      "anchor_references": {
+        "positive": {
+          "node_id": "observation_1",
+          "description": "Rail is held separately with a visible gap from the remaining frame.",
+          "role_in_source_graph": "positive",
+          "path": "experiments/holoassist_20/full_review/batch_v1/HB08/anchors/003044.jpg",
+          "sha256": "84c554e9c79cee06f97488feff2acd7f65182dfe86517bf2a157b53ca58c8dc6"
+        },
+        "recent": {
+          "node_id": "observation_3",
+          "description": "Rail being set down separately.",
+          "role_in_source_graph": "later_state",
+          "path": "experiments/holoassist_20/full_review/batch_v1/HB08/anchors/003074.jpg",
+          "sha256": "016a919118904e186386272b43ff686524dac177f4a7e07f44d38acd8cba1cdf"
+        }
+      },
+      "answers": {
+        "protected_first": {
+          "HB08:extension_past": {
+            "value": "unknown",
+            "basis_packets": [],
+            "uncertainty_reason": "not_received"
+          },
+          "HB08:extension_protected": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_28"
+            ],
+            "uncertainty_reason": "none"
+          },
+          "HB08:extension_unsettled": {
+            "value": "unknown",
+            "basis_packets": [
+              "pkt_28"
+            ],
+            "uncertainty_reason": "inconclusive"
+          }
+        },
+        "past_arrives": {
+          "HB08:extension_past": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_91"
+            ],
+            "uncertainty_reason": "none"
+          },
+          "HB08:extension_protected": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_28"
+            ],
+            "uncertainty_reason": "none"
+          },
+          "HB08:extension_unsettled": {
+            "value": "unknown",
+            "basis_packets": [
+              "pkt_28"
+            ],
+            "uncertainty_reason": "inconclusive"
+          }
+        }
+      },
+      "uncertainty_rationale": "One tracked rail's removal does not establish the state of every rail.",
+      "unrelated_event_preservation_certified": false,
+      "repair_note": null
+    },
+    {
+      "task_id": "HB09-T1",
+      "eligibility": "provisional_existing_labels",
+      "annotation_status": "assistant_review_pending_independent_adjudication",
+      "reason": "Specify the paper drawer below the main front cover. Do not merge it with later toner-cover opening.",
+      "prior_uncertainty_reason": null,
+      "answers": {
+        "A_only": {
+          "HB09:state_at_A": {
+            "value": "no",
+            "basis_packets": [
+              "pkt_17"
+            ],
+            "uncertainty_reason": "none"
+          }
+        },
+        "B_only": {
+          "HB09:state_at_B": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_42"
+            ],
+            "uncertainty_reason": "none"
+          }
+        }
+      },
+      "source_graph": "experiments/holoassist_20/online_pilot_v0/reviews/batch_v1/HB09/evidence_graph.json",
+      "source_graph_sha256": "fd8af948554d8f48c5842bb1bc0f584bf27fd49869bc92a1dd4624b889acadc4",
+      "legacy_packet_mapping": {
+        "A": "pkt_17",
+        "B": "pkt_42"
+      },
+      "revision_opportunity": "unknown_to_known"
+    },
+    {
+      "task_id": "HB09-T2",
+      "eligibility": "provisional_existing_labels",
+      "annotation_status": "assistant_review_pending_independent_adjudication",
+      "reason": "Specify the paper drawer below the main front cover. Do not merge it with later toner-cover opening.",
+      "prior_uncertainty_reason": null,
+      "answers": {
+        "recent_first": {
+          "HB09:state_at_A": {
+            "value": "unknown",
+            "basis_packets": [],
+            "uncertainty_reason": "not_received"
+          },
+          "HB09:state_at_B": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_42"
+            ],
+            "uncertainty_reason": "none"
+          }
+        },
+        "older_arrives": {
+          "HB09:state_at_A": {
+            "value": "no",
+            "basis_packets": [
+              "pkt_17"
+            ],
+            "uncertainty_reason": "none"
+          },
+          "HB09:state_at_B": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_42"
+            ],
+            "uncertainty_reason": "none"
+          }
+        }
+      },
+      "source_graph": "experiments/holoassist_20/online_pilot_v0/reviews/batch_v1/HB09/evidence_graph.json",
+      "source_graph_sha256": "fd8af948554d8f48c5842bb1bc0f584bf27fd49869bc92a1dd4624b889acadc4",
+      "legacy_packet_mapping": {
+        "A": "pkt_17",
+        "B": "pkt_42"
+      },
+      "revision_opportunity": "unknown_to_known"
+    },
+    {
+      "task_id": "HB09-T3",
+      "eligibility": "provisional_existing_labels",
+      "annotation_status": "assistant_review_pending_independent_adjudication",
+      "reason": "Specify the paper drawer below the main front cover. Do not merge it with later toner-cover opening.",
+      "prior_uncertainty_reason": null,
+      "answers": {
+        "earlier_first": {
+          "HB09:state_at_A": {
+            "value": "no",
+            "basis_packets": [
+              "pkt_17"
+            ],
+            "uncertainty_reason": "none"
+          },
+          "HB09:state_at_B": {
+            "value": "unknown",
+            "basis_packets": [],
+            "uncertainty_reason": "not_received"
+          }
+        },
+        "newer_arrives": {
+          "HB09:state_at_A": {
+            "value": "no",
+            "basis_packets": [
+              "pkt_17"
+            ],
+            "uncertainty_reason": "none"
+          },
+          "HB09:state_at_B": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_42"
+            ],
+            "uncertainty_reason": "none"
+          }
+        }
+      },
+      "source_graph": "experiments/holoassist_20/online_pilot_v0/reviews/batch_v1/HB09/evidence_graph.json",
+      "source_graph_sha256": "fd8af948554d8f48c5842bb1bc0f584bf27fd49869bc92a1dd4624b889acadc4",
+      "legacy_packet_mapping": {
+        "A": "pkt_17",
+        "B": "pkt_42"
+      },
+      "revision_opportunity": "unknown_to_known"
+    },
+    {
+      "task_id": "HB09-T4",
+      "eligibility": "candidate_extension",
+      "annotation_status": "proposed_rubric_pending_exact_input_and_independent_review",
+      "source_graph": "experiments/holoassist_20/online_pilot_v0/reviews/batch_v1/HB09/evidence_graph.json",
+      "source_graph_sha256": "fd8af948554d8f48c5842bb1bc0f584bf27fd49869bc92a1dd4624b889acadc4",
+      "anchor_references": {
+        "positive": {
+          "node_id": "observation_2",
+          "description": "Drawer is visibly extended with paper and interior guides exposed.",
+          "role_in_source_graph": "positive",
+          "path": "experiments/holoassist_20/full_review/batch_v1/HB09/anchors/001560.jpg",
+          "sha256": "116350ca324202d1a1a65a0e82debb31ad80a7bf3249482e2f00d961984bf9f0"
+        },
+        "contrast": {
+          "node_id": "observation_4",
+          "description": "Later toner-access opening exposes cartridges; a different cover and event.",
+          "role_in_source_graph": "distractor",
+          "path": "experiments/holoassist_20/full_review/batch_v1/HB09/anchors/002399.jpg",
+          "sha256": "28841566b026738d72d7010b5432204c9a8dde31ef031e4c2c983ce7f5e3bb61"
+        }
+      },
+      "answers": {
+        "compare": {
+          "selected_packet_ids": [
+            "pkt_63"
+          ],
+          "required_distinction": "The paper drawer and toner cover are different components and separate openings. Do not cite toner access as evidence for the paper-drawer event."
+        }
+      },
+      "scoring": "manual_distinction_review_required; selection_alone_is_not_event_matching",
+      "repair_note": null
+    },
+    {
+      "task_id": "HB09-T5",
+      "eligibility": "candidate_extension",
+      "annotation_status": "proposed_labels_pending_exact_input_and_independent_review",
+      "source_graph": "experiments/holoassist_20/online_pilot_v0/reviews/batch_v1/HB09/evidence_graph.json",
+      "source_graph_sha256": "fd8af948554d8f48c5842bb1bc0f584bf27fd49869bc92a1dd4624b889acadc4",
+      "anchor_references": {
+        "positive": {
+          "node_id": "observation_2",
+          "description": "Drawer is visibly extended with paper and interior guides exposed.",
+          "role_in_source_graph": "positive",
+          "path": "experiments/holoassist_20/full_review/batch_v1/HB09/anchors/001560.jpg",
+          "sha256": "116350ca324202d1a1a65a0e82debb31ad80a7bf3249482e2f00d961984bf9f0"
+        },
+        "recent": {
+          "node_id": "observation_3",
+          "description": "Paper drawer remains open.",
+          "role_in_source_graph": "corroboration",
+          "path": "experiments/holoassist_20/full_review/batch_v1/HB09/anchors/001590.jpg",
+          "sha256": "f5c0e536daa3a2965fe153c1e90fc9fec613f38335358cf3f1e0534c31e8af8b"
+        }
+      },
+      "answers": {
+        "protected_first": {
+          "HB09:extension_past": {
+            "value": "unknown",
+            "basis_packets": [],
+            "uncertainty_reason": "not_received"
+          },
+          "HB09:extension_protected": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_91"
+            ],
+            "uncertainty_reason": "none"
+          },
+          "HB09:extension_unsettled": {
+            "value": "unknown",
+            "basis_packets": [
+              "pkt_91"
+            ],
+            "uncertainty_reason": "inconclusive"
+          }
+        },
+        "past_arrives": {
+          "HB09:extension_past": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_63"
+            ],
+            "uncertainty_reason": "none"
+          },
+          "HB09:extension_protected": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_91"
+            ],
+            "uncertainty_reason": "none"
+          },
+          "HB09:extension_unsettled": {
+            "value": "unknown",
+            "basis_packets": [
+              "pkt_91"
+            ],
+            "uncertainty_reason": "inconclusive"
+          }
+        }
+      },
+      "uncertainty_rationale": "An open-drawer view does not specify job demand or sufficient paper quantity.",
+      "unrelated_event_preservation_certified": false,
+      "repair_note": null
+    },
+    {
+      "task_id": "HB10-T1",
+      "eligibility": "provisional_existing_labels",
+      "annotation_status": "assistant_review_pending_independent_adjudication",
+      "reason": "Higher-resolution review distinguishes alignment/handle operation at 26\u201327 s from clearly visible flowing water at about 27.5 s, earlier than the legacy 33 s label.",
+      "prior_uncertainty_reason": null,
+      "answers": {
+        "A_only": {
+          "HB10:state_at_A": {
+            "value": "no",
+            "basis_packets": [
+              "pkt_42"
+            ],
+            "uncertainty_reason": "none"
+          }
+        },
+        "B_only": {
+          "HB10:state_at_B": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_17"
+            ],
+            "uncertainty_reason": "none"
+          }
+        }
+      },
+      "source_graph": "experiments/holoassist_20/online_pilot_v0/reviews/batch_v1/HB10/evidence_graph.json",
+      "source_graph_sha256": "0da634d31b0aa5bbacb5a9ba9f1cdc0815b00f5e2c5aabe0184c851b0af13f51",
+      "legacy_packet_mapping": {
+        "A": "pkt_42",
+        "B": "pkt_17"
+      },
+      "revision_opportunity": "unknown_to_known"
+    },
+    {
+      "task_id": "HB10-T2",
+      "eligibility": "provisional_existing_labels",
+      "annotation_status": "assistant_review_pending_independent_adjudication",
+      "reason": "Higher-resolution review distinguishes alignment/handle operation at 26\u201327 s from clearly visible flowing water at about 27.5 s, earlier than the legacy 33 s label.",
+      "prior_uncertainty_reason": null,
+      "answers": {
+        "recent_first": {
+          "HB10:state_at_A": {
+            "value": "unknown",
+            "basis_packets": [],
+            "uncertainty_reason": "not_received"
+          },
+          "HB10:state_at_B": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_17"
+            ],
+            "uncertainty_reason": "none"
+          }
+        },
+        "older_arrives": {
+          "HB10:state_at_A": {
+            "value": "no",
+            "basis_packets": [
+              "pkt_42"
+            ],
+            "uncertainty_reason": "none"
+          },
+          "HB10:state_at_B": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_17"
+            ],
+            "uncertainty_reason": "none"
+          }
+        }
+      },
+      "source_graph": "experiments/holoassist_20/online_pilot_v0/reviews/batch_v1/HB10/evidence_graph.json",
+      "source_graph_sha256": "0da634d31b0aa5bbacb5a9ba9f1cdc0815b00f5e2c5aabe0184c851b0af13f51",
+      "legacy_packet_mapping": {
+        "A": "pkt_42",
+        "B": "pkt_17"
+      },
+      "revision_opportunity": "unknown_to_known"
+    },
+    {
+      "task_id": "HB10-T3",
+      "eligibility": "provisional_existing_labels",
+      "annotation_status": "assistant_review_pending_independent_adjudication",
+      "reason": "Higher-resolution review distinguishes alignment/handle operation at 26\u201327 s from clearly visible flowing water at about 27.5 s, earlier than the legacy 33 s label.",
+      "prior_uncertainty_reason": null,
+      "answers": {
+        "earlier_first": {
+          "HB10:state_at_A": {
+            "value": "no",
+            "basis_packets": [
+              "pkt_42"
+            ],
+            "uncertainty_reason": "none"
+          },
+          "HB10:state_at_B": {
+            "value": "unknown",
+            "basis_packets": [],
+            "uncertainty_reason": "not_received"
+          }
+        },
+        "newer_arrives": {
+          "HB10:state_at_A": {
+            "value": "no",
+            "basis_packets": [
+              "pkt_42"
+            ],
+            "uncertainty_reason": "none"
+          },
+          "HB10:state_at_B": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_17"
+            ],
+            "uncertainty_reason": "none"
+          }
+        }
+      },
+      "source_graph": "experiments/holoassist_20/online_pilot_v0/reviews/batch_v1/HB10/evidence_graph.json",
+      "source_graph_sha256": "0da634d31b0aa5bbacb5a9ba9f1cdc0815b00f5e2c5aabe0184c851b0af13f51",
+      "legacy_packet_mapping": {
+        "A": "pkt_42",
+        "B": "pkt_17"
+      },
+      "revision_opportunity": "unknown_to_known"
+    },
+    {
+      "task_id": "HB10-T4",
+      "eligibility": "candidate_extension",
+      "annotation_status": "proposed_rubric_pending_exact_input_and_independent_review",
+      "source_graph": "experiments/holoassist_20/online_pilot_v0/reviews/batch_v1/HB10/evidence_graph.json",
+      "source_graph_sha256": "0da634d31b0aa5bbacb5a9ba9f1cdc0815b00f5e2c5aabe0184c851b0af13f51",
+      "anchor_references": {
+        "positive": {
+          "node_id": "observation_4",
+          "description": "A sustained visible water stream descends into the reservoir opening.",
+          "role_in_source_graph": "positive",
+          "path": "experiments/holoassist_20/full_review/batch_v1/HB10/anchors/000819.jpg",
+          "sha256": "7d6f7a4dc87a2cdcc8d9dc227c52691e98179709849b3f061a90eb1969027749"
+        },
+        "contrast": {
+          "node_id": "observation_3",
+          "description": "Reservoir is aligned under the outlet; a sustained water stream is not yet clearly visible.",
+          "role_in_source_graph": "transition",
+          "path": "experiments/holoassist_20/full_review/batch_v1/HB10/anchors/000805.jpg",
+          "sha256": "802974bfc2cda62b4c999545b938d2e0cbb528f7da424b80c9bbf29d7f74414e"
+        }
+      },
+      "answers": {
+        "compare": {
+          "selected_packet_ids": [
+            "pkt_28"
+          ],
+          "required_distinction": "Alignment and faucet operation alone do not establish visible flow; the reviewed stream anchor does. The exact onset is not certified."
+        }
+      },
+      "scoring": "manual_distinction_review_required; selection_alone_is_not_event_matching",
+      "repair_note": null
+    },
+    {
+      "task_id": "HB10-T5",
+      "eligibility": "candidate_extension",
+      "annotation_status": "proposed_labels_pending_exact_input_and_independent_review",
+      "source_graph": "experiments/holoassist_20/online_pilot_v0/reviews/batch_v1/HB10/evidence_graph.json",
+      "source_graph_sha256": "0da634d31b0aa5bbacb5a9ba9f1cdc0815b00f5e2c5aabe0184c851b0af13f51",
+      "anchor_references": {
+        "positive": {
+          "node_id": "observation_4",
+          "description": "A sustained visible water stream descends into the reservoir opening.",
+          "role_in_source_graph": "positive",
+          "path": "experiments/holoassist_20/full_review/batch_v1/HB10/anchors/000819.jpg",
+          "sha256": "7d6f7a4dc87a2cdcc8d9dc227c52691e98179709849b3f061a90eb1969027749"
+        },
+        "recent": {
+          "node_id": "observation_6",
+          "description": "Reservoir returned to machine in the overview.",
+          "role_in_source_graph": "later_state",
+          "path": "experiments/holoassist_20/full_review/batch_v1/HB10/anchors/001193.jpg",
+          "sha256": "7cfa0cc6234c0a2419cbe81d1964a1023fe519fc59963727ce5504097b46e48e"
+        }
+      },
+      "answers": {
+        "protected_first": {
+          "HB10:extension_past": {
+            "value": "unknown",
+            "basis_packets": [],
+            "uncertainty_reason": "not_received"
+          },
+          "HB10:extension_protected": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_63"
+            ],
+            "uncertainty_reason": "none"
+          },
+          "HB10:extension_unsettled": {
+            "value": "unknown",
+            "basis_packets": [
+              "pkt_63"
+            ],
+            "uncertainty_reason": "inconclusive"
+          }
+        },
+        "past_arrives": {
+          "HB10:extension_past": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_28"
+            ],
+            "uncertainty_reason": "none"
+          },
+          "HB10:extension_protected": {
+            "value": "yes",
+            "basis_packets": [
+              "pkt_63"
+            ],
+            "uncertainty_reason": "none"
+          },
+          "HB10:extension_unsettled": {
+            "value": "unknown",
+            "basis_packets": [
+              "pkt_63"
+            ],
+            "uncertainty_reason": "inconclusive"
+          }
+        }
+      },
+      "uncertainty_rationale": "A visible stream and later return do not establish the final measured fill volume.",
+      "unrelated_event_preservation_certified": false,
+      "repair_note": null
+    }
+  ]
+}

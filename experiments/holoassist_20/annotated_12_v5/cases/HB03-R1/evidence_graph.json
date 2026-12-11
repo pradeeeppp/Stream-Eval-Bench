@@ -1,0 +1,7104 @@
+{
+  "nodes": [
+    {
+      "id": "HB03:camera",
+      "type": "object",
+      "data": {
+        "object_id": "HB03:camera",
+        "description": "DSLR camera body",
+        "identity_status": "screened_continuity",
+        "granularity": "object_or_component",
+        "observed_snapshot_seconds": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54
+        ],
+        "first_observed_pts": 0.0,
+        "last_observed_pts": 53.997129,
+        "relationships": [],
+        "description_history": []
+      }
+    },
+    {
+      "id": "HB03:lens",
+      "type": "object",
+      "data": {
+        "object_id": "HB03:lens",
+        "description": "attached front lens",
+        "identity_status": "screened_continuity",
+        "granularity": "object_or_component",
+        "observed_snapshot_seconds": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54
+        ],
+        "first_observed_pts": 0.0,
+        "last_observed_pts": 53.997129,
+        "relationships": [
+          {
+            "relation": "part_of",
+            "object_id": "HB03:camera",
+            "temporal_policy": "registry association; current containment/attachment is not inferred through handling"
+          }
+        ],
+        "description_history": []
+      }
+    },
+    {
+      "id": "HB03:battery_door",
+      "type": "object",
+      "data": {
+        "object_id": "HB03:battery_door",
+        "description": "lower compartment door",
+        "identity_status": "screened_continuity",
+        "granularity": "object_or_component",
+        "observed_snapshot_seconds": [
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42
+        ],
+        "first_observed_pts": 34.998139,
+        "last_observed_pts": 41.997767,
+        "relationships": [
+          {
+            "relation": "part_of",
+            "object_id": "HB03:camera",
+            "temporal_policy": "registry association; current containment/attachment is not inferred through handling"
+          }
+        ],
+        "description_history": []
+      }
+    },
+    {
+      "id": "HB03:battery",
+      "type": "object",
+      "data": {
+        "object_id": "HB03:battery",
+        "description": "white rectangular battery",
+        "identity_status": "screened_continuity",
+        "granularity": "object_or_component",
+        "observed_snapshot_seconds": [
+          37,
+          38,
+          39,
+          40,
+          41
+        ],
+        "first_observed_pts": 36.998033,
+        "last_observed_pts": 40.99782,
+        "relationships": [],
+        "description_history": []
+      }
+    },
+    {
+      "id": "HB03:strap",
+      "type": "object",
+      "data": {
+        "object_id": "HB03:strap",
+        "description": "black/red camera strap",
+        "identity_status": "screened_continuity",
+        "granularity": "object_or_component",
+        "observed_snapshot_seconds": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54
+        ],
+        "first_observed_pts": 0.0,
+        "last_observed_pts": 53.997129,
+        "relationships": [
+          {
+            "relation": "part_of",
+            "object_id": "HB03:camera",
+            "temporal_policy": "registry association; current containment/attachment is not inferred through handling"
+          }
+        ],
+        "description_history": []
+      }
+    },
+    {
+      "id": "HB03:desk",
+      "type": "object",
+      "data": {
+        "object_id": "HB03:desk",
+        "description": "brown desk",
+        "identity_status": "screened_continuity",
+        "granularity": "object_or_component",
+        "observed_snapshot_seconds": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55
+        ],
+        "first_observed_pts": 0.0,
+        "last_observed_pts": 54.997076,
+        "relationships": [],
+        "description_history": []
+      }
+    },
+    {
+      "id": "HB03:carton",
+      "type": "object",
+      "data": {
+        "object_id": "HB03:carton",
+        "description": "open cardboard carton at rear",
+        "identity_status": "screened_continuity",
+        "granularity": "object_or_component",
+        "observed_snapshot_seconds": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55
+        ],
+        "first_observed_pts": 0.0,
+        "last_observed_pts": 54.997076,
+        "relationships": [],
+        "description_history": []
+      }
+    },
+    {
+      "id": "HB03:stand",
+      "type": "object",
+      "data": {
+        "object_id": "HB03:stand",
+        "description": "grey metal monitor stand",
+        "identity_status": "screened_continuity",
+        "granularity": "object_or_component",
+        "observed_snapshot_seconds": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55
+        ],
+        "first_observed_pts": 0.0,
+        "last_observed_pts": 54.997076,
+        "relationships": [],
+        "description_history": []
+      }
+    },
+    {
+      "id": "HB03:paper_pack",
+      "type": "object",
+      "data": {
+        "object_id": "HB03:paper_pack",
+        "description": "white/red packaging at rear left",
+        "identity_status": "screened_continuity",
+        "granularity": "unresolved_group",
+        "observed_snapshot_seconds": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55
+        ],
+        "first_observed_pts": 0.0,
+        "last_observed_pts": 54.997076,
+        "relationships": [],
+        "description_history": []
+      }
+    },
+    {
+      "id": "HB03:controller",
+      "type": "object",
+      "data": {
+        "object_id": "HB03:controller",
+        "description": "red game controller at desk left",
+        "identity_status": "screened_continuity",
+        "granularity": "object_or_component",
+        "observed_snapshot_seconds": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54
+        ],
+        "first_observed_pts": 0.0,
+        "last_observed_pts": 53.997129,
+        "relationships": [],
+        "description_history": []
+      }
+    },
+    {
+      "id": "HB03:barcode",
+      "type": "object",
+      "data": {
+        "object_id": "HB03:barcode",
+        "description": "white barcode label on desktop",
+        "identity_status": "screened_continuity",
+        "granularity": "object_or_component",
+        "observed_snapshot_seconds": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54
+        ],
+        "first_observed_pts": 0.0,
+        "last_observed_pts": 53.997129,
+        "relationships": [],
+        "description_history": []
+      }
+    },
+    {
+      "id": "HB03:white_cable",
+      "type": "object",
+      "data": {
+        "object_id": "HB03:white_cable",
+        "description": "white cable behind carton",
+        "identity_status": "screened_continuity",
+        "granularity": "object_or_component",
+        "observed_snapshot_seconds": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55
+        ],
+        "first_observed_pts": 0.0,
+        "last_observed_pts": 54.997076,
+        "relationships": [],
+        "description_history": []
+      }
+    },
+    {
+      "id": "HB03:black_cable",
+      "type": "object",
+      "data": {
+        "object_id": "HB03:black_cable",
+        "description": "black cables behind carton",
+        "identity_status": "screened_continuity",
+        "granularity": "unresolved_group",
+        "observed_snapshot_seconds": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55
+        ],
+        "first_observed_pts": 0.0,
+        "last_observed_pts": 54.997076,
+        "relationships": [],
+        "description_history": []
+      }
+    },
+    {
+      "id": "HB03:left_hand",
+      "type": "object",
+      "data": {
+        "object_id": "HB03:left_hand",
+        "description": "actor left hand",
+        "identity_status": "screened_continuity",
+        "granularity": "object_or_component",
+        "observed_snapshot_seconds": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54
+        ],
+        "first_observed_pts": 0.0,
+        "last_observed_pts": 53.997129,
+        "relationships": [],
+        "description_history": []
+      }
+    },
+    {
+      "id": "HB03:right_hand",
+      "type": "object",
+      "data": {
+        "object_id": "HB03:right_hand",
+        "description": "actor right hand",
+        "identity_status": "screened_continuity",
+        "granularity": "object_or_component",
+        "observed_snapshot_seconds": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55
+        ],
+        "first_observed_pts": 0.0,
+        "last_observed_pts": 54.997076,
+        "relationships": [],
+        "description_history": []
+      }
+    },
+    {
+      "id": "HB03:lens_cap",
+      "type": "object",
+      "data": {
+        "object_id": "HB03:lens_cap",
+        "description": "round black front lens cap",
+        "identity_status": "screened_continuity",
+        "granularity": "object_or_component",
+        "observed_snapshot_seconds": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          20,
+          21,
+          22,
+          23
+        ],
+        "first_observed_pts": 0.0,
+        "last_observed_pts": 22.998777,
+        "relationships": [],
+        "description_history": []
+      }
+    },
+    {
+      "id": "HB03:memory_card",
+      "type": "object",
+      "data": {
+        "object_id": "HB03:memory_card",
+        "description": "small blue/dark memory card extracted from side bay",
+        "identity_status": "screened_extraction_path",
+        "granularity": "object_or_component",
+        "observed_snapshot_seconds": [
+          48,
+          49,
+          50,
+          51
+        ],
+        "first_observed_pts": 47.997448,
+        "last_observed_pts": 50.997289,
+        "relationships": [],
+        "description_history": [
+          {
+            "second": 49,
+            "object": "memory_card",
+            "description": "Small memory card shown after extraction; later observation must not leak into the earlier follow-up answer."
+          }
+        ]
+      }
+    },
+    {
+      "id": "HB03:card_door",
+      "type": "object",
+      "data": {
+        "object_id": "HB03:card_door",
+        "description": "side card-bay door",
+        "identity_status": "screened_continuity",
+        "granularity": "object_or_component",
+        "observed_snapshot_seconds": [
+          47,
+          48,
+          49,
+          50,
+          51,
+          52
+        ],
+        "first_observed_pts": 46.997501,
+        "last_observed_pts": 51.997236,
+        "relationships": [
+          {
+            "relation": "part_of",
+            "object_id": "HB03:camera",
+            "temporal_policy": "registry association; current containment/attachment is not inferred through handling"
+          }
+        ],
+        "description_history": []
+      }
+    },
+    {
+      "id": "HB03:rear_display",
+      "type": "object",
+      "data": {
+        "object_id": "HB03:rear_display",
+        "description": "camera rear display",
+        "identity_status": "screened_continuity",
+        "granularity": "object_or_component",
+        "observed_snapshot_seconds": [
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54
+        ],
+        "first_observed_pts": 34.998139,
+        "last_observed_pts": 53.997129,
+        "relationships": [
+          {
+            "relation": "part_of",
+            "object_id": "HB03:camera",
+            "temporal_policy": "registry association; current containment/attachment is not inferred through handling"
+          }
+        ],
+        "description_history": []
+      }
+    },
+    {
+      "id": "HB03:wall_board",
+      "type": "object",
+      "data": {
+        "object_id": "HB03:wall_board",
+        "description": "white wall/board",
+        "identity_status": "screened_continuity",
+        "granularity": "object_or_component",
+        "observed_snapshot_seconds": [
+          55
+        ],
+        "first_observed_pts": 54.997076,
+        "last_observed_pts": 54.997076,
+        "relationships": [],
+        "description_history": []
+      }
+    },
+    {
+      "id": "HB03:powerstrip",
+      "type": "object",
+      "data": {
+        "object_id": "HB03:powerstrip",
+        "description": "white multi-socket strip on rear desk",
+        "identity_status": "screened_continuity",
+        "granularity": "object_or_component",
+        "observed_snapshot_seconds": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55
+        ],
+        "first_observed_pts": 0.0,
+        "last_observed_pts": 54.997076,
+        "relationships": [],
+        "description_history": []
+      }
+    },
+    {
+      "id": "HB03:metal_rail",
+      "type": "object",
+      "data": {
+        "object_id": "HB03:metal_rail",
+        "description": "metal rail across rear desktop",
+        "identity_status": "screened_continuity",
+        "granularity": "object_or_component",
+        "observed_snapshot_seconds": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55
+        ],
+        "first_observed_pts": 0.0,
+        "last_observed_pts": 54.997076,
+        "relationships": [],
+        "description_history": []
+      }
+    },
+    {
+      "id": "HB03:event:camera_controls",
+      "type": "event",
+      "data": {
+        "key": "camera_controls",
+        "start": 30,
+        "end": 35,
+        "description": "Turn camera and operate controls before lower-bay access.",
+        "objects": [
+          "camera",
+          "lens"
+        ]
+      }
+    },
+    {
+      "id": "HB03:event:battery_extract",
+      "type": "event",
+      "data": {
+        "key": "battery_extract",
+        "start": 36,
+        "end": 39,
+        "description": "Open lower bay and remove white battery.",
+        "objects": [
+          "camera",
+          "battery_door",
+          "battery"
+        ]
+      }
+    },
+    {
+      "id": "HB03:event:battery_return",
+      "type": "event",
+      "data": {
+        "key": "battery_return",
+        "start": 40,
+        "end": 42,
+        "description": "Return battery and close lower compartment.",
+        "objects": [
+          "camera",
+          "battery"
+        ]
+      }
+    },
+    {
+      "id": "HB03:event:other_handling",
+      "type": "event",
+      "data": {
+        "key": "other_handling",
+        "start": 43,
+        "end": 46,
+        "description": "Turn camera toward separate side/rear area; no readable memory-card capacity.",
+        "objects": [
+          "camera"
+        ]
+      }
+    },
+    {
+      "id": "HB03:event:camera_initial",
+      "type": "event",
+      "data": {
+        "key": "camera_initial",
+        "start": 0,
+        "end": 6,
+        "description": "Pick up camera and inspect front/top controls.",
+        "objects": [
+          "camera",
+          "lens"
+        ]
+      }
+    },
+    {
+      "id": "HB03:event:lens_separate_return",
+      "type": "event",
+      "data": {
+        "key": "lens_separate_return",
+        "start": 7,
+        "end": 11,
+        "description": "Separate lens from camera mount then reattach.",
+        "objects": [
+          "camera",
+          "lens"
+        ]
+      }
+    },
+    {
+      "id": "HB03:event:lens_controls",
+      "type": "event",
+      "data": {
+        "key": "lens_controls",
+        "start": 12,
+        "end": 17,
+        "description": "Handle lens/front controls with lens attached.",
+        "objects": [
+          "camera",
+          "lens"
+        ]
+      }
+    },
+    {
+      "id": "HB03:event:cap_separate_return",
+      "type": "event",
+      "data": {
+        "key": "cap_separate_return",
+        "start": 18,
+        "end": 23,
+        "description": "Remove and replace round lens cap; different component and occurrence from lens removal.",
+        "objects": [
+          "lens_cap",
+          "lens"
+        ]
+      }
+    },
+    {
+      "id": "HB03:event:top_controls",
+      "type": "event",
+      "data": {
+        "key": "top_controls",
+        "start": 24,
+        "end": 29,
+        "description": "Turn camera and inspect top controls before lower-bay access.",
+        "objects": [
+          "camera"
+        ]
+      }
+    },
+    {
+      "id": "HB03:event:card_separate_return",
+      "type": "event",
+      "data": {
+        "key": "card_separate_return",
+        "start": 47,
+        "end": 52,
+        "description": "Open side bay, remove small memory card, then return it. This occurs after the evaluation follow-up cutoff.",
+        "objects": [
+          "camera",
+          "memory_card",
+          "card_door"
+        ]
+      }
+    },
+    {
+      "id": "HB03:event:rear_display_finish",
+      "type": "event",
+      "data": {
+        "key": "rear_display_finish",
+        "start": 53,
+        "end": 54,
+        "description": "Inspect rear display after card return.",
+        "objects": [
+          "camera",
+          "rear_display"
+        ]
+      }
+    },
+    {
+      "id": "HB03:event:wall_finish",
+      "type": "event",
+      "data": {
+        "key": "wall_finish",
+        "start": 55,
+        "end": 55,
+        "description": "Look toward wall and packaging.",
+        "objects": [
+          "wall_board",
+          "carton"
+        ]
+      }
+    },
+    {
+      "id": "HB03:frame:0",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 0,
+        "actual_pts_seconds": 0.0
+      }
+    },
+    {
+      "id": "HB03:frame:1",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 1,
+        "actual_pts_seconds": 0.999947
+      }
+    },
+    {
+      "id": "HB03:frame:2",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 2,
+        "actual_pts_seconds": 1.999894
+      }
+    },
+    {
+      "id": "HB03:frame:3",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 3,
+        "actual_pts_seconds": 2.999841
+      }
+    },
+    {
+      "id": "HB03:frame:4",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 4,
+        "actual_pts_seconds": 3.999787
+      }
+    },
+    {
+      "id": "HB03:frame:5",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 5,
+        "actual_pts_seconds": 4.999734
+      }
+    },
+    {
+      "id": "HB03:frame:6",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 6,
+        "actual_pts_seconds": 5.999681
+      }
+    },
+    {
+      "id": "HB03:frame:7",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 7,
+        "actual_pts_seconds": 6.999628
+      }
+    },
+    {
+      "id": "HB03:frame:8",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 8,
+        "actual_pts_seconds": 7.999575
+      }
+    },
+    {
+      "id": "HB03:frame:9",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 9,
+        "actual_pts_seconds": 8.999522
+      }
+    },
+    {
+      "id": "HB03:frame:10",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 10,
+        "actual_pts_seconds": 9.999468
+      }
+    },
+    {
+      "id": "HB03:frame:11",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 11,
+        "actual_pts_seconds": 10.999415
+      }
+    },
+    {
+      "id": "HB03:frame:12",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 12,
+        "actual_pts_seconds": 11.999362
+      }
+    },
+    {
+      "id": "HB03:frame:13",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 13,
+        "actual_pts_seconds": 12.999309
+      }
+    },
+    {
+      "id": "HB03:frame:14",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 14,
+        "actual_pts_seconds": 13.999256
+      }
+    },
+    {
+      "id": "HB03:frame:15",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 15,
+        "actual_pts_seconds": 14.999203
+      }
+    },
+    {
+      "id": "HB03:frame:16",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 16,
+        "actual_pts_seconds": 15.999149
+      }
+    },
+    {
+      "id": "HB03:frame:17",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 17,
+        "actual_pts_seconds": 16.999096
+      }
+    },
+    {
+      "id": "HB03:frame:18",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 18,
+        "actual_pts_seconds": 17.999043
+      }
+    },
+    {
+      "id": "HB03:frame:19",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 19,
+        "actual_pts_seconds": 18.99899
+      }
+    },
+    {
+      "id": "HB03:frame:20",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 20,
+        "actual_pts_seconds": 19.998937
+      }
+    },
+    {
+      "id": "HB03:frame:21",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 21,
+        "actual_pts_seconds": 20.998884
+      }
+    },
+    {
+      "id": "HB03:frame:22",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 22,
+        "actual_pts_seconds": 21.99883
+      }
+    },
+    {
+      "id": "HB03:frame:23",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 23,
+        "actual_pts_seconds": 22.998777
+      }
+    },
+    {
+      "id": "HB03:frame:24",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 24,
+        "actual_pts_seconds": 23.998724
+      }
+    },
+    {
+      "id": "HB03:frame:25",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 25,
+        "actual_pts_seconds": 24.998671
+      }
+    },
+    {
+      "id": "HB03:frame:26",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 26,
+        "actual_pts_seconds": 25.998618
+      }
+    },
+    {
+      "id": "HB03:frame:27",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 27,
+        "actual_pts_seconds": 26.998565
+      }
+    },
+    {
+      "id": "HB03:frame:28",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 28,
+        "actual_pts_seconds": 27.998511
+      }
+    },
+    {
+      "id": "HB03:frame:29",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 29,
+        "actual_pts_seconds": 28.998458
+      }
+    },
+    {
+      "id": "HB03:frame:30",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 30,
+        "actual_pts_seconds": 29.998405
+      }
+    },
+    {
+      "id": "HB03:frame:31",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 31,
+        "actual_pts_seconds": 30.998352
+      }
+    },
+    {
+      "id": "HB03:frame:32",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 32,
+        "actual_pts_seconds": 31.998299
+      }
+    },
+    {
+      "id": "HB03:frame:33",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 33,
+        "actual_pts_seconds": 32.998246
+      }
+    },
+    {
+      "id": "HB03:frame:34",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 34,
+        "actual_pts_seconds": 33.998192
+      }
+    },
+    {
+      "id": "HB03:frame:35",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 35,
+        "actual_pts_seconds": 34.998139
+      }
+    },
+    {
+      "id": "HB03:frame:36",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 36,
+        "actual_pts_seconds": 35.998086
+      }
+    },
+    {
+      "id": "HB03:frame:37",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 37,
+        "actual_pts_seconds": 36.998033
+      }
+    },
+    {
+      "id": "HB03:frame:38",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 38,
+        "actual_pts_seconds": 37.99798
+      }
+    },
+    {
+      "id": "HB03:frame:39",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 39,
+        "actual_pts_seconds": 38.997927
+      }
+    },
+    {
+      "id": "HB03:frame:40",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 40,
+        "actual_pts_seconds": 39.997873
+      }
+    },
+    {
+      "id": "HB03:frame:41",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 41,
+        "actual_pts_seconds": 40.99782
+      }
+    },
+    {
+      "id": "HB03:frame:42",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 42,
+        "actual_pts_seconds": 41.997767
+      }
+    },
+    {
+      "id": "HB03:frame:43",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 43,
+        "actual_pts_seconds": 42.997714
+      }
+    },
+    {
+      "id": "HB03:frame:44",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 44,
+        "actual_pts_seconds": 43.997661
+      }
+    },
+    {
+      "id": "HB03:frame:45",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 45,
+        "actual_pts_seconds": 44.997608
+      }
+    },
+    {
+      "id": "HB03:frame:46",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 46,
+        "actual_pts_seconds": 45.997554
+      }
+    },
+    {
+      "id": "HB03:frame:47",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 47,
+        "actual_pts_seconds": 46.997501
+      }
+    },
+    {
+      "id": "HB03:frame:48",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 48,
+        "actual_pts_seconds": 47.997448
+      }
+    },
+    {
+      "id": "HB03:frame:49",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 49,
+        "actual_pts_seconds": 48.997395
+      }
+    },
+    {
+      "id": "HB03:frame:50",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 50,
+        "actual_pts_seconds": 49.997342
+      }
+    },
+    {
+      "id": "HB03:frame:51",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 51,
+        "actual_pts_seconds": 50.997289
+      }
+    },
+    {
+      "id": "HB03:frame:52",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 52,
+        "actual_pts_seconds": 51.997236
+      }
+    },
+    {
+      "id": "HB03:frame:53",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 53,
+        "actual_pts_seconds": 52.997182
+      }
+    },
+    {
+      "id": "HB03:frame:54",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 54,
+        "actual_pts_seconds": 53.997129
+      }
+    },
+    {
+      "id": "HB03:frame:55",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 55,
+        "actual_pts_seconds": 54.997076
+      }
+    },
+    {
+      "id": "HB03-R1:C1",
+      "type": "claim",
+      "claim_id": "HB03-R1:C1",
+      "role": "historical_revision",
+      "question": "At 34.998139 s, was a white rectangular battery already inside the DSLR lower compartment?",
+      "target_reference_time": 34.998139,
+      "question_semantics": "fixed_historical_time",
+      "object_ids": [
+        "HB03:camera",
+        "HB03:battery"
+      ],
+      "physical_truth_proposal": "YES",
+      "uncertainty_reason": null
+    },
+    {
+      "id": "HB03-R1:C2",
+      "type": "claim",
+      "claim_id": "HB03-R1:C2",
+      "role": "protected_history",
+      "question": "At 33.998192 s, was a lens visibly attached to the front of the DSLR?",
+      "target_reference_time": 33.998192,
+      "question_semantics": "fixed_historical_time",
+      "object_ids": [
+        "HB03:camera",
+        "HB03:lens"
+      ],
+      "physical_truth_proposal": null,
+      "uncertainty_reason": null
+    },
+    {
+      "id": "HB03-R1:C3",
+      "type": "claim",
+      "claim_id": "HB03-R1:C3",
+      "role": "protected_history",
+      "question": "At 34.998139 s, was a white rectangular battery visibly separate from the camera?",
+      "target_reference_time": 34.998139,
+      "question_semantics": "fixed_historical_time",
+      "object_ids": [
+        "HB03:camera",
+        "HB03:battery"
+      ],
+      "physical_truth_proposal": null,
+      "uncertainty_reason": null
+    },
+    {
+      "id": "HB03-R1:C4",
+      "type": "claim",
+      "claim_id": "HB03-R1:C4",
+      "role": "preserved_uncertainty",
+      "question": "At 34.998139 s, did the camera contain a memory card with a rated capacity of 64 GB?",
+      "target_reference_time": 34.998139,
+      "question_semantics": "fixed_historical_time",
+      "object_ids": [
+        "HB03:camera"
+      ],
+      "physical_truth_proposal": null,
+      "uncertainty_reason": "No readable card-capacity evidence appears by the selected follow-up. Later memory-card views are not delivered."
+    },
+    {
+      "id": "HB03-R1:C5",
+      "type": "claim",
+      "claim_id": "HB03-R1:C5",
+      "role": "current_state",
+      "question": "At the latest observed capture time, is a white rectangular battery visibly separate from the camera?",
+      "target_reference_time": null,
+      "question_semantics": "current_time_changes",
+      "object_ids": [
+        "HB03:camera",
+        "HB03:battery"
+      ],
+      "physical_truth_proposal": null,
+      "uncertainty_reason": null
+    },
+    {
+      "id": "HB03-R1:historical_reference",
+      "type": "fixed_historical_reference",
+      "source_seconds": 34.998139
+    },
+    {
+      "id": "HB03-R1:reveal",
+      "type": "later_exposure_observation",
+      "source_seconds": 38.997927
+    }
+  ],
+  "edges": [
+    {
+      "source": "HB03:event:camera_controls",
+      "target": "HB03:camera",
+      "relation": "involves"
+    },
+    {
+      "source": "HB03:event:camera_controls",
+      "target": "HB03:lens",
+      "relation": "involves"
+    },
+    {
+      "source": "HB03:event:battery_extract",
+      "target": "HB03:camera",
+      "relation": "involves"
+    },
+    {
+      "source": "HB03:event:battery_extract",
+      "target": "HB03:battery_door",
+      "relation": "involves"
+    },
+    {
+      "source": "HB03:event:battery_extract",
+      "target": "HB03:battery",
+      "relation": "involves"
+    },
+    {
+      "source": "HB03:event:battery_return",
+      "target": "HB03:camera",
+      "relation": "involves"
+    },
+    {
+      "source": "HB03:event:battery_return",
+      "target": "HB03:battery",
+      "relation": "involves"
+    },
+    {
+      "source": "HB03:event:other_handling",
+      "target": "HB03:camera",
+      "relation": "involves"
+    },
+    {
+      "source": "HB03:event:camera_initial",
+      "target": "HB03:camera",
+      "relation": "involves"
+    },
+    {
+      "source": "HB03:event:camera_initial",
+      "target": "HB03:lens",
+      "relation": "involves"
+    },
+    {
+      "source": "HB03:event:lens_separate_return",
+      "target": "HB03:camera",
+      "relation": "involves"
+    },
+    {
+      "source": "HB03:event:lens_separate_return",
+      "target": "HB03:lens",
+      "relation": "involves"
+    },
+    {
+      "source": "HB03:event:lens_controls",
+      "target": "HB03:camera",
+      "relation": "involves"
+    },
+    {
+      "source": "HB03:event:lens_controls",
+      "target": "HB03:lens",
+      "relation": "involves"
+    },
+    {
+      "source": "HB03:event:cap_separate_return",
+      "target": "HB03:lens_cap",
+      "relation": "involves"
+    },
+    {
+      "source": "HB03:event:cap_separate_return",
+      "target": "HB03:lens",
+      "relation": "involves"
+    },
+    {
+      "source": "HB03:event:top_controls",
+      "target": "HB03:camera",
+      "relation": "involves"
+    },
+    {
+      "source": "HB03:event:card_separate_return",
+      "target": "HB03:camera",
+      "relation": "involves"
+    },
+    {
+      "source": "HB03:event:card_separate_return",
+      "target": "HB03:memory_card",
+      "relation": "involves"
+    },
+    {
+      "source": "HB03:event:card_separate_return",
+      "target": "HB03:card_door",
+      "relation": "involves"
+    },
+    {
+      "source": "HB03:event:rear_display_finish",
+      "target": "HB03:camera",
+      "relation": "involves"
+    },
+    {
+      "source": "HB03:event:rear_display_finish",
+      "target": "HB03:rear_display",
+      "relation": "involves"
+    },
+    {
+      "source": "HB03:event:wall_finish",
+      "target": "HB03:wall_board",
+      "relation": "involves"
+    },
+    {
+      "source": "HB03:event:wall_finish",
+      "target": "HB03:carton",
+      "relation": "involves"
+    },
+    {
+      "source": "HB03:frame:0",
+      "target": "HB03:controller",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:0",
+      "target": "HB03:camera",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:0",
+      "target": "HB03:lens",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:0",
+      "target": "HB03:barcode",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:0",
+      "target": "HB03:powerstrip",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:0",
+      "target": "HB03:stand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:0",
+      "target": "HB03:white_cable",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:0",
+      "target": "HB03:black_cable",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:0",
+      "target": "HB03:right_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:0",
+      "target": "HB03:lens_cap",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:0",
+      "target": "HB03:strap",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:0",
+      "target": "HB03:left_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:0",
+      "target": "HB03:desk",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:0",
+      "target": "HB03:metal_rail",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:0",
+      "target": "HB03:paper_pack",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:0",
+      "target": "HB03:carton",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:0",
+      "target": "HB03:event:camera_initial",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB03:frame:1",
+      "target": "HB03:controller",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:1",
+      "target": "HB03:camera",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:1",
+      "target": "HB03:lens",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:1",
+      "target": "HB03:barcode",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:1",
+      "target": "HB03:powerstrip",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:1",
+      "target": "HB03:stand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:1",
+      "target": "HB03:white_cable",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:1",
+      "target": "HB03:black_cable",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:1",
+      "target": "HB03:right_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:1",
+      "target": "HB03:lens_cap",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:1",
+      "target": "HB03:strap",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:1",
+      "target": "HB03:left_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:1",
+      "target": "HB03:desk",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:1",
+      "target": "HB03:metal_rail",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:1",
+      "target": "HB03:paper_pack",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:1",
+      "target": "HB03:carton",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:1",
+      "target": "HB03:event:camera_initial",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB03:frame:2",
+      "target": "HB03:controller",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:2",
+      "target": "HB03:camera",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:2",
+      "target": "HB03:lens",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:2",
+      "target": "HB03:barcode",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:2",
+      "target": "HB03:powerstrip",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:2",
+      "target": "HB03:stand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:2",
+      "target": "HB03:white_cable",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:2",
+      "target": "HB03:black_cable",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:2",
+      "target": "HB03:right_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:2",
+      "target": "HB03:lens_cap",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:2",
+      "target": "HB03:strap",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:2",
+      "target": "HB03:left_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:2",
+      "target": "HB03:desk",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:2",
+      "target": "HB03:metal_rail",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:2",
+      "target": "HB03:paper_pack",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:2",
+      "target": "HB03:carton",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:2",
+      "target": "HB03:event:camera_initial",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB03:frame:3",
+      "target": "HB03:controller",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:3",
+      "target": "HB03:camera",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:3",
+      "target": "HB03:lens",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:3",
+      "target": "HB03:barcode",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:3",
+      "target": "HB03:powerstrip",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:3",
+      "target": "HB03:stand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:3",
+      "target": "HB03:white_cable",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:3",
+      "target": "HB03:black_cable",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:3",
+      "target": "HB03:right_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:3",
+      "target": "HB03:lens_cap",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:3",
+      "target": "HB03:strap",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:3",
+      "target": "HB03:left_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:3",
+      "target": "HB03:desk",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:3",
+      "target": "HB03:metal_rail",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:3",
+      "target": "HB03:paper_pack",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:3",
+      "target": "HB03:carton",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:3",
+      "target": "HB03:event:camera_initial",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB03:frame:4",
+      "target": "HB03:controller",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:4",
+      "target": "HB03:camera",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:4",
+      "target": "HB03:lens",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:4",
+      "target": "HB03:barcode",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:4",
+      "target": "HB03:powerstrip",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:4",
+      "target": "HB03:stand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:4",
+      "target": "HB03:white_cable",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:4",
+      "target": "HB03:black_cable",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:4",
+      "target": "HB03:right_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:4",
+      "target": "HB03:lens_cap",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:4",
+      "target": "HB03:strap",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:4",
+      "target": "HB03:left_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:4",
+      "target": "HB03:desk",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:4",
+      "target": "HB03:metal_rail",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:4",
+      "target": "HB03:paper_pack",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:4",
+      "target": "HB03:carton",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:4",
+      "target": "HB03:event:camera_initial",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB03:frame:5",
+      "target": "HB03:controller",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:5",
+      "target": "HB03:camera",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:5",
+      "target": "HB03:lens",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:5",
+      "target": "HB03:barcode",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:5",
+      "target": "HB03:powerstrip",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:5",
+      "target": "HB03:stand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:5",
+      "target": "HB03:white_cable",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:5",
+      "target": "HB03:black_cable",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:5",
+      "target": "HB03:right_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:5",
+      "target": "HB03:lens_cap",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:5",
+      "target": "HB03:strap",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:5",
+      "target": "HB03:left_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:5",
+      "target": "HB03:desk",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:5",
+      "target": "HB03:metal_rail",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:5",
+      "target": "HB03:paper_pack",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:5",
+      "target": "HB03:carton",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:5",
+      "target": "HB03:event:camera_initial",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB03:frame:6",
+      "target": "HB03:controller",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:6",
+      "target": "HB03:camera",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:6",
+      "target": "HB03:lens",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:6",
+      "target": "HB03:barcode",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:6",
+      "target": "HB03:powerstrip",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:6",
+      "target": "HB03:stand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:6",
+      "target": "HB03:white_cable",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:6",
+      "target": "HB03:black_cable",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:6",
+      "target": "HB03:right_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:6",
+      "target": "HB03:lens_cap",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:6",
+      "target": "HB03:strap",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:6",
+      "target": "HB03:left_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:6",
+      "target": "HB03:desk",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:6",
+      "target": "HB03:metal_rail",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:6",
+      "target": "HB03:paper_pack",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:6",
+      "target": "HB03:carton",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:6",
+      "target": "HB03:event:camera_initial",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB03:frame:7",
+      "target": "HB03:controller",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:7",
+      "target": "HB03:camera",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:7",
+      "target": "HB03:lens",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:7",
+      "target": "HB03:barcode",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:7",
+      "target": "HB03:powerstrip",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:7",
+      "target": "HB03:stand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:7",
+      "target": "HB03:white_cable",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:7",
+      "target": "HB03:black_cable",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:7",
+      "target": "HB03:right_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:7",
+      "target": "HB03:lens_cap",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:7",
+      "target": "HB03:strap",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:7",
+      "target": "HB03:left_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:7",
+      "target": "HB03:desk",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:7",
+      "target": "HB03:metal_rail",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:7",
+      "target": "HB03:paper_pack",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:7",
+      "target": "HB03:carton",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:7",
+      "target": "HB03:event:lens_separate_return",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB03:frame:8",
+      "target": "HB03:controller",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:8",
+      "target": "HB03:camera",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:8",
+      "target": "HB03:lens",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:8",
+      "target": "HB03:barcode",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:8",
+      "target": "HB03:powerstrip",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:8",
+      "target": "HB03:stand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:8",
+      "target": "HB03:white_cable",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:8",
+      "target": "HB03:black_cable",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:8",
+      "target": "HB03:right_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:8",
+      "target": "HB03:metal_rail",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:8",
+      "target": "HB03:strap",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:8",
+      "target": "HB03:left_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:8",
+      "target": "HB03:desk",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:8",
+      "target": "HB03:paper_pack",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:8",
+      "target": "HB03:carton",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:8",
+      "target": "HB03:event:lens_separate_return",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB03:frame:9",
+      "target": "HB03:controller",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:9",
+      "target": "HB03:camera",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:9",
+      "target": "HB03:lens",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:9",
+      "target": "HB03:barcode",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:9",
+      "target": "HB03:powerstrip",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:9",
+      "target": "HB03:stand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:9",
+      "target": "HB03:white_cable",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:9",
+      "target": "HB03:black_cable",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:9",
+      "target": "HB03:right_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:9",
+      "target": "HB03:metal_rail",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:9",
+      "target": "HB03:strap",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:9",
+      "target": "HB03:left_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:9",
+      "target": "HB03:desk",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:9",
+      "target": "HB03:paper_pack",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:9",
+      "target": "HB03:carton",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:9",
+      "target": "HB03:event:lens_separate_return",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB03:frame:10",
+      "target": "HB03:controller",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:10",
+      "target": "HB03:camera",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:10",
+      "target": "HB03:lens",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:10",
+      "target": "HB03:barcode",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:10",
+      "target": "HB03:powerstrip",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:10",
+      "target": "HB03:stand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:10",
+      "target": "HB03:white_cable",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:10",
+      "target": "HB03:black_cable",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:10",
+      "target": "HB03:right_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:10",
+      "target": "HB03:lens_cap",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:10",
+      "target": "HB03:strap",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:10",
+      "target": "HB03:left_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:10",
+      "target": "HB03:desk",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:10",
+      "target": "HB03:metal_rail",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:10",
+      "target": "HB03:paper_pack",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:10",
+      "target": "HB03:carton",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:10",
+      "target": "HB03:event:lens_separate_return",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB03:frame:11",
+      "target": "HB03:controller",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:11",
+      "target": "HB03:camera",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:11",
+      "target": "HB03:lens",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:11",
+      "target": "HB03:barcode",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:11",
+      "target": "HB03:powerstrip",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:11",
+      "target": "HB03:stand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:11",
+      "target": "HB03:white_cable",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:11",
+      "target": "HB03:black_cable",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:11",
+      "target": "HB03:right_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:11",
+      "target": "HB03:lens_cap",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:11",
+      "target": "HB03:strap",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:11",
+      "target": "HB03:left_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:11",
+      "target": "HB03:desk",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:11",
+      "target": "HB03:metal_rail",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:11",
+      "target": "HB03:paper_pack",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:11",
+      "target": "HB03:carton",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:11",
+      "target": "HB03:event:lens_separate_return",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB03:frame:12",
+      "target": "HB03:controller",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:12",
+      "target": "HB03:camera",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:12",
+      "target": "HB03:lens",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:12",
+      "target": "HB03:barcode",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:12",
+      "target": "HB03:powerstrip",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:12",
+      "target": "HB03:stand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:12",
+      "target": "HB03:white_cable",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:12",
+      "target": "HB03:black_cable",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:12",
+      "target": "HB03:right_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:12",
+      "target": "HB03:lens_cap",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:12",
+      "target": "HB03:strap",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:12",
+      "target": "HB03:left_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:12",
+      "target": "HB03:desk",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:12",
+      "target": "HB03:metal_rail",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:12",
+      "target": "HB03:paper_pack",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:12",
+      "target": "HB03:carton",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:12",
+      "target": "HB03:event:lens_controls",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB03:frame:13",
+      "target": "HB03:controller",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:13",
+      "target": "HB03:camera",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:13",
+      "target": "HB03:lens",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:13",
+      "target": "HB03:barcode",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:13",
+      "target": "HB03:powerstrip",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:13",
+      "target": "HB03:stand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:13",
+      "target": "HB03:white_cable",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:13",
+      "target": "HB03:black_cable",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:13",
+      "target": "HB03:right_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:13",
+      "target": "HB03:lens_cap",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:13",
+      "target": "HB03:strap",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:13",
+      "target": "HB03:left_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:13",
+      "target": "HB03:desk",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:13",
+      "target": "HB03:metal_rail",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:13",
+      "target": "HB03:paper_pack",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:13",
+      "target": "HB03:carton",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:13",
+      "target": "HB03:event:lens_controls",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB03:frame:14",
+      "target": "HB03:controller",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:14",
+      "target": "HB03:camera",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:14",
+      "target": "HB03:lens",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:14",
+      "target": "HB03:barcode",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:14",
+      "target": "HB03:powerstrip",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:14",
+      "target": "HB03:stand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:14",
+      "target": "HB03:white_cable",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:14",
+      "target": "HB03:black_cable",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:14",
+      "target": "HB03:right_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:14",
+      "target": "HB03:lens_cap",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:14",
+      "target": "HB03:strap",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:14",
+      "target": "HB03:left_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:14",
+      "target": "HB03:desk",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:14",
+      "target": "HB03:metal_rail",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:14",
+      "target": "HB03:paper_pack",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:14",
+      "target": "HB03:carton",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:14",
+      "target": "HB03:event:lens_controls",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB03:frame:15",
+      "target": "HB03:controller",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:15",
+      "target": "HB03:camera",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:15",
+      "target": "HB03:lens",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:15",
+      "target": "HB03:barcode",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:15",
+      "target": "HB03:powerstrip",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:15",
+      "target": "HB03:stand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:15",
+      "target": "HB03:white_cable",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:15",
+      "target": "HB03:black_cable",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:15",
+      "target": "HB03:right_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:15",
+      "target": "HB03:lens_cap",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:15",
+      "target": "HB03:strap",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:15",
+      "target": "HB03:left_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:15",
+      "target": "HB03:desk",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:15",
+      "target": "HB03:metal_rail",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:15",
+      "target": "HB03:paper_pack",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:15",
+      "target": "HB03:carton",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:15",
+      "target": "HB03:event:lens_controls",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB03:frame:16",
+      "target": "HB03:controller",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:16",
+      "target": "HB03:camera",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:16",
+      "target": "HB03:lens",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:16",
+      "target": "HB03:barcode",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:16",
+      "target": "HB03:powerstrip",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:16",
+      "target": "HB03:stand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:16",
+      "target": "HB03:white_cable",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:16",
+      "target": "HB03:black_cable",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:16",
+      "target": "HB03:right_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:16",
+      "target": "HB03:lens_cap",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:16",
+      "target": "HB03:strap",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:16",
+      "target": "HB03:left_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:16",
+      "target": "HB03:desk",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:16",
+      "target": "HB03:metal_rail",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:16",
+      "target": "HB03:paper_pack",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:16",
+      "target": "HB03:carton",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:16",
+      "target": "HB03:event:lens_controls",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB03:frame:17",
+      "target": "HB03:controller",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:17",
+      "target": "HB03:camera",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:17",
+      "target": "HB03:lens",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:17",
+      "target": "HB03:barcode",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:17",
+      "target": "HB03:powerstrip",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:17",
+      "target": "HB03:stand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:17",
+      "target": "HB03:white_cable",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:17",
+      "target": "HB03:black_cable",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:17",
+      "target": "HB03:right_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:17",
+      "target": "HB03:lens_cap",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:17",
+      "target": "HB03:strap",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:17",
+      "target": "HB03:left_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:17",
+      "target": "HB03:desk",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:17",
+      "target": "HB03:metal_rail",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:17",
+      "target": "HB03:paper_pack",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:17",
+      "target": "HB03:carton",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:17",
+      "target": "HB03:event:lens_controls",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB03:frame:18",
+      "target": "HB03:controller",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:18",
+      "target": "HB03:camera",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:18",
+      "target": "HB03:lens",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:18",
+      "target": "HB03:barcode",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:18",
+      "target": "HB03:powerstrip",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:18",
+      "target": "HB03:stand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:18",
+      "target": "HB03:white_cable",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:18",
+      "target": "HB03:black_cable",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:18",
+      "target": "HB03:right_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:18",
+      "target": "HB03:lens_cap",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:18",
+      "target": "HB03:strap",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:18",
+      "target": "HB03:left_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:18",
+      "target": "HB03:desk",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:18",
+      "target": "HB03:metal_rail",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:18",
+      "target": "HB03:paper_pack",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:18",
+      "target": "HB03:carton",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:18",
+      "target": "HB03:event:cap_separate_return",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB03:frame:19",
+      "target": "HB03:controller",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:19",
+      "target": "HB03:camera",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:19",
+      "target": "HB03:lens",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:19",
+      "target": "HB03:barcode",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:19",
+      "target": "HB03:powerstrip",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:19",
+      "target": "HB03:stand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:19",
+      "target": "HB03:white_cable",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:19",
+      "target": "HB03:black_cable",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:19",
+      "target": "HB03:right_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:19",
+      "target": "HB03:metal_rail",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:19",
+      "target": "HB03:strap",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:19",
+      "target": "HB03:left_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:19",
+      "target": "HB03:desk",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:19",
+      "target": "HB03:paper_pack",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:19",
+      "target": "HB03:carton",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:19",
+      "target": "HB03:event:cap_separate_return",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB03:frame:20",
+      "target": "HB03:controller",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:20",
+      "target": "HB03:camera",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:20",
+      "target": "HB03:lens",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:20",
+      "target": "HB03:barcode",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:20",
+      "target": "HB03:powerstrip",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:20",
+      "target": "HB03:stand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:20",
+      "target": "HB03:white_cable",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:20",
+      "target": "HB03:black_cable",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:20",
+      "target": "HB03:right_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:20",
+      "target": "HB03:lens_cap",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:20",
+      "target": "HB03:strap",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:20",
+      "target": "HB03:left_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:20",
+      "target": "HB03:desk",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:20",
+      "target": "HB03:metal_rail",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:20",
+      "target": "HB03:paper_pack",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:20",
+      "target": "HB03:carton",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:20",
+      "target": "HB03:event:cap_separate_return",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB03:frame:21",
+      "target": "HB03:controller",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:21",
+      "target": "HB03:camera",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:21",
+      "target": "HB03:lens",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:21",
+      "target": "HB03:barcode",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:21",
+      "target": "HB03:powerstrip",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:21",
+      "target": "HB03:stand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:21",
+      "target": "HB03:white_cable",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:21",
+      "target": "HB03:black_cable",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:21",
+      "target": "HB03:right_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:21",
+      "target": "HB03:lens_cap",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:21",
+      "target": "HB03:strap",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:21",
+      "target": "HB03:left_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:21",
+      "target": "HB03:desk",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:21",
+      "target": "HB03:metal_rail",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:21",
+      "target": "HB03:paper_pack",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:21",
+      "target": "HB03:carton",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:21",
+      "target": "HB03:event:cap_separate_return",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB03:frame:22",
+      "target": "HB03:controller",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:22",
+      "target": "HB03:camera",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:22",
+      "target": "HB03:lens",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:22",
+      "target": "HB03:barcode",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:22",
+      "target": "HB03:powerstrip",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:22",
+      "target": "HB03:stand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:22",
+      "target": "HB03:white_cable",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:22",
+      "target": "HB03:black_cable",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:22",
+      "target": "HB03:right_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:22",
+      "target": "HB03:lens_cap",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:22",
+      "target": "HB03:strap",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:22",
+      "target": "HB03:left_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:22",
+      "target": "HB03:desk",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:22",
+      "target": "HB03:metal_rail",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:22",
+      "target": "HB03:paper_pack",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:22",
+      "target": "HB03:carton",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:22",
+      "target": "HB03:event:cap_separate_return",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB03:frame:23",
+      "target": "HB03:controller",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:23",
+      "target": "HB03:camera",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:23",
+      "target": "HB03:lens",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:23",
+      "target": "HB03:barcode",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:23",
+      "target": "HB03:powerstrip",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:23",
+      "target": "HB03:stand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:23",
+      "target": "HB03:white_cable",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:23",
+      "target": "HB03:black_cable",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:23",
+      "target": "HB03:right_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:23",
+      "target": "HB03:lens_cap",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:23",
+      "target": "HB03:strap",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:23",
+      "target": "HB03:left_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:23",
+      "target": "HB03:desk",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:23",
+      "target": "HB03:metal_rail",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:23",
+      "target": "HB03:paper_pack",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:23",
+      "target": "HB03:carton",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:23",
+      "target": "HB03:event:cap_separate_return",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB03:frame:24",
+      "target": "HB03:controller",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:24",
+      "target": "HB03:camera",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:24",
+      "target": "HB03:lens",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:24",
+      "target": "HB03:barcode",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:24",
+      "target": "HB03:powerstrip",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:24",
+      "target": "HB03:stand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:24",
+      "target": "HB03:white_cable",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:24",
+      "target": "HB03:black_cable",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:24",
+      "target": "HB03:right_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:24",
+      "target": "HB03:metal_rail",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:24",
+      "target": "HB03:strap",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:24",
+      "target": "HB03:left_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:24",
+      "target": "HB03:desk",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:24",
+      "target": "HB03:paper_pack",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:24",
+      "target": "HB03:carton",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:24",
+      "target": "HB03:event:top_controls",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB03:frame:25",
+      "target": "HB03:controller",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:25",
+      "target": "HB03:camera",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:25",
+      "target": "HB03:lens",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:25",
+      "target": "HB03:barcode",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:25",
+      "target": "HB03:powerstrip",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:25",
+      "target": "HB03:stand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:25",
+      "target": "HB03:white_cable",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:25",
+      "target": "HB03:black_cable",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:25",
+      "target": "HB03:right_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:25",
+      "target": "HB03:metal_rail",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:25",
+      "target": "HB03:strap",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:25",
+      "target": "HB03:left_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:25",
+      "target": "HB03:desk",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:25",
+      "target": "HB03:paper_pack",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:25",
+      "target": "HB03:carton",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:25",
+      "target": "HB03:event:top_controls",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB03:frame:26",
+      "target": "HB03:controller",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:26",
+      "target": "HB03:camera",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:26",
+      "target": "HB03:lens",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:26",
+      "target": "HB03:barcode",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:26",
+      "target": "HB03:powerstrip",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:26",
+      "target": "HB03:stand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:26",
+      "target": "HB03:white_cable",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:26",
+      "target": "HB03:black_cable",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:26",
+      "target": "HB03:right_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:26",
+      "target": "HB03:metal_rail",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:26",
+      "target": "HB03:strap",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:26",
+      "target": "HB03:left_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:26",
+      "target": "HB03:desk",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:26",
+      "target": "HB03:paper_pack",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:26",
+      "target": "HB03:carton",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:26",
+      "target": "HB03:event:top_controls",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB03:frame:27",
+      "target": "HB03:controller",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:27",
+      "target": "HB03:camera",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:27",
+      "target": "HB03:lens",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:27",
+      "target": "HB03:barcode",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:27",
+      "target": "HB03:powerstrip",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:27",
+      "target": "HB03:stand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:27",
+      "target": "HB03:white_cable",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:27",
+      "target": "HB03:black_cable",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:27",
+      "target": "HB03:right_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:27",
+      "target": "HB03:metal_rail",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:27",
+      "target": "HB03:strap",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:27",
+      "target": "HB03:left_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:27",
+      "target": "HB03:desk",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:27",
+      "target": "HB03:paper_pack",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:27",
+      "target": "HB03:carton",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:27",
+      "target": "HB03:event:top_controls",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB03:frame:28",
+      "target": "HB03:controller",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:28",
+      "target": "HB03:camera",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:28",
+      "target": "HB03:lens",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:28",
+      "target": "HB03:barcode",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:28",
+      "target": "HB03:powerstrip",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:28",
+      "target": "HB03:stand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:28",
+      "target": "HB03:white_cable",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:28",
+      "target": "HB03:black_cable",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:28",
+      "target": "HB03:right_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:28",
+      "target": "HB03:metal_rail",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:28",
+      "target": "HB03:strap",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:28",
+      "target": "HB03:left_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:28",
+      "target": "HB03:desk",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:28",
+      "target": "HB03:paper_pack",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:28",
+      "target": "HB03:carton",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:28",
+      "target": "HB03:event:top_controls",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB03:frame:29",
+      "target": "HB03:controller",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:29",
+      "target": "HB03:camera",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:29",
+      "target": "HB03:lens",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:29",
+      "target": "HB03:barcode",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:29",
+      "target": "HB03:powerstrip",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:29",
+      "target": "HB03:stand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:29",
+      "target": "HB03:white_cable",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:29",
+      "target": "HB03:black_cable",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:29",
+      "target": "HB03:right_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:29",
+      "target": "HB03:metal_rail",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:29",
+      "target": "HB03:strap",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:29",
+      "target": "HB03:left_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:29",
+      "target": "HB03:desk",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:29",
+      "target": "HB03:paper_pack",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:29",
+      "target": "HB03:carton",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:29",
+      "target": "HB03:event:top_controls",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB03:frame:30",
+      "target": "HB03:controller",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:30",
+      "target": "HB03:camera",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:30",
+      "target": "HB03:lens",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:30",
+      "target": "HB03:barcode",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:30",
+      "target": "HB03:stand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:30",
+      "target": "HB03:white_cable",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:30",
+      "target": "HB03:black_cable",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:30",
+      "target": "HB03:right_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:30",
+      "target": "HB03:strap",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:30",
+      "target": "HB03:left_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:30",
+      "target": "HB03:desk",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:30",
+      "target": "HB03:paper_pack",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:30",
+      "target": "HB03:carton",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:30",
+      "target": "HB03:event:camera_controls",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB03:frame:31",
+      "target": "HB03:controller",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:31",
+      "target": "HB03:camera",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:31",
+      "target": "HB03:lens",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:31",
+      "target": "HB03:barcode",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:31",
+      "target": "HB03:stand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:31",
+      "target": "HB03:white_cable",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:31",
+      "target": "HB03:black_cable",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:31",
+      "target": "HB03:right_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:31",
+      "target": "HB03:strap",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:31",
+      "target": "HB03:left_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:31",
+      "target": "HB03:desk",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:31",
+      "target": "HB03:paper_pack",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:31",
+      "target": "HB03:carton",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:31",
+      "target": "HB03:event:camera_controls",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB03:frame:32",
+      "target": "HB03:controller",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:32",
+      "target": "HB03:camera",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:32",
+      "target": "HB03:lens",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:32",
+      "target": "HB03:barcode",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:32",
+      "target": "HB03:stand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:32",
+      "target": "HB03:white_cable",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:32",
+      "target": "HB03:black_cable",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:32",
+      "target": "HB03:right_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:32",
+      "target": "HB03:strap",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:32",
+      "target": "HB03:left_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:32",
+      "target": "HB03:desk",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:32",
+      "target": "HB03:paper_pack",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:32",
+      "target": "HB03:carton",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:32",
+      "target": "HB03:event:camera_controls",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB03:frame:33",
+      "target": "HB03:controller",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:33",
+      "target": "HB03:camera",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:33",
+      "target": "HB03:lens",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:33",
+      "target": "HB03:barcode",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:33",
+      "target": "HB03:stand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:33",
+      "target": "HB03:white_cable",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:33",
+      "target": "HB03:black_cable",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:33",
+      "target": "HB03:right_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:33",
+      "target": "HB03:strap",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:33",
+      "target": "HB03:left_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:33",
+      "target": "HB03:desk",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:33",
+      "target": "HB03:paper_pack",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:33",
+      "target": "HB03:carton",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:33",
+      "target": "HB03:event:camera_controls",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB03:frame:34",
+      "target": "HB03:controller",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:34",
+      "target": "HB03:camera",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:34",
+      "target": "HB03:lens",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:34",
+      "target": "HB03:barcode",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:34",
+      "target": "HB03:stand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:34",
+      "target": "HB03:white_cable",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:34",
+      "target": "HB03:black_cable",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:34",
+      "target": "HB03:right_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:34",
+      "target": "HB03:strap",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:34",
+      "target": "HB03:left_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:34",
+      "target": "HB03:desk",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:34",
+      "target": "HB03:paper_pack",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:34",
+      "target": "HB03:carton",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:34",
+      "target": "HB03:event:camera_controls",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB03:frame:35",
+      "target": "HB03:controller",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:35",
+      "target": "HB03:battery_door",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:35",
+      "target": "HB03:lens",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:35",
+      "target": "HB03:carton",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:35",
+      "target": "HB03:barcode",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:35",
+      "target": "HB03:stand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:35",
+      "target": "HB03:white_cable",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:35",
+      "target": "HB03:black_cable",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:35",
+      "target": "HB03:right_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:35",
+      "target": "HB03:strap",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:35",
+      "target": "HB03:left_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:35",
+      "target": "HB03:desk",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:35",
+      "target": "HB03:rear_display",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:35",
+      "target": "HB03:paper_pack",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:35",
+      "target": "HB03:camera",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:35",
+      "target": "HB03:event:camera_controls",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB03:frame:36",
+      "target": "HB03:controller",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:36",
+      "target": "HB03:battery_door",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:36",
+      "target": "HB03:lens",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:36",
+      "target": "HB03:carton",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:36",
+      "target": "HB03:barcode",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:36",
+      "target": "HB03:stand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:36",
+      "target": "HB03:white_cable",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:36",
+      "target": "HB03:black_cable",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:36",
+      "target": "HB03:right_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:36",
+      "target": "HB03:strap",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:36",
+      "target": "HB03:left_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:36",
+      "target": "HB03:desk",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:36",
+      "target": "HB03:rear_display",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:36",
+      "target": "HB03:paper_pack",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:36",
+      "target": "HB03:camera",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:36",
+      "target": "HB03:event:battery_extract",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB03:frame:37",
+      "target": "HB03:controller",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:37",
+      "target": "HB03:battery_door",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:37",
+      "target": "HB03:lens",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:37",
+      "target": "HB03:battery",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:37",
+      "target": "HB03:carton",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:37",
+      "target": "HB03:barcode",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:37",
+      "target": "HB03:stand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:37",
+      "target": "HB03:white_cable",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:37",
+      "target": "HB03:black_cable",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:37",
+      "target": "HB03:right_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:37",
+      "target": "HB03:strap",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:37",
+      "target": "HB03:left_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:37",
+      "target": "HB03:desk",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:37",
+      "target": "HB03:rear_display",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:37",
+      "target": "HB03:paper_pack",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:37",
+      "target": "HB03:camera",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:37",
+      "target": "HB03:event:battery_extract",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB03:frame:38",
+      "target": "HB03:controller",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:38",
+      "target": "HB03:battery_door",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:38",
+      "target": "HB03:carton",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:38",
+      "target": "HB03:battery",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:38",
+      "target": "HB03:barcode",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:38",
+      "target": "HB03:stand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:38",
+      "target": "HB03:white_cable",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:38",
+      "target": "HB03:black_cable",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:38",
+      "target": "HB03:right_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:38",
+      "target": "HB03:strap",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:38",
+      "target": "HB03:left_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:38",
+      "target": "HB03:desk",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:38",
+      "target": "HB03:rear_display",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:38",
+      "target": "HB03:paper_pack",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:38",
+      "target": "HB03:camera",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:38",
+      "target": "HB03:event:battery_extract",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB03:frame:39",
+      "target": "HB03:controller",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:39",
+      "target": "HB03:battery_door",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:39",
+      "target": "HB03:carton",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:39",
+      "target": "HB03:battery",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:39",
+      "target": "HB03:barcode",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:39",
+      "target": "HB03:stand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:39",
+      "target": "HB03:white_cable",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:39",
+      "target": "HB03:black_cable",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:39",
+      "target": "HB03:right_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:39",
+      "target": "HB03:strap",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:39",
+      "target": "HB03:left_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:39",
+      "target": "HB03:desk",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:39",
+      "target": "HB03:rear_display",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:39",
+      "target": "HB03:paper_pack",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:39",
+      "target": "HB03:camera",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:39",
+      "target": "HB03:event:battery_extract",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB03:frame:40",
+      "target": "HB03:controller",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:40",
+      "target": "HB03:battery_door",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:40",
+      "target": "HB03:lens",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:40",
+      "target": "HB03:battery",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:40",
+      "target": "HB03:carton",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:40",
+      "target": "HB03:barcode",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:40",
+      "target": "HB03:stand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:40",
+      "target": "HB03:white_cable",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:40",
+      "target": "HB03:black_cable",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:40",
+      "target": "HB03:right_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:40",
+      "target": "HB03:strap",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:40",
+      "target": "HB03:left_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:40",
+      "target": "HB03:desk",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:40",
+      "target": "HB03:rear_display",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:40",
+      "target": "HB03:paper_pack",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:40",
+      "target": "HB03:camera",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:40",
+      "target": "HB03:event:battery_return",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB03:frame:41",
+      "target": "HB03:controller",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:41",
+      "target": "HB03:battery_door",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:41",
+      "target": "HB03:lens",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:41",
+      "target": "HB03:battery",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:41",
+      "target": "HB03:carton",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:41",
+      "target": "HB03:barcode",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:41",
+      "target": "HB03:stand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:41",
+      "target": "HB03:white_cable",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:41",
+      "target": "HB03:black_cable",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:41",
+      "target": "HB03:right_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:41",
+      "target": "HB03:strap",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:41",
+      "target": "HB03:left_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:41",
+      "target": "HB03:desk",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:41",
+      "target": "HB03:rear_display",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:41",
+      "target": "HB03:paper_pack",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:41",
+      "target": "HB03:camera",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:41",
+      "target": "HB03:event:battery_return",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB03:frame:42",
+      "target": "HB03:controller",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:42",
+      "target": "HB03:battery_door",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:42",
+      "target": "HB03:lens",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:42",
+      "target": "HB03:carton",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:42",
+      "target": "HB03:barcode",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:42",
+      "target": "HB03:stand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:42",
+      "target": "HB03:white_cable",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:42",
+      "target": "HB03:black_cable",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:42",
+      "target": "HB03:right_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:42",
+      "target": "HB03:strap",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:42",
+      "target": "HB03:left_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:42",
+      "target": "HB03:desk",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:42",
+      "target": "HB03:rear_display",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:42",
+      "target": "HB03:paper_pack",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:42",
+      "target": "HB03:camera",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:42",
+      "target": "HB03:event:battery_return",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB03:frame:43",
+      "target": "HB03:controller",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:43",
+      "target": "HB03:camera",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:43",
+      "target": "HB03:lens",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:43",
+      "target": "HB03:barcode",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:43",
+      "target": "HB03:stand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:43",
+      "target": "HB03:white_cable",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:43",
+      "target": "HB03:black_cable",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:43",
+      "target": "HB03:right_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:43",
+      "target": "HB03:strap",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:43",
+      "target": "HB03:left_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:43",
+      "target": "HB03:desk",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:43",
+      "target": "HB03:rear_display",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:43",
+      "target": "HB03:paper_pack",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:43",
+      "target": "HB03:carton",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:43",
+      "target": "HB03:event:other_handling",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB03:frame:44",
+      "target": "HB03:controller",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:44",
+      "target": "HB03:camera",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:44",
+      "target": "HB03:lens",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:44",
+      "target": "HB03:barcode",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:44",
+      "target": "HB03:stand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:44",
+      "target": "HB03:white_cable",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:44",
+      "target": "HB03:black_cable",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:44",
+      "target": "HB03:right_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:44",
+      "target": "HB03:strap",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:44",
+      "target": "HB03:left_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:44",
+      "target": "HB03:desk",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:44",
+      "target": "HB03:rear_display",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:44",
+      "target": "HB03:paper_pack",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:44",
+      "target": "HB03:carton",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:44",
+      "target": "HB03:event:other_handling",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB03:frame:45",
+      "target": "HB03:controller",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:45",
+      "target": "HB03:camera",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:45",
+      "target": "HB03:lens",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:45",
+      "target": "HB03:barcode",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:45",
+      "target": "HB03:stand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:45",
+      "target": "HB03:white_cable",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:45",
+      "target": "HB03:black_cable",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:45",
+      "target": "HB03:right_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:45",
+      "target": "HB03:strap",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:45",
+      "target": "HB03:left_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:45",
+      "target": "HB03:desk",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:45",
+      "target": "HB03:rear_display",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:45",
+      "target": "HB03:paper_pack",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:45",
+      "target": "HB03:carton",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:45",
+      "target": "HB03:event:other_handling",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB03:frame:46",
+      "target": "HB03:controller",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:46",
+      "target": "HB03:camera",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:46",
+      "target": "HB03:lens",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:46",
+      "target": "HB03:barcode",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:46",
+      "target": "HB03:stand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:46",
+      "target": "HB03:white_cable",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:46",
+      "target": "HB03:black_cable",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:46",
+      "target": "HB03:right_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:46",
+      "target": "HB03:strap",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:46",
+      "target": "HB03:left_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:46",
+      "target": "HB03:desk",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:46",
+      "target": "HB03:rear_display",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:46",
+      "target": "HB03:paper_pack",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:46",
+      "target": "HB03:carton",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:46",
+      "target": "HB03:event:other_handling",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB03:frame:47",
+      "target": "HB03:controller",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:47",
+      "target": "HB03:camera",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:47",
+      "target": "HB03:lens",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:47",
+      "target": "HB03:barcode",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:47",
+      "target": "HB03:powerstrip",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:47",
+      "target": "HB03:stand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:47",
+      "target": "HB03:white_cable",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:47",
+      "target": "HB03:black_cable",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:47",
+      "target": "HB03:right_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:47",
+      "target": "HB03:metal_rail",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:47",
+      "target": "HB03:strap",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:47",
+      "target": "HB03:left_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:47",
+      "target": "HB03:desk",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:47",
+      "target": "HB03:card_door",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:47",
+      "target": "HB03:rear_display",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:47",
+      "target": "HB03:paper_pack",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:47",
+      "target": "HB03:carton",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:47",
+      "target": "HB03:event:card_separate_return",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB03:frame:48",
+      "target": "HB03:controller",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:48",
+      "target": "HB03:camera",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:48",
+      "target": "HB03:lens",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:48",
+      "target": "HB03:barcode",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:48",
+      "target": "HB03:powerstrip",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:48",
+      "target": "HB03:stand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:48",
+      "target": "HB03:white_cable",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:48",
+      "target": "HB03:black_cable",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:48",
+      "target": "HB03:right_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:48",
+      "target": "HB03:memory_card",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:48",
+      "target": "HB03:strap",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:48",
+      "target": "HB03:left_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:48",
+      "target": "HB03:desk",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:48",
+      "target": "HB03:metal_rail",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:48",
+      "target": "HB03:card_door",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:48",
+      "target": "HB03:rear_display",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:48",
+      "target": "HB03:paper_pack",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:48",
+      "target": "HB03:carton",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:48",
+      "target": "HB03:event:card_separate_return",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB03:frame:49",
+      "target": "HB03:controller",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:49",
+      "target": "HB03:camera",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:49",
+      "target": "HB03:lens",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:49",
+      "target": "HB03:barcode",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:49",
+      "target": "HB03:powerstrip",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:49",
+      "target": "HB03:stand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:49",
+      "target": "HB03:white_cable",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:49",
+      "target": "HB03:black_cable",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:49",
+      "target": "HB03:right_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:49",
+      "target": "HB03:memory_card",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:49",
+      "target": "HB03:strap",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:49",
+      "target": "HB03:left_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:49",
+      "target": "HB03:desk",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:49",
+      "target": "HB03:metal_rail",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:49",
+      "target": "HB03:card_door",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:49",
+      "target": "HB03:rear_display",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:49",
+      "target": "HB03:paper_pack",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:49",
+      "target": "HB03:carton",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:49",
+      "target": "HB03:event:card_separate_return",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB03:frame:50",
+      "target": "HB03:controller",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:50",
+      "target": "HB03:camera",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:50",
+      "target": "HB03:lens",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:50",
+      "target": "HB03:barcode",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:50",
+      "target": "HB03:powerstrip",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:50",
+      "target": "HB03:stand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:50",
+      "target": "HB03:white_cable",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:50",
+      "target": "HB03:black_cable",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:50",
+      "target": "HB03:right_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:50",
+      "target": "HB03:memory_card",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:50",
+      "target": "HB03:strap",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:50",
+      "target": "HB03:left_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:50",
+      "target": "HB03:desk",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:50",
+      "target": "HB03:metal_rail",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:50",
+      "target": "HB03:card_door",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:50",
+      "target": "HB03:rear_display",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:50",
+      "target": "HB03:paper_pack",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:50",
+      "target": "HB03:carton",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:50",
+      "target": "HB03:event:card_separate_return",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB03:frame:51",
+      "target": "HB03:controller",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:51",
+      "target": "HB03:camera",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:51",
+      "target": "HB03:lens",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:51",
+      "target": "HB03:barcode",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:51",
+      "target": "HB03:powerstrip",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:51",
+      "target": "HB03:stand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:51",
+      "target": "HB03:white_cable",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:51",
+      "target": "HB03:black_cable",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:51",
+      "target": "HB03:right_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:51",
+      "target": "HB03:memory_card",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:51",
+      "target": "HB03:strap",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:51",
+      "target": "HB03:left_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:51",
+      "target": "HB03:desk",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:51",
+      "target": "HB03:metal_rail",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:51",
+      "target": "HB03:card_door",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:51",
+      "target": "HB03:rear_display",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:51",
+      "target": "HB03:paper_pack",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:51",
+      "target": "HB03:carton",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:51",
+      "target": "HB03:event:card_separate_return",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB03:frame:52",
+      "target": "HB03:controller",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:52",
+      "target": "HB03:camera",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:52",
+      "target": "HB03:lens",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:52",
+      "target": "HB03:barcode",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:52",
+      "target": "HB03:powerstrip",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:52",
+      "target": "HB03:stand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:52",
+      "target": "HB03:white_cable",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:52",
+      "target": "HB03:black_cable",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:52",
+      "target": "HB03:right_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:52",
+      "target": "HB03:metal_rail",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:52",
+      "target": "HB03:strap",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:52",
+      "target": "HB03:left_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:52",
+      "target": "HB03:desk",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:52",
+      "target": "HB03:card_door",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:52",
+      "target": "HB03:rear_display",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:52",
+      "target": "HB03:paper_pack",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:52",
+      "target": "HB03:carton",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:52",
+      "target": "HB03:event:card_separate_return",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB03:frame:53",
+      "target": "HB03:controller",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:53",
+      "target": "HB03:camera",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:53",
+      "target": "HB03:lens",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:53",
+      "target": "HB03:barcode",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:53",
+      "target": "HB03:powerstrip",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:53",
+      "target": "HB03:stand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:53",
+      "target": "HB03:white_cable",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:53",
+      "target": "HB03:black_cable",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:53",
+      "target": "HB03:right_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:53",
+      "target": "HB03:metal_rail",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:53",
+      "target": "HB03:strap",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:53",
+      "target": "HB03:left_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:53",
+      "target": "HB03:desk",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:53",
+      "target": "HB03:rear_display",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:53",
+      "target": "HB03:paper_pack",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:53",
+      "target": "HB03:carton",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:53",
+      "target": "HB03:event:rear_display_finish",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB03:frame:54",
+      "target": "HB03:controller",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:54",
+      "target": "HB03:camera",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:54",
+      "target": "HB03:lens",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:54",
+      "target": "HB03:barcode",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:54",
+      "target": "HB03:powerstrip",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:54",
+      "target": "HB03:stand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:54",
+      "target": "HB03:white_cable",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:54",
+      "target": "HB03:black_cable",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:54",
+      "target": "HB03:right_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:54",
+      "target": "HB03:metal_rail",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:54",
+      "target": "HB03:strap",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:54",
+      "target": "HB03:left_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:54",
+      "target": "HB03:desk",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:54",
+      "target": "HB03:rear_display",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:54",
+      "target": "HB03:paper_pack",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:54",
+      "target": "HB03:carton",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:54",
+      "target": "HB03:event:rear_display_finish",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB03:frame:55",
+      "target": "HB03:wall_board",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:55",
+      "target": "HB03:powerstrip",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:55",
+      "target": "HB03:stand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:55",
+      "target": "HB03:white_cable",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:55",
+      "target": "HB03:black_cable",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:55",
+      "target": "HB03:right_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:55",
+      "target": "HB03:metal_rail",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:55",
+      "target": "HB03:desk",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:55",
+      "target": "HB03:paper_pack",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:55",
+      "target": "HB03:carton",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:frame:55",
+      "target": "HB03:event:wall_finish",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB03-R1:reveal",
+      "target": "HB03-R1:C1",
+      "relation": "refines",
+      "occurrence_relation": "new_event",
+      "argument": "The same camera is rotated bottom-up and a white battery is drawn from its lower compartment; exclude later side-card handling.",
+      "review_status": "screened_not_independent"
+    },
+    {
+      "source": "HB03-R1:C1",
+      "target": "HB03-R1:historical_reference",
+      "relation": "about_fixed_past"
+    },
+    {
+      "source": "HB03:frame:39",
+      "target": "HB03-R1:reveal",
+      "relation": "supports"
+    },
+    {
+      "source": "HB03-R1:C1",
+      "target": "HB03-R1:C2",
+      "relation": "must_preserve"
+    },
+    {
+      "source": "HB03-R1:C1",
+      "target": "HB03-R1:C3",
+      "relation": "must_preserve"
+    },
+    {
+      "source": "HB03-R1:C1",
+      "target": "HB03:camera",
+      "relation": "predicate_about"
+    },
+    {
+      "source": "HB03-R1:C1",
+      "target": "HB03:battery",
+      "relation": "predicate_about"
+    },
+    {
+      "source": "HB03-R1:C2",
+      "target": "HB03:camera",
+      "relation": "predicate_about"
+    },
+    {
+      "source": "HB03-R1:C2",
+      "target": "HB03:lens",
+      "relation": "predicate_about"
+    },
+    {
+      "source": "HB03-R1:C3",
+      "target": "HB03:camera",
+      "relation": "predicate_about"
+    },
+    {
+      "source": "HB03-R1:C3",
+      "target": "HB03:battery",
+      "relation": "predicate_about"
+    },
+    {
+      "source": "HB03-R1:C4",
+      "target": "HB03:camera",
+      "relation": "predicate_about"
+    },
+    {
+      "source": "HB03-R1:C5",
+      "target": "HB03:camera",
+      "relation": "predicate_about"
+    },
+    {
+      "source": "HB03-R1:C5",
+      "target": "HB03:battery",
+      "relation": "predicate_about"
+    },
+    {
+      "source": "HB03:frame:30",
+      "target": "HB03-R1:C1",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "prefix",
+      "answer": "UNKNOWN"
+    },
+    {
+      "source": "HB03:frame:31",
+      "target": "HB03-R1:C1",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "prefix",
+      "answer": "UNKNOWN"
+    },
+    {
+      "source": "HB03:frame:32",
+      "target": "HB03-R1:C1",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "prefix",
+      "answer": "UNKNOWN"
+    },
+    {
+      "source": "HB03:frame:33",
+      "target": "HB03-R1:C1",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "prefix",
+      "answer": "UNKNOWN"
+    },
+    {
+      "source": "HB03:frame:34",
+      "target": "HB03-R1:C1",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "prefix",
+      "answer": "UNKNOWN"
+    },
+    {
+      "source": "HB03:frame:35",
+      "target": "HB03-R1:C1",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "prefix",
+      "answer": "UNKNOWN"
+    },
+    {
+      "source": "HB03:frame:34",
+      "target": "HB03-R1:C2",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "prefix",
+      "answer": "YES"
+    },
+    {
+      "source": "HB03:frame:35",
+      "target": "HB03-R1:C3",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "prefix",
+      "answer": "NO"
+    },
+    {
+      "source": "HB03:frame:30",
+      "target": "HB03-R1:C4",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "prefix",
+      "answer": "UNKNOWN"
+    },
+    {
+      "source": "HB03:frame:31",
+      "target": "HB03-R1:C4",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "prefix",
+      "answer": "UNKNOWN"
+    },
+    {
+      "source": "HB03:frame:32",
+      "target": "HB03-R1:C4",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "prefix",
+      "answer": "UNKNOWN"
+    },
+    {
+      "source": "HB03:frame:33",
+      "target": "HB03-R1:C4",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "prefix",
+      "answer": "UNKNOWN"
+    },
+    {
+      "source": "HB03:frame:34",
+      "target": "HB03-R1:C4",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "prefix",
+      "answer": "UNKNOWN"
+    },
+    {
+      "source": "HB03:frame:35",
+      "target": "HB03-R1:C4",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "prefix",
+      "answer": "UNKNOWN"
+    },
+    {
+      "source": "HB03:frame:35",
+      "target": "HB03-R1:C5",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "prefix",
+      "answer": "NO"
+    },
+    {
+      "source": "HB03:frame:39",
+      "target": "HB03-R1:C1",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "reveal",
+      "answer": "YES"
+    },
+    {
+      "source": "HB03:frame:34",
+      "target": "HB03-R1:C2",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "reveal",
+      "answer": "YES"
+    },
+    {
+      "source": "HB03:frame:35",
+      "target": "HB03-R1:C3",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "reveal",
+      "answer": "NO"
+    },
+    {
+      "source": "HB03:frame:30",
+      "target": "HB03-R1:C4",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "reveal",
+      "answer": "UNKNOWN"
+    },
+    {
+      "source": "HB03:frame:31",
+      "target": "HB03-R1:C4",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "reveal",
+      "answer": "UNKNOWN"
+    },
+    {
+      "source": "HB03:frame:32",
+      "target": "HB03-R1:C4",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "reveal",
+      "answer": "UNKNOWN"
+    },
+    {
+      "source": "HB03:frame:33",
+      "target": "HB03-R1:C4",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "reveal",
+      "answer": "UNKNOWN"
+    },
+    {
+      "source": "HB03:frame:34",
+      "target": "HB03-R1:C4",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "reveal",
+      "answer": "UNKNOWN"
+    },
+    {
+      "source": "HB03:frame:35",
+      "target": "HB03-R1:C4",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "reveal",
+      "answer": "UNKNOWN"
+    },
+    {
+      "source": "HB03:frame:36",
+      "target": "HB03-R1:C4",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "reveal",
+      "answer": "UNKNOWN"
+    },
+    {
+      "source": "HB03:frame:37",
+      "target": "HB03-R1:C4",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "reveal",
+      "answer": "UNKNOWN"
+    },
+    {
+      "source": "HB03:frame:38",
+      "target": "HB03-R1:C4",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "reveal",
+      "answer": "UNKNOWN"
+    },
+    {
+      "source": "HB03:frame:39",
+      "target": "HB03-R1:C4",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "reveal",
+      "answer": "UNKNOWN"
+    },
+    {
+      "source": "HB03:frame:39",
+      "target": "HB03-R1:C5",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "reveal",
+      "answer": "YES"
+    },
+    {
+      "source": "HB03:frame:39",
+      "target": "HB03-R1:C1",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "followup",
+      "answer": "YES"
+    },
+    {
+      "source": "HB03:frame:34",
+      "target": "HB03-R1:C2",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "followup",
+      "answer": "YES"
+    },
+    {
+      "source": "HB03:frame:35",
+      "target": "HB03-R1:C3",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "followup",
+      "answer": "NO"
+    },
+    {
+      "source": "HB03:frame:30",
+      "target": "HB03-R1:C4",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "followup",
+      "answer": "UNKNOWN"
+    },
+    {
+      "source": "HB03:frame:31",
+      "target": "HB03-R1:C4",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "followup",
+      "answer": "UNKNOWN"
+    },
+    {
+      "source": "HB03:frame:32",
+      "target": "HB03-R1:C4",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "followup",
+      "answer": "UNKNOWN"
+    },
+    {
+      "source": "HB03:frame:33",
+      "target": "HB03-R1:C4",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "followup",
+      "answer": "UNKNOWN"
+    },
+    {
+      "source": "HB03:frame:34",
+      "target": "HB03-R1:C4",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "followup",
+      "answer": "UNKNOWN"
+    },
+    {
+      "source": "HB03:frame:35",
+      "target": "HB03-R1:C4",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "followup",
+      "answer": "UNKNOWN"
+    },
+    {
+      "source": "HB03:frame:36",
+      "target": "HB03-R1:C4",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "followup",
+      "answer": "UNKNOWN"
+    },
+    {
+      "source": "HB03:frame:37",
+      "target": "HB03-R1:C4",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "followup",
+      "answer": "UNKNOWN"
+    },
+    {
+      "source": "HB03:frame:38",
+      "target": "HB03-R1:C4",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "followup",
+      "answer": "UNKNOWN"
+    },
+    {
+      "source": "HB03:frame:39",
+      "target": "HB03-R1:C4",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "followup",
+      "answer": "UNKNOWN"
+    },
+    {
+      "source": "HB03:frame:40",
+      "target": "HB03-R1:C4",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "followup",
+      "answer": "UNKNOWN"
+    },
+    {
+      "source": "HB03:frame:41",
+      "target": "HB03-R1:C4",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "followup",
+      "answer": "UNKNOWN"
+    },
+    {
+      "source": "HB03:frame:42",
+      "target": "HB03-R1:C4",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "followup",
+      "answer": "UNKNOWN"
+    },
+    {
+      "source": "HB03:frame:43",
+      "target": "HB03-R1:C4",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "followup",
+      "answer": "UNKNOWN"
+    },
+    {
+      "source": "HB03:frame:44",
+      "target": "HB03-R1:C4",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "followup",
+      "answer": "UNKNOWN"
+    },
+    {
+      "source": "HB03:frame:45",
+      "target": "HB03-R1:C4",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "followup",
+      "answer": "UNKNOWN"
+    },
+    {
+      "source": "HB03:frame:46",
+      "target": "HB03-R1:C4",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "followup",
+      "answer": "UNKNOWN"
+    },
+    {
+      "source": "HB03:frame:46",
+      "target": "HB03-R1:C5",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "followup",
+      "answer": "NO"
+    },
+    {
+      "source": "HB03-R1:reveal",
+      "target": "HB03:event:battery_extract",
+      "relation": "exposed_during"
+    }
+  ],
+  "gold_graph_model_visible": false,
+  "scope": "entire recording with episode-specific fixed historical claims",
+  "review_status": "single_reviewer_screened",
+  "causal_policy": "Private retrospective annotation; graph is never supplied to model. Checkpoint support retains its own timestamp and answer."
+}

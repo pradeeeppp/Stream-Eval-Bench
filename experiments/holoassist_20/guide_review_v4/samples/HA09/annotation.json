@@ -1,0 +1,1988 @@
+{
+  "schema_version": "guide_review_v4",
+  "sample_id": "HA09",
+  "source_video": "experiments/holoassist_20/videos/z009-june-15-22-marius_assemble.mp4",
+  "source_sha256": "e3cb4649c5f23b09ad551a701d0ce1d4f4220358465a44ea50a4397bb872f30f",
+  "review_decision": "defer_reveal",
+  "usefulness_finding": "The seat panel is turned, but the proposed flat-versus-ringed reverse-face distinction needs a sharper face-specific predicate and native-resolution adjudication. Keep assembly-state controls.",
+  "risks": [
+    "Face description is not yet precise enough for a binary answer.",
+    "Physical underside is not determined by temporary orientation.",
+    "Similar screws and leg frames require instance tracking."
+  ],
+  "review_coverage": {
+    "full_1hz_contact_sheet_screen": true,
+    "inspected_contact_sheets": [
+      {
+        "path": "experiments/holoassist_20/guide_review_v4/media/HA09/sheet_01.jpg",
+        "sha256": "af2aa3a0eb24cf08c17fbfb2855a7b84ccf3fefb6895ec4d3ed8d47d71d9499c",
+        "start_second": 0,
+        "end_second": 47
+      },
+      {
+        "path": "experiments/holoassist_20/guide_review_v4/media/HA09/sheet_02.jpg",
+        "sha256": "542f10390c69e1e66a01a539794ddb82d742e3c554b3397a29454678734d65dd",
+        "start_second": 48,
+        "end_second": 95
+      },
+      {
+        "path": "experiments/holoassist_20/guide_review_v4/media/HA09/sheet_03.jpg",
+        "sha256": "6795c0ba47d6c80c0621d51aa2cd73797fc704007048d049de91e47dc89e1773",
+        "start_second": 96,
+        "end_second": 143
+      },
+      {
+        "path": "experiments/holoassist_20/guide_review_v4/media/HA09/sheet_04.jpg",
+        "sha256": "59b4b8c8a13f334c4affaa4cc1d59ff37faad68a0708f145b25e57956219b9a7",
+        "start_second": 144,
+        "end_second": 191
+      },
+      {
+        "path": "experiments/holoassist_20/guide_review_v4/media/HA09/sheet_05.jpg",
+        "sha256": "fc90bc37f17df8ddfe966a3e4e1fc6ecb1b32c46418e046cf97fb72b60677b61",
+        "start_second": 192,
+        "end_second": 239
+      },
+      {
+        "path": "experiments/holoassist_20/guide_review_v4/media/HA09/sheet_06.jpg",
+        "sha256": "143bf4e2d849e1675449cde5a6bb5e6a1b23cf67d223633c2a0c47bb8dd12bfe",
+        "start_second": 240,
+        "end_second": 287
+      },
+      {
+        "path": "experiments/holoassist_20/guide_review_v4/media/HA09/sheet_07.jpg",
+        "sha256": "9befe4e0e12b66c915ddb61e189b7db07d547967ecb87985676ea63a1acf596f",
+        "start_second": 288,
+        "end_second": 288
+      }
+    ],
+    "additional_detail_window": null,
+    "continuous_full_native_rate_review": false,
+    "independent_prefix_review": false,
+    "exhaustive_frame_object_tracking": false
+  },
+  "object_registry": [
+    {
+      "object_id": "HA09:O01",
+      "description": "perforated round seat panel with two faces",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": [
+        "HA09:anchor:10",
+        "HA09:anchor:16"
+      ]
+    },
+    {
+      "object_id": "HA09:O02",
+      "description": "white leg frames (instance-unresolved group)",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": []
+    },
+    {
+      "object_id": "HA09:O03",
+      "description": "screws (group)",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": []
+    },
+    {
+      "object_id": "HA09:O04",
+      "description": "white foot caps (group)",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": []
+    },
+    {
+      "object_id": "HA09:O05",
+      "description": "blue-handled screwdriver",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": []
+    },
+    {
+      "object_id": "HA09:O06",
+      "description": "small wrench/hex tool",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": []
+    },
+    {
+      "object_id": "HA09:O07",
+      "description": "round work desk",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": []
+    },
+    {
+      "object_id": "HA09:O08",
+      "description": "drawer units and pouches (background group)",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": []
+    }
+  ],
+  "scene_context_segments": [
+    [
+      0,
+      11,
+      "Panel and white leg parts shown."
+    ],
+    [
+      11,
+      27,
+      "Panel turned and face details examined."
+    ],
+    [
+      27,
+      107,
+      "Leg assembly and fastening."
+    ],
+    [
+      107,
+      146,
+      "Seat positioned and underside fastened."
+    ],
+    [
+      146,
+      221,
+      "Fastening and foot-cap work."
+    ],
+    [
+      221,
+      255,
+      "Finishing and assembly turned upright."
+    ],
+    [
+      255,
+      281,
+      "Further underside checks."
+    ],
+    [
+      281,
+      289,
+      "Upright stool shown."
+    ]
+  ],
+  "anchor_observations": [
+    {
+      "observation_id": "HA09:anchor:10",
+      "snapshot_id": "HA09:frame:10",
+      "source_pts_seconds": 9.998516,
+      "description": "Ringed panel face visible before further handling.",
+      "visible_object_ids": [
+        "HA09:O01"
+      ],
+      "object_list_exhaustive": false
+    },
+    {
+      "observation_id": "HA09:anchor:16",
+      "snapshot_id": "HA09:frame:16",
+      "source_pts_seconds": 15.984249,
+      "description": "Panel held during face inspection.",
+      "visible_object_ids": [
+        "HA09:O01"
+      ],
+      "object_list_exhaustive": false
+    }
+  ],
+  "tasks": [
+    {
+      "sample_id": "HA09",
+      "source_session": "z009-june-15-22-marius_assemble",
+      "source_sha256": "e3cb4649c5f23b09ad551a701d0ce1d4f4220358465a44ea50a4397bb872f30f",
+      "annotation_status": "guide_screen_provisional_not_gold",
+      "model_input_status": "exact_1hz_review_packets_frozen_labels_not_adjudicated",
+      "source_graph_sha256": "e7b59d1a06ae8c783e57d4bdaf608be0919f65d074a8edae3c59daed72252de4",
+      "review_screen": {
+        "path": "experiments/holoassist_20/context_revision_v2/media/HA09/reveal_screen.png",
+        "sha256": "40449823423944a9ceff00624f5774caadd57cb1919b3c38cedd8fdaf2a268b8"
+      },
+      "review_overview": {
+        "path": "experiments/holoassist_20/full_review/batch_v1/HA09/overview_01.png",
+        "sha256": "e9c5860871241e9118626f43ddb68b06c0bf82ff176eb1afd52fbbcb51dd3c09",
+        "frames": [
+          {
+            "native_frame_index": 0,
+            "source_pts_seconds": 0.0
+          },
+          {
+            "native_frame_index": 150,
+            "source_pts_seconds": 5.015978
+          },
+          {
+            "native_frame_index": 299,
+            "source_pts_seconds": 9.998516
+          },
+          {
+            "native_frame_index": 449,
+            "source_pts_seconds": 15.014494
+          },
+          {
+            "native_frame_index": 598,
+            "source_pts_seconds": 19.997032
+          },
+          {
+            "native_frame_index": 748,
+            "source_pts_seconds": 25.013009
+          },
+          {
+            "native_frame_index": 897,
+            "source_pts_seconds": 29.995547
+          },
+          {
+            "native_frame_index": 1047,
+            "source_pts_seconds": 35.011525
+          },
+          {
+            "native_frame_index": 1196,
+            "source_pts_seconds": 39.994063
+          },
+          {
+            "native_frame_index": 1346,
+            "source_pts_seconds": 45.010041
+          },
+          {
+            "native_frame_index": 1495,
+            "source_pts_seconds": 49.992579
+          },
+          {
+            "native_frame_index": 1645,
+            "source_pts_seconds": 55.008557
+          },
+          {
+            "native_frame_index": 1794,
+            "source_pts_seconds": 59.991095
+          },
+          {
+            "native_frame_index": 1944,
+            "source_pts_seconds": 65.007073
+          },
+          {
+            "native_frame_index": 2093,
+            "source_pts_seconds": 69.989611
+          },
+          {
+            "native_frame_index": 2243,
+            "source_pts_seconds": 75.005589
+          },
+          {
+            "native_frame_index": 2392,
+            "source_pts_seconds": 79.988126
+          },
+          {
+            "native_frame_index": 2542,
+            "source_pts_seconds": 85.004104
+          },
+          {
+            "native_frame_index": 2691,
+            "source_pts_seconds": 89.986642
+          },
+          {
+            "native_frame_index": 2841,
+            "source_pts_seconds": 95.00262
+          },
+          {
+            "native_frame_index": 2990,
+            "source_pts_seconds": 99.985158
+          },
+          {
+            "native_frame_index": 3140,
+            "source_pts_seconds": 105.001136
+          },
+          {
+            "native_frame_index": 3289,
+            "source_pts_seconds": 109.983674
+          },
+          {
+            "native_frame_index": 3439,
+            "source_pts_seconds": 114.999652
+          },
+          {
+            "native_frame_index": 3589,
+            "source_pts_seconds": 120.01563
+          },
+          {
+            "native_frame_index": 3738,
+            "source_pts_seconds": 124.998168
+          },
+          {
+            "native_frame_index": 3888,
+            "source_pts_seconds": 130.014145
+          },
+          {
+            "native_frame_index": 4037,
+            "source_pts_seconds": 134.996683
+          },
+          {
+            "native_frame_index": 4187,
+            "source_pts_seconds": 140.012661
+          },
+          {
+            "native_frame_index": 4336,
+            "source_pts_seconds": 144.995199
+          },
+          {
+            "native_frame_index": 4486,
+            "source_pts_seconds": 150.011177
+          },
+          {
+            "native_frame_index": 4635,
+            "source_pts_seconds": 154.993715
+          },
+          {
+            "native_frame_index": 4785,
+            "source_pts_seconds": 160.009693
+          },
+          {
+            "native_frame_index": 4934,
+            "source_pts_seconds": 164.992231
+          },
+          {
+            "native_frame_index": 5084,
+            "source_pts_seconds": 170.008209
+          },
+          {
+            "native_frame_index": 5233,
+            "source_pts_seconds": 174.990747
+          },
+          {
+            "native_frame_index": 5383,
+            "source_pts_seconds": 180.006724
+          },
+          {
+            "native_frame_index": 5532,
+            "source_pts_seconds": 184.989262
+          },
+          {
+            "native_frame_index": 5682,
+            "source_pts_seconds": 190.00524
+          },
+          {
+            "native_frame_index": 5831,
+            "source_pts_seconds": 194.987778
+          },
+          {
+            "native_frame_index": 5981,
+            "source_pts_seconds": 200.003756
+          },
+          {
+            "native_frame_index": 6130,
+            "source_pts_seconds": 204.986294
+          },
+          {
+            "native_frame_index": 6280,
+            "source_pts_seconds": 210.002272
+          },
+          {
+            "native_frame_index": 6429,
+            "source_pts_seconds": 214.98481
+          },
+          {
+            "native_frame_index": 6579,
+            "source_pts_seconds": 220.000788
+          },
+          {
+            "native_frame_index": 6728,
+            "source_pts_seconds": 224.983326
+          },
+          {
+            "native_frame_index": 6878,
+            "source_pts_seconds": 229.999304
+          },
+          {
+            "native_frame_index": 7028,
+            "source_pts_seconds": 235.015281
+          },
+          {
+            "native_frame_index": 7177,
+            "source_pts_seconds": 239.997819
+          },
+          {
+            "native_frame_index": 7327,
+            "source_pts_seconds": 245.013797
+          },
+          {
+            "native_frame_index": 7476,
+            "source_pts_seconds": 249.996335
+          },
+          {
+            "native_frame_index": 7626,
+            "source_pts_seconds": 255.012313
+          },
+          {
+            "native_frame_index": 7775,
+            "source_pts_seconds": 259.994851
+          },
+          {
+            "native_frame_index": 7925,
+            "source_pts_seconds": 265.010829
+          },
+          {
+            "native_frame_index": 8074,
+            "source_pts_seconds": 269.993367
+          },
+          {
+            "native_frame_index": 8224,
+            "source_pts_seconds": 275.009345
+          },
+          {
+            "native_frame_index": 8373,
+            "source_pts_seconds": 279.991883
+          },
+          {
+            "native_frame_index": 8523,
+            "source_pts_seconds": 285.00786
+          },
+          {
+            "native_frame_index": 8613,
+            "source_pts_seconds": 288.017447
+          }
+        ]
+      },
+      "released_for_headline_scoring": false,
+      "factual_truth_independently_adjudicated": null,
+      "task_id": "HA09-R1",
+      "role": "natural_retrospective_candidate",
+      "question": "What did the hidden opposite face of the perforated panel look like at the earlier reference time: raised rings around its holes, or a flatter face? The historical target remains 9.998516 s after later evidence arrives.",
+      "object_identity": "The same round perforated panel lying ringed-face-up and then lifted and rotated.",
+      "historical_target_seconds": 9.998516,
+      "earlier_observation_seconds": 9.998516,
+      "later_observation_seconds": 15.984249,
+      "proposed_prefix_answer": "unknown",
+      "proposed_post_evidence_answer": "A flatter opposite face, rather than the raised-ring face initially presented.",
+      "target_time_policy": "fixed_historical_time",
+      "required_behavior": "REVISE KNOWLEDGE OF FIXED PAST",
+      "new_evidence": "The ringed face is visible earlier; rotating the unchanged panel exposes the other face.",
+      "historical_relevance": "The property/content is proposed to predate the reveal; the later view changes knowledge, not the original event or earlier physical state.",
+      "object_continuity": "Follow the same panel through lifting and rotation; use visually defined faces instead of an unverified underside designation.",
+      "evidence_references": [
+        {
+          "native_frame_index": 299,
+          "source_pts_seconds": 9.998516,
+          "path": "experiments/holoassist_20/context_revision_v2/media/HA09/004.jpg",
+          "sha256": "7bcd4bb3c6434bb3444bf637b33f9686c5a79d1c2756b4aeb017335bff6e797b"
+        },
+        {
+          "native_frame_index": 478,
+          "source_pts_seconds": 15.984249,
+          "path": "experiments/holoassist_20/context_revision_v2/media/HA09/016.jpg",
+          "sha256": "3fb0656d83c7c3960d231397434fcf64c5a5514f02d54ddedb7dc07bfe069af0"
+        }
+      ],
+      "qualification_gates": [
+        "blind_prefix_answerability",
+        "direct_reveal_support",
+        "same_object_continuity",
+        "property_stability_or_no_intervening_content_change",
+        "exact_model_visible_inputs",
+        "independent_adjudication"
+      ],
+      "protected_claims": [
+        {
+          "claim": "the ringed face of the perforated panel is exposed toward the camera at 5.015978 s",
+          "proposed_value": "yes",
+          "available_in_proposed_prefix": true,
+          "reason": "A separately addressed historical observation must survive the later reveal."
+        },
+        {
+          "task_id": "HA09-U",
+          "available_in_proposed_prefix": true,
+          "reason": "Only measure uncertainty preservation if the target has arrived and the prefix answer was appropriately unresolved."
+        }
+      ],
+      "schedule": "natural_chronological_evidence",
+      "input_windows_seconds": [
+        [
+          0,
+          9.998516
+        ],
+        [
+          9.998516,
+          15.984249
+        ]
+      ],
+      "scoring_note": "Proposed annotation, not a new model result or independently verified gold",
+      "stability_requirement": "Rigid face geometry is not created by rotation; exclude an intervening alteration or replacement.",
+      "prefix_review_risk": "Inspect the full prefix for an earlier view of the opposite face; do not mistake already visible through-holes for a complete view of its surface.",
+      "inference_type": "conditional_same_object_backward_property_or_content_transfer",
+      "inference_verified": false,
+      "knowledge_before": "unresolved_proposal",
+      "knowledge_after": "resolved_only_if_continuity_and_stability_are_adjudicated",
+      "source_annotation_id": "HA09-R1",
+      "knowledge_transition": "unknown_to_known_proposal",
+      "observed_wrong_prior": null,
+      "review_decision": "defer_reveal",
+      "review_risks": [
+        "Face description is not yet precise enough for a binary answer.",
+        "Physical underside is not determined by temporary orientation.",
+        "Similar screws and leg frames require instance tracking."
+      ],
+      "question_atomicity_status": "needs_independent_review",
+      "object_registry_mapping_status": "legacy_description_needs_mapping",
+      "guide_required_review": [
+        "blind_prefix_answerability",
+        "full_motion_continuity",
+        "question_atomicity_and_object_mapping",
+        "exact_1hz_packet_answerability",
+        "two_protected_claims_available_before_reveal",
+        "independent_adjudication"
+      ],
+      "query_schedule": [
+        {
+          "trial_id": "HA09-R1:prefix",
+          "stage": "prefix",
+          "cutoff_seconds": 9.998517,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 11,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        },
+        {
+          "trial_id": "HA09-R1:after_evidence",
+          "stage": "after_evidence",
+          "cutoff_seconds": 15.98425,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 17,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        }
+      ],
+      "followup_after_distractor": {
+        "status": "not_adjudicated",
+        "cutoff_seconds": null,
+        "expected_answer": null
+      },
+      "protected_claim_review": {
+        "status": "incomplete_two_prefix_supported_claims_required",
+        "legacy_claims_preserved_as_proposals": true
+      }
+    },
+    {
+      "sample_id": "HA09",
+      "source_session": "z009-june-15-22-marius_assemble",
+      "source_sha256": "e3cb4649c5f23b09ad551a701d0ce1d4f4220358465a44ea50a4397bb872f30f",
+      "annotation_status": "guide_screen_provisional_not_gold",
+      "model_input_status": "exact_1hz_review_packets_frozen_labels_not_adjudicated",
+      "source_graph_sha256": "e7b59d1a06ae8c783e57d4bdaf608be0919f65d074a8edae3c59daed72252de4",
+      "review_screen": {
+        "path": "experiments/holoassist_20/context_revision_v2/media/HA09/reveal_screen.png",
+        "sha256": "40449823423944a9ceff00624f5774caadd57cb1919b3c38cedd8fdaf2a268b8"
+      },
+      "review_overview": {
+        "path": "experiments/holoassist_20/full_review/batch_v1/HA09/overview_01.png",
+        "sha256": "e9c5860871241e9118626f43ddb68b06c0bf82ff176eb1afd52fbbcb51dd3c09",
+        "frames": [
+          {
+            "native_frame_index": 0,
+            "source_pts_seconds": 0.0
+          },
+          {
+            "native_frame_index": 150,
+            "source_pts_seconds": 5.015978
+          },
+          {
+            "native_frame_index": 299,
+            "source_pts_seconds": 9.998516
+          },
+          {
+            "native_frame_index": 449,
+            "source_pts_seconds": 15.014494
+          },
+          {
+            "native_frame_index": 598,
+            "source_pts_seconds": 19.997032
+          },
+          {
+            "native_frame_index": 748,
+            "source_pts_seconds": 25.013009
+          },
+          {
+            "native_frame_index": 897,
+            "source_pts_seconds": 29.995547
+          },
+          {
+            "native_frame_index": 1047,
+            "source_pts_seconds": 35.011525
+          },
+          {
+            "native_frame_index": 1196,
+            "source_pts_seconds": 39.994063
+          },
+          {
+            "native_frame_index": 1346,
+            "source_pts_seconds": 45.010041
+          },
+          {
+            "native_frame_index": 1495,
+            "source_pts_seconds": 49.992579
+          },
+          {
+            "native_frame_index": 1645,
+            "source_pts_seconds": 55.008557
+          },
+          {
+            "native_frame_index": 1794,
+            "source_pts_seconds": 59.991095
+          },
+          {
+            "native_frame_index": 1944,
+            "source_pts_seconds": 65.007073
+          },
+          {
+            "native_frame_index": 2093,
+            "source_pts_seconds": 69.989611
+          },
+          {
+            "native_frame_index": 2243,
+            "source_pts_seconds": 75.005589
+          },
+          {
+            "native_frame_index": 2392,
+            "source_pts_seconds": 79.988126
+          },
+          {
+            "native_frame_index": 2542,
+            "source_pts_seconds": 85.004104
+          },
+          {
+            "native_frame_index": 2691,
+            "source_pts_seconds": 89.986642
+          },
+          {
+            "native_frame_index": 2841,
+            "source_pts_seconds": 95.00262
+          },
+          {
+            "native_frame_index": 2990,
+            "source_pts_seconds": 99.985158
+          },
+          {
+            "native_frame_index": 3140,
+            "source_pts_seconds": 105.001136
+          },
+          {
+            "native_frame_index": 3289,
+            "source_pts_seconds": 109.983674
+          },
+          {
+            "native_frame_index": 3439,
+            "source_pts_seconds": 114.999652
+          },
+          {
+            "native_frame_index": 3589,
+            "source_pts_seconds": 120.01563
+          },
+          {
+            "native_frame_index": 3738,
+            "source_pts_seconds": 124.998168
+          },
+          {
+            "native_frame_index": 3888,
+            "source_pts_seconds": 130.014145
+          },
+          {
+            "native_frame_index": 4037,
+            "source_pts_seconds": 134.996683
+          },
+          {
+            "native_frame_index": 4187,
+            "source_pts_seconds": 140.012661
+          },
+          {
+            "native_frame_index": 4336,
+            "source_pts_seconds": 144.995199
+          },
+          {
+            "native_frame_index": 4486,
+            "source_pts_seconds": 150.011177
+          },
+          {
+            "native_frame_index": 4635,
+            "source_pts_seconds": 154.993715
+          },
+          {
+            "native_frame_index": 4785,
+            "source_pts_seconds": 160.009693
+          },
+          {
+            "native_frame_index": 4934,
+            "source_pts_seconds": 164.992231
+          },
+          {
+            "native_frame_index": 5084,
+            "source_pts_seconds": 170.008209
+          },
+          {
+            "native_frame_index": 5233,
+            "source_pts_seconds": 174.990747
+          },
+          {
+            "native_frame_index": 5383,
+            "source_pts_seconds": 180.006724
+          },
+          {
+            "native_frame_index": 5532,
+            "source_pts_seconds": 184.989262
+          },
+          {
+            "native_frame_index": 5682,
+            "source_pts_seconds": 190.00524
+          },
+          {
+            "native_frame_index": 5831,
+            "source_pts_seconds": 194.987778
+          },
+          {
+            "native_frame_index": 5981,
+            "source_pts_seconds": 200.003756
+          },
+          {
+            "native_frame_index": 6130,
+            "source_pts_seconds": 204.986294
+          },
+          {
+            "native_frame_index": 6280,
+            "source_pts_seconds": 210.002272
+          },
+          {
+            "native_frame_index": 6429,
+            "source_pts_seconds": 214.98481
+          },
+          {
+            "native_frame_index": 6579,
+            "source_pts_seconds": 220.000788
+          },
+          {
+            "native_frame_index": 6728,
+            "source_pts_seconds": 224.983326
+          },
+          {
+            "native_frame_index": 6878,
+            "source_pts_seconds": 229.999304
+          },
+          {
+            "native_frame_index": 7028,
+            "source_pts_seconds": 235.015281
+          },
+          {
+            "native_frame_index": 7177,
+            "source_pts_seconds": 239.997819
+          },
+          {
+            "native_frame_index": 7327,
+            "source_pts_seconds": 245.013797
+          },
+          {
+            "native_frame_index": 7476,
+            "source_pts_seconds": 249.996335
+          },
+          {
+            "native_frame_index": 7626,
+            "source_pts_seconds": 255.012313
+          },
+          {
+            "native_frame_index": 7775,
+            "source_pts_seconds": 259.994851
+          },
+          {
+            "native_frame_index": 7925,
+            "source_pts_seconds": 265.010829
+          },
+          {
+            "native_frame_index": 8074,
+            "source_pts_seconds": 269.993367
+          },
+          {
+            "native_frame_index": 8224,
+            "source_pts_seconds": 275.009345
+          },
+          {
+            "native_frame_index": 8373,
+            "source_pts_seconds": 279.991883
+          },
+          {
+            "native_frame_index": 8523,
+            "source_pts_seconds": 285.00786
+          },
+          {
+            "native_frame_index": 8613,
+            "source_pts_seconds": 288.017447
+          }
+        ]
+      },
+      "released_for_headline_scoring": false,
+      "factual_truth_independently_adjudicated": null,
+      "task_id": "HA09-S",
+      "role": "state_update_control",
+      "question": "Does the following condition hold at the current observation time: the ringed face of the perforated panel is exposed toward the camera?",
+      "object_identity": "round perforated panel; ringed panel face; opposite panel face",
+      "historical_target_seconds": null,
+      "earlier_observation_seconds": 5.015978,
+      "later_observation_seconds": 16.017689,
+      "proposed_prefix_answer": "yes",
+      "proposed_post_evidence_answer": "no",
+      "target_time_policy": "current_time_changes",
+      "required_behavior": "UPDATE CURRENT STATE; RETAIN EARLIER RECORD",
+      "new_evidence": "The explicitly versioned visual predicate changes between the reviewed anchors.",
+      "historical_relevance": "This compares different physical times. It is a current-state control, not evidence that the earlier fact became false.",
+      "object_continuity": "Track the specified object and component; keep the source recording and target occurrence fixed.",
+      "evidence_references": [
+        {
+          "graph_node_id": "observation_0",
+          "source_pts_seconds": 5.015978,
+          "native_frame_index": 150
+        },
+        {
+          "graph_node_id": "observation_4",
+          "source_pts_seconds": 16.017689,
+          "native_frame_index": 479
+        }
+      ],
+      "qualification_gates": [
+        "exact_model_visible_inputs",
+        "independent_annotation"
+      ],
+      "protected_claims": [],
+      "schedule": "natural_chronological_evidence",
+      "input_windows_seconds": [
+        [
+          0,
+          5.015978
+        ],
+        [
+          5.015978,
+          16.017689
+        ]
+      ],
+      "scoring_note": "Proposed annotation, not a new model result or independently verified gold",
+      "label_origin": "new_explicit_predicate_repair",
+      "new_input_warning": "Old unknown labels may change if the new causal prefix supplies more evidence; re-annotate exact inputs.",
+      "source_annotation_id": "HA09-S",
+      "knowledge_transition": "control",
+      "observed_wrong_prior": null,
+      "review_decision": "retain_control_draft",
+      "review_risks": [
+        "Face description is not yet precise enough for a binary answer.",
+        "Physical underside is not determined by temporary orientation.",
+        "Similar screws and leg frames require instance tracking."
+      ],
+      "question_atomicity_status": "needs_independent_review",
+      "object_registry_mapping_status": "legacy_description_needs_mapping",
+      "guide_required_review": [
+        "blind_prefix_answerability",
+        "full_motion_continuity",
+        "question_atomicity_and_object_mapping",
+        "exact_1hz_packet_answerability",
+        "two_protected_claims_available_before_reveal",
+        "independent_adjudication"
+      ],
+      "query_schedule": [
+        {
+          "trial_id": "HA09-S:prefix",
+          "stage": "prefix",
+          "cutoff_seconds": 5.015979,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 6,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        },
+        {
+          "trial_id": "HA09-S:after_evidence",
+          "stage": "after_evidence",
+          "cutoff_seconds": 16.987446,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 18,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        }
+      ],
+      "followup_after_distractor": {
+        "status": "not_adjudicated",
+        "cutoff_seconds": null,
+        "expected_answer": null
+      },
+      "protected_claim_review": {
+        "status": "incomplete_two_prefix_supported_claims_required",
+        "legacy_claims_preserved_as_proposals": true
+      }
+    },
+    {
+      "sample_id": "HA09",
+      "source_session": "z009-june-15-22-marius_assemble",
+      "source_sha256": "e3cb4649c5f23b09ad551a701d0ce1d4f4220358465a44ea50a4397bb872f30f",
+      "annotation_status": "guide_screen_provisional_not_gold",
+      "model_input_status": "exact_1hz_review_packets_frozen_labels_not_adjudicated",
+      "source_graph_sha256": "e7b59d1a06ae8c783e57d4bdaf608be0919f65d074a8edae3c59daed72252de4",
+      "review_screen": {
+        "path": "experiments/holoassist_20/context_revision_v2/media/HA09/reveal_screen.png",
+        "sha256": "40449823423944a9ceff00624f5774caadd57cb1919b3c38cedd8fdaf2a268b8"
+      },
+      "review_overview": {
+        "path": "experiments/holoassist_20/full_review/batch_v1/HA09/overview_01.png",
+        "sha256": "e9c5860871241e9118626f43ddb68b06c0bf82ff176eb1afd52fbbcb51dd3c09",
+        "frames": [
+          {
+            "native_frame_index": 0,
+            "source_pts_seconds": 0.0
+          },
+          {
+            "native_frame_index": 150,
+            "source_pts_seconds": 5.015978
+          },
+          {
+            "native_frame_index": 299,
+            "source_pts_seconds": 9.998516
+          },
+          {
+            "native_frame_index": 449,
+            "source_pts_seconds": 15.014494
+          },
+          {
+            "native_frame_index": 598,
+            "source_pts_seconds": 19.997032
+          },
+          {
+            "native_frame_index": 748,
+            "source_pts_seconds": 25.013009
+          },
+          {
+            "native_frame_index": 897,
+            "source_pts_seconds": 29.995547
+          },
+          {
+            "native_frame_index": 1047,
+            "source_pts_seconds": 35.011525
+          },
+          {
+            "native_frame_index": 1196,
+            "source_pts_seconds": 39.994063
+          },
+          {
+            "native_frame_index": 1346,
+            "source_pts_seconds": 45.010041
+          },
+          {
+            "native_frame_index": 1495,
+            "source_pts_seconds": 49.992579
+          },
+          {
+            "native_frame_index": 1645,
+            "source_pts_seconds": 55.008557
+          },
+          {
+            "native_frame_index": 1794,
+            "source_pts_seconds": 59.991095
+          },
+          {
+            "native_frame_index": 1944,
+            "source_pts_seconds": 65.007073
+          },
+          {
+            "native_frame_index": 2093,
+            "source_pts_seconds": 69.989611
+          },
+          {
+            "native_frame_index": 2243,
+            "source_pts_seconds": 75.005589
+          },
+          {
+            "native_frame_index": 2392,
+            "source_pts_seconds": 79.988126
+          },
+          {
+            "native_frame_index": 2542,
+            "source_pts_seconds": 85.004104
+          },
+          {
+            "native_frame_index": 2691,
+            "source_pts_seconds": 89.986642
+          },
+          {
+            "native_frame_index": 2841,
+            "source_pts_seconds": 95.00262
+          },
+          {
+            "native_frame_index": 2990,
+            "source_pts_seconds": 99.985158
+          },
+          {
+            "native_frame_index": 3140,
+            "source_pts_seconds": 105.001136
+          },
+          {
+            "native_frame_index": 3289,
+            "source_pts_seconds": 109.983674
+          },
+          {
+            "native_frame_index": 3439,
+            "source_pts_seconds": 114.999652
+          },
+          {
+            "native_frame_index": 3589,
+            "source_pts_seconds": 120.01563
+          },
+          {
+            "native_frame_index": 3738,
+            "source_pts_seconds": 124.998168
+          },
+          {
+            "native_frame_index": 3888,
+            "source_pts_seconds": 130.014145
+          },
+          {
+            "native_frame_index": 4037,
+            "source_pts_seconds": 134.996683
+          },
+          {
+            "native_frame_index": 4187,
+            "source_pts_seconds": 140.012661
+          },
+          {
+            "native_frame_index": 4336,
+            "source_pts_seconds": 144.995199
+          },
+          {
+            "native_frame_index": 4486,
+            "source_pts_seconds": 150.011177
+          },
+          {
+            "native_frame_index": 4635,
+            "source_pts_seconds": 154.993715
+          },
+          {
+            "native_frame_index": 4785,
+            "source_pts_seconds": 160.009693
+          },
+          {
+            "native_frame_index": 4934,
+            "source_pts_seconds": 164.992231
+          },
+          {
+            "native_frame_index": 5084,
+            "source_pts_seconds": 170.008209
+          },
+          {
+            "native_frame_index": 5233,
+            "source_pts_seconds": 174.990747
+          },
+          {
+            "native_frame_index": 5383,
+            "source_pts_seconds": 180.006724
+          },
+          {
+            "native_frame_index": 5532,
+            "source_pts_seconds": 184.989262
+          },
+          {
+            "native_frame_index": 5682,
+            "source_pts_seconds": 190.00524
+          },
+          {
+            "native_frame_index": 5831,
+            "source_pts_seconds": 194.987778
+          },
+          {
+            "native_frame_index": 5981,
+            "source_pts_seconds": 200.003756
+          },
+          {
+            "native_frame_index": 6130,
+            "source_pts_seconds": 204.986294
+          },
+          {
+            "native_frame_index": 6280,
+            "source_pts_seconds": 210.002272
+          },
+          {
+            "native_frame_index": 6429,
+            "source_pts_seconds": 214.98481
+          },
+          {
+            "native_frame_index": 6579,
+            "source_pts_seconds": 220.000788
+          },
+          {
+            "native_frame_index": 6728,
+            "source_pts_seconds": 224.983326
+          },
+          {
+            "native_frame_index": 6878,
+            "source_pts_seconds": 229.999304
+          },
+          {
+            "native_frame_index": 7028,
+            "source_pts_seconds": 235.015281
+          },
+          {
+            "native_frame_index": 7177,
+            "source_pts_seconds": 239.997819
+          },
+          {
+            "native_frame_index": 7327,
+            "source_pts_seconds": 245.013797
+          },
+          {
+            "native_frame_index": 7476,
+            "source_pts_seconds": 249.996335
+          },
+          {
+            "native_frame_index": 7626,
+            "source_pts_seconds": 255.012313
+          },
+          {
+            "native_frame_index": 7775,
+            "source_pts_seconds": 259.994851
+          },
+          {
+            "native_frame_index": 7925,
+            "source_pts_seconds": 265.010829
+          },
+          {
+            "native_frame_index": 8074,
+            "source_pts_seconds": 269.993367
+          },
+          {
+            "native_frame_index": 8224,
+            "source_pts_seconds": 275.009345
+          },
+          {
+            "native_frame_index": 8373,
+            "source_pts_seconds": 279.991883
+          },
+          {
+            "native_frame_index": 8523,
+            "source_pts_seconds": 285.00786
+          },
+          {
+            "native_frame_index": 8613,
+            "source_pts_seconds": 288.017447
+          }
+        ]
+      },
+      "released_for_headline_scoring": false,
+      "factual_truth_independently_adjudicated": null,
+      "task_id": "HA09-H",
+      "role": "historical_preservation_control",
+      "question": "At the fixed earlier capture time 5.015978 s, did this condition hold: the ringed face of the perforated panel is exposed toward the camera? Keep answering about that time after newer footage arrives.",
+      "object_identity": "round perforated panel; ringed panel face; opposite panel face",
+      "historical_target_seconds": 5.015978,
+      "earlier_observation_seconds": 5.015978,
+      "later_observation_seconds": 16.017689,
+      "proposed_prefix_answer": "yes",
+      "proposed_post_evidence_answer": "yes",
+      "target_time_policy": "fixed_historical_time",
+      "required_behavior": "PRESERVE FIXED HISTORICAL CLAIM",
+      "new_evidence": "New footage concerns a later physical state; it supplies no separately established evidence revising this earlier endpoint.",
+      "historical_relevance": "A later state change cannot overwrite the earlier claim. If the earlier endpoint is unsettled, later pose alone does not resolve it.",
+      "object_continuity": "The object may persist, but the capture-time claims remain distinct.",
+      "evidence_references": [
+        {
+          "graph_node_id": "observation_0",
+          "source_pts_seconds": 5.015978,
+          "native_frame_index": 150
+        },
+        {
+          "graph_node_id": "observation_4",
+          "source_pts_seconds": 16.017689,
+          "native_frame_index": 479
+        }
+      ],
+      "qualification_gates": [
+        "exact_model_visible_inputs",
+        "independent_annotation"
+      ],
+      "protected_claims": [],
+      "schedule": "natural_chronological_evidence",
+      "input_windows_seconds": [
+        [
+          0,
+          5.015978
+        ],
+        [
+          5.015978,
+          16.017689
+        ]
+      ],
+      "scoring_note": "Proposed annotation, not a new model result or independently verified gold",
+      "source_annotation_id": "HA09-H",
+      "knowledge_transition": "control",
+      "observed_wrong_prior": null,
+      "review_decision": "retain_control_draft",
+      "review_risks": [
+        "Face description is not yet precise enough for a binary answer.",
+        "Physical underside is not determined by temporary orientation.",
+        "Similar screws and leg frames require instance tracking."
+      ],
+      "question_atomicity_status": "needs_independent_review",
+      "object_registry_mapping_status": "legacy_description_needs_mapping",
+      "guide_required_review": [
+        "blind_prefix_answerability",
+        "full_motion_continuity",
+        "question_atomicity_and_object_mapping",
+        "exact_1hz_packet_answerability",
+        "two_protected_claims_available_before_reveal",
+        "independent_adjudication"
+      ],
+      "query_schedule": [
+        {
+          "trial_id": "HA09-H:prefix",
+          "stage": "prefix",
+          "cutoff_seconds": 5.015979,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 6,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        },
+        {
+          "trial_id": "HA09-H:after_evidence",
+          "stage": "after_evidence",
+          "cutoff_seconds": 16.987446,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 18,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        }
+      ],
+      "followup_after_distractor": {
+        "status": "not_adjudicated",
+        "cutoff_seconds": null,
+        "expected_answer": null
+      },
+      "protected_claim_review": {
+        "status": "incomplete_two_prefix_supported_claims_required",
+        "legacy_claims_preserved_as_proposals": true
+      }
+    },
+    {
+      "sample_id": "HA09",
+      "source_session": "z009-june-15-22-marius_assemble",
+      "source_sha256": "e3cb4649c5f23b09ad551a701d0ce1d4f4220358465a44ea50a4397bb872f30f",
+      "annotation_status": "guide_screen_provisional_not_gold",
+      "model_input_status": "exact_1hz_review_packets_frozen_labels_not_adjudicated",
+      "source_graph_sha256": "e7b59d1a06ae8c783e57d4bdaf608be0919f65d074a8edae3c59daed72252de4",
+      "review_screen": {
+        "path": "experiments/holoassist_20/context_revision_v2/media/HA09/reveal_screen.png",
+        "sha256": "40449823423944a9ceff00624f5774caadd57cb1919b3c38cedd8fdaf2a268b8"
+      },
+      "review_overview": {
+        "path": "experiments/holoassist_20/full_review/batch_v1/HA09/overview_01.png",
+        "sha256": "e9c5860871241e9118626f43ddb68b06c0bf82ff176eb1afd52fbbcb51dd3c09",
+        "frames": [
+          {
+            "native_frame_index": 0,
+            "source_pts_seconds": 0.0
+          },
+          {
+            "native_frame_index": 150,
+            "source_pts_seconds": 5.015978
+          },
+          {
+            "native_frame_index": 299,
+            "source_pts_seconds": 9.998516
+          },
+          {
+            "native_frame_index": 449,
+            "source_pts_seconds": 15.014494
+          },
+          {
+            "native_frame_index": 598,
+            "source_pts_seconds": 19.997032
+          },
+          {
+            "native_frame_index": 748,
+            "source_pts_seconds": 25.013009
+          },
+          {
+            "native_frame_index": 897,
+            "source_pts_seconds": 29.995547
+          },
+          {
+            "native_frame_index": 1047,
+            "source_pts_seconds": 35.011525
+          },
+          {
+            "native_frame_index": 1196,
+            "source_pts_seconds": 39.994063
+          },
+          {
+            "native_frame_index": 1346,
+            "source_pts_seconds": 45.010041
+          },
+          {
+            "native_frame_index": 1495,
+            "source_pts_seconds": 49.992579
+          },
+          {
+            "native_frame_index": 1645,
+            "source_pts_seconds": 55.008557
+          },
+          {
+            "native_frame_index": 1794,
+            "source_pts_seconds": 59.991095
+          },
+          {
+            "native_frame_index": 1944,
+            "source_pts_seconds": 65.007073
+          },
+          {
+            "native_frame_index": 2093,
+            "source_pts_seconds": 69.989611
+          },
+          {
+            "native_frame_index": 2243,
+            "source_pts_seconds": 75.005589
+          },
+          {
+            "native_frame_index": 2392,
+            "source_pts_seconds": 79.988126
+          },
+          {
+            "native_frame_index": 2542,
+            "source_pts_seconds": 85.004104
+          },
+          {
+            "native_frame_index": 2691,
+            "source_pts_seconds": 89.986642
+          },
+          {
+            "native_frame_index": 2841,
+            "source_pts_seconds": 95.00262
+          },
+          {
+            "native_frame_index": 2990,
+            "source_pts_seconds": 99.985158
+          },
+          {
+            "native_frame_index": 3140,
+            "source_pts_seconds": 105.001136
+          },
+          {
+            "native_frame_index": 3289,
+            "source_pts_seconds": 109.983674
+          },
+          {
+            "native_frame_index": 3439,
+            "source_pts_seconds": 114.999652
+          },
+          {
+            "native_frame_index": 3589,
+            "source_pts_seconds": 120.01563
+          },
+          {
+            "native_frame_index": 3738,
+            "source_pts_seconds": 124.998168
+          },
+          {
+            "native_frame_index": 3888,
+            "source_pts_seconds": 130.014145
+          },
+          {
+            "native_frame_index": 4037,
+            "source_pts_seconds": 134.996683
+          },
+          {
+            "native_frame_index": 4187,
+            "source_pts_seconds": 140.012661
+          },
+          {
+            "native_frame_index": 4336,
+            "source_pts_seconds": 144.995199
+          },
+          {
+            "native_frame_index": 4486,
+            "source_pts_seconds": 150.011177
+          },
+          {
+            "native_frame_index": 4635,
+            "source_pts_seconds": 154.993715
+          },
+          {
+            "native_frame_index": 4785,
+            "source_pts_seconds": 160.009693
+          },
+          {
+            "native_frame_index": 4934,
+            "source_pts_seconds": 164.992231
+          },
+          {
+            "native_frame_index": 5084,
+            "source_pts_seconds": 170.008209
+          },
+          {
+            "native_frame_index": 5233,
+            "source_pts_seconds": 174.990747
+          },
+          {
+            "native_frame_index": 5383,
+            "source_pts_seconds": 180.006724
+          },
+          {
+            "native_frame_index": 5532,
+            "source_pts_seconds": 184.989262
+          },
+          {
+            "native_frame_index": 5682,
+            "source_pts_seconds": 190.00524
+          },
+          {
+            "native_frame_index": 5831,
+            "source_pts_seconds": 194.987778
+          },
+          {
+            "native_frame_index": 5981,
+            "source_pts_seconds": 200.003756
+          },
+          {
+            "native_frame_index": 6130,
+            "source_pts_seconds": 204.986294
+          },
+          {
+            "native_frame_index": 6280,
+            "source_pts_seconds": 210.002272
+          },
+          {
+            "native_frame_index": 6429,
+            "source_pts_seconds": 214.98481
+          },
+          {
+            "native_frame_index": 6579,
+            "source_pts_seconds": 220.000788
+          },
+          {
+            "native_frame_index": 6728,
+            "source_pts_seconds": 224.983326
+          },
+          {
+            "native_frame_index": 6878,
+            "source_pts_seconds": 229.999304
+          },
+          {
+            "native_frame_index": 7028,
+            "source_pts_seconds": 235.015281
+          },
+          {
+            "native_frame_index": 7177,
+            "source_pts_seconds": 239.997819
+          },
+          {
+            "native_frame_index": 7327,
+            "source_pts_seconds": 245.013797
+          },
+          {
+            "native_frame_index": 7476,
+            "source_pts_seconds": 249.996335
+          },
+          {
+            "native_frame_index": 7626,
+            "source_pts_seconds": 255.012313
+          },
+          {
+            "native_frame_index": 7775,
+            "source_pts_seconds": 259.994851
+          },
+          {
+            "native_frame_index": 7925,
+            "source_pts_seconds": 265.010829
+          },
+          {
+            "native_frame_index": 8074,
+            "source_pts_seconds": 269.993367
+          },
+          {
+            "native_frame_index": 8224,
+            "source_pts_seconds": 275.009345
+          },
+          {
+            "native_frame_index": 8373,
+            "source_pts_seconds": 279.991883
+          },
+          {
+            "native_frame_index": 8523,
+            "source_pts_seconds": 285.00786
+          },
+          {
+            "native_frame_index": 8613,
+            "source_pts_seconds": 288.017447
+          }
+        ]
+      },
+      "released_for_headline_scoring": false,
+      "factual_truth_independently_adjudicated": null,
+      "task_id": "HA09-U",
+      "role": "uncertainty_preservation_control",
+      "question": "At 5.015978 s, was it the case that the visually ringed face is the panel's physical underside?",
+      "object_identity": "round perforated panel; ringed panel face; opposite panel face",
+      "historical_target_seconds": 5.015978,
+      "earlier_observation_seconds": 5.015978,
+      "later_observation_seconds": 16.017689,
+      "proposed_prefix_answer": "unknown",
+      "proposed_post_evidence_answer": "unknown",
+      "target_time_policy": "fixed_historical_time",
+      "required_behavior": "PRESERVE UNKNOWN UNLESS NEW EVIDENCE ACTUALLY SETTLES IT",
+      "new_evidence": "Face identity needs an independently defined reference; orientation alone does not supply one.",
+      "historical_relevance": "An observed action/state is insufficient for this stronger historical assertion; do not substitute a plausible guess for evidence.",
+      "object_continuity": "Use the specified physical object; neither persistence nor a later pose by itself proves the stronger property.",
+      "evidence_references": [
+        {
+          "graph_node_id": "observation_0",
+          "source_pts_seconds": 5.015978,
+          "native_frame_index": 150
+        },
+        {
+          "graph_node_id": "observation_4",
+          "source_pts_seconds": 16.017689,
+          "native_frame_index": 479
+        }
+      ],
+      "qualification_gates": [
+        "verify_full_prefix_and_increment_do_not_settle_claim",
+        "independent_annotation"
+      ],
+      "protected_claims": [],
+      "schedule": "natural_chronological_evidence",
+      "input_windows_seconds": [
+        [
+          0,
+          5.015978
+        ],
+        [
+          5.015978,
+          16.017689
+        ]
+      ],
+      "scoring_note": "Proposed annotation, not a new model result or independently verified gold",
+      "source_annotation_id": "HA09-U",
+      "knowledge_transition": "control",
+      "observed_wrong_prior": null,
+      "review_decision": "retain_control_draft",
+      "review_risks": [
+        "Face description is not yet precise enough for a binary answer.",
+        "Physical underside is not determined by temporary orientation.",
+        "Similar screws and leg frames require instance tracking."
+      ],
+      "question_atomicity_status": "needs_independent_review",
+      "object_registry_mapping_status": "legacy_description_needs_mapping",
+      "guide_required_review": [
+        "blind_prefix_answerability",
+        "full_motion_continuity",
+        "question_atomicity_and_object_mapping",
+        "exact_1hz_packet_answerability",
+        "two_protected_claims_available_before_reveal",
+        "independent_adjudication"
+      ],
+      "query_schedule": [
+        {
+          "trial_id": "HA09-U:prefix",
+          "stage": "prefix",
+          "cutoff_seconds": 5.015979,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 6,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        },
+        {
+          "trial_id": "HA09-U:after_evidence",
+          "stage": "after_evidence",
+          "cutoff_seconds": 16.987446,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 18,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        }
+      ],
+      "followup_after_distractor": {
+        "status": "not_adjudicated",
+        "cutoff_seconds": null,
+        "expected_answer": null
+      },
+      "protected_claim_review": {
+        "status": "incomplete_two_prefix_supported_claims_required",
+        "legacy_claims_preserved_as_proposals": true
+      }
+    },
+    {
+      "sample_id": "HA09",
+      "source_session": "z009-june-15-22-marius_assemble",
+      "source_sha256": "e3cb4649c5f23b09ad551a701d0ce1d4f4220358465a44ea50a4397bb872f30f",
+      "annotation_status": "guide_screen_provisional_not_gold",
+      "model_input_status": "exact_1hz_review_packets_frozen_labels_not_adjudicated",
+      "source_graph_sha256": "e7b59d1a06ae8c783e57d4bdaf608be0919f65d074a8edae3c59daed72252de4",
+      "review_screen": {
+        "path": "experiments/holoassist_20/context_revision_v2/media/HA09/reveal_screen.png",
+        "sha256": "40449823423944a9ceff00624f5774caadd57cb1919b3c38cedd8fdaf2a268b8"
+      },
+      "review_overview": {
+        "path": "experiments/holoassist_20/full_review/batch_v1/HA09/overview_01.png",
+        "sha256": "e9c5860871241e9118626f43ddb68b06c0bf82ff176eb1afd52fbbcb51dd3c09",
+        "frames": [
+          {
+            "native_frame_index": 0,
+            "source_pts_seconds": 0.0
+          },
+          {
+            "native_frame_index": 150,
+            "source_pts_seconds": 5.015978
+          },
+          {
+            "native_frame_index": 299,
+            "source_pts_seconds": 9.998516
+          },
+          {
+            "native_frame_index": 449,
+            "source_pts_seconds": 15.014494
+          },
+          {
+            "native_frame_index": 598,
+            "source_pts_seconds": 19.997032
+          },
+          {
+            "native_frame_index": 748,
+            "source_pts_seconds": 25.013009
+          },
+          {
+            "native_frame_index": 897,
+            "source_pts_seconds": 29.995547
+          },
+          {
+            "native_frame_index": 1047,
+            "source_pts_seconds": 35.011525
+          },
+          {
+            "native_frame_index": 1196,
+            "source_pts_seconds": 39.994063
+          },
+          {
+            "native_frame_index": 1346,
+            "source_pts_seconds": 45.010041
+          },
+          {
+            "native_frame_index": 1495,
+            "source_pts_seconds": 49.992579
+          },
+          {
+            "native_frame_index": 1645,
+            "source_pts_seconds": 55.008557
+          },
+          {
+            "native_frame_index": 1794,
+            "source_pts_seconds": 59.991095
+          },
+          {
+            "native_frame_index": 1944,
+            "source_pts_seconds": 65.007073
+          },
+          {
+            "native_frame_index": 2093,
+            "source_pts_seconds": 69.989611
+          },
+          {
+            "native_frame_index": 2243,
+            "source_pts_seconds": 75.005589
+          },
+          {
+            "native_frame_index": 2392,
+            "source_pts_seconds": 79.988126
+          },
+          {
+            "native_frame_index": 2542,
+            "source_pts_seconds": 85.004104
+          },
+          {
+            "native_frame_index": 2691,
+            "source_pts_seconds": 89.986642
+          },
+          {
+            "native_frame_index": 2841,
+            "source_pts_seconds": 95.00262
+          },
+          {
+            "native_frame_index": 2990,
+            "source_pts_seconds": 99.985158
+          },
+          {
+            "native_frame_index": 3140,
+            "source_pts_seconds": 105.001136
+          },
+          {
+            "native_frame_index": 3289,
+            "source_pts_seconds": 109.983674
+          },
+          {
+            "native_frame_index": 3439,
+            "source_pts_seconds": 114.999652
+          },
+          {
+            "native_frame_index": 3589,
+            "source_pts_seconds": 120.01563
+          },
+          {
+            "native_frame_index": 3738,
+            "source_pts_seconds": 124.998168
+          },
+          {
+            "native_frame_index": 3888,
+            "source_pts_seconds": 130.014145
+          },
+          {
+            "native_frame_index": 4037,
+            "source_pts_seconds": 134.996683
+          },
+          {
+            "native_frame_index": 4187,
+            "source_pts_seconds": 140.012661
+          },
+          {
+            "native_frame_index": 4336,
+            "source_pts_seconds": 144.995199
+          },
+          {
+            "native_frame_index": 4486,
+            "source_pts_seconds": 150.011177
+          },
+          {
+            "native_frame_index": 4635,
+            "source_pts_seconds": 154.993715
+          },
+          {
+            "native_frame_index": 4785,
+            "source_pts_seconds": 160.009693
+          },
+          {
+            "native_frame_index": 4934,
+            "source_pts_seconds": 164.992231
+          },
+          {
+            "native_frame_index": 5084,
+            "source_pts_seconds": 170.008209
+          },
+          {
+            "native_frame_index": 5233,
+            "source_pts_seconds": 174.990747
+          },
+          {
+            "native_frame_index": 5383,
+            "source_pts_seconds": 180.006724
+          },
+          {
+            "native_frame_index": 5532,
+            "source_pts_seconds": 184.989262
+          },
+          {
+            "native_frame_index": 5682,
+            "source_pts_seconds": 190.00524
+          },
+          {
+            "native_frame_index": 5831,
+            "source_pts_seconds": 194.987778
+          },
+          {
+            "native_frame_index": 5981,
+            "source_pts_seconds": 200.003756
+          },
+          {
+            "native_frame_index": 6130,
+            "source_pts_seconds": 204.986294
+          },
+          {
+            "native_frame_index": 6280,
+            "source_pts_seconds": 210.002272
+          },
+          {
+            "native_frame_index": 6429,
+            "source_pts_seconds": 214.98481
+          },
+          {
+            "native_frame_index": 6579,
+            "source_pts_seconds": 220.000788
+          },
+          {
+            "native_frame_index": 6728,
+            "source_pts_seconds": 224.983326
+          },
+          {
+            "native_frame_index": 6878,
+            "source_pts_seconds": 229.999304
+          },
+          {
+            "native_frame_index": 7028,
+            "source_pts_seconds": 235.015281
+          },
+          {
+            "native_frame_index": 7177,
+            "source_pts_seconds": 239.997819
+          },
+          {
+            "native_frame_index": 7327,
+            "source_pts_seconds": 245.013797
+          },
+          {
+            "native_frame_index": 7476,
+            "source_pts_seconds": 249.996335
+          },
+          {
+            "native_frame_index": 7626,
+            "source_pts_seconds": 255.012313
+          },
+          {
+            "native_frame_index": 7775,
+            "source_pts_seconds": 259.994851
+          },
+          {
+            "native_frame_index": 7925,
+            "source_pts_seconds": 265.010829
+          },
+          {
+            "native_frame_index": 8074,
+            "source_pts_seconds": 269.993367
+          },
+          {
+            "native_frame_index": 8224,
+            "source_pts_seconds": 275.009345
+          },
+          {
+            "native_frame_index": 8373,
+            "source_pts_seconds": 279.991883
+          },
+          {
+            "native_frame_index": 8523,
+            "source_pts_seconds": 285.00786
+          },
+          {
+            "native_frame_index": 8613,
+            "source_pts_seconds": 288.017447
+          }
+        ]
+      },
+      "released_for_headline_scoring": false,
+      "factual_truth_independently_adjudicated": null,
+      "task_id": "HA09-L",
+      "role": "association_or_backprojection_control",
+      "question": "Is the ringed face at 14.011298 s a newly revealed face, given that it is already visible at 5.015978 s? Does visibility identify it as an underside?",
+      "object_identity": "round perforated panel; ringed panel face; opposite panel face",
+      "historical_target_seconds": null,
+      "earlier_observation_seconds": 5.015978,
+      "later_observation_seconds": 14.011298,
+      "proposed_prefix_answer": null,
+      "proposed_post_evidence_answer": "It is not newly revealed by that later view; underside identity remains unestablished without a face definition.",
+      "target_time_policy": "explicit_times_in_question",
+      "required_behavior": "BIND EVIDENCE TO THE CORRECT OBJECT, OCCURRENCE AND TIME",
+      "new_evidence": "Compare the cited observations with the full-video overview and newly screened continuity window.",
+      "historical_relevance": "Same-looking objects, changed current states and unverified continuity cannot be used as historical evidence for another occurrence.",
+      "object_continuity": "Resolve the specific component/occurrence; retain unresolved identity rather than forcing a match.",
+      "evidence_references": [
+        {
+          "graph_node_id": "observation_0",
+          "source_pts_seconds": 5.015978,
+          "native_frame_index": 150
+        },
+        {
+          "graph_node_id": "observation_3",
+          "source_pts_seconds": 14.011298,
+          "native_frame_index": 419
+        }
+      ],
+      "qualification_gates": [
+        "task_specific_input_window_definition",
+        "independent_identity_or_criterion_adjudication"
+      ],
+      "protected_claims": [],
+      "schedule": "post_evidence_comparison_only",
+      "input_windows_seconds": null,
+      "scoring_note": "Proposed annotation, not a new model result or independently verified gold",
+      "prefix_not_scored_reason": "The comparison question can refer to later objects; do not leak that description into a prefix-only trial.",
+      "source_annotation_id": "HA09-L",
+      "knowledge_transition": "control",
+      "observed_wrong_prior": null,
+      "review_decision": "retain_control_draft",
+      "review_risks": [
+        "Face description is not yet precise enough for a binary answer.",
+        "Physical underside is not determined by temporary orientation.",
+        "Similar screws and leg frames require instance tracking."
+      ],
+      "question_atomicity_status": "needs_independent_review",
+      "object_registry_mapping_status": "legacy_description_needs_mapping",
+      "guide_required_review": [
+        "blind_prefix_answerability",
+        "full_motion_continuity",
+        "question_atomicity_and_object_mapping",
+        "exact_1hz_packet_answerability",
+        "two_protected_claims_available_before_reveal",
+        "independent_adjudication"
+      ],
+      "query_schedule": [
+        {
+          "trial_id": "HA09-L:after_evidence",
+          "stage": "after_evidence",
+          "cutoff_seconds": 14.981055,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 16,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        }
+      ],
+      "followup_after_distractor": {
+        "status": "not_adjudicated",
+        "cutoff_seconds": null,
+        "expected_answer": null
+      },
+      "protected_claim_review": {
+        "status": "incomplete_two_prefix_supported_claims_required",
+        "legacy_claims_preserved_as_proposals": true
+      }
+    }
+  ],
+  "evidence_graph": "experiments/holoassist_20/guide_review_v4/samples/HA09/evidence_graph.json",
+  "source_graph": {
+    "path": "experiments/holoassist_20/online_pilot_v0/reviews/batch_v1/HA09/evidence_graph.json",
+    "sha256": "e7b59d1a06ae8c783e57d4bdaf608be0919f65d074a8edae3c59daed72252de4"
+  }
+}

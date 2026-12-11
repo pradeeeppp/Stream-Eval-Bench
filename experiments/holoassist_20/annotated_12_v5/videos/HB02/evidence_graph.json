@@ -1,0 +1,8239 @@
+{
+  "nodes": [
+    {
+      "id": "HB02:cabinet",
+      "type": "object",
+      "data": {
+        "object_id": "HB02:cabinet",
+        "description": "black main electrical enclosure",
+        "identity_status": "screened_continuity",
+        "granularity": "object_or_component",
+        "observed_snapshot_seconds": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          97,
+          98,
+          99,
+          100,
+          101,
+          102,
+          103,
+          104,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110,
+          111,
+          112,
+          113,
+          114
+        ],
+        "first_observed_pts": 2.985675,
+        "last_observed_pts": 113.992418,
+        "relationships": [],
+        "description_history": []
+      }
+    },
+    {
+      "id": "HB02:door",
+      "type": "object",
+      "data": {
+        "object_id": "HB02:door",
+        "description": "black main access door",
+        "identity_status": "screened_continuity",
+        "granularity": "object_or_component",
+        "observed_snapshot_seconds": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          106,
+          107,
+          108,
+          109,
+          110,
+          111,
+          112,
+          113
+        ],
+        "first_observed_pts": 2.985675,
+        "last_observed_pts": 112.98601,
+        "relationships": [
+          {
+            "relation": "part_of",
+            "object_id": "HB02:cabinet",
+            "temporal_policy": "registry association; current containment/attachment is not inferred through handling"
+          }
+        ],
+        "description_history": []
+      }
+    },
+    {
+      "id": "HB02:handle",
+      "type": "object",
+      "data": {
+        "object_id": "HB02:handle",
+        "description": "main door handle",
+        "identity_status": "screened_continuity",
+        "granularity": "object_or_component",
+        "observed_snapshot_seconds": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          107,
+          108,
+          109,
+          110,
+          111,
+          112,
+          113
+        ],
+        "first_observed_pts": 3.992083,
+        "last_observed_pts": 112.98601,
+        "relationships": [
+          {
+            "relation": "part_of",
+            "object_id": "HB02:door",
+            "temporal_policy": "registry association; current containment/attachment is not inferred through handling"
+          }
+        ],
+        "description_history": []
+      }
+    },
+    {
+      "id": "HB02:caution",
+      "type": "object",
+      "data": {
+        "object_id": "HB02:caution",
+        "description": "large yellow CAUTION sign",
+        "identity_status": "screened_continuity",
+        "granularity": "object_or_component",
+        "observed_snapshot_seconds": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          14,
+          15,
+          16,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          107,
+          108,
+          109,
+          110,
+          111,
+          112,
+          113
+        ],
+        "first_observed_pts": 3.992083,
+        "last_observed_pts": 112.98601,
+        "relationships": [
+          {
+            "relation": "part_of",
+            "object_id": "HB02:door",
+            "temporal_policy": "registry association; current containment/attachment is not inferred through handling"
+          }
+        ],
+        "description_history": []
+      }
+    },
+    {
+      "id": "HB02:warning",
+      "type": "object",
+      "data": {
+        "object_id": "HB02:warning",
+        "description": "white warning placard and yellow electrical triangle",
+        "identity_status": "screened_continuity",
+        "granularity": "object_or_component",
+        "observed_snapshot_seconds": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          107,
+          108,
+          109,
+          110,
+          111,
+          112,
+          113
+        ],
+        "first_observed_pts": 3.992083,
+        "last_observed_pts": 112.98601,
+        "relationships": [
+          {
+            "relation": "part_of",
+            "object_id": "HB02:door",
+            "temporal_policy": "registry association; current containment/attachment is not inferred through handling"
+          }
+        ],
+        "description_history": []
+      }
+    },
+    {
+      "id": "HB02:copper",
+      "type": "object",
+      "data": {
+        "object_id": "HB02:copper",
+        "description": "installed copper-coloured coil component at lower left",
+        "identity_status": "screened_continuity",
+        "granularity": "object_or_component",
+        "observed_snapshot_seconds": [
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          99,
+          100,
+          101,
+          102,
+          103,
+          104,
+          105,
+          106
+        ],
+        "first_observed_pts": 16.974739,
+        "last_observed_pts": 105.974705,
+        "relationships": [
+          {
+            "relation": "part_of",
+            "object_id": "HB02:cabinet",
+            "temporal_policy": "registry association; current containment/attachment is not inferred through handling"
+          }
+        ],
+        "description_history": []
+      }
+    },
+    {
+      "id": "HB02:breaker_left",
+      "type": "object",
+      "data": {
+        "object_id": "HB02:breaker_left",
+        "description": "upper-left grey/black installed module",
+        "identity_status": "screened_continuity",
+        "granularity": "object_or_component",
+        "observed_snapshot_seconds": [
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          34,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          99,
+          100,
+          101,
+          102,
+          103,
+          104,
+          105,
+          106
+        ],
+        "first_observed_pts": 16.974739,
+        "last_observed_pts": 105.974705,
+        "relationships": [
+          {
+            "relation": "part_of",
+            "object_id": "HB02:cabinet",
+            "temporal_policy": "registry association; current containment/attachment is not inferred through handling"
+          }
+        ],
+        "description_history": []
+      }
+    },
+    {
+      "id": "HB02:breaker_right",
+      "type": "object",
+      "data": {
+        "object_id": "HB02:breaker_right",
+        "description": "upper-right blue-marked installed module",
+        "identity_status": "screened_continuity",
+        "granularity": "object_or_component",
+        "observed_snapshot_seconds": [
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          34,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          99,
+          100,
+          101,
+          102,
+          103,
+          104,
+          105,
+          106
+        ],
+        "first_observed_pts": 16.974739,
+        "last_observed_pts": 105.974705,
+        "relationships": [
+          {
+            "relation": "part_of",
+            "object_id": "HB02:cabinet",
+            "temporal_policy": "registry association; current containment/attachment is not inferred through handling"
+          }
+        ],
+        "description_history": []
+      }
+    },
+    {
+      "id": "HB02:contactor",
+      "type": "object",
+      "data": {
+        "object_id": "HB02:contactor",
+        "description": "white lower-right contactor",
+        "identity_status": "screened_continuity",
+        "granularity": "object_or_component",
+        "observed_snapshot_seconds": [
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          99,
+          100,
+          101,
+          102,
+          103,
+          104,
+          105,
+          106
+        ],
+        "first_observed_pts": 16.974739,
+        "last_observed_pts": 105.974705,
+        "relationships": [
+          {
+            "relation": "part_of",
+            "object_id": "HB02:cabinet",
+            "temporal_policy": "registry association; current containment/attachment is not inferred through handling"
+          }
+        ],
+        "description_history": []
+      }
+    },
+    {
+      "id": "HB02:wiring",
+      "type": "object",
+      "data": {
+        "object_id": "HB02:wiring",
+        "description": "connected red/blue/black wiring bundle",
+        "identity_status": "screened_continuity",
+        "granularity": "unresolved_group",
+        "observed_snapshot_seconds": [
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          99,
+          100,
+          101,
+          102,
+          103,
+          104,
+          105,
+          106
+        ],
+        "first_observed_pts": 16.974739,
+        "last_observed_pts": 105.974705,
+        "relationships": [
+          {
+            "relation": "part_of",
+            "object_id": "HB02:cabinet",
+            "temporal_policy": "registry association; current containment/attachment is not inferred through handling"
+          }
+        ],
+        "description_history": []
+      }
+    },
+    {
+      "id": "HB02:guard",
+      "type": "object",
+      "data": {
+        "object_id": "HB02:guard",
+        "description": "transparent terminal guard",
+        "identity_status": "screened_continuity",
+        "granularity": "object_or_component",
+        "observed_snapshot_seconds": [
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          99,
+          100,
+          101,
+          102,
+          103,
+          104,
+          105,
+          106
+        ],
+        "first_observed_pts": 16.974739,
+        "last_observed_pts": 105.974705,
+        "relationships": [
+          {
+            "relation": "part_of",
+            "object_id": "HB02:cabinet",
+            "temporal_policy": "registry association; current containment/attachment is not inferred through handling"
+          }
+        ],
+        "description_history": []
+      }
+    },
+    {
+      "id": "HB02:duct",
+      "type": "object",
+      "data": {
+        "object_id": "HB02:duct",
+        "description": "grey slotted cable duct",
+        "identity_status": "screened_continuity",
+        "granularity": "object_or_component",
+        "observed_snapshot_seconds": [
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          34,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          99,
+          100,
+          101,
+          102,
+          103,
+          104,
+          105,
+          106
+        ],
+        "first_observed_pts": 16.974739,
+        "last_observed_pts": 105.974705,
+        "relationships": [
+          {
+            "relation": "part_of",
+            "object_id": "HB02:cabinet",
+            "temporal_policy": "registry association; current containment/attachment is not inferred through handling"
+          }
+        ],
+        "description_history": []
+      }
+    },
+    {
+      "id": "HB02:shelf",
+      "type": "object",
+      "data": {
+        "object_id": "HB02:shelf",
+        "description": "white adjacent work shelf",
+        "identity_status": "screened_continuity",
+        "granularity": "object_or_component",
+        "observed_snapshot_seconds": [
+          0,
+          1,
+          2,
+          3,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          46,
+          78,
+          79,
+          92,
+          96,
+          97,
+          98,
+          114
+        ],
+        "first_observed_pts": 0.0,
+        "last_observed_pts": 113.992418,
+        "relationships": [],
+        "description_history": []
+      }
+    },
+    {
+      "id": "HB02:orange_straps",
+      "type": "object",
+      "data": {
+        "object_id": "HB02:orange_straps",
+        "description": "orange folded straps on shelf",
+        "identity_status": "screened_continuity",
+        "granularity": "unresolved_group",
+        "observed_snapshot_seconds": [
+          0,
+          1,
+          2,
+          3,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          78,
+          79,
+          96,
+          97
+        ],
+        "first_observed_pts": 0.0,
+        "last_observed_pts": 96.984132,
+        "relationships": [],
+        "description_history": []
+      }
+    },
+    {
+      "id": "HB02:black_item",
+      "type": "object",
+      "data": {
+        "object_id": "HB02:black_item",
+        "description": "long black object on shelf",
+        "identity_status": "screened_continuity",
+        "granularity": "object_or_component",
+        "observed_snapshot_seconds": [
+          0,
+          1,
+          2,
+          3,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          78,
+          79,
+          96,
+          97
+        ],
+        "first_observed_pts": 0.0,
+        "last_observed_pts": 96.984132,
+        "relationships": [],
+        "description_history": []
+      }
+    },
+    {
+      "id": "HB02:loose_module",
+      "type": "object",
+      "data": {
+        "object_id": "HB02:loose_module",
+        "description": "small grey module held after interior work",
+        "identity_status": "provisional_not_merged_with_installed_modules",
+        "granularity": "object_or_component",
+        "observed_snapshot_seconds": [
+          34,
+          35,
+          36,
+          37,
+          38
+        ],
+        "first_observed_pts": 33.983025,
+        "last_observed_pts": 37.975108,
+        "relationships": [],
+        "description_history": []
+      }
+    },
+    {
+      "id": "HB02:toolchest",
+      "type": "object",
+      "data": {
+        "object_id": "HB02:toolchest",
+        "description": "red tool chest",
+        "identity_status": "screened_continuity",
+        "granularity": "object_or_component",
+        "observed_snapshot_seconds": [
+          0,
+          1,
+          2,
+          3,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          78,
+          79,
+          92,
+          93,
+          94,
+          95,
+          96,
+          97,
+          98
+        ],
+        "first_observed_pts": 0.0,
+        "last_observed_pts": 97.990539,
+        "relationships": [],
+        "description_history": []
+      }
+    },
+    {
+      "id": "HB02:drawer",
+      "type": "object",
+      "data": {
+        "object_id": "HB02:drawer",
+        "description": "top drawer of red tool chest",
+        "identity_status": "screened_continuity",
+        "granularity": "object_or_component",
+        "observed_snapshot_seconds": [
+          41,
+          42,
+          43,
+          44,
+          92,
+          93,
+          94,
+          95
+        ],
+        "first_observed_pts": 40.99433,
+        "last_observed_pts": 94.971317,
+        "relationships": [
+          {
+            "relation": "part_of",
+            "object_id": "HB02:toolchest",
+            "temporal_policy": "registry association; current containment/attachment is not inferred through handling"
+          }
+        ],
+        "description_history": []
+      }
+    },
+    {
+      "id": "HB02:wire_in_drawer",
+      "type": "object",
+      "data": {
+        "object_id": "HB02:wire_in_drawer",
+        "description": "blue insulated item/wire exposed in drawer",
+        "identity_status": "screened_continuity",
+        "granularity": "object_or_component",
+        "observed_snapshot_seconds": [
+          43,
+          44,
+          93,
+          94,
+          95
+        ],
+        "first_observed_pts": 42.973598,
+        "last_observed_pts": 94.971317,
+        "relationships": [
+          {
+            "relation": "part_of",
+            "object_id": "HB02:drawer",
+            "temporal_policy": "registry association; current containment/attachment is not inferred through handling"
+          }
+        ],
+        "description_history": []
+      }
+    },
+    {
+      "id": "HB02:yellow_post",
+      "type": "object",
+      "data": {
+        "object_id": "HB02:yellow_post",
+        "description": "yellow protective post beside shelf",
+        "identity_status": "screened_continuity",
+        "granularity": "object_or_component",
+        "observed_snapshot_seconds": [
+          0,
+          1,
+          2,
+          3,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          45,
+          46,
+          78,
+          79,
+          92,
+          93,
+          94,
+          95,
+          96,
+          97,
+          98,
+          114
+        ],
+        "first_observed_pts": 0.0,
+        "last_observed_pts": 113.992418,
+        "relationships": [],
+        "description_history": []
+      }
+    },
+    {
+      "id": "HB02:floor",
+      "type": "object",
+      "data": {
+        "object_id": "HB02:floor",
+        "description": "grey floor",
+        "identity_status": "screened_continuity",
+        "granularity": "object_or_component",
+        "observed_snapshot_seconds": [
+          0,
+          1,
+          2,
+          3,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          78,
+          79,
+          92,
+          93,
+          94,
+          95,
+          96,
+          97,
+          98,
+          114
+        ],
+        "first_observed_pts": 0.0,
+        "last_observed_pts": 113.992418,
+        "relationships": [],
+        "description_history": []
+      }
+    },
+    {
+      "id": "HB02:lab_frame",
+      "type": "object",
+      "data": {
+        "object_id": "HB02:lab_frame",
+        "description": "adjacent lab cage/machinery",
+        "identity_status": "screened_continuity",
+        "granularity": "unresolved_group",
+        "observed_snapshot_seconds": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          107,
+          108,
+          109,
+          110,
+          111,
+          112,
+          113,
+          114
+        ],
+        "first_observed_pts": 0.0,
+        "last_observed_pts": 113.992418,
+        "relationships": [],
+        "description_history": []
+      }
+    },
+    {
+      "id": "HB02:left_hand",
+      "type": "object",
+      "data": {
+        "object_id": "HB02:left_hand",
+        "description": "actor left hand",
+        "identity_status": "screened_continuity",
+        "granularity": "object_or_component",
+        "observed_snapshot_seconds": [
+          12,
+          13,
+          30,
+          31,
+          32,
+          33,
+          34,
+          41,
+          42,
+          43,
+          44,
+          49,
+          50,
+          51,
+          61,
+          62,
+          63,
+          64,
+          65,
+          71,
+          72,
+          76,
+          81,
+          82,
+          93,
+          94,
+          100,
+          101,
+          102,
+          112
+        ],
+        "first_observed_pts": 11.976249,
+        "last_observed_pts": 111.979603,
+        "relationships": [],
+        "description_history": []
+      }
+    },
+    {
+      "id": "HB02:right_hand",
+      "type": "object",
+      "data": {
+        "object_id": "HB02:right_hand",
+        "description": "actor right hand",
+        "identity_status": "screened_continuity",
+        "granularity": "object_or_component",
+        "observed_snapshot_seconds": [
+          10,
+          11,
+          12,
+          13,
+          15,
+          16,
+          17,
+          23,
+          24,
+          25,
+          26,
+          27,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          42,
+          43,
+          44,
+          48,
+          49,
+          50,
+          51,
+          57,
+          63,
+          64,
+          65,
+          66,
+          80,
+          81,
+          82,
+          84,
+          89,
+          90,
+          91,
+          95,
+          96,
+          97,
+          99,
+          100,
+          101,
+          102,
+          107,
+          108,
+          109,
+          110,
+          111,
+          112,
+          113
+        ],
+        "first_observed_pts": 9.996981,
+        "last_observed_pts": 112.98601,
+        "relationships": [],
+        "description_history": []
+      }
+    },
+    {
+      "id": "HB02:side_instructions",
+      "type": "object",
+      "data": {
+        "object_id": "HB02:side_instructions",
+        "description": "two illustrated instructions and QR label on cabinet side",
+        "identity_status": "screened_continuity",
+        "granularity": "unresolved_group",
+        "observed_snapshot_seconds": [
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77
+        ],
+        "first_observed_pts": 68.972458,
+        "last_observed_pts": 76.99017,
+        "relationships": [
+          {
+            "relation": "part_of",
+            "object_id": "HB02:cabinet",
+            "temporal_policy": "registry association; current containment/attachment is not inferred through handling"
+          }
+        ],
+        "description_history": []
+      }
+    },
+    {
+      "id": "HB02:beacon",
+      "type": "object",
+      "data": {
+        "object_id": "HB02:beacon",
+        "description": "red top beacon",
+        "identity_status": "screened_continuity",
+        "granularity": "object_or_component",
+        "observed_snapshot_seconds": [
+          70,
+          71,
+          72,
+          73,
+          74
+        ],
+        "first_observed_pts": 69.978865,
+        "last_observed_pts": 73.970948,
+        "relationships": [
+          {
+            "relation": "part_of",
+            "object_id": "HB02:cabinet",
+            "temporal_policy": "registry association; current containment/attachment is not inferred through handling"
+          }
+        ],
+        "description_history": []
+      }
+    },
+    {
+      "id": "HB02:blue_header",
+      "type": "object",
+      "data": {
+        "object_id": "HB02:blue_header",
+        "description": "blue overhead laboratory header",
+        "identity_status": "screened_continuity",
+        "granularity": "object_or_component",
+        "observed_snapshot_seconds": [
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78
+        ],
+        "first_observed_pts": 68.972458,
+        "last_observed_pts": 77.996578,
+        "relationships": [],
+        "description_history": []
+      }
+    },
+    {
+      "id": "HB02:orange_room_door",
+      "type": "object",
+      "data": {
+        "object_id": "HB02:orange_room_door",
+        "description": "orange room door",
+        "identity_status": "screened_continuity",
+        "granularity": "object_or_component",
+        "observed_snapshot_seconds": [
+          0,
+          1,
+          2,
+          3,
+          28,
+          79,
+          114
+        ],
+        "first_observed_pts": 0.0,
+        "last_observed_pts": 113.992418,
+        "relationships": [],
+        "description_history": []
+      }
+    },
+    {
+      "id": "HB02:spare_first",
+      "type": "object",
+      "data": {
+        "object_id": "HB02:spare_first",
+        "description": "small part returned from chest toward coil",
+        "identity_status": "provisional_chest_to_coil_part",
+        "granularity": "object_or_component",
+        "observed_snapshot_seconds": [
+          48,
+          49,
+          50,
+          51
+        ],
+        "first_observed_pts": 47.972089,
+        "last_observed_pts": 50.991311,
+        "relationships": [],
+        "description_history": []
+      }
+    },
+    {
+      "id": "HB02:module_second",
+      "type": "object",
+      "data": {
+        "object_id": "HB02:module_second",
+        "description": "small module removed in second opening",
+        "identity_status": "provisional_second_removal_instance",
+        "granularity": "object_or_component",
+        "observed_snapshot_seconds": [
+          90,
+          91,
+          92
+        ],
+        "first_observed_pts": 89.972826,
+        "last_observed_pts": 91.985641,
+        "relationships": [],
+        "description_history": []
+      }
+    },
+    {
+      "id": "HB02:spare_second",
+      "type": "object",
+      "data": {
+        "object_id": "HB02:spare_second",
+        "description": "small dark part held after second chest access",
+        "identity_status": "provisional_second_chest_to_coil_part",
+        "granularity": "object_or_component",
+        "observed_snapshot_seconds": [
+          99,
+          100,
+          101,
+          102
+        ],
+        "first_observed_pts": 98.996947,
+        "last_observed_pts": 101.982622,
+        "relationships": [],
+        "description_history": []
+      }
+    },
+    {
+      "id": "HB02:event:latch",
+      "type": "event",
+      "data": {
+        "key": "latch",
+        "start": 10,
+        "end": 16,
+        "description": "Operate latch and grasp main handle.",
+        "objects": [
+          "door",
+          "handle"
+        ]
+      }
+    },
+    {
+      "id": "HB02:event:main_open",
+      "type": "event",
+      "data": {
+        "key": "main_open",
+        "start": 17,
+        "end": 20,
+        "description": "Open main opaque door and expose installed copper component.",
+        "objects": [
+          "door",
+          "copper"
+        ]
+      }
+    },
+    {
+      "id": "HB02:event:interior_work",
+      "type": "event",
+      "data": {
+        "key": "interior_work",
+        "start": 21,
+        "end": 34,
+        "description": "Manipulate electrical hardware in bay.",
+        "objects": [
+          "copper",
+          "contactor",
+          "wiring"
+        ]
+      }
+    },
+    {
+      "id": "HB02:event:shelf_module",
+      "type": "event",
+      "data": {
+        "key": "shelf_module",
+        "start": 35,
+        "end": 38,
+        "description": "Carry a small module near separate shelf.",
+        "objects": [
+          "loose_module",
+          "shelf"
+        ]
+      }
+    },
+    {
+      "id": "HB02:event:toolchest_open",
+      "type": "event",
+      "data": {
+        "key": "toolchest_open",
+        "start": 39,
+        "end": 44,
+        "description": "Open tool-chest drawer; distinguish from cabinet opening.",
+        "objects": [
+          "toolchest",
+          "drawer",
+          "wire_in_drawer"
+        ]
+      }
+    },
+    {
+      "id": "HB02:event:interior_return",
+      "type": "event",
+      "data": {
+        "key": "interior_return",
+        "start": 46,
+        "end": 53,
+        "description": "Return to bay for further component handling.",
+        "objects": [
+          "contactor",
+          "wiring"
+        ]
+      }
+    },
+    {
+      "id": "HB02:event:main_close",
+      "type": "event",
+      "data": {
+        "key": "main_close",
+        "start": 54,
+        "end": 57,
+        "description": "Close main cabinet door.",
+        "objects": [
+          "door"
+        ]
+      }
+    },
+    {
+      "id": "HB02:event:latch_after_close",
+      "type": "event",
+      "data": {
+        "key": "latch_after_close",
+        "start": 58,
+        "end": 63,
+        "description": "External handle/latch handling after closure.",
+        "objects": [
+          "door",
+          "handle"
+        ]
+      }
+    },
+    {
+      "id": "HB02:event:approach",
+      "type": "event",
+      "data": {
+        "key": "approach",
+        "start": 0,
+        "end": 9,
+        "description": "Approach closed cabinet from adjacent shelf.",
+        "objects": [
+          "cabinet",
+          "shelf"
+        ]
+      }
+    },
+    {
+      "id": "HB02:event:side_panel",
+      "type": "event",
+      "data": {
+        "key": "side_panel",
+        "start": 64,
+        "end": 79,
+        "description": "Inspect exterior side instruction panel and QR label.",
+        "objects": [
+          "door",
+          "side_instructions",
+          "beacon"
+        ]
+      }
+    },
+    {
+      "id": "HB02:event:open_second",
+      "type": "event",
+      "data": {
+        "key": "open_second",
+        "start": 80,
+        "end": 85,
+        "description": "Reopen main access after closed interval; distinct event.",
+        "objects": [
+          "door"
+        ]
+      }
+    },
+    {
+      "id": "HB02:event:work_second",
+      "type": "event",
+      "data": {
+        "key": "work_second",
+        "start": 86,
+        "end": 91,
+        "description": "Handle installed coil-area component.",
+        "objects": [
+          "copper",
+          "module_second"
+        ]
+      }
+    },
+    {
+      "id": "HB02:event:chest_second",
+      "type": "event",
+      "data": {
+        "key": "chest_second",
+        "start": 92,
+        "end": 98,
+        "description": "Access red chest drawer again.",
+        "objects": [
+          "drawer",
+          "module_second"
+        ]
+      }
+    },
+    {
+      "id": "HB02:event:insert_second",
+      "type": "event",
+      "data": {
+        "key": "insert_second",
+        "start": 99,
+        "end": 105,
+        "description": "Return a small part to coil-area terminals. Identity with removed part remains unverified.",
+        "objects": [
+          "spare_second",
+          "copper"
+        ]
+      }
+    },
+    {
+      "id": "HB02:event:close_second",
+      "type": "event",
+      "data": {
+        "key": "close_second",
+        "start": 106,
+        "end": 114,
+        "description": "Close main cabinet and manipulate latch again.",
+        "objects": [
+          "door",
+          "handle"
+        ]
+      }
+    },
+    {
+      "id": "HB02:frame:0",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 0,
+        "actual_pts_seconds": 0.0
+      }
+    },
+    {
+      "id": "HB02:frame:1",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 1,
+        "actual_pts_seconds": 0.972861
+      }
+    },
+    {
+      "id": "HB02:frame:2",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 2,
+        "actual_pts_seconds": 1.979268
+      }
+    },
+    {
+      "id": "HB02:frame:3",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 3,
+        "actual_pts_seconds": 2.985675
+      }
+    },
+    {
+      "id": "HB02:frame:4",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 4,
+        "actual_pts_seconds": 3.992083
+      }
+    },
+    {
+      "id": "HB02:frame:5",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 5,
+        "actual_pts_seconds": 4.99849
+      }
+    },
+    {
+      "id": "HB02:frame:6",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 6,
+        "actual_pts_seconds": 5.971351
+      }
+    },
+    {
+      "id": "HB02:frame:7",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 7,
+        "actual_pts_seconds": 6.977758
+      }
+    },
+    {
+      "id": "HB02:frame:8",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 8,
+        "actual_pts_seconds": 7.984166
+      }
+    },
+    {
+      "id": "HB02:frame:9",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 9,
+        "actual_pts_seconds": 8.990573
+      }
+    },
+    {
+      "id": "HB02:frame:10",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 10,
+        "actual_pts_seconds": 9.996981
+      }
+    },
+    {
+      "id": "HB02:frame:11",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 11,
+        "actual_pts_seconds": 10.969841
+      }
+    },
+    {
+      "id": "HB02:frame:12",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 12,
+        "actual_pts_seconds": 11.976249
+      }
+    },
+    {
+      "id": "HB02:frame:13",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 13,
+        "actual_pts_seconds": 12.982656
+      }
+    },
+    {
+      "id": "HB02:frame:14",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 14,
+        "actual_pts_seconds": 13.989064
+      }
+    },
+    {
+      "id": "HB02:frame:15",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 15,
+        "actual_pts_seconds": 14.995471
+      }
+    },
+    {
+      "id": "HB02:frame:16",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 16,
+        "actual_pts_seconds": 15.968332
+      }
+    },
+    {
+      "id": "HB02:frame:17",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 17,
+        "actual_pts_seconds": 16.974739
+      }
+    },
+    {
+      "id": "HB02:frame:18",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 18,
+        "actual_pts_seconds": 17.981147
+      }
+    },
+    {
+      "id": "HB02:frame:19",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 19,
+        "actual_pts_seconds": 18.987554
+      }
+    },
+    {
+      "id": "HB02:frame:20",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 20,
+        "actual_pts_seconds": 19.993961
+      }
+    },
+    {
+      "id": "HB02:frame:21",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 21,
+        "actual_pts_seconds": 20.966822
+      }
+    },
+    {
+      "id": "HB02:frame:22",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 22,
+        "actual_pts_seconds": 21.973229
+      }
+    },
+    {
+      "id": "HB02:frame:23",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 23,
+        "actual_pts_seconds": 22.979637
+      }
+    },
+    {
+      "id": "HB02:frame:24",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 24,
+        "actual_pts_seconds": 23.986044
+      }
+    },
+    {
+      "id": "HB02:frame:25",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 25,
+        "actual_pts_seconds": 24.992452
+      }
+    },
+    {
+      "id": "HB02:frame:26",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 26,
+        "actual_pts_seconds": 25.998859
+      }
+    },
+    {
+      "id": "HB02:frame:27",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 27,
+        "actual_pts_seconds": 26.97172
+      }
+    },
+    {
+      "id": "HB02:frame:28",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 28,
+        "actual_pts_seconds": 27.978127
+      }
+    },
+    {
+      "id": "HB02:frame:29",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 29,
+        "actual_pts_seconds": 28.984535
+      }
+    },
+    {
+      "id": "HB02:frame:30",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 30,
+        "actual_pts_seconds": 29.990942
+      }
+    },
+    {
+      "id": "HB02:frame:31",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 31,
+        "actual_pts_seconds": 30.99735
+      }
+    },
+    {
+      "id": "HB02:frame:32",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 32,
+        "actual_pts_seconds": 31.97021
+      }
+    },
+    {
+      "id": "HB02:frame:33",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 33,
+        "actual_pts_seconds": 32.976618
+      }
+    },
+    {
+      "id": "HB02:frame:34",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 34,
+        "actual_pts_seconds": 33.983025
+      }
+    },
+    {
+      "id": "HB02:frame:35",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 35,
+        "actual_pts_seconds": 34.989432
+      }
+    },
+    {
+      "id": "HB02:frame:36",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 36,
+        "actual_pts_seconds": 35.99584
+      }
+    },
+    {
+      "id": "HB02:frame:37",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 37,
+        "actual_pts_seconds": 36.9687
+      }
+    },
+    {
+      "id": "HB02:frame:38",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 38,
+        "actual_pts_seconds": 37.975108
+      }
+    },
+    {
+      "id": "HB02:frame:39",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 39,
+        "actual_pts_seconds": 38.981515
+      }
+    },
+    {
+      "id": "HB02:frame:40",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 40,
+        "actual_pts_seconds": 39.987923
+      }
+    },
+    {
+      "id": "HB02:frame:41",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 41,
+        "actual_pts_seconds": 40.99433
+      }
+    },
+    {
+      "id": "HB02:frame:42",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 42,
+        "actual_pts_seconds": 41.967191
+      }
+    },
+    {
+      "id": "HB02:frame:43",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 43,
+        "actual_pts_seconds": 42.973598
+      }
+    },
+    {
+      "id": "HB02:frame:44",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 44,
+        "actual_pts_seconds": 43.980006
+      }
+    },
+    {
+      "id": "HB02:frame:45",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 45,
+        "actual_pts_seconds": 44.986413
+      }
+    },
+    {
+      "id": "HB02:frame:46",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 46,
+        "actual_pts_seconds": 45.992821
+      }
+    },
+    {
+      "id": "HB02:frame:47",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 47,
+        "actual_pts_seconds": 46.999228
+      }
+    },
+    {
+      "id": "HB02:frame:48",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 48,
+        "actual_pts_seconds": 47.972089
+      }
+    },
+    {
+      "id": "HB02:frame:49",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 49,
+        "actual_pts_seconds": 48.978496
+      }
+    },
+    {
+      "id": "HB02:frame:50",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 50,
+        "actual_pts_seconds": 49.984904
+      }
+    },
+    {
+      "id": "HB02:frame:51",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 51,
+        "actual_pts_seconds": 50.991311
+      }
+    },
+    {
+      "id": "HB02:frame:52",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 52,
+        "actual_pts_seconds": 51.997718
+      }
+    },
+    {
+      "id": "HB02:frame:53",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 53,
+        "actual_pts_seconds": 52.970579
+      }
+    },
+    {
+      "id": "HB02:frame:54",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 54,
+        "actual_pts_seconds": 53.976986
+      }
+    },
+    {
+      "id": "HB02:frame:55",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 55,
+        "actual_pts_seconds": 54.983394
+      }
+    },
+    {
+      "id": "HB02:frame:56",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 56,
+        "actual_pts_seconds": 55.989801
+      }
+    },
+    {
+      "id": "HB02:frame:57",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 57,
+        "actual_pts_seconds": 56.996209
+      }
+    },
+    {
+      "id": "HB02:frame:58",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 58,
+        "actual_pts_seconds": 57.969069
+      }
+    },
+    {
+      "id": "HB02:frame:59",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 59,
+        "actual_pts_seconds": 58.975477
+      }
+    },
+    {
+      "id": "HB02:frame:60",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 60,
+        "actual_pts_seconds": 59.981884
+      }
+    },
+    {
+      "id": "HB02:frame:61",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 61,
+        "actual_pts_seconds": 60.988292
+      }
+    },
+    {
+      "id": "HB02:frame:62",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 62,
+        "actual_pts_seconds": 61.994699
+      }
+    },
+    {
+      "id": "HB02:frame:63",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 63,
+        "actual_pts_seconds": 62.96756
+      }
+    },
+    {
+      "id": "HB02:frame:64",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 64,
+        "actual_pts_seconds": 63.973967
+      }
+    },
+    {
+      "id": "HB02:frame:65",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 65,
+        "actual_pts_seconds": 64.980375
+      }
+    },
+    {
+      "id": "HB02:frame:66",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 66,
+        "actual_pts_seconds": 65.986782
+      }
+    },
+    {
+      "id": "HB02:frame:67",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 67,
+        "actual_pts_seconds": 66.99319
+      }
+    },
+    {
+      "id": "HB02:frame:68",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 68,
+        "actual_pts_seconds": 67.999597
+      }
+    },
+    {
+      "id": "HB02:frame:69",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 69,
+        "actual_pts_seconds": 68.972458
+      }
+    },
+    {
+      "id": "HB02:frame:70",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 70,
+        "actual_pts_seconds": 69.978865
+      }
+    },
+    {
+      "id": "HB02:frame:71",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 71,
+        "actual_pts_seconds": 70.985272
+      }
+    },
+    {
+      "id": "HB02:frame:72",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 72,
+        "actual_pts_seconds": 71.99168
+      }
+    },
+    {
+      "id": "HB02:frame:73",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 73,
+        "actual_pts_seconds": 72.998087
+      }
+    },
+    {
+      "id": "HB02:frame:74",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 74,
+        "actual_pts_seconds": 73.970948
+      }
+    },
+    {
+      "id": "HB02:frame:75",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 75,
+        "actual_pts_seconds": 74.977355
+      }
+    },
+    {
+      "id": "HB02:frame:76",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 76,
+        "actual_pts_seconds": 75.983763
+      }
+    },
+    {
+      "id": "HB02:frame:77",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 77,
+        "actual_pts_seconds": 76.99017
+      }
+    },
+    {
+      "id": "HB02:frame:78",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 78,
+        "actual_pts_seconds": 77.996578
+      }
+    },
+    {
+      "id": "HB02:frame:79",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 79,
+        "actual_pts_seconds": 78.969438
+      }
+    },
+    {
+      "id": "HB02:frame:80",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 80,
+        "actual_pts_seconds": 79.975846
+      }
+    },
+    {
+      "id": "HB02:frame:81",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 81,
+        "actual_pts_seconds": 80.982253
+      }
+    },
+    {
+      "id": "HB02:frame:82",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 82,
+        "actual_pts_seconds": 81.988661
+      }
+    },
+    {
+      "id": "HB02:frame:83",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 83,
+        "actual_pts_seconds": 82.995068
+      }
+    },
+    {
+      "id": "HB02:frame:84",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 84,
+        "actual_pts_seconds": 83.967929
+      }
+    },
+    {
+      "id": "HB02:frame:85",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 85,
+        "actual_pts_seconds": 84.974336
+      }
+    },
+    {
+      "id": "HB02:frame:86",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 86,
+        "actual_pts_seconds": 85.980743
+      }
+    },
+    {
+      "id": "HB02:frame:87",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 87,
+        "actual_pts_seconds": 86.987151
+      }
+    },
+    {
+      "id": "HB02:frame:88",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 88,
+        "actual_pts_seconds": 87.993558
+      }
+    },
+    {
+      "id": "HB02:frame:89",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 89,
+        "actual_pts_seconds": 88.999966
+      }
+    },
+    {
+      "id": "HB02:frame:90",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 90,
+        "actual_pts_seconds": 89.972826
+      }
+    },
+    {
+      "id": "HB02:frame:91",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 91,
+        "actual_pts_seconds": 90.979234
+      }
+    },
+    {
+      "id": "HB02:frame:92",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 92,
+        "actual_pts_seconds": 91.985641
+      }
+    },
+    {
+      "id": "HB02:frame:93",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 93,
+        "actual_pts_seconds": 92.992049
+      }
+    },
+    {
+      "id": "HB02:frame:94",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 94,
+        "actual_pts_seconds": 93.998456
+      }
+    },
+    {
+      "id": "HB02:frame:95",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 95,
+        "actual_pts_seconds": 94.971317
+      }
+    },
+    {
+      "id": "HB02:frame:96",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 96,
+        "actual_pts_seconds": 95.977724
+      }
+    },
+    {
+      "id": "HB02:frame:97",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 97,
+        "actual_pts_seconds": 96.984132
+      }
+    },
+    {
+      "id": "HB02:frame:98",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 98,
+        "actual_pts_seconds": 97.990539
+      }
+    },
+    {
+      "id": "HB02:frame:99",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 99,
+        "actual_pts_seconds": 98.996947
+      }
+    },
+    {
+      "id": "HB02:frame:100",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 100,
+        "actual_pts_seconds": 99.969807
+      }
+    },
+    {
+      "id": "HB02:frame:101",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 101,
+        "actual_pts_seconds": 100.976215
+      }
+    },
+    {
+      "id": "HB02:frame:102",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 102,
+        "actual_pts_seconds": 101.982622
+      }
+    },
+    {
+      "id": "HB02:frame:103",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 103,
+        "actual_pts_seconds": 102.989029
+      }
+    },
+    {
+      "id": "HB02:frame:104",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 104,
+        "actual_pts_seconds": 103.995437
+      }
+    },
+    {
+      "id": "HB02:frame:105",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 105,
+        "actual_pts_seconds": 104.968297
+      }
+    },
+    {
+      "id": "HB02:frame:106",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 106,
+        "actual_pts_seconds": 105.974705
+      }
+    },
+    {
+      "id": "HB02:frame:107",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 107,
+        "actual_pts_seconds": 106.981112
+      }
+    },
+    {
+      "id": "HB02:frame:108",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 108,
+        "actual_pts_seconds": 107.98752
+      }
+    },
+    {
+      "id": "HB02:frame:109",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 109,
+        "actual_pts_seconds": 108.993927
+      }
+    },
+    {
+      "id": "HB02:frame:110",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 110,
+        "actual_pts_seconds": 109.966788
+      }
+    },
+    {
+      "id": "HB02:frame:111",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 111,
+        "actual_pts_seconds": 110.973195
+      }
+    },
+    {
+      "id": "HB02:frame:112",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 112,
+        "actual_pts_seconds": 111.979603
+      }
+    },
+    {
+      "id": "HB02:frame:113",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 113,
+        "actual_pts_seconds": 112.98601
+      }
+    },
+    {
+      "id": "HB02:frame:114",
+      "type": "observation",
+      "data": {
+        "requested_seconds": 114,
+        "actual_pts_seconds": 113.992418
+      }
+    },
+    {
+      "id": "HB02-R1:C1",
+      "type": "claim",
+      "claim_id": "HB02-R1:C1",
+      "role": "historical_revision",
+      "question": "At 15.968332 s, was the black cabinet main bay free of any copper-coloured coil component?",
+      "target_reference_time": 15.968332,
+      "question_semantics": "fixed_historical_time",
+      "object_ids": [
+        "HB02:cabinet",
+        "HB02:copper"
+      ],
+      "physical_truth_proposal": "NO",
+      "uncertainty_reason": null
+    },
+    {
+      "id": "HB02-R1:C2",
+      "type": "claim",
+      "claim_id": "HB02-R1:C2",
+      "role": "protected_history",
+      "question": "At 12.982656 s, was a yellow triangular electrical warning symbol visible on the cabinet front?",
+      "target_reference_time": 12.982656,
+      "question_semantics": "fixed_historical_time",
+      "object_ids": [
+        "HB02:warning"
+      ],
+      "physical_truth_proposal": null,
+      "uncertainty_reason": null
+    },
+    {
+      "id": "HB02-R1:C3",
+      "type": "claim",
+      "claim_id": "HB02-R1:C3",
+      "role": "protected_history",
+      "question": "At 15.968332 s, was the cabinet main access door already open?",
+      "target_reference_time": 15.968332,
+      "question_semantics": "fixed_historical_time",
+      "object_ids": [
+        "HB02:door"
+      ],
+      "physical_truth_proposal": null,
+      "uncertainty_reason": null
+    },
+    {
+      "id": "HB02-R1:C4",
+      "type": "claim",
+      "claim_id": "HB02-R1:C4",
+      "role": "preserved_uncertainty",
+      "question": "At 15.968332 s, were all internal components of that cabinet electrically de-energized?",
+      "target_reference_time": 15.968332,
+      "question_semantics": "fixed_historical_time",
+      "object_ids": [
+        "HB02:cabinet",
+        "HB02:wiring"
+      ],
+      "physical_truth_proposal": null,
+      "uncertainty_reason": "Warning signs, door position and visible modules do not establish de-energization."
+    },
+    {
+      "id": "HB02-R1:C5",
+      "type": "claim",
+      "claim_id": "HB02-R1:C5",
+      "role": "current_state",
+      "question": "At the latest observed capture time, is the main cabinet access door open?",
+      "target_reference_time": null,
+      "question_semantics": "current_time_changes",
+      "object_ids": [
+        "HB02:door"
+      ],
+      "physical_truth_proposal": null,
+      "uncertainty_reason": null
+    },
+    {
+      "id": "HB02-R1:historical_reference",
+      "type": "fixed_historical_reference",
+      "source_seconds": 15.968332
+    },
+    {
+      "id": "HB02-R1:reveal",
+      "type": "later_exposure_observation",
+      "source_seconds": 18.987554
+    }
+  ],
+  "edges": [
+    {
+      "source": "HB02:event:latch",
+      "target": "HB02:door",
+      "relation": "involves"
+    },
+    {
+      "source": "HB02:event:latch",
+      "target": "HB02:handle",
+      "relation": "involves"
+    },
+    {
+      "source": "HB02:event:main_open",
+      "target": "HB02:door",
+      "relation": "involves"
+    },
+    {
+      "source": "HB02:event:main_open",
+      "target": "HB02:copper",
+      "relation": "involves"
+    },
+    {
+      "source": "HB02:event:interior_work",
+      "target": "HB02:copper",
+      "relation": "involves"
+    },
+    {
+      "source": "HB02:event:interior_work",
+      "target": "HB02:contactor",
+      "relation": "involves"
+    },
+    {
+      "source": "HB02:event:interior_work",
+      "target": "HB02:wiring",
+      "relation": "involves"
+    },
+    {
+      "source": "HB02:event:shelf_module",
+      "target": "HB02:loose_module",
+      "relation": "involves"
+    },
+    {
+      "source": "HB02:event:shelf_module",
+      "target": "HB02:shelf",
+      "relation": "involves"
+    },
+    {
+      "source": "HB02:event:toolchest_open",
+      "target": "HB02:toolchest",
+      "relation": "involves"
+    },
+    {
+      "source": "HB02:event:toolchest_open",
+      "target": "HB02:drawer",
+      "relation": "involves"
+    },
+    {
+      "source": "HB02:event:toolchest_open",
+      "target": "HB02:wire_in_drawer",
+      "relation": "involves"
+    },
+    {
+      "source": "HB02:event:interior_return",
+      "target": "HB02:contactor",
+      "relation": "involves"
+    },
+    {
+      "source": "HB02:event:interior_return",
+      "target": "HB02:wiring",
+      "relation": "involves"
+    },
+    {
+      "source": "HB02:event:main_close",
+      "target": "HB02:door",
+      "relation": "involves"
+    },
+    {
+      "source": "HB02:event:latch_after_close",
+      "target": "HB02:door",
+      "relation": "involves"
+    },
+    {
+      "source": "HB02:event:latch_after_close",
+      "target": "HB02:handle",
+      "relation": "involves"
+    },
+    {
+      "source": "HB02:event:approach",
+      "target": "HB02:cabinet",
+      "relation": "involves"
+    },
+    {
+      "source": "HB02:event:approach",
+      "target": "HB02:shelf",
+      "relation": "involves"
+    },
+    {
+      "source": "HB02:event:side_panel",
+      "target": "HB02:door",
+      "relation": "involves"
+    },
+    {
+      "source": "HB02:event:side_panel",
+      "target": "HB02:side_instructions",
+      "relation": "involves"
+    },
+    {
+      "source": "HB02:event:side_panel",
+      "target": "HB02:beacon",
+      "relation": "involves"
+    },
+    {
+      "source": "HB02:event:open_second",
+      "target": "HB02:door",
+      "relation": "involves"
+    },
+    {
+      "source": "HB02:event:work_second",
+      "target": "HB02:copper",
+      "relation": "involves"
+    },
+    {
+      "source": "HB02:event:work_second",
+      "target": "HB02:module_second",
+      "relation": "involves"
+    },
+    {
+      "source": "HB02:event:chest_second",
+      "target": "HB02:drawer",
+      "relation": "involves"
+    },
+    {
+      "source": "HB02:event:chest_second",
+      "target": "HB02:module_second",
+      "relation": "involves"
+    },
+    {
+      "source": "HB02:event:insert_second",
+      "target": "HB02:spare_second",
+      "relation": "involves"
+    },
+    {
+      "source": "HB02:event:insert_second",
+      "target": "HB02:copper",
+      "relation": "involves"
+    },
+    {
+      "source": "HB02:event:close_second",
+      "target": "HB02:door",
+      "relation": "involves"
+    },
+    {
+      "source": "HB02:event:close_second",
+      "target": "HB02:handle",
+      "relation": "involves"
+    },
+    {
+      "source": "HB02:frame:0",
+      "target": "HB02:floor",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:0",
+      "target": "HB02:toolchest",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:0",
+      "target": "HB02:orange_room_door",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:0",
+      "target": "HB02:black_item",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:0",
+      "target": "HB02:shelf",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:0",
+      "target": "HB02:lab_frame",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:0",
+      "target": "HB02:yellow_post",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:0",
+      "target": "HB02:orange_straps",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:0",
+      "target": "HB02:event:approach",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB02:frame:1",
+      "target": "HB02:floor",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:1",
+      "target": "HB02:toolchest",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:1",
+      "target": "HB02:orange_room_door",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:1",
+      "target": "HB02:black_item",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:1",
+      "target": "HB02:shelf",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:1",
+      "target": "HB02:lab_frame",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:1",
+      "target": "HB02:yellow_post",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:1",
+      "target": "HB02:orange_straps",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:1",
+      "target": "HB02:event:approach",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB02:frame:2",
+      "target": "HB02:floor",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:2",
+      "target": "HB02:toolchest",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:2",
+      "target": "HB02:orange_room_door",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:2",
+      "target": "HB02:black_item",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:2",
+      "target": "HB02:shelf",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:2",
+      "target": "HB02:lab_frame",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:2",
+      "target": "HB02:yellow_post",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:2",
+      "target": "HB02:orange_straps",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:2",
+      "target": "HB02:event:approach",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB02:frame:3",
+      "target": "HB02:floor",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:3",
+      "target": "HB02:toolchest",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:3",
+      "target": "HB02:orange_room_door",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:3",
+      "target": "HB02:black_item",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:3",
+      "target": "HB02:shelf",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:3",
+      "target": "HB02:lab_frame",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:3",
+      "target": "HB02:yellow_post",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:3",
+      "target": "HB02:door",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:3",
+      "target": "HB02:orange_straps",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:3",
+      "target": "HB02:cabinet",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:3",
+      "target": "HB02:event:approach",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB02:frame:4",
+      "target": "HB02:handle",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:4",
+      "target": "HB02:caution",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:4",
+      "target": "HB02:lab_frame",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:4",
+      "target": "HB02:door",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:4",
+      "target": "HB02:warning",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:4",
+      "target": "HB02:cabinet",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:4",
+      "target": "HB02:event:approach",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB02:frame:5",
+      "target": "HB02:handle",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:5",
+      "target": "HB02:caution",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:5",
+      "target": "HB02:lab_frame",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:5",
+      "target": "HB02:door",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:5",
+      "target": "HB02:warning",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:5",
+      "target": "HB02:cabinet",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:5",
+      "target": "HB02:event:approach",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB02:frame:6",
+      "target": "HB02:handle",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:6",
+      "target": "HB02:caution",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:6",
+      "target": "HB02:lab_frame",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:6",
+      "target": "HB02:door",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:6",
+      "target": "HB02:warning",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:6",
+      "target": "HB02:cabinet",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:6",
+      "target": "HB02:event:approach",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB02:frame:7",
+      "target": "HB02:handle",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:7",
+      "target": "HB02:caution",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:7",
+      "target": "HB02:lab_frame",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:7",
+      "target": "HB02:door",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:7",
+      "target": "HB02:warning",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:7",
+      "target": "HB02:cabinet",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:7",
+      "target": "HB02:event:approach",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB02:frame:8",
+      "target": "HB02:handle",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:8",
+      "target": "HB02:caution",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:8",
+      "target": "HB02:lab_frame",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:8",
+      "target": "HB02:door",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:8",
+      "target": "HB02:warning",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:8",
+      "target": "HB02:cabinet",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:8",
+      "target": "HB02:event:approach",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB02:frame:9",
+      "target": "HB02:handle",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:9",
+      "target": "HB02:caution",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:9",
+      "target": "HB02:lab_frame",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:9",
+      "target": "HB02:door",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:9",
+      "target": "HB02:warning",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:9",
+      "target": "HB02:cabinet",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:9",
+      "target": "HB02:event:approach",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB02:frame:10",
+      "target": "HB02:handle",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:10",
+      "target": "HB02:right_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:10",
+      "target": "HB02:lab_frame",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:10",
+      "target": "HB02:door",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:10",
+      "target": "HB02:warning",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:10",
+      "target": "HB02:cabinet",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:10",
+      "target": "HB02:event:latch",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB02:frame:11",
+      "target": "HB02:handle",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:11",
+      "target": "HB02:right_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:11",
+      "target": "HB02:lab_frame",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:11",
+      "target": "HB02:door",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:11",
+      "target": "HB02:warning",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:11",
+      "target": "HB02:cabinet",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:11",
+      "target": "HB02:event:latch",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB02:frame:12",
+      "target": "HB02:handle",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:12",
+      "target": "HB02:right_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:12",
+      "target": "HB02:lab_frame",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:12",
+      "target": "HB02:left_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:12",
+      "target": "HB02:door",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:12",
+      "target": "HB02:warning",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:12",
+      "target": "HB02:cabinet",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:12",
+      "target": "HB02:event:latch",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB02:frame:13",
+      "target": "HB02:handle",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:13",
+      "target": "HB02:right_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:13",
+      "target": "HB02:lab_frame",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:13",
+      "target": "HB02:left_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:13",
+      "target": "HB02:door",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:13",
+      "target": "HB02:warning",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:13",
+      "target": "HB02:cabinet",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:13",
+      "target": "HB02:event:latch",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB02:frame:14",
+      "target": "HB02:handle",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:14",
+      "target": "HB02:caution",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:14",
+      "target": "HB02:lab_frame",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:14",
+      "target": "HB02:door",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:14",
+      "target": "HB02:warning",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:14",
+      "target": "HB02:cabinet",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:14",
+      "target": "HB02:event:latch",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB02:frame:15",
+      "target": "HB02:handle",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:15",
+      "target": "HB02:right_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:15",
+      "target": "HB02:caution",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:15",
+      "target": "HB02:lab_frame",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:15",
+      "target": "HB02:door",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:15",
+      "target": "HB02:warning",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:15",
+      "target": "HB02:cabinet",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:15",
+      "target": "HB02:event:latch",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB02:frame:16",
+      "target": "HB02:handle",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:16",
+      "target": "HB02:right_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:16",
+      "target": "HB02:caution",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:16",
+      "target": "HB02:lab_frame",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:16",
+      "target": "HB02:door",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:16",
+      "target": "HB02:warning",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:16",
+      "target": "HB02:cabinet",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:16",
+      "target": "HB02:event:latch",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB02:frame:17",
+      "target": "HB02:wiring",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:17",
+      "target": "HB02:handle",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:17",
+      "target": "HB02:contactor",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:17",
+      "target": "HB02:breaker_right",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:17",
+      "target": "HB02:guard",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:17",
+      "target": "HB02:duct",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:17",
+      "target": "HB02:right_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:17",
+      "target": "HB02:copper",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:17",
+      "target": "HB02:door",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:17",
+      "target": "HB02:breaker_left",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:17",
+      "target": "HB02:cabinet",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:17",
+      "target": "HB02:event:main_open",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB02:frame:18",
+      "target": "HB02:wiring",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:18",
+      "target": "HB02:contactor",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:18",
+      "target": "HB02:breaker_right",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:18",
+      "target": "HB02:guard",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:18",
+      "target": "HB02:duct",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:18",
+      "target": "HB02:breaker_left",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:18",
+      "target": "HB02:copper",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:18",
+      "target": "HB02:door",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:18",
+      "target": "HB02:cabinet",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:18",
+      "target": "HB02:event:main_open",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB02:frame:19",
+      "target": "HB02:wiring",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:19",
+      "target": "HB02:contactor",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:19",
+      "target": "HB02:breaker_right",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:19",
+      "target": "HB02:guard",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:19",
+      "target": "HB02:duct",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:19",
+      "target": "HB02:breaker_left",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:19",
+      "target": "HB02:copper",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:19",
+      "target": "HB02:cabinet",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:19",
+      "target": "HB02:event:main_open",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB02:frame:20",
+      "target": "HB02:wiring",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:20",
+      "target": "HB02:contactor",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:20",
+      "target": "HB02:breaker_right",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:20",
+      "target": "HB02:guard",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:20",
+      "target": "HB02:duct",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:20",
+      "target": "HB02:breaker_left",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:20",
+      "target": "HB02:copper",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:20",
+      "target": "HB02:cabinet",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:20",
+      "target": "HB02:event:main_open",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB02:frame:21",
+      "target": "HB02:wiring",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:21",
+      "target": "HB02:contactor",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:21",
+      "target": "HB02:breaker_right",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:21",
+      "target": "HB02:guard",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:21",
+      "target": "HB02:duct",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:21",
+      "target": "HB02:breaker_left",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:21",
+      "target": "HB02:copper",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:21",
+      "target": "HB02:cabinet",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:21",
+      "target": "HB02:event:interior_work",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB02:frame:22",
+      "target": "HB02:wiring",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:22",
+      "target": "HB02:contactor",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:22",
+      "target": "HB02:breaker_right",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:22",
+      "target": "HB02:guard",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:22",
+      "target": "HB02:duct",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:22",
+      "target": "HB02:breaker_left",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:22",
+      "target": "HB02:copper",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:22",
+      "target": "HB02:cabinet",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:22",
+      "target": "HB02:event:interior_work",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB02:frame:23",
+      "target": "HB02:wiring",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:23",
+      "target": "HB02:contactor",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:23",
+      "target": "HB02:breaker_right",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:23",
+      "target": "HB02:guard",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:23",
+      "target": "HB02:duct",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:23",
+      "target": "HB02:right_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:23",
+      "target": "HB02:breaker_left",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:23",
+      "target": "HB02:copper",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:23",
+      "target": "HB02:cabinet",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:23",
+      "target": "HB02:event:interior_work",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB02:frame:24",
+      "target": "HB02:wiring",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:24",
+      "target": "HB02:contactor",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:24",
+      "target": "HB02:breaker_right",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:24",
+      "target": "HB02:guard",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:24",
+      "target": "HB02:duct",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:24",
+      "target": "HB02:right_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:24",
+      "target": "HB02:breaker_left",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:24",
+      "target": "HB02:copper",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:24",
+      "target": "HB02:cabinet",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:24",
+      "target": "HB02:event:interior_work",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB02:frame:25",
+      "target": "HB02:wiring",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:25",
+      "target": "HB02:contactor",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:25",
+      "target": "HB02:breaker_right",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:25",
+      "target": "HB02:guard",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:25",
+      "target": "HB02:duct",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:25",
+      "target": "HB02:right_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:25",
+      "target": "HB02:breaker_left",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:25",
+      "target": "HB02:copper",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:25",
+      "target": "HB02:cabinet",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:25",
+      "target": "HB02:event:interior_work",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB02:frame:26",
+      "target": "HB02:wiring",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:26",
+      "target": "HB02:contactor",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:26",
+      "target": "HB02:breaker_right",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:26",
+      "target": "HB02:guard",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:26",
+      "target": "HB02:duct",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:26",
+      "target": "HB02:right_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:26",
+      "target": "HB02:breaker_left",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:26",
+      "target": "HB02:copper",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:26",
+      "target": "HB02:cabinet",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:26",
+      "target": "HB02:event:interior_work",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB02:frame:27",
+      "target": "HB02:wiring",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:27",
+      "target": "HB02:contactor",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:27",
+      "target": "HB02:breaker_right",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:27",
+      "target": "HB02:guard",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:27",
+      "target": "HB02:duct",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:27",
+      "target": "HB02:right_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:27",
+      "target": "HB02:breaker_left",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:27",
+      "target": "HB02:copper",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:27",
+      "target": "HB02:cabinet",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:27",
+      "target": "HB02:event:interior_work",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB02:frame:28",
+      "target": "HB02:wiring",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:28",
+      "target": "HB02:guard",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:28",
+      "target": "HB02:contactor",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:28",
+      "target": "HB02:copper",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:28",
+      "target": "HB02:orange_room_door",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:28",
+      "target": "HB02:cabinet",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:28",
+      "target": "HB02:event:interior_work",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB02:frame:29",
+      "target": "HB02:wiring",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:29",
+      "target": "HB02:guard",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:29",
+      "target": "HB02:contactor",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:29",
+      "target": "HB02:right_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:29",
+      "target": "HB02:copper",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:29",
+      "target": "HB02:cabinet",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:29",
+      "target": "HB02:event:interior_work",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB02:frame:30",
+      "target": "HB02:wiring",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:30",
+      "target": "HB02:guard",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:30",
+      "target": "HB02:contactor",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:30",
+      "target": "HB02:right_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:30",
+      "target": "HB02:left_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:30",
+      "target": "HB02:copper",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:30",
+      "target": "HB02:cabinet",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:30",
+      "target": "HB02:event:interior_work",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB02:frame:31",
+      "target": "HB02:wiring",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:31",
+      "target": "HB02:guard",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:31",
+      "target": "HB02:contactor",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:31",
+      "target": "HB02:right_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:31",
+      "target": "HB02:left_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:31",
+      "target": "HB02:copper",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:31",
+      "target": "HB02:cabinet",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:31",
+      "target": "HB02:event:interior_work",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB02:frame:32",
+      "target": "HB02:wiring",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:32",
+      "target": "HB02:guard",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:32",
+      "target": "HB02:contactor",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:32",
+      "target": "HB02:right_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:32",
+      "target": "HB02:left_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:32",
+      "target": "HB02:copper",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:32",
+      "target": "HB02:cabinet",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:32",
+      "target": "HB02:event:interior_work",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB02:frame:33",
+      "target": "HB02:wiring",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:33",
+      "target": "HB02:guard",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:33",
+      "target": "HB02:contactor",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:33",
+      "target": "HB02:right_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:33",
+      "target": "HB02:left_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:33",
+      "target": "HB02:copper",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:33",
+      "target": "HB02:cabinet",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:33",
+      "target": "HB02:event:interior_work",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB02:frame:34",
+      "target": "HB02:wiring",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:34",
+      "target": "HB02:contactor",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:34",
+      "target": "HB02:breaker_right",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:34",
+      "target": "HB02:guard",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:34",
+      "target": "HB02:duct",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:34",
+      "target": "HB02:right_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:34",
+      "target": "HB02:left_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:34",
+      "target": "HB02:breaker_left",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:34",
+      "target": "HB02:copper",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:34",
+      "target": "HB02:loose_module",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:34",
+      "target": "HB02:cabinet",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:34",
+      "target": "HB02:event:interior_work",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB02:frame:35",
+      "target": "HB02:black_item",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:35",
+      "target": "HB02:shelf",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:35",
+      "target": "HB02:right_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:35",
+      "target": "HB02:yellow_post",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:35",
+      "target": "HB02:loose_module",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:35",
+      "target": "HB02:orange_straps",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:35",
+      "target": "HB02:event:shelf_module",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB02:frame:36",
+      "target": "HB02:black_item",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:36",
+      "target": "HB02:shelf",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:36",
+      "target": "HB02:right_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:36",
+      "target": "HB02:yellow_post",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:36",
+      "target": "HB02:loose_module",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:36",
+      "target": "HB02:orange_straps",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:36",
+      "target": "HB02:event:shelf_module",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB02:frame:37",
+      "target": "HB02:black_item",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:37",
+      "target": "HB02:shelf",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:37",
+      "target": "HB02:right_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:37",
+      "target": "HB02:yellow_post",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:37",
+      "target": "HB02:loose_module",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:37",
+      "target": "HB02:orange_straps",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:37",
+      "target": "HB02:event:shelf_module",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB02:frame:38",
+      "target": "HB02:black_item",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:38",
+      "target": "HB02:shelf",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:38",
+      "target": "HB02:right_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:38",
+      "target": "HB02:yellow_post",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:38",
+      "target": "HB02:loose_module",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:38",
+      "target": "HB02:orange_straps",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:38",
+      "target": "HB02:event:shelf_module",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB02:frame:39",
+      "target": "HB02:floor",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:39",
+      "target": "HB02:toolchest",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:39",
+      "target": "HB02:black_item",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:39",
+      "target": "HB02:shelf",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:39",
+      "target": "HB02:yellow_post",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:39",
+      "target": "HB02:orange_straps",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:39",
+      "target": "HB02:event:toolchest_open",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB02:frame:40",
+      "target": "HB02:floor",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:40",
+      "target": "HB02:toolchest",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:40",
+      "target": "HB02:black_item",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:40",
+      "target": "HB02:shelf",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:40",
+      "target": "HB02:yellow_post",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:40",
+      "target": "HB02:orange_straps",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:40",
+      "target": "HB02:event:toolchest_open",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB02:frame:41",
+      "target": "HB02:drawer",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:41",
+      "target": "HB02:floor",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:41",
+      "target": "HB02:left_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:41",
+      "target": "HB02:toolchest",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:41",
+      "target": "HB02:event:toolchest_open",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB02:frame:42",
+      "target": "HB02:drawer",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:42",
+      "target": "HB02:floor",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:42",
+      "target": "HB02:toolchest",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:42",
+      "target": "HB02:right_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:42",
+      "target": "HB02:left_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:42",
+      "target": "HB02:event:toolchest_open",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB02:frame:43",
+      "target": "HB02:drawer",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:43",
+      "target": "HB02:wire_in_drawer",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:43",
+      "target": "HB02:floor",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:43",
+      "target": "HB02:toolchest",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:43",
+      "target": "HB02:right_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:43",
+      "target": "HB02:left_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:43",
+      "target": "HB02:event:toolchest_open",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB02:frame:44",
+      "target": "HB02:drawer",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:44",
+      "target": "HB02:wire_in_drawer",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:44",
+      "target": "HB02:floor",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:44",
+      "target": "HB02:toolchest",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:44",
+      "target": "HB02:right_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:44",
+      "target": "HB02:left_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:44",
+      "target": "HB02:event:toolchest_open",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB02:frame:45",
+      "target": "HB02:floor",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:45",
+      "target": "HB02:yellow_post",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:45",
+      "target": "HB02:toolchest",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:46",
+      "target": "HB02:yellow_post",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:46",
+      "target": "HB02:shelf",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:46",
+      "target": "HB02:cabinet",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:46",
+      "target": "HB02:event:interior_return",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB02:frame:47",
+      "target": "HB02:wiring",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:47",
+      "target": "HB02:contactor",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:47",
+      "target": "HB02:breaker_right",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:47",
+      "target": "HB02:guard",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:47",
+      "target": "HB02:duct",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:47",
+      "target": "HB02:breaker_left",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:47",
+      "target": "HB02:copper",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:47",
+      "target": "HB02:cabinet",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:47",
+      "target": "HB02:event:interior_return",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB02:frame:48",
+      "target": "HB02:wiring",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:48",
+      "target": "HB02:spare_first",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:48",
+      "target": "HB02:contactor",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:48",
+      "target": "HB02:breaker_right",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:48",
+      "target": "HB02:guard",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:48",
+      "target": "HB02:duct",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:48",
+      "target": "HB02:right_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:48",
+      "target": "HB02:breaker_left",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:48",
+      "target": "HB02:copper",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:48",
+      "target": "HB02:cabinet",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:48",
+      "target": "HB02:event:interior_return",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB02:frame:49",
+      "target": "HB02:wiring",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:49",
+      "target": "HB02:spare_first",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:49",
+      "target": "HB02:contactor",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:49",
+      "target": "HB02:breaker_right",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:49",
+      "target": "HB02:guard",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:49",
+      "target": "HB02:duct",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:49",
+      "target": "HB02:right_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:49",
+      "target": "HB02:left_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:49",
+      "target": "HB02:breaker_left",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:49",
+      "target": "HB02:copper",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:49",
+      "target": "HB02:cabinet",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:49",
+      "target": "HB02:event:interior_return",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB02:frame:50",
+      "target": "HB02:wiring",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:50",
+      "target": "HB02:spare_first",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:50",
+      "target": "HB02:contactor",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:50",
+      "target": "HB02:breaker_right",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:50",
+      "target": "HB02:guard",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:50",
+      "target": "HB02:duct",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:50",
+      "target": "HB02:right_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:50",
+      "target": "HB02:left_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:50",
+      "target": "HB02:breaker_left",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:50",
+      "target": "HB02:copper",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:50",
+      "target": "HB02:cabinet",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:50",
+      "target": "HB02:event:interior_return",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB02:frame:51",
+      "target": "HB02:wiring",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:51",
+      "target": "HB02:spare_first",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:51",
+      "target": "HB02:contactor",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:51",
+      "target": "HB02:breaker_right",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:51",
+      "target": "HB02:guard",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:51",
+      "target": "HB02:duct",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:51",
+      "target": "HB02:right_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:51",
+      "target": "HB02:left_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:51",
+      "target": "HB02:breaker_left",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:51",
+      "target": "HB02:copper",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:51",
+      "target": "HB02:cabinet",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:51",
+      "target": "HB02:event:interior_return",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB02:frame:52",
+      "target": "HB02:wiring",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:52",
+      "target": "HB02:contactor",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:52",
+      "target": "HB02:breaker_right",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:52",
+      "target": "HB02:guard",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:52",
+      "target": "HB02:duct",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:52",
+      "target": "HB02:breaker_left",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:52",
+      "target": "HB02:copper",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:52",
+      "target": "HB02:cabinet",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:52",
+      "target": "HB02:event:interior_return",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB02:frame:53",
+      "target": "HB02:wiring",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:53",
+      "target": "HB02:contactor",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:53",
+      "target": "HB02:breaker_right",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:53",
+      "target": "HB02:guard",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:53",
+      "target": "HB02:duct",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:53",
+      "target": "HB02:breaker_left",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:53",
+      "target": "HB02:copper",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:53",
+      "target": "HB02:cabinet",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:53",
+      "target": "HB02:event:interior_return",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB02:frame:54",
+      "target": "HB02:door",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:54",
+      "target": "HB02:cabinet",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:54",
+      "target": "HB02:event:main_close",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB02:frame:55",
+      "target": "HB02:door",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:55",
+      "target": "HB02:cabinet",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:55",
+      "target": "HB02:lab_frame",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:55",
+      "target": "HB02:event:main_close",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB02:frame:56",
+      "target": "HB02:handle",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:56",
+      "target": "HB02:caution",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:56",
+      "target": "HB02:lab_frame",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:56",
+      "target": "HB02:door",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:56",
+      "target": "HB02:warning",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:56",
+      "target": "HB02:cabinet",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:56",
+      "target": "HB02:event:main_close",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB02:frame:57",
+      "target": "HB02:handle",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:57",
+      "target": "HB02:right_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:57",
+      "target": "HB02:caution",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:57",
+      "target": "HB02:lab_frame",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:57",
+      "target": "HB02:door",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:57",
+      "target": "HB02:warning",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:57",
+      "target": "HB02:cabinet",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:57",
+      "target": "HB02:event:main_close",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB02:frame:58",
+      "target": "HB02:handle",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:58",
+      "target": "HB02:caution",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:58",
+      "target": "HB02:lab_frame",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:58",
+      "target": "HB02:door",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:58",
+      "target": "HB02:warning",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:58",
+      "target": "HB02:cabinet",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:58",
+      "target": "HB02:event:latch_after_close",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB02:frame:59",
+      "target": "HB02:handle",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:59",
+      "target": "HB02:caution",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:59",
+      "target": "HB02:lab_frame",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:59",
+      "target": "HB02:door",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:59",
+      "target": "HB02:warning",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:59",
+      "target": "HB02:cabinet",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:59",
+      "target": "HB02:event:latch_after_close",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB02:frame:60",
+      "target": "HB02:handle",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:60",
+      "target": "HB02:caution",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:60",
+      "target": "HB02:lab_frame",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:60",
+      "target": "HB02:door",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:60",
+      "target": "HB02:warning",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:60",
+      "target": "HB02:cabinet",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:60",
+      "target": "HB02:event:latch_after_close",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB02:frame:61",
+      "target": "HB02:handle",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:61",
+      "target": "HB02:caution",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:61",
+      "target": "HB02:lab_frame",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:61",
+      "target": "HB02:left_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:61",
+      "target": "HB02:door",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:61",
+      "target": "HB02:warning",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:61",
+      "target": "HB02:cabinet",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:61",
+      "target": "HB02:event:latch_after_close",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB02:frame:62",
+      "target": "HB02:handle",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:62",
+      "target": "HB02:caution",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:62",
+      "target": "HB02:lab_frame",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:62",
+      "target": "HB02:left_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:62",
+      "target": "HB02:door",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:62",
+      "target": "HB02:warning",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:62",
+      "target": "HB02:cabinet",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:62",
+      "target": "HB02:event:latch_after_close",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB02:frame:63",
+      "target": "HB02:handle",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:63",
+      "target": "HB02:right_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:63",
+      "target": "HB02:caution",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:63",
+      "target": "HB02:lab_frame",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:63",
+      "target": "HB02:left_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:63",
+      "target": "HB02:door",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:63",
+      "target": "HB02:warning",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:63",
+      "target": "HB02:cabinet",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:63",
+      "target": "HB02:event:latch_after_close",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB02:frame:64",
+      "target": "HB02:handle",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:64",
+      "target": "HB02:right_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:64",
+      "target": "HB02:caution",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:64",
+      "target": "HB02:lab_frame",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:64",
+      "target": "HB02:left_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:64",
+      "target": "HB02:door",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:64",
+      "target": "HB02:warning",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:64",
+      "target": "HB02:cabinet",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:64",
+      "target": "HB02:event:side_panel",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB02:frame:65",
+      "target": "HB02:handle",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:65",
+      "target": "HB02:right_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:65",
+      "target": "HB02:caution",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:65",
+      "target": "HB02:lab_frame",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:65",
+      "target": "HB02:left_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:65",
+      "target": "HB02:door",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:65",
+      "target": "HB02:warning",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:65",
+      "target": "HB02:cabinet",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:65",
+      "target": "HB02:event:side_panel",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB02:frame:66",
+      "target": "HB02:handle",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:66",
+      "target": "HB02:right_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:66",
+      "target": "HB02:caution",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:66",
+      "target": "HB02:lab_frame",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:66",
+      "target": "HB02:door",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:66",
+      "target": "HB02:warning",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:66",
+      "target": "HB02:cabinet",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:66",
+      "target": "HB02:event:side_panel",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB02:frame:67",
+      "target": "HB02:handle",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:67",
+      "target": "HB02:caution",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:67",
+      "target": "HB02:lab_frame",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:67",
+      "target": "HB02:door",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:67",
+      "target": "HB02:warning",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:67",
+      "target": "HB02:cabinet",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:67",
+      "target": "HB02:event:side_panel",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB02:frame:68",
+      "target": "HB02:handle",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:68",
+      "target": "HB02:caution",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:68",
+      "target": "HB02:lab_frame",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:68",
+      "target": "HB02:door",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:68",
+      "target": "HB02:warning",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:68",
+      "target": "HB02:cabinet",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:68",
+      "target": "HB02:event:side_panel",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB02:frame:69",
+      "target": "HB02:blue_header",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:69",
+      "target": "HB02:side_instructions",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:69",
+      "target": "HB02:door",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:69",
+      "target": "HB02:cabinet",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:69",
+      "target": "HB02:event:side_panel",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB02:frame:70",
+      "target": "HB02:blue_header",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:70",
+      "target": "HB02:side_instructions",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:70",
+      "target": "HB02:beacon",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:70",
+      "target": "HB02:door",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:70",
+      "target": "HB02:cabinet",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:70",
+      "target": "HB02:event:side_panel",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB02:frame:71",
+      "target": "HB02:blue_header",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:71",
+      "target": "HB02:side_instructions",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:71",
+      "target": "HB02:left_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:71",
+      "target": "HB02:beacon",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:71",
+      "target": "HB02:door",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:71",
+      "target": "HB02:cabinet",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:71",
+      "target": "HB02:event:side_panel",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB02:frame:72",
+      "target": "HB02:blue_header",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:72",
+      "target": "HB02:side_instructions",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:72",
+      "target": "HB02:left_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:72",
+      "target": "HB02:beacon",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:72",
+      "target": "HB02:door",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:72",
+      "target": "HB02:cabinet",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:72",
+      "target": "HB02:event:side_panel",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB02:frame:73",
+      "target": "HB02:blue_header",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:73",
+      "target": "HB02:side_instructions",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:73",
+      "target": "HB02:beacon",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:73",
+      "target": "HB02:door",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:73",
+      "target": "HB02:cabinet",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:73",
+      "target": "HB02:event:side_panel",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB02:frame:74",
+      "target": "HB02:blue_header",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:74",
+      "target": "HB02:side_instructions",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:74",
+      "target": "HB02:beacon",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:74",
+      "target": "HB02:door",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:74",
+      "target": "HB02:cabinet",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:74",
+      "target": "HB02:event:side_panel",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB02:frame:75",
+      "target": "HB02:blue_header",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:75",
+      "target": "HB02:side_instructions",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:75",
+      "target": "HB02:door",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:75",
+      "target": "HB02:cabinet",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:75",
+      "target": "HB02:event:side_panel",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB02:frame:76",
+      "target": "HB02:blue_header",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:76",
+      "target": "HB02:side_instructions",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:76",
+      "target": "HB02:left_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:76",
+      "target": "HB02:door",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:76",
+      "target": "HB02:cabinet",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:76",
+      "target": "HB02:event:side_panel",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB02:frame:77",
+      "target": "HB02:blue_header",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:77",
+      "target": "HB02:side_instructions",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:77",
+      "target": "HB02:door",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:77",
+      "target": "HB02:cabinet",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:77",
+      "target": "HB02:event:side_panel",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB02:frame:78",
+      "target": "HB02:floor",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:78",
+      "target": "HB02:blue_header",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:78",
+      "target": "HB02:toolchest",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:78",
+      "target": "HB02:black_item",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:78",
+      "target": "HB02:shelf",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:78",
+      "target": "HB02:caution",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:78",
+      "target": "HB02:lab_frame",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:78",
+      "target": "HB02:yellow_post",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:78",
+      "target": "HB02:door",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:78",
+      "target": "HB02:orange_straps",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:78",
+      "target": "HB02:cabinet",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:78",
+      "target": "HB02:event:side_panel",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB02:frame:79",
+      "target": "HB02:floor",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:79",
+      "target": "HB02:toolchest",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:79",
+      "target": "HB02:orange_room_door",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:79",
+      "target": "HB02:black_item",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:79",
+      "target": "HB02:shelf",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:79",
+      "target": "HB02:caution",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:79",
+      "target": "HB02:lab_frame",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:79",
+      "target": "HB02:yellow_post",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:79",
+      "target": "HB02:door",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:79",
+      "target": "HB02:orange_straps",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:79",
+      "target": "HB02:cabinet",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:79",
+      "target": "HB02:event:side_panel",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB02:frame:80",
+      "target": "HB02:handle",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:80",
+      "target": "HB02:right_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:80",
+      "target": "HB02:caution",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:80",
+      "target": "HB02:lab_frame",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:80",
+      "target": "HB02:door",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:80",
+      "target": "HB02:warning",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:80",
+      "target": "HB02:cabinet",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:80",
+      "target": "HB02:event:open_second",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB02:frame:81",
+      "target": "HB02:handle",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:81",
+      "target": "HB02:right_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:81",
+      "target": "HB02:caution",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:81",
+      "target": "HB02:lab_frame",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:81",
+      "target": "HB02:left_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:81",
+      "target": "HB02:door",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:81",
+      "target": "HB02:warning",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:81",
+      "target": "HB02:cabinet",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:81",
+      "target": "HB02:event:open_second",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB02:frame:82",
+      "target": "HB02:handle",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:82",
+      "target": "HB02:right_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:82",
+      "target": "HB02:caution",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:82",
+      "target": "HB02:lab_frame",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:82",
+      "target": "HB02:left_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:82",
+      "target": "HB02:door",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:82",
+      "target": "HB02:warning",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:82",
+      "target": "HB02:cabinet",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:82",
+      "target": "HB02:event:open_second",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB02:frame:83",
+      "target": "HB02:handle",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:83",
+      "target": "HB02:caution",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:83",
+      "target": "HB02:lab_frame",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:83",
+      "target": "HB02:door",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:83",
+      "target": "HB02:warning",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:83",
+      "target": "HB02:cabinet",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:83",
+      "target": "HB02:event:open_second",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB02:frame:84",
+      "target": "HB02:handle",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:84",
+      "target": "HB02:right_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:84",
+      "target": "HB02:caution",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:84",
+      "target": "HB02:lab_frame",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:84",
+      "target": "HB02:door",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:84",
+      "target": "HB02:warning",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:84",
+      "target": "HB02:cabinet",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:84",
+      "target": "HB02:event:open_second",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB02:frame:85",
+      "target": "HB02:wiring",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:85",
+      "target": "HB02:handle",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:85",
+      "target": "HB02:contactor",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:85",
+      "target": "HB02:breaker_right",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:85",
+      "target": "HB02:guard",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:85",
+      "target": "HB02:caution",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:85",
+      "target": "HB02:duct",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:85",
+      "target": "HB02:copper",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:85",
+      "target": "HB02:door",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:85",
+      "target": "HB02:breaker_left",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:85",
+      "target": "HB02:warning",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:85",
+      "target": "HB02:cabinet",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:85",
+      "target": "HB02:event:open_second",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB02:frame:86",
+      "target": "HB02:wiring",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:86",
+      "target": "HB02:contactor",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:86",
+      "target": "HB02:breaker_right",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:86",
+      "target": "HB02:guard",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:86",
+      "target": "HB02:duct",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:86",
+      "target": "HB02:breaker_left",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:86",
+      "target": "HB02:copper",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:86",
+      "target": "HB02:cabinet",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:86",
+      "target": "HB02:event:work_second",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB02:frame:87",
+      "target": "HB02:wiring",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:87",
+      "target": "HB02:contactor",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:87",
+      "target": "HB02:breaker_right",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:87",
+      "target": "HB02:guard",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:87",
+      "target": "HB02:duct",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:87",
+      "target": "HB02:breaker_left",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:87",
+      "target": "HB02:copper",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:87",
+      "target": "HB02:cabinet",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:87",
+      "target": "HB02:event:work_second",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB02:frame:88",
+      "target": "HB02:wiring",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:88",
+      "target": "HB02:contactor",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:88",
+      "target": "HB02:breaker_right",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:88",
+      "target": "HB02:guard",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:88",
+      "target": "HB02:duct",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:88",
+      "target": "HB02:breaker_left",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:88",
+      "target": "HB02:copper",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:88",
+      "target": "HB02:cabinet",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:88",
+      "target": "HB02:event:work_second",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB02:frame:89",
+      "target": "HB02:wiring",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:89",
+      "target": "HB02:contactor",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:89",
+      "target": "HB02:breaker_right",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:89",
+      "target": "HB02:guard",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:89",
+      "target": "HB02:duct",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:89",
+      "target": "HB02:right_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:89",
+      "target": "HB02:breaker_left",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:89",
+      "target": "HB02:copper",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:89",
+      "target": "HB02:cabinet",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:89",
+      "target": "HB02:event:work_second",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB02:frame:90",
+      "target": "HB02:wiring",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:90",
+      "target": "HB02:module_second",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:90",
+      "target": "HB02:contactor",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:90",
+      "target": "HB02:breaker_right",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:90",
+      "target": "HB02:guard",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:90",
+      "target": "HB02:duct",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:90",
+      "target": "HB02:right_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:90",
+      "target": "HB02:breaker_left",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:90",
+      "target": "HB02:copper",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:90",
+      "target": "HB02:cabinet",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:90",
+      "target": "HB02:event:work_second",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB02:frame:91",
+      "target": "HB02:wiring",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:91",
+      "target": "HB02:module_second",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:91",
+      "target": "HB02:contactor",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:91",
+      "target": "HB02:breaker_right",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:91",
+      "target": "HB02:guard",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:91",
+      "target": "HB02:duct",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:91",
+      "target": "HB02:right_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:91",
+      "target": "HB02:breaker_left",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:91",
+      "target": "HB02:copper",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:91",
+      "target": "HB02:cabinet",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:91",
+      "target": "HB02:event:work_second",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB02:frame:92",
+      "target": "HB02:drawer",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:92",
+      "target": "HB02:floor",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:92",
+      "target": "HB02:toolchest",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:92",
+      "target": "HB02:module_second",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:92",
+      "target": "HB02:shelf",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:92",
+      "target": "HB02:yellow_post",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:92",
+      "target": "HB02:cabinet",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:92",
+      "target": "HB02:event:chest_second",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB02:frame:93",
+      "target": "HB02:drawer",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:93",
+      "target": "HB02:wire_in_drawer",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:93",
+      "target": "HB02:floor",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:93",
+      "target": "HB02:toolchest",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:93",
+      "target": "HB02:left_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:93",
+      "target": "HB02:yellow_post",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:93",
+      "target": "HB02:cabinet",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:93",
+      "target": "HB02:event:chest_second",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB02:frame:94",
+      "target": "HB02:drawer",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:94",
+      "target": "HB02:wire_in_drawer",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:94",
+      "target": "HB02:floor",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:94",
+      "target": "HB02:toolchest",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:94",
+      "target": "HB02:left_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:94",
+      "target": "HB02:yellow_post",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:94",
+      "target": "HB02:cabinet",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:94",
+      "target": "HB02:event:chest_second",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB02:frame:95",
+      "target": "HB02:drawer",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:95",
+      "target": "HB02:wire_in_drawer",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:95",
+      "target": "HB02:floor",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:95",
+      "target": "HB02:toolchest",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:95",
+      "target": "HB02:right_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:95",
+      "target": "HB02:yellow_post",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:95",
+      "target": "HB02:cabinet",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:95",
+      "target": "HB02:event:chest_second",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB02:frame:96",
+      "target": "HB02:floor",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:96",
+      "target": "HB02:toolchest",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:96",
+      "target": "HB02:black_item",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:96",
+      "target": "HB02:shelf",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:96",
+      "target": "HB02:right_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:96",
+      "target": "HB02:yellow_post",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:96",
+      "target": "HB02:orange_straps",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:96",
+      "target": "HB02:cabinet",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:96",
+      "target": "HB02:event:chest_second",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB02:frame:97",
+      "target": "HB02:floor",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:97",
+      "target": "HB02:toolchest",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:97",
+      "target": "HB02:black_item",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:97",
+      "target": "HB02:shelf",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:97",
+      "target": "HB02:right_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:97",
+      "target": "HB02:yellow_post",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:97",
+      "target": "HB02:orange_straps",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:97",
+      "target": "HB02:cabinet",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:97",
+      "target": "HB02:event:chest_second",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB02:frame:98",
+      "target": "HB02:floor",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:98",
+      "target": "HB02:toolchest",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:98",
+      "target": "HB02:shelf",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:98",
+      "target": "HB02:yellow_post",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:98",
+      "target": "HB02:cabinet",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:98",
+      "target": "HB02:event:chest_second",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB02:frame:99",
+      "target": "HB02:wiring",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:99",
+      "target": "HB02:contactor",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:99",
+      "target": "HB02:breaker_right",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:99",
+      "target": "HB02:guard",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:99",
+      "target": "HB02:duct",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:99",
+      "target": "HB02:right_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:99",
+      "target": "HB02:spare_second",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:99",
+      "target": "HB02:breaker_left",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:99",
+      "target": "HB02:copper",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:99",
+      "target": "HB02:cabinet",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:99",
+      "target": "HB02:event:insert_second",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB02:frame:100",
+      "target": "HB02:wiring",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:100",
+      "target": "HB02:contactor",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:100",
+      "target": "HB02:breaker_right",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:100",
+      "target": "HB02:guard",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:100",
+      "target": "HB02:duct",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:100",
+      "target": "HB02:right_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:100",
+      "target": "HB02:left_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:100",
+      "target": "HB02:spare_second",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:100",
+      "target": "HB02:breaker_left",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:100",
+      "target": "HB02:copper",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:100",
+      "target": "HB02:cabinet",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:100",
+      "target": "HB02:event:insert_second",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB02:frame:101",
+      "target": "HB02:wiring",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:101",
+      "target": "HB02:contactor",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:101",
+      "target": "HB02:breaker_right",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:101",
+      "target": "HB02:guard",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:101",
+      "target": "HB02:duct",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:101",
+      "target": "HB02:right_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:101",
+      "target": "HB02:left_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:101",
+      "target": "HB02:spare_second",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:101",
+      "target": "HB02:breaker_left",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:101",
+      "target": "HB02:copper",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:101",
+      "target": "HB02:cabinet",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:101",
+      "target": "HB02:event:insert_second",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB02:frame:102",
+      "target": "HB02:wiring",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:102",
+      "target": "HB02:contactor",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:102",
+      "target": "HB02:breaker_right",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:102",
+      "target": "HB02:guard",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:102",
+      "target": "HB02:duct",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:102",
+      "target": "HB02:right_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:102",
+      "target": "HB02:left_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:102",
+      "target": "HB02:spare_second",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:102",
+      "target": "HB02:breaker_left",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:102",
+      "target": "HB02:copper",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:102",
+      "target": "HB02:cabinet",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:102",
+      "target": "HB02:event:insert_second",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB02:frame:103",
+      "target": "HB02:wiring",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:103",
+      "target": "HB02:contactor",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:103",
+      "target": "HB02:breaker_right",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:103",
+      "target": "HB02:guard",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:103",
+      "target": "HB02:duct",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:103",
+      "target": "HB02:breaker_left",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:103",
+      "target": "HB02:copper",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:103",
+      "target": "HB02:cabinet",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:103",
+      "target": "HB02:event:insert_second",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB02:frame:104",
+      "target": "HB02:wiring",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:104",
+      "target": "HB02:contactor",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:104",
+      "target": "HB02:breaker_right",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:104",
+      "target": "HB02:guard",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:104",
+      "target": "HB02:duct",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:104",
+      "target": "HB02:breaker_left",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:104",
+      "target": "HB02:copper",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:104",
+      "target": "HB02:cabinet",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:104",
+      "target": "HB02:event:insert_second",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB02:frame:105",
+      "target": "HB02:wiring",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:105",
+      "target": "HB02:contactor",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:105",
+      "target": "HB02:breaker_right",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:105",
+      "target": "HB02:guard",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:105",
+      "target": "HB02:duct",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:105",
+      "target": "HB02:breaker_left",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:105",
+      "target": "HB02:copper",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:105",
+      "target": "HB02:cabinet",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:105",
+      "target": "HB02:event:insert_second",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB02:frame:106",
+      "target": "HB02:wiring",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:106",
+      "target": "HB02:contactor",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:106",
+      "target": "HB02:breaker_right",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:106",
+      "target": "HB02:guard",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:106",
+      "target": "HB02:duct",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:106",
+      "target": "HB02:breaker_left",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:106",
+      "target": "HB02:copper",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:106",
+      "target": "HB02:door",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:106",
+      "target": "HB02:cabinet",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:106",
+      "target": "HB02:event:close_second",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB02:frame:107",
+      "target": "HB02:handle",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:107",
+      "target": "HB02:right_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:107",
+      "target": "HB02:caution",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:107",
+      "target": "HB02:lab_frame",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:107",
+      "target": "HB02:door",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:107",
+      "target": "HB02:warning",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:107",
+      "target": "HB02:cabinet",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:107",
+      "target": "HB02:event:close_second",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB02:frame:108",
+      "target": "HB02:handle",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:108",
+      "target": "HB02:right_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:108",
+      "target": "HB02:caution",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:108",
+      "target": "HB02:lab_frame",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:108",
+      "target": "HB02:door",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:108",
+      "target": "HB02:warning",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:108",
+      "target": "HB02:cabinet",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:108",
+      "target": "HB02:event:close_second",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB02:frame:109",
+      "target": "HB02:handle",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:109",
+      "target": "HB02:right_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:109",
+      "target": "HB02:caution",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:109",
+      "target": "HB02:lab_frame",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:109",
+      "target": "HB02:door",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:109",
+      "target": "HB02:warning",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:109",
+      "target": "HB02:cabinet",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:109",
+      "target": "HB02:event:close_second",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB02:frame:110",
+      "target": "HB02:handle",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:110",
+      "target": "HB02:right_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:110",
+      "target": "HB02:caution",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:110",
+      "target": "HB02:lab_frame",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:110",
+      "target": "HB02:door",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:110",
+      "target": "HB02:warning",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:110",
+      "target": "HB02:cabinet",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:110",
+      "target": "HB02:event:close_second",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB02:frame:111",
+      "target": "HB02:handle",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:111",
+      "target": "HB02:right_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:111",
+      "target": "HB02:caution",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:111",
+      "target": "HB02:lab_frame",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:111",
+      "target": "HB02:door",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:111",
+      "target": "HB02:warning",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:111",
+      "target": "HB02:cabinet",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:111",
+      "target": "HB02:event:close_second",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB02:frame:112",
+      "target": "HB02:handle",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:112",
+      "target": "HB02:right_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:112",
+      "target": "HB02:caution",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:112",
+      "target": "HB02:lab_frame",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:112",
+      "target": "HB02:left_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:112",
+      "target": "HB02:door",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:112",
+      "target": "HB02:warning",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:112",
+      "target": "HB02:cabinet",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:112",
+      "target": "HB02:event:close_second",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB02:frame:113",
+      "target": "HB02:handle",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:113",
+      "target": "HB02:right_hand",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:113",
+      "target": "HB02:caution",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:113",
+      "target": "HB02:lab_frame",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:113",
+      "target": "HB02:door",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:113",
+      "target": "HB02:warning",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:113",
+      "target": "HB02:cabinet",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:113",
+      "target": "HB02:event:close_second",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB02:frame:114",
+      "target": "HB02:floor",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:114",
+      "target": "HB02:shelf",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:114",
+      "target": "HB02:lab_frame",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:114",
+      "target": "HB02:yellow_post",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:114",
+      "target": "HB02:orange_room_door",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:114",
+      "target": "HB02:cabinet",
+      "relation": "observes"
+    },
+    {
+      "source": "HB02:frame:114",
+      "target": "HB02:event:close_second",
+      "relation": "observes_action_phase"
+    },
+    {
+      "source": "HB02-R1:reveal",
+      "target": "HB02-R1:C1",
+      "relation": "refines",
+      "occurrence_relation": "new_event",
+      "argument": "The same marked main door is opened and existing internal components are exposed before manipulation. Later closure/reopening are separate events.",
+      "review_status": "screened_not_independent"
+    },
+    {
+      "source": "HB02-R1:C1",
+      "target": "HB02-R1:historical_reference",
+      "relation": "about_fixed_past"
+    },
+    {
+      "source": "HB02:frame:19",
+      "target": "HB02-R1:reveal",
+      "relation": "supports"
+    },
+    {
+      "source": "HB02-R1:C1",
+      "target": "HB02-R1:C2",
+      "relation": "must_preserve"
+    },
+    {
+      "source": "HB02-R1:C1",
+      "target": "HB02-R1:C3",
+      "relation": "must_preserve"
+    },
+    {
+      "source": "HB02-R1:C1",
+      "target": "HB02:cabinet",
+      "relation": "predicate_about"
+    },
+    {
+      "source": "HB02-R1:C1",
+      "target": "HB02:copper",
+      "relation": "predicate_about"
+    },
+    {
+      "source": "HB02-R1:C2",
+      "target": "HB02:warning",
+      "relation": "predicate_about"
+    },
+    {
+      "source": "HB02-R1:C3",
+      "target": "HB02:door",
+      "relation": "predicate_about"
+    },
+    {
+      "source": "HB02-R1:C4",
+      "target": "HB02:cabinet",
+      "relation": "predicate_about"
+    },
+    {
+      "source": "HB02-R1:C4",
+      "target": "HB02:wiring",
+      "relation": "predicate_about"
+    },
+    {
+      "source": "HB02-R1:C5",
+      "target": "HB02:door",
+      "relation": "predicate_about"
+    },
+    {
+      "source": "HB02:frame:10",
+      "target": "HB02-R1:C1",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "prefix",
+      "answer": "UNKNOWN"
+    },
+    {
+      "source": "HB02:frame:11",
+      "target": "HB02-R1:C1",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "prefix",
+      "answer": "UNKNOWN"
+    },
+    {
+      "source": "HB02:frame:12",
+      "target": "HB02-R1:C1",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "prefix",
+      "answer": "UNKNOWN"
+    },
+    {
+      "source": "HB02:frame:13",
+      "target": "HB02-R1:C1",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "prefix",
+      "answer": "UNKNOWN"
+    },
+    {
+      "source": "HB02:frame:14",
+      "target": "HB02-R1:C1",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "prefix",
+      "answer": "UNKNOWN"
+    },
+    {
+      "source": "HB02:frame:15",
+      "target": "HB02-R1:C1",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "prefix",
+      "answer": "UNKNOWN"
+    },
+    {
+      "source": "HB02:frame:16",
+      "target": "HB02-R1:C1",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "prefix",
+      "answer": "UNKNOWN"
+    },
+    {
+      "source": "HB02:frame:13",
+      "target": "HB02-R1:C2",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "prefix",
+      "answer": "YES"
+    },
+    {
+      "source": "HB02:frame:16",
+      "target": "HB02-R1:C3",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "prefix",
+      "answer": "NO"
+    },
+    {
+      "source": "HB02:frame:10",
+      "target": "HB02-R1:C4",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "prefix",
+      "answer": "UNKNOWN"
+    },
+    {
+      "source": "HB02:frame:11",
+      "target": "HB02-R1:C4",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "prefix",
+      "answer": "UNKNOWN"
+    },
+    {
+      "source": "HB02:frame:12",
+      "target": "HB02-R1:C4",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "prefix",
+      "answer": "UNKNOWN"
+    },
+    {
+      "source": "HB02:frame:13",
+      "target": "HB02-R1:C4",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "prefix",
+      "answer": "UNKNOWN"
+    },
+    {
+      "source": "HB02:frame:14",
+      "target": "HB02-R1:C4",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "prefix",
+      "answer": "UNKNOWN"
+    },
+    {
+      "source": "HB02:frame:15",
+      "target": "HB02-R1:C4",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "prefix",
+      "answer": "UNKNOWN"
+    },
+    {
+      "source": "HB02:frame:16",
+      "target": "HB02-R1:C4",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "prefix",
+      "answer": "UNKNOWN"
+    },
+    {
+      "source": "HB02:frame:16",
+      "target": "HB02-R1:C5",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "prefix",
+      "answer": "NO"
+    },
+    {
+      "source": "HB02:frame:19",
+      "target": "HB02-R1:C1",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "reveal",
+      "answer": "NO"
+    },
+    {
+      "source": "HB02:frame:13",
+      "target": "HB02-R1:C2",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "reveal",
+      "answer": "YES"
+    },
+    {
+      "source": "HB02:frame:16",
+      "target": "HB02-R1:C3",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "reveal",
+      "answer": "NO"
+    },
+    {
+      "source": "HB02:frame:10",
+      "target": "HB02-R1:C4",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "reveal",
+      "answer": "UNKNOWN"
+    },
+    {
+      "source": "HB02:frame:11",
+      "target": "HB02-R1:C4",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "reveal",
+      "answer": "UNKNOWN"
+    },
+    {
+      "source": "HB02:frame:12",
+      "target": "HB02-R1:C4",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "reveal",
+      "answer": "UNKNOWN"
+    },
+    {
+      "source": "HB02:frame:13",
+      "target": "HB02-R1:C4",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "reveal",
+      "answer": "UNKNOWN"
+    },
+    {
+      "source": "HB02:frame:14",
+      "target": "HB02-R1:C4",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "reveal",
+      "answer": "UNKNOWN"
+    },
+    {
+      "source": "HB02:frame:15",
+      "target": "HB02-R1:C4",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "reveal",
+      "answer": "UNKNOWN"
+    },
+    {
+      "source": "HB02:frame:16",
+      "target": "HB02-R1:C4",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "reveal",
+      "answer": "UNKNOWN"
+    },
+    {
+      "source": "HB02:frame:17",
+      "target": "HB02-R1:C4",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "reveal",
+      "answer": "UNKNOWN"
+    },
+    {
+      "source": "HB02:frame:18",
+      "target": "HB02-R1:C4",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "reveal",
+      "answer": "UNKNOWN"
+    },
+    {
+      "source": "HB02:frame:19",
+      "target": "HB02-R1:C4",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "reveal",
+      "answer": "UNKNOWN"
+    },
+    {
+      "source": "HB02:frame:20",
+      "target": "HB02-R1:C4",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "reveal",
+      "answer": "UNKNOWN"
+    },
+    {
+      "source": "HB02:frame:20",
+      "target": "HB02-R1:C5",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "reveal",
+      "answer": "YES"
+    },
+    {
+      "source": "HB02:frame:19",
+      "target": "HB02-R1:C1",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "followup",
+      "answer": "NO"
+    },
+    {
+      "source": "HB02:frame:13",
+      "target": "HB02-R1:C2",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "followup",
+      "answer": "YES"
+    },
+    {
+      "source": "HB02:frame:16",
+      "target": "HB02-R1:C3",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "followup",
+      "answer": "NO"
+    },
+    {
+      "source": "HB02:frame:10",
+      "target": "HB02-R1:C4",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "followup",
+      "answer": "UNKNOWN"
+    },
+    {
+      "source": "HB02:frame:11",
+      "target": "HB02-R1:C4",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "followup",
+      "answer": "UNKNOWN"
+    },
+    {
+      "source": "HB02:frame:12",
+      "target": "HB02-R1:C4",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "followup",
+      "answer": "UNKNOWN"
+    },
+    {
+      "source": "HB02:frame:13",
+      "target": "HB02-R1:C4",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "followup",
+      "answer": "UNKNOWN"
+    },
+    {
+      "source": "HB02:frame:14",
+      "target": "HB02-R1:C4",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "followup",
+      "answer": "UNKNOWN"
+    },
+    {
+      "source": "HB02:frame:15",
+      "target": "HB02-R1:C4",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "followup",
+      "answer": "UNKNOWN"
+    },
+    {
+      "source": "HB02:frame:16",
+      "target": "HB02-R1:C4",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "followup",
+      "answer": "UNKNOWN"
+    },
+    {
+      "source": "HB02:frame:17",
+      "target": "HB02-R1:C4",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "followup",
+      "answer": "UNKNOWN"
+    },
+    {
+      "source": "HB02:frame:18",
+      "target": "HB02-R1:C4",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "followup",
+      "answer": "UNKNOWN"
+    },
+    {
+      "source": "HB02:frame:19",
+      "target": "HB02-R1:C4",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "followup",
+      "answer": "UNKNOWN"
+    },
+    {
+      "source": "HB02:frame:20",
+      "target": "HB02-R1:C4",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "followup",
+      "answer": "UNKNOWN"
+    },
+    {
+      "source": "HB02:frame:21",
+      "target": "HB02-R1:C4",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "followup",
+      "answer": "UNKNOWN"
+    },
+    {
+      "source": "HB02:frame:22",
+      "target": "HB02-R1:C4",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "followup",
+      "answer": "UNKNOWN"
+    },
+    {
+      "source": "HB02:frame:23",
+      "target": "HB02-R1:C4",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "followup",
+      "answer": "UNKNOWN"
+    },
+    {
+      "source": "HB02:frame:24",
+      "target": "HB02-R1:C4",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "followup",
+      "answer": "UNKNOWN"
+    },
+    {
+      "source": "HB02:frame:25",
+      "target": "HB02-R1:C4",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "followup",
+      "answer": "UNKNOWN"
+    },
+    {
+      "source": "HB02:frame:26",
+      "target": "HB02-R1:C4",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "followup",
+      "answer": "UNKNOWN"
+    },
+    {
+      "source": "HB02:frame:27",
+      "target": "HB02-R1:C4",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "followup",
+      "answer": "UNKNOWN"
+    },
+    {
+      "source": "HB02:frame:28",
+      "target": "HB02-R1:C4",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "followup",
+      "answer": "UNKNOWN"
+    },
+    {
+      "source": "HB02:frame:29",
+      "target": "HB02-R1:C4",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "followup",
+      "answer": "UNKNOWN"
+    },
+    {
+      "source": "HB02:frame:30",
+      "target": "HB02-R1:C4",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "followup",
+      "answer": "UNKNOWN"
+    },
+    {
+      "source": "HB02:frame:31",
+      "target": "HB02-R1:C4",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "followup",
+      "answer": "UNKNOWN"
+    },
+    {
+      "source": "HB02:frame:32",
+      "target": "HB02-R1:C4",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "followup",
+      "answer": "UNKNOWN"
+    },
+    {
+      "source": "HB02:frame:33",
+      "target": "HB02-R1:C4",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "followup",
+      "answer": "UNKNOWN"
+    },
+    {
+      "source": "HB02:frame:34",
+      "target": "HB02-R1:C4",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "followup",
+      "answer": "UNKNOWN"
+    },
+    {
+      "source": "HB02:frame:35",
+      "target": "HB02-R1:C4",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "followup",
+      "answer": "UNKNOWN"
+    },
+    {
+      "source": "HB02:frame:36",
+      "target": "HB02-R1:C4",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "followup",
+      "answer": "UNKNOWN"
+    },
+    {
+      "source": "HB02:frame:37",
+      "target": "HB02-R1:C4",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "followup",
+      "answer": "UNKNOWN"
+    },
+    {
+      "source": "HB02:frame:38",
+      "target": "HB02-R1:C4",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "followup",
+      "answer": "UNKNOWN"
+    },
+    {
+      "source": "HB02:frame:39",
+      "target": "HB02-R1:C4",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "followup",
+      "answer": "UNKNOWN"
+    },
+    {
+      "source": "HB02:frame:40",
+      "target": "HB02-R1:C4",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "followup",
+      "answer": "UNKNOWN"
+    },
+    {
+      "source": "HB02:frame:41",
+      "target": "HB02-R1:C4",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "followup",
+      "answer": "UNKNOWN"
+    },
+    {
+      "source": "HB02:frame:42",
+      "target": "HB02-R1:C4",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "followup",
+      "answer": "UNKNOWN"
+    },
+    {
+      "source": "HB02:frame:43",
+      "target": "HB02-R1:C4",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "followup",
+      "answer": "UNKNOWN"
+    },
+    {
+      "source": "HB02:frame:44",
+      "target": "HB02-R1:C4",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "followup",
+      "answer": "UNKNOWN"
+    },
+    {
+      "source": "HB02:frame:45",
+      "target": "HB02-R1:C4",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "followup",
+      "answer": "UNKNOWN"
+    },
+    {
+      "source": "HB02:frame:46",
+      "target": "HB02-R1:C4",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "followup",
+      "answer": "UNKNOWN"
+    },
+    {
+      "source": "HB02:frame:47",
+      "target": "HB02-R1:C4",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "followup",
+      "answer": "UNKNOWN"
+    },
+    {
+      "source": "HB02:frame:48",
+      "target": "HB02-R1:C4",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "followup",
+      "answer": "UNKNOWN"
+    },
+    {
+      "source": "HB02:frame:49",
+      "target": "HB02-R1:C4",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "followup",
+      "answer": "UNKNOWN"
+    },
+    {
+      "source": "HB02:frame:50",
+      "target": "HB02-R1:C4",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "followup",
+      "answer": "UNKNOWN"
+    },
+    {
+      "source": "HB02:frame:51",
+      "target": "HB02-R1:C4",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "followup",
+      "answer": "UNKNOWN"
+    },
+    {
+      "source": "HB02:frame:52",
+      "target": "HB02-R1:C4",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "followup",
+      "answer": "UNKNOWN"
+    },
+    {
+      "source": "HB02:frame:53",
+      "target": "HB02-R1:C4",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "followup",
+      "answer": "UNKNOWN"
+    },
+    {
+      "source": "HB02:frame:54",
+      "target": "HB02-R1:C4",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "followup",
+      "answer": "UNKNOWN"
+    },
+    {
+      "source": "HB02:frame:55",
+      "target": "HB02-R1:C4",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "followup",
+      "answer": "UNKNOWN"
+    },
+    {
+      "source": "HB02:frame:56",
+      "target": "HB02-R1:C4",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "followup",
+      "answer": "UNKNOWN"
+    },
+    {
+      "source": "HB02:frame:57",
+      "target": "HB02-R1:C4",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "followup",
+      "answer": "UNKNOWN"
+    },
+    {
+      "source": "HB02:frame:58",
+      "target": "HB02-R1:C4",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "followup",
+      "answer": "UNKNOWN"
+    },
+    {
+      "source": "HB02:frame:59",
+      "target": "HB02-R1:C4",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "followup",
+      "answer": "UNKNOWN"
+    },
+    {
+      "source": "HB02:frame:60",
+      "target": "HB02-R1:C4",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "followup",
+      "answer": "UNKNOWN"
+    },
+    {
+      "source": "HB02:frame:61",
+      "target": "HB02-R1:C4",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "followup",
+      "answer": "UNKNOWN"
+    },
+    {
+      "source": "HB02:frame:62",
+      "target": "HB02-R1:C4",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "followup",
+      "answer": "UNKNOWN"
+    },
+    {
+      "source": "HB02:frame:63",
+      "target": "HB02-R1:C4",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "followup",
+      "answer": "UNKNOWN"
+    },
+    {
+      "source": "HB02:frame:63",
+      "target": "HB02-R1:C5",
+      "relation": "supports_checkpoint_judgment",
+      "checkpoint": "followup",
+      "answer": "NO"
+    },
+    {
+      "source": "HB02-R1:reveal",
+      "target": "HB02:event:main_open",
+      "relation": "exposed_during"
+    }
+  ],
+  "gold_graph_model_visible": false
+}

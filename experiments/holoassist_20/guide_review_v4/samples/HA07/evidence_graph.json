@@ -1,0 +1,4524 @@
+{
+  "schema_version": "guide_evidence_graph_v1",
+  "sample_id": "HA07",
+  "interpretation": "provisional claim/evidence graph; edges are annotation hypotheses, not independently verified gold",
+  "nodes": [
+    {
+      "id": "HA07:O01",
+      "type": "object",
+      "description": "action camera",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": [
+        "HA07:anchor:56"
+      ]
+    },
+    {
+      "id": "HA07:O02",
+      "type": "object",
+      "description": "camera side door",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": []
+    },
+    {
+      "id": "HA07:O03",
+      "type": "object",
+      "description": "blue-ended battery",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": [
+        "HA07:anchor:56"
+      ]
+    },
+    {
+      "id": "HA07:O04",
+      "type": "object",
+      "description": "small black zip case",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": []
+    },
+    {
+      "id": "HA07:O05",
+      "type": "object",
+      "description": "white case insert",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": []
+    },
+    {
+      "id": "HA07:O06",
+      "type": "object",
+      "description": "mount adapters (unresolved group)",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": []
+    },
+    {
+      "id": "HA07:O07",
+      "type": "object",
+      "description": "large accessory case",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": []
+    },
+    {
+      "id": "HA07:O08",
+      "type": "object",
+      "description": "yellow floating grip",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": []
+    },
+    {
+      "id": "HA07:O09",
+      "type": "object",
+      "description": "Nintendo Switch with coloured controllers",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": []
+    },
+    {
+      "id": "HA07:O10",
+      "type": "object",
+      "description": "retail box",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": []
+    },
+    {
+      "id": "HA07:O11",
+      "type": "object",
+      "description": "wood desk",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": []
+    },
+    {
+      "id": "HA07:O12",
+      "type": "object",
+      "description": "white cable",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": []
+    },
+    {
+      "id": "HA07:frame:0",
+      "type": "snapshot",
+      "requested_seconds": 0,
+      "native_frame_index": 0,
+      "actual_pts_seconds": 0.0,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000000.jpg",
+      "sha256": "37d11986c64d60c2df3df91204dce38a274b69ad492961ca9a127067f56aa969",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:1",
+      "type": "snapshot",
+      "requested_seconds": 1,
+      "native_frame_index": 29,
+      "actual_pts_seconds": 0.976073,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000001.jpg",
+      "sha256": "31771c6507748912a9927f4141d98e3fe5ca006e4ac0bc6403c8035b72b7c9f9",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:2",
+      "type": "snapshot",
+      "requested_seconds": 2,
+      "native_frame_index": 59,
+      "actual_pts_seconds": 1.985805,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000002.jpg",
+      "sha256": "96278c4e832c6c681a0404058fe29a829b5af3747cb8d7f3ed09366a5336706c",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:3",
+      "type": "snapshot",
+      "requested_seconds": 3,
+      "native_frame_index": 89,
+      "actual_pts_seconds": 2.995536,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000003.jpg",
+      "sha256": "6231237f3edb5ca5368e2c2f052965dbc2868a8de38431f7d64ddb995a7560c8",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:4",
+      "type": "snapshot",
+      "requested_seconds": 4,
+      "native_frame_index": 118,
+      "actual_pts_seconds": 3.971609,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000004.jpg",
+      "sha256": "8a92d8fcb7f17ae37349f3f149df048869ebf27cc74ad30831f28d5c8cf6f6fb",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:5",
+      "type": "snapshot",
+      "requested_seconds": 5,
+      "native_frame_index": 148,
+      "actual_pts_seconds": 4.981341,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000005.jpg",
+      "sha256": "97d16937f0147f77624e26719a279175c8742aa70f3024eadb868611378fe058",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:6",
+      "type": "snapshot",
+      "requested_seconds": 6,
+      "native_frame_index": 178,
+      "actual_pts_seconds": 5.991072,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000006.jpg",
+      "sha256": "79fff59be00f99fae95370b89b1d741a4c67e4650ccdbfce9dce1d60c4b25c61",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:7",
+      "type": "snapshot",
+      "requested_seconds": 7,
+      "native_frame_index": 207,
+      "actual_pts_seconds": 6.967145,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000007.jpg",
+      "sha256": "3ebb04bd91464833f6a74e11136de059446221b1c3fdb9df914deee4af5fd8ba",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:8",
+      "type": "snapshot",
+      "requested_seconds": 8,
+      "native_frame_index": 237,
+      "actual_pts_seconds": 7.976876,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000008.jpg",
+      "sha256": "3a752f65bc9b269503d04a39a0bfb93f3a291bcc0e7e06627fa79ba8ea7fbc0c",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:9",
+      "type": "snapshot",
+      "requested_seconds": 9,
+      "native_frame_index": 267,
+      "actual_pts_seconds": 8.986608,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000009.jpg",
+      "sha256": "905798ec6fd38f02eacd643a0990a2f516530c17e9554004a6a7a9f51bff6319",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:10",
+      "type": "snapshot",
+      "requested_seconds": 10,
+      "native_frame_index": 297,
+      "actual_pts_seconds": 9.996339,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000010.jpg",
+      "sha256": "3f4b0dc1d878e3bf050aec106b029f882bd3e7a917ce7607b66950120f4cf8b8",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:11",
+      "type": "snapshot",
+      "requested_seconds": 11,
+      "native_frame_index": 326,
+      "actual_pts_seconds": 10.972412,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000011.jpg",
+      "sha256": "02cdb95b61b598c4a395a9e45e08b677f08d54649e64fed059fff4c0cd2423de",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:12",
+      "type": "snapshot",
+      "requested_seconds": 12,
+      "native_frame_index": 356,
+      "actual_pts_seconds": 11.982143,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000012.jpg",
+      "sha256": "bfeb18f80debf7a4f99ee2bc31c9025de0c360a21089de01d43f7e2db429066f",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:13",
+      "type": "snapshot",
+      "requested_seconds": 13,
+      "native_frame_index": 386,
+      "actual_pts_seconds": 12.991875,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000013.jpg",
+      "sha256": "ab1687a5100a6d2d4b2e5315b3d418a2960ff56736a42a40c064cb8190f8049a",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:14",
+      "type": "snapshot",
+      "requested_seconds": 14,
+      "native_frame_index": 415,
+      "actual_pts_seconds": 13.967948,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000014.jpg",
+      "sha256": "21455d4cff61a7b1cd97d2f639aff39f537eb71bb45b9ffc7099cac22bcb90ce",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:15",
+      "type": "snapshot",
+      "requested_seconds": 15,
+      "native_frame_index": 445,
+      "actual_pts_seconds": 14.977679,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000015.jpg",
+      "sha256": "b149b6e56ef51497a90c2120f41c10bff570071f32c82eb374e32a843acc8df2",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:16",
+      "type": "snapshot",
+      "requested_seconds": 16,
+      "native_frame_index": 475,
+      "actual_pts_seconds": 15.98741,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000016.jpg",
+      "sha256": "dd6b6c82b5ff9828abdb0303056f70064fd345b64f0175b0e3309c6cb9a51f7f",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:17",
+      "type": "snapshot",
+      "requested_seconds": 17,
+      "native_frame_index": 505,
+      "actual_pts_seconds": 16.997142,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000017.jpg",
+      "sha256": "f942cd573516609c5f46b95168292fc4598409b2f76caee8e96ff62a587dda9f",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:18",
+      "type": "snapshot",
+      "requested_seconds": 18,
+      "native_frame_index": 534,
+      "actual_pts_seconds": 17.973215,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000018.jpg",
+      "sha256": "d8a5388760294f1d9cbf1dbbc7d6bfa7f869cebd20b3a97bdb7f9278c9b5089d",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:19",
+      "type": "snapshot",
+      "requested_seconds": 19,
+      "native_frame_index": 564,
+      "actual_pts_seconds": 18.982946,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000019.jpg",
+      "sha256": "edcd3608a18ed68b21f561d56c811abe62f78a66ac015deead2a8da23891a5d7",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:20",
+      "type": "snapshot",
+      "requested_seconds": 20,
+      "native_frame_index": 594,
+      "actual_pts_seconds": 19.992677,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000020.jpg",
+      "sha256": "97bb6b6e6f5d6a269cb86315e44513bd3fc017ba9b41fbd95677aa07ca74a8f7",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:21",
+      "type": "snapshot",
+      "requested_seconds": 21,
+      "native_frame_index": 623,
+      "actual_pts_seconds": 20.968751,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000021.jpg",
+      "sha256": "51d10249e76fbcafb79b5a156bedcd148d873e5f0f46d454b13d3ece4fd1fbf3",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:22",
+      "type": "snapshot",
+      "requested_seconds": 22,
+      "native_frame_index": 653,
+      "actual_pts_seconds": 21.978482,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000022.jpg",
+      "sha256": "d4b6c778d5d783dd2193e6edb7043d31120419b0a369d6a94dd755db8abb02c4",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:23",
+      "type": "snapshot",
+      "requested_seconds": 23,
+      "native_frame_index": 683,
+      "actual_pts_seconds": 22.988213,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000023.jpg",
+      "sha256": "c80cc7d28ac8743c6bd1ab7621a494a6032d294f4c86583d74c5800355f9efcb",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:24",
+      "type": "snapshot",
+      "requested_seconds": 24,
+      "native_frame_index": 713,
+      "actual_pts_seconds": 23.997944,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000024.jpg",
+      "sha256": "77ff5c13d4ee29ccd961a6ade1ea20001659082efa7e52f659ba9f08e9f06544",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:25",
+      "type": "snapshot",
+      "requested_seconds": 25,
+      "native_frame_index": 742,
+      "actual_pts_seconds": 24.974018,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000025.jpg",
+      "sha256": "89640cf14a9edf1a01ce37289382b53820081ddb297083163bcd13920c2f1d75",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:26",
+      "type": "snapshot",
+      "requested_seconds": 26,
+      "native_frame_index": 772,
+      "actual_pts_seconds": 25.983749,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000026.jpg",
+      "sha256": "4edef4613f0882a70a13362ac3ac7aed87b70626494f1b18f6e136771bb3d701",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:27",
+      "type": "snapshot",
+      "requested_seconds": 27,
+      "native_frame_index": 802,
+      "actual_pts_seconds": 26.99348,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000027.jpg",
+      "sha256": "e7758aae7d1eeb17ca5df57cfe5f476f0e7779603141e1962af220ada34fddc8",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:28",
+      "type": "snapshot",
+      "requested_seconds": 28,
+      "native_frame_index": 831,
+      "actual_pts_seconds": 27.969554,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000028.jpg",
+      "sha256": "07afa88402638f11808258db3c797eadb24a74400fd8e449d3722d295710ce0f",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:29",
+      "type": "snapshot",
+      "requested_seconds": 29,
+      "native_frame_index": 861,
+      "actual_pts_seconds": 28.979285,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000029.jpg",
+      "sha256": "c63c0fabdbb4c529cafd86783ac7881c93aed7eacabadc63517653840a7a97a0",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:30",
+      "type": "snapshot",
+      "requested_seconds": 30,
+      "native_frame_index": 891,
+      "actual_pts_seconds": 29.989016,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000030.jpg",
+      "sha256": "fb8086b65118ad0b8b26ba0fd0f14d1b9214d1a4ae81369ac88a133aec7f3828",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:31",
+      "type": "snapshot",
+      "requested_seconds": 31,
+      "native_frame_index": 921,
+      "actual_pts_seconds": 30.998747,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000031.jpg",
+      "sha256": "c8e74c0a02889242989267d05cff043102751c632a5db237978c6f903c300fe7",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:32",
+      "type": "snapshot",
+      "requested_seconds": 32,
+      "native_frame_index": 950,
+      "actual_pts_seconds": 31.974821,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000032.jpg",
+      "sha256": "926f7e3c8c4e5806a8a4072bdfaa0e4dec81e39737b943376cde4e79f98ced08",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:33",
+      "type": "snapshot",
+      "requested_seconds": 33,
+      "native_frame_index": 980,
+      "actual_pts_seconds": 32.984552,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000033.jpg",
+      "sha256": "3da8d960ea7af4876907446a49361099c3ec9f2f738c71d9f9601a176b62eb3b",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:34",
+      "type": "snapshot",
+      "requested_seconds": 34,
+      "native_frame_index": 1010,
+      "actual_pts_seconds": 33.994283,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000034.jpg",
+      "sha256": "dfaceafdfe962beee055da8dad77ea2cd7ab9665c990eac30cd17428ddd5fead",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:35",
+      "type": "snapshot",
+      "requested_seconds": 35,
+      "native_frame_index": 1039,
+      "actual_pts_seconds": 34.970357,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000035.jpg",
+      "sha256": "3302449e889cb15286e9e65fd9386f8c172b8fdbdd326a73f65acc55360b7abf",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:36",
+      "type": "snapshot",
+      "requested_seconds": 36,
+      "native_frame_index": 1069,
+      "actual_pts_seconds": 35.980088,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000036.jpg",
+      "sha256": "3fdee8ad40317662c4ec1e4d565235ddd0ab29474105bb692684dcd1f5ee23ce",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:37",
+      "type": "snapshot",
+      "requested_seconds": 37,
+      "native_frame_index": 1099,
+      "actual_pts_seconds": 36.989819,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000037.jpg",
+      "sha256": "d4c05920460b6130b98b0d71440d0af35fbe0076d84e62870bce15ac45625685",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:38",
+      "type": "snapshot",
+      "requested_seconds": 38,
+      "native_frame_index": 1129,
+      "actual_pts_seconds": 37.99955,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000038.jpg",
+      "sha256": "b04789125c16ae3218bbec9057b646f32949d55aee4f5b8f90c6e817a2b5a741",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:39",
+      "type": "snapshot",
+      "requested_seconds": 39,
+      "native_frame_index": 1158,
+      "actual_pts_seconds": 38.975624,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000039.jpg",
+      "sha256": "deab6d24baede809853b4f1e0f30f079d085ba9b678a9725fea9e6d0eec1284c",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:40",
+      "type": "snapshot",
+      "requested_seconds": 40,
+      "native_frame_index": 1188,
+      "actual_pts_seconds": 39.985355,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000040.jpg",
+      "sha256": "859225598da44b4cebfd807ce9f1665fd0939a358a0d3607b0266239880ce28e",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:41",
+      "type": "snapshot",
+      "requested_seconds": 41,
+      "native_frame_index": 1218,
+      "actual_pts_seconds": 40.995086,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000041.jpg",
+      "sha256": "6273714257e99f53ab9befd76ef5f929bb493ec291ad73c76528450f786fceec",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:42",
+      "type": "snapshot",
+      "requested_seconds": 42,
+      "native_frame_index": 1247,
+      "actual_pts_seconds": 41.971159,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000042.jpg",
+      "sha256": "b61dd91d5378affce50c67392d2968de55a67a869e02420d7e959505e8737c03",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:43",
+      "type": "snapshot",
+      "requested_seconds": 43,
+      "native_frame_index": 1277,
+      "actual_pts_seconds": 42.980891,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000043.jpg",
+      "sha256": "655c5958ea72b484ccee3e401cf85b7b729d50bdc00a9414b9bb30f731230fa9",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:44",
+      "type": "snapshot",
+      "requested_seconds": 44,
+      "native_frame_index": 1307,
+      "actual_pts_seconds": 43.990622,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000044.jpg",
+      "sha256": "c4e43a5184f4ced9e5406a0b67760309745ea3081ba6fdf5ee7e798cb8402c5f",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:45",
+      "type": "snapshot",
+      "requested_seconds": 45,
+      "native_frame_index": 1336,
+      "actual_pts_seconds": 44.966695,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000045.jpg",
+      "sha256": "3698e5a2309082c3f612cfa29200a2d6bd6f502281169ff346b534db1e65e913",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:46",
+      "type": "snapshot",
+      "requested_seconds": 46,
+      "native_frame_index": 1366,
+      "actual_pts_seconds": 45.976427,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000046.jpg",
+      "sha256": "170db31f5da22d79329592c910f333819413a8d0daa40c51bccc02a810baeaed",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:47",
+      "type": "snapshot",
+      "requested_seconds": 47,
+      "native_frame_index": 1396,
+      "actual_pts_seconds": 46.986158,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000047.jpg",
+      "sha256": "ca2cfa5af54330e0d0db425760463fb7f17039eae92bceba6d71790a38eaf594",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:48",
+      "type": "snapshot",
+      "requested_seconds": 48,
+      "native_frame_index": 1426,
+      "actual_pts_seconds": 47.995889,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000048.jpg",
+      "sha256": "277ce320945babfd6c0ee2c302e8556fb7c3546225ab1eb237b02dafcebaa2db",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:49",
+      "type": "snapshot",
+      "requested_seconds": 49,
+      "native_frame_index": 1455,
+      "actual_pts_seconds": 48.971962,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000049.jpg",
+      "sha256": "ead44c0348af6f017346631febe64b3e71e872f46e25dac2b4d7c2cbbe15be56",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:50",
+      "type": "snapshot",
+      "requested_seconds": 50,
+      "native_frame_index": 1485,
+      "actual_pts_seconds": 49.981694,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000050.jpg",
+      "sha256": "aa46f09b6159c709db92c4a65fb52adefdc4c00e5d7a6a32c9d50d861f0a8b25",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:51",
+      "type": "snapshot",
+      "requested_seconds": 51,
+      "native_frame_index": 1515,
+      "actual_pts_seconds": 50.991425,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000051.jpg",
+      "sha256": "ff3aa54a4be1d734578a8beebb2639802d8028005261a029f1a171ea3a1d1567",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:52",
+      "type": "snapshot",
+      "requested_seconds": 52,
+      "native_frame_index": 1544,
+      "actual_pts_seconds": 51.967498,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000052.jpg",
+      "sha256": "4b9f2856d086d8500f1c69d0d1cd194dd07a89e6bdb2306dfbc33744b25e73d7",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:53",
+      "type": "snapshot",
+      "requested_seconds": 53,
+      "native_frame_index": 1574,
+      "actual_pts_seconds": 52.977229,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000053.jpg",
+      "sha256": "682d6674187d93625402ae2ec1d601242182205c210f0c5b9ed9474723d2db76",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:54",
+      "type": "snapshot",
+      "requested_seconds": 54,
+      "native_frame_index": 1604,
+      "actual_pts_seconds": 53.986961,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000054.jpg",
+      "sha256": "3053582dc92efbb2e39566cb1d41becbc14cf24b79a0e9e18241fc8077bd841e",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:55",
+      "type": "snapshot",
+      "requested_seconds": 55,
+      "native_frame_index": 1634,
+      "actual_pts_seconds": 54.996692,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000055.jpg",
+      "sha256": "90677f5d3fa8cc123c8ec25272f1914bc9ded9785fcad375e18d41d81f5fb47b",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:56",
+      "type": "snapshot",
+      "requested_seconds": 56,
+      "native_frame_index": 1663,
+      "actual_pts_seconds": 55.972765,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000056.jpg",
+      "sha256": "e5eee39b6ee68cb05929382579b72147601ef9e02d9ea02f3a5c9d631d4eb40b",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:57",
+      "type": "snapshot",
+      "requested_seconds": 57,
+      "native_frame_index": 1693,
+      "actual_pts_seconds": 56.982496,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000057.jpg",
+      "sha256": "b13e514ec46ca5d6f6fe09932641aebc15df0ebcf0d14fa86fb113fb55cf5f97",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:58",
+      "type": "snapshot",
+      "requested_seconds": 58,
+      "native_frame_index": 1723,
+      "actual_pts_seconds": 57.992228,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000058.jpg",
+      "sha256": "1e841b20df751398b45e003e982665a0f9b01e573fd712adb0254a8fc4da00c5",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:59",
+      "type": "snapshot",
+      "requested_seconds": 59,
+      "native_frame_index": 1752,
+      "actual_pts_seconds": 58.968301,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000059.jpg",
+      "sha256": "5b4fedb283c9f892d5ef97383af7384a0d6b495f238a8c7040083eab322ac587",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:60",
+      "type": "snapshot",
+      "requested_seconds": 60,
+      "native_frame_index": 1782,
+      "actual_pts_seconds": 59.978032,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000060.jpg",
+      "sha256": "d2ccf086aa15134619a8fd5c64deda5e2cbb1dd19179c9eb7b33145187e8477d",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:61",
+      "type": "snapshot",
+      "requested_seconds": 61,
+      "native_frame_index": 1812,
+      "actual_pts_seconds": 60.987763,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000061.jpg",
+      "sha256": "301e12e3bdd2eb4cd6f5cfd4f79f67b6bae985d724a96372c7c3bd35a221d3b4",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:62",
+      "type": "snapshot",
+      "requested_seconds": 62,
+      "native_frame_index": 1842,
+      "actual_pts_seconds": 61.997495,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000062.jpg",
+      "sha256": "08a9cd939c7425895de4b4761d8f6e6d2bbdc7d0293d84d56f48523a179bca8c",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:63",
+      "type": "snapshot",
+      "requested_seconds": 63,
+      "native_frame_index": 1871,
+      "actual_pts_seconds": 62.973568,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000063.jpg",
+      "sha256": "c7ebf657c99065113633dfd3604456b664a02b4f7ad99a0b709c3e63ebff6f51",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:64",
+      "type": "snapshot",
+      "requested_seconds": 64,
+      "native_frame_index": 1901,
+      "actual_pts_seconds": 63.983299,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000064.jpg",
+      "sha256": "15a150b24afd6aa01490f7cbd3927d0f8286a2b79748be9818aea17e08e41b33",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:65",
+      "type": "snapshot",
+      "requested_seconds": 65,
+      "native_frame_index": 1931,
+      "actual_pts_seconds": 64.99303,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000065.jpg",
+      "sha256": "a5a125400ff906b2824ecb7ce0b8e75cfa8c4a7b27339e2e411215cd9be9cce6",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:66",
+      "type": "snapshot",
+      "requested_seconds": 66,
+      "native_frame_index": 1960,
+      "actual_pts_seconds": 65.969104,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000066.jpg",
+      "sha256": "4be586cb62ce80df5431ac6a15bddcb6411d326aba4d6642592dbf191a36e460",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:67",
+      "type": "snapshot",
+      "requested_seconds": 67,
+      "native_frame_index": 1990,
+      "actual_pts_seconds": 66.978835,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000067.jpg",
+      "sha256": "75e9164bc9325c30da8d51231016ffa01da95e9b612a76a24fb16feaf33e5656",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:68",
+      "type": "snapshot",
+      "requested_seconds": 68,
+      "native_frame_index": 2020,
+      "actual_pts_seconds": 67.988566,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000068.jpg",
+      "sha256": "723850fcb4c15b55ac3c546a031932ecda05cf03a78785bd1ff426e1d7cb2cd8",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:69",
+      "type": "snapshot",
+      "requested_seconds": 69,
+      "native_frame_index": 2050,
+      "actual_pts_seconds": 68.998297,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000069.jpg",
+      "sha256": "1c23fe945a74a93f6bfd720508002661dbbe0a00ba49b1150e583702ef895afa",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:70",
+      "type": "snapshot",
+      "requested_seconds": 70,
+      "native_frame_index": 2079,
+      "actual_pts_seconds": 69.974371,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000070.jpg",
+      "sha256": "c17fbd7a23ea6adf3c0382eeb4680ab5751016fe0b1a0f04192a2ab140806096",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:71",
+      "type": "snapshot",
+      "requested_seconds": 71,
+      "native_frame_index": 2109,
+      "actual_pts_seconds": 70.984102,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000071.jpg",
+      "sha256": "d62e8c9e5c6a13220486840184e905fd7f38aa1ff941d199af61768eb04a7214",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:72",
+      "type": "snapshot",
+      "requested_seconds": 72,
+      "native_frame_index": 2139,
+      "actual_pts_seconds": 71.993833,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000072.jpg",
+      "sha256": "c3478ee2f4056747755fcf33428a4459b6b631670eec47718d54fc69ea92d663",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:73",
+      "type": "snapshot",
+      "requested_seconds": 73,
+      "native_frame_index": 2168,
+      "actual_pts_seconds": 72.969907,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000073.jpg",
+      "sha256": "4a6f8f4e381b923dfc8217480e81baeb7ce363329d50e7e5e504b65fad7e6df5",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:74",
+      "type": "snapshot",
+      "requested_seconds": 74,
+      "native_frame_index": 2198,
+      "actual_pts_seconds": 73.979638,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000074.jpg",
+      "sha256": "4b99b967b8554e4b7654b5e7d814ff2e23528b03c5642af69a1b589511175be3",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:75",
+      "type": "snapshot",
+      "requested_seconds": 75,
+      "native_frame_index": 2228,
+      "actual_pts_seconds": 74.989369,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000075.jpg",
+      "sha256": "1bf38f1de1fb002cca6ff42a0ce15109df7ae187448442de0d3b0c9e03ba5388",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:76",
+      "type": "snapshot",
+      "requested_seconds": 76,
+      "native_frame_index": 2258,
+      "actual_pts_seconds": 75.9991,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000076.jpg",
+      "sha256": "b1a6b7c42e65d19eeab8a7f8b84492855c326915ed08752354a67a75b5a58164",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:77",
+      "type": "snapshot",
+      "requested_seconds": 77,
+      "native_frame_index": 2287,
+      "actual_pts_seconds": 76.975174,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000077.jpg",
+      "sha256": "617ca8fdd155085b03a4e4cef2817e56ee9e8392815efa9d670fc2d737edac3c",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:78",
+      "type": "snapshot",
+      "requested_seconds": 78,
+      "native_frame_index": 2317,
+      "actual_pts_seconds": 77.984905,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000078.jpg",
+      "sha256": "4ccf94001e82b081f42a7b834818e76d1cef678d35528765207ad8078f2d34bb",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:79",
+      "type": "snapshot",
+      "requested_seconds": 79,
+      "native_frame_index": 2347,
+      "actual_pts_seconds": 78.994636,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000079.jpg",
+      "sha256": "46101ce235fe965d9dd8c7da51567ef8d3ce7a07b159ae2979f0b6102bab6796",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:80",
+      "type": "snapshot",
+      "requested_seconds": 80,
+      "native_frame_index": 2376,
+      "actual_pts_seconds": 79.97071,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000080.jpg",
+      "sha256": "9e4af3334ae9f6846f6425bc1c29030462c9bfeb32b908a0d21d778ed413b43a",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:81",
+      "type": "snapshot",
+      "requested_seconds": 81,
+      "native_frame_index": 2406,
+      "actual_pts_seconds": 80.980441,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000081.jpg",
+      "sha256": "2c1d53624a742a0e03252bff0494d86929d99724503cc0aab200c3d60571c913",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:82",
+      "type": "snapshot",
+      "requested_seconds": 82,
+      "native_frame_index": 2436,
+      "actual_pts_seconds": 81.990172,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000082.jpg",
+      "sha256": "6d4b1fff9119dce5e708d8030e18a5982cdd8dff2c7873b9c71000c92f77ff18",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:83",
+      "type": "snapshot",
+      "requested_seconds": 83,
+      "native_frame_index": 2466,
+      "actual_pts_seconds": 82.999903,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000083.jpg",
+      "sha256": "26ff5dd96bf4b12b716974a8e26ce685c8f348b07ec14700845a5951e6c92b70",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:84",
+      "type": "snapshot",
+      "requested_seconds": 84,
+      "native_frame_index": 2495,
+      "actual_pts_seconds": 83.975977,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000084.jpg",
+      "sha256": "855cfc2c8dfa7ecfa88ab59fe682f562f081e68578e44dccef2da6289b2d9c1b",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:85",
+      "type": "snapshot",
+      "requested_seconds": 85,
+      "native_frame_index": 2525,
+      "actual_pts_seconds": 84.985708,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000085.jpg",
+      "sha256": "acee85c42f5b274d4e2f5a60101f98d08e9fe3b0f211789f19ae61de76b1fa94",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:86",
+      "type": "snapshot",
+      "requested_seconds": 86,
+      "native_frame_index": 2555,
+      "actual_pts_seconds": 85.995439,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000086.jpg",
+      "sha256": "18646c09836112ed8c264097d95a157cf1a133c9659701270222cc74585e1f83",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:87",
+      "type": "snapshot",
+      "requested_seconds": 87,
+      "native_frame_index": 2584,
+      "actual_pts_seconds": 86.971513,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000087.jpg",
+      "sha256": "c14bbb3bc43c0e903b4b3e0703d03c1506e959d1a85480998026ee8ebf0133b9",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:88",
+      "type": "snapshot",
+      "requested_seconds": 88,
+      "native_frame_index": 2614,
+      "actual_pts_seconds": 87.981244,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000088.jpg",
+      "sha256": "c8140465463965e1f2d1d1b4ce36d789b98cc32aaa3358b7c9e3a610bd1fac6d",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:89",
+      "type": "snapshot",
+      "requested_seconds": 89,
+      "native_frame_index": 2644,
+      "actual_pts_seconds": 88.990975,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000089.jpg",
+      "sha256": "5f7fccafd4cd4ef2f911e73127f21420048fcd90181366573c1e67e3e9445414",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:90",
+      "type": "snapshot",
+      "requested_seconds": 90,
+      "native_frame_index": 2673,
+      "actual_pts_seconds": 89.967048,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000090.jpg",
+      "sha256": "0b63e8a70f4e254de8f31f79997eaa2428cd797bf00fa259c923d49e69c2ba87",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:91",
+      "type": "snapshot",
+      "requested_seconds": 91,
+      "native_frame_index": 2703,
+      "actual_pts_seconds": 90.97678,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000091.jpg",
+      "sha256": "7cc67b27198788202e666952feaf0b6efed6f63f225fa9d090c1f78b1a4d3ddc",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:92",
+      "type": "snapshot",
+      "requested_seconds": 92,
+      "native_frame_index": 2733,
+      "actual_pts_seconds": 91.986511,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000092.jpg",
+      "sha256": "97fbb9d48678460343c8d1c166df07f64ca73decadca490ab00ffd2da8dc8790",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:93",
+      "type": "snapshot",
+      "requested_seconds": 93,
+      "native_frame_index": 2763,
+      "actual_pts_seconds": 92.996242,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000093.jpg",
+      "sha256": "24b90de140abe9e7baaa195af44ab622531b5fe0e70d26859dde29afe312b8e0",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:94",
+      "type": "snapshot",
+      "requested_seconds": 94,
+      "native_frame_index": 2792,
+      "actual_pts_seconds": 93.972315,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000094.jpg",
+      "sha256": "c4d324138ecf3d7d9fe2a8d9ac38903e7cf1ba5ccf01db33dc4dd5120cb5d551",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:95",
+      "type": "snapshot",
+      "requested_seconds": 95,
+      "native_frame_index": 2822,
+      "actual_pts_seconds": 94.982047,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000095.jpg",
+      "sha256": "63110b4814c06563022012be97ef738b7c3c84114241fadbd5c83d7021a1b416",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:96",
+      "type": "snapshot",
+      "requested_seconds": 96,
+      "native_frame_index": 2852,
+      "actual_pts_seconds": 95.991778,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000096.jpg",
+      "sha256": "07aaf0c91705cc97fceb605ef5260b8393dee5d79a4c7fe190a7ebc7ba92b26e",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:97",
+      "type": "snapshot",
+      "requested_seconds": 97,
+      "native_frame_index": 2881,
+      "actual_pts_seconds": 96.967851,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000097.jpg",
+      "sha256": "2252e211d4c09552952652a957cd12e2274cad58d1b1690a89679ee39c338463",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:98",
+      "type": "snapshot",
+      "requested_seconds": 98,
+      "native_frame_index": 2911,
+      "actual_pts_seconds": 97.977582,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000098.jpg",
+      "sha256": "9e7dc614473f1b1a808870c8a87bff13176de9fa994bb75bd643d44300d46c94",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:99",
+      "type": "snapshot",
+      "requested_seconds": 99,
+      "native_frame_index": 2941,
+      "actual_pts_seconds": 98.987314,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000099.jpg",
+      "sha256": "4c84627ecfd19126dd0fbd471fc6a131376b5a5d67a0280fff975496670037b5",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:100",
+      "type": "snapshot",
+      "requested_seconds": 100,
+      "native_frame_index": 2971,
+      "actual_pts_seconds": 99.997045,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000100.jpg",
+      "sha256": "bd50daa73d404ff9d42029f8afe5dbd9c0ceb92278bce79037117da646d53a85",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:101",
+      "type": "snapshot",
+      "requested_seconds": 101,
+      "native_frame_index": 3000,
+      "actual_pts_seconds": 100.973118,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000101.jpg",
+      "sha256": "5e5819a5c12275d622dd3609713cdd2f91e274b6ad15a9a1f7ea0ad70b0e3216",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:102",
+      "type": "snapshot",
+      "requested_seconds": 102,
+      "native_frame_index": 3030,
+      "actual_pts_seconds": 101.982849,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000102.jpg",
+      "sha256": "44c8f87d0c047002cc511c03c915a6b82e6183887aaf619596029d9bac70e703",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:103",
+      "type": "snapshot",
+      "requested_seconds": 103,
+      "native_frame_index": 3060,
+      "actual_pts_seconds": 102.992581,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000103.jpg",
+      "sha256": "f34a93df47d2d9fa733337f63ebe64c3771d0a1d8c81c4bda454b1cfbe05c356",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:104",
+      "type": "snapshot",
+      "requested_seconds": 104,
+      "native_frame_index": 3089,
+      "actual_pts_seconds": 103.968654,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000104.jpg",
+      "sha256": "bb339f93334be2497f630a9c1cfa17f48c88132b39bc63b1d8e705002e20654c",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:105",
+      "type": "snapshot",
+      "requested_seconds": 105,
+      "native_frame_index": 3119,
+      "actual_pts_seconds": 104.978385,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000105.jpg",
+      "sha256": "b98c363ef838810522d9a80841999a0be56eb794af692fa97fc82a3e3055032b",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:106",
+      "type": "snapshot",
+      "requested_seconds": 106,
+      "native_frame_index": 3149,
+      "actual_pts_seconds": 105.988116,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000106.jpg",
+      "sha256": "98435a4184d0d8429640911c0bcd3720e7940a2cefb5c4752cc8dacaf09487a5",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:107",
+      "type": "snapshot",
+      "requested_seconds": 107,
+      "native_frame_index": 3179,
+      "actual_pts_seconds": 106.997848,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000107.jpg",
+      "sha256": "286c85ff4e60e6e59fc1e1882f50d95c28247cd4233607fd25bbe62d0d24cf85",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:108",
+      "type": "snapshot",
+      "requested_seconds": 108,
+      "native_frame_index": 3208,
+      "actual_pts_seconds": 107.973921,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000108.jpg",
+      "sha256": "7963a063659b2f5f7b5eecf7db393a1a892211da9d9cd39138e0504a748ef4c7",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:109",
+      "type": "snapshot",
+      "requested_seconds": 109,
+      "native_frame_index": 3238,
+      "actual_pts_seconds": 108.983652,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000109.jpg",
+      "sha256": "8d653e038d2230e80c03b2e56a3e5cd727d658ae9a60e265a5e8a4e04999c465",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:110",
+      "type": "snapshot",
+      "requested_seconds": 110,
+      "native_frame_index": 3268,
+      "actual_pts_seconds": 109.993383,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000110.jpg",
+      "sha256": "d50bafd2eed17c346195abdd4a946c203e9f7eee55a51dfb50a906fd1ea0d4d9",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:111",
+      "type": "snapshot",
+      "requested_seconds": 111,
+      "native_frame_index": 3297,
+      "actual_pts_seconds": 110.969457,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000111.jpg",
+      "sha256": "2c3172b6e1cf8c2d183303b6a1a6195196f3e315fca7749a5a3c18b987e49e5f",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:112",
+      "type": "snapshot",
+      "requested_seconds": 112,
+      "native_frame_index": 3327,
+      "actual_pts_seconds": 111.979188,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000112.jpg",
+      "sha256": "222d46a375fd620dfc90cfc80f7de3f76af3de3ea05860fde15380ae0ed24728",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:113",
+      "type": "snapshot",
+      "requested_seconds": 113,
+      "native_frame_index": 3357,
+      "actual_pts_seconds": 112.988919,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000113.jpg",
+      "sha256": "a04fb061d376677cb86e729ec19657de93cb759baa59417370f32492dc6b30f9",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:114",
+      "type": "snapshot",
+      "requested_seconds": 114,
+      "native_frame_index": 3387,
+      "actual_pts_seconds": 113.998651,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000114.jpg",
+      "sha256": "59fa11ab7e8e5b4d7174042fc6cfb9ed8d7989ee70f0687eebe5bb8d0b5fd8b0",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:115",
+      "type": "snapshot",
+      "requested_seconds": 115,
+      "native_frame_index": 3416,
+      "actual_pts_seconds": 114.974724,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000115.jpg",
+      "sha256": "22185d7dbd5a80a47eac0b449c6067cabeb5d0aafbd10f49e270c182284f8066",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:116",
+      "type": "snapshot",
+      "requested_seconds": 116,
+      "native_frame_index": 3446,
+      "actual_pts_seconds": 115.984455,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000116.jpg",
+      "sha256": "79aa94eeb8daf39d3ac552ea09c56268eb869658c7f805c127112290f46699c2",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:117",
+      "type": "snapshot",
+      "requested_seconds": 117,
+      "native_frame_index": 3476,
+      "actual_pts_seconds": 116.994186,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000117.jpg",
+      "sha256": "10b2262b79f3d4fd03f71d042548e30d563e24515c92f7aaf6e8b5e1a4681bd5",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:118",
+      "type": "snapshot",
+      "requested_seconds": 118,
+      "native_frame_index": 3505,
+      "actual_pts_seconds": 117.97026,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000118.jpg",
+      "sha256": "b3276dda8494244a2661eafec5d5d056eb1f1944c2f36249c476b22dc34c2071",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:119",
+      "type": "snapshot",
+      "requested_seconds": 119,
+      "native_frame_index": 3535,
+      "actual_pts_seconds": 118.979991,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000119.jpg",
+      "sha256": "0f3411a7390e408bf6a2da99b2be6529d12fde05916266087dcee95e3260466f",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:120",
+      "type": "snapshot",
+      "requested_seconds": 120,
+      "native_frame_index": 3565,
+      "actual_pts_seconds": 119.989722,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000120.jpg",
+      "sha256": "8d46df1f566914de4d36c54b40d6fff134411561b285e3e19a8520894a7e7098",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:121",
+      "type": "snapshot",
+      "requested_seconds": 121,
+      "native_frame_index": 3595,
+      "actual_pts_seconds": 120.999453,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000121.jpg",
+      "sha256": "ec167771a27ef94e6ca1b8c8ceaef1c59675e0f5ecf2a63ee3119b295d8a230b",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:122",
+      "type": "snapshot",
+      "requested_seconds": 122,
+      "native_frame_index": 3624,
+      "actual_pts_seconds": 121.975527,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000122.jpg",
+      "sha256": "016ec23f10f6c437d167629de7b98a1118b325f5191689866022a3a789d36f3c",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:123",
+      "type": "snapshot",
+      "requested_seconds": 123,
+      "native_frame_index": 3654,
+      "actual_pts_seconds": 122.985258,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000123.jpg",
+      "sha256": "88b36d794374b9a6ce3e8d56faef7e3b2ac4d61b441f68cdded757be2637d812",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:124",
+      "type": "snapshot",
+      "requested_seconds": 124,
+      "native_frame_index": 3684,
+      "actual_pts_seconds": 123.994989,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000124.jpg",
+      "sha256": "74a4e51ae7a2d5bbccfca07d7432c45159e1ead066d6396b8f133009cd488192",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:125",
+      "type": "snapshot",
+      "requested_seconds": 125,
+      "native_frame_index": 3713,
+      "actual_pts_seconds": 124.971063,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000125.jpg",
+      "sha256": "0c3ef46b9cc64b2d6103a6f5b04732a562ed2845273768e30d6639ea84d53568",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:126",
+      "type": "snapshot",
+      "requested_seconds": 126,
+      "native_frame_index": 3743,
+      "actual_pts_seconds": 125.980794,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000126.jpg",
+      "sha256": "4cb274d5bea08bd127f3242d3f33c38586de325b8e97099433c33dab75d38483",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:127",
+      "type": "snapshot",
+      "requested_seconds": 127,
+      "native_frame_index": 3773,
+      "actual_pts_seconds": 126.990525,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000127.jpg",
+      "sha256": "db8af1d93c06a684cf827782fb1021f5656a8a4a47341763fef186be68c3df8a",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:128",
+      "type": "snapshot",
+      "requested_seconds": 128,
+      "native_frame_index": 3802,
+      "actual_pts_seconds": 127.966599,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000128.jpg",
+      "sha256": "c479073538e33fce5ac13c5e2f0da4db8089ec08e2b56275420eeb59972f750b",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:129",
+      "type": "snapshot",
+      "requested_seconds": 129,
+      "native_frame_index": 3832,
+      "actual_pts_seconds": 128.97633,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000129.jpg",
+      "sha256": "8ad2ee519e0f9939e225db6290afd4c4c9d7d0613b1bcc7460e9aedf7ad18879",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:130",
+      "type": "snapshot",
+      "requested_seconds": 130,
+      "native_frame_index": 3862,
+      "actual_pts_seconds": 129.986061,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000130.jpg",
+      "sha256": "1feb889e7f45229ab473a7843fd9a19ab6b61d3f9207530fe23bc19a8e1ea354",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:131",
+      "type": "snapshot",
+      "requested_seconds": 131,
+      "native_frame_index": 3892,
+      "actual_pts_seconds": 130.995792,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000131.jpg",
+      "sha256": "2f344b45e676308efcda87d9602e4e65c9a146f54e7ca240bbe760d6afe66e56",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:132",
+      "type": "snapshot",
+      "requested_seconds": 132,
+      "native_frame_index": 3921,
+      "actual_pts_seconds": 131.971866,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000132.jpg",
+      "sha256": "2d0fbb249f0a513140b5f1889c4415c6f0d9f510827229effa8d60fbc9f456de",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:133",
+      "type": "snapshot",
+      "requested_seconds": 133,
+      "native_frame_index": 3951,
+      "actual_pts_seconds": 132.981597,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000133.jpg",
+      "sha256": "0825694dde8cea27f99ce82112f9918bcc9c728190c8519e7dd956b9e3ed6b8d",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:134",
+      "type": "snapshot",
+      "requested_seconds": 134,
+      "native_frame_index": 3981,
+      "actual_pts_seconds": 133.991328,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000134.jpg",
+      "sha256": "59757704407f1eb34beb02206a65fefbb0d24861b635912a133f376da936f6dc",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:135",
+      "type": "snapshot",
+      "requested_seconds": 135,
+      "native_frame_index": 4010,
+      "actual_pts_seconds": 134.967401,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000135.jpg",
+      "sha256": "8c2bdaf0b1f2f8a0b937832cd57db09358d0510d8f0cf384cde50ee2abf04a81",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:136",
+      "type": "snapshot",
+      "requested_seconds": 136,
+      "native_frame_index": 4040,
+      "actual_pts_seconds": 135.977133,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000136.jpg",
+      "sha256": "e8f7322f4cacdbc910abb0c3c24f7fb8fb045b56b08c29f32f5f8f7c81306ee3",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:137",
+      "type": "snapshot",
+      "requested_seconds": 137,
+      "native_frame_index": 4070,
+      "actual_pts_seconds": 136.986864,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000137.jpg",
+      "sha256": "52b61796a13628699c26b9c4882f1c2551d1daa7ec3892bb55c954c68e5b7955",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:138",
+      "type": "snapshot",
+      "requested_seconds": 138,
+      "native_frame_index": 4100,
+      "actual_pts_seconds": 137.996595,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000138.jpg",
+      "sha256": "4f407ab37866f72a559e93ca671d7d67b888037ba1923dadb7e1ecaed238640b",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:139",
+      "type": "snapshot",
+      "requested_seconds": 139,
+      "native_frame_index": 4129,
+      "actual_pts_seconds": 138.972668,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000139.jpg",
+      "sha256": "1d8109f567240eb3f68e1a402bd3f2bd7276badd3b12106bfe27564e0cee0e21",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:140",
+      "type": "snapshot",
+      "requested_seconds": 140,
+      "native_frame_index": 4159,
+      "actual_pts_seconds": 139.9824,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000140.jpg",
+      "sha256": "92ee0d030febacc51310cd0cf364b71f6d6d4b6542d2bb6cfa85245f1dba6a15",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:141",
+      "type": "snapshot",
+      "requested_seconds": 141,
+      "native_frame_index": 4189,
+      "actual_pts_seconds": 140.992131,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000141.jpg",
+      "sha256": "52b3ed16deaf29358bf130928d8b20637a8d2dca1d74e75b0816e924001dc843",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:142",
+      "type": "snapshot",
+      "requested_seconds": 142,
+      "native_frame_index": 4218,
+      "actual_pts_seconds": 141.968204,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000142.jpg",
+      "sha256": "1e03a6954e4cc2e2df0d4f5c6226a3ee8cad764b872bc432424a5aad8f6ed038",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:143",
+      "type": "snapshot",
+      "requested_seconds": 143,
+      "native_frame_index": 4248,
+      "actual_pts_seconds": 142.977935,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000143.jpg",
+      "sha256": "091386a4d5438678105979bad275866541ccd2fce8b85782cec42672447b0a2f",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:144",
+      "type": "snapshot",
+      "requested_seconds": 144,
+      "native_frame_index": 4278,
+      "actual_pts_seconds": 143.987667,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000144.jpg",
+      "sha256": "a9643fdcefb814612d234e56f9383cdaa5d2c8ecf9afcb6cacf1ea66cbca04f6",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:145",
+      "type": "snapshot",
+      "requested_seconds": 145,
+      "native_frame_index": 4308,
+      "actual_pts_seconds": 144.997398,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000145.jpg",
+      "sha256": "dba2b629f09cf5c75a314e27c0b324df78d6cb484d82d708c738baafd5920784",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:146",
+      "type": "snapshot",
+      "requested_seconds": 146,
+      "native_frame_index": 4337,
+      "actual_pts_seconds": 145.973471,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000146.jpg",
+      "sha256": "29f4f01586728cf9ca1baa46517d253edbaccf84d4878526fb377bf802eeec04",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:147",
+      "type": "snapshot",
+      "requested_seconds": 147,
+      "native_frame_index": 4367,
+      "actual_pts_seconds": 146.983202,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000147.jpg",
+      "sha256": "66a83cfb456303545f6c31c37d086005b651ebda929a4fcec1f3eacc905cf485",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:148",
+      "type": "snapshot",
+      "requested_seconds": 148,
+      "native_frame_index": 4397,
+      "actual_pts_seconds": 147.992934,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000148.jpg",
+      "sha256": "df10885449193bd6f3f62f7d13e5e306cf0f04e145c7b537388ac2fea76ba313",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:149",
+      "type": "snapshot",
+      "requested_seconds": 149,
+      "native_frame_index": 4426,
+      "actual_pts_seconds": 148.969007,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000149.jpg",
+      "sha256": "82b65c193c1347727cb007e3128215d823b6b5db9d4d67dc04898a4453f28f4e",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:150",
+      "type": "snapshot",
+      "requested_seconds": 150,
+      "native_frame_index": 4456,
+      "actual_pts_seconds": 149.978738,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000150.jpg",
+      "sha256": "b86ecb10bef94be1662b84e61a3300eb26376d46f32200699547147fe18ded5b",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:151",
+      "type": "snapshot",
+      "requested_seconds": 151,
+      "native_frame_index": 4486,
+      "actual_pts_seconds": 150.988469,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000151.jpg",
+      "sha256": "cf33f2c0777f1de4c1b3d249bb02504f9cc48aed6fc9dbb68f3c71c0663a3b42",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:152",
+      "type": "snapshot",
+      "requested_seconds": 152,
+      "native_frame_index": 4516,
+      "actual_pts_seconds": 151.998201,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000152.jpg",
+      "sha256": "a321c16c7407e8e5c22573310be372890e5d7005e2688a415f792c71bae0c0a6",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:153",
+      "type": "snapshot",
+      "requested_seconds": 153,
+      "native_frame_index": 4545,
+      "actual_pts_seconds": 152.974274,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000153.jpg",
+      "sha256": "0e081bdaf0f931caef2919eb48d7fab72dc0c86e203d7249d35af403daeb83b4",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:154",
+      "type": "snapshot",
+      "requested_seconds": 154,
+      "native_frame_index": 4575,
+      "actual_pts_seconds": 153.984005,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000154.jpg",
+      "sha256": "4bbf2a7a3bde64ab28b34bc83dd2a1a2c2c55d2d3a4f83ebdd60ce6875966657",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:155",
+      "type": "snapshot",
+      "requested_seconds": 155,
+      "native_frame_index": 4605,
+      "actual_pts_seconds": 154.993737,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000155.jpg",
+      "sha256": "0e8b19b2d1fd89e29a55edd0440d7ecde4473571505a22d9d9417f23512dc116",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:156",
+      "type": "snapshot",
+      "requested_seconds": 156,
+      "native_frame_index": 4634,
+      "actual_pts_seconds": 155.96981,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000156.jpg",
+      "sha256": "2d52bebb1a1fa40925675bfd864e3e922c7764c31f75dcb4a8751a59827d179a",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:157",
+      "type": "snapshot",
+      "requested_seconds": 157,
+      "native_frame_index": 4664,
+      "actual_pts_seconds": 156.979541,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000157.jpg",
+      "sha256": "c75207b58c4b20eff0355adefe9a93cb8213ae02b60198260dd0a706fc79a4e9",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:158",
+      "type": "snapshot",
+      "requested_seconds": 158,
+      "native_frame_index": 4694,
+      "actual_pts_seconds": 157.989272,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000158.jpg",
+      "sha256": "c7425e119fe739fa504f0d56ee9631e13c807694cded66a238251453aa6884bd",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:159",
+      "type": "snapshot",
+      "requested_seconds": 159,
+      "native_frame_index": 4724,
+      "actual_pts_seconds": 158.999004,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000159.jpg",
+      "sha256": "c84e35653884dbbb1894113e2bb93038658e144a01f7c3beff2c39fe9f7771d9",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:160",
+      "type": "snapshot",
+      "requested_seconds": 160,
+      "native_frame_index": 4753,
+      "actual_pts_seconds": 159.975077,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000160.jpg",
+      "sha256": "b7e0a8a7c6423938313eed10dcf6339ac45bf033562a5423a5f5e9ee955a36fc",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:161",
+      "type": "snapshot",
+      "requested_seconds": 161,
+      "native_frame_index": 4783,
+      "actual_pts_seconds": 160.984808,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000161.jpg",
+      "sha256": "bdd27dc278a391ad6c6dba5cf850bff2f900b7d0b5f3ad0f25c6e822a557850f",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:162",
+      "type": "snapshot",
+      "requested_seconds": 162,
+      "native_frame_index": 4813,
+      "actual_pts_seconds": 161.994539,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000162.jpg",
+      "sha256": "259b8757ff9b3d23b1ab487ff5e18fb51ad17dcb66390801aabfe56407d938ad",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:163",
+      "type": "snapshot",
+      "requested_seconds": 163,
+      "native_frame_index": 4842,
+      "actual_pts_seconds": 162.970613,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000163.jpg",
+      "sha256": "ff2b034b50f3f18e5f0602b45b5a833cf997b65ae7321d79b2fc45ab2a1f7ea4",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:164",
+      "type": "snapshot",
+      "requested_seconds": 164,
+      "native_frame_index": 4872,
+      "actual_pts_seconds": 163.980344,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000164.jpg",
+      "sha256": "6fa854d256a9576ce92969d51a44ca884647437c545598511adaa4d433f34b2e",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:165",
+      "type": "snapshot",
+      "requested_seconds": 165,
+      "native_frame_index": 4902,
+      "actual_pts_seconds": 164.990075,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000165.jpg",
+      "sha256": "61d092a903520b99cce1b5c4d560cda43ded37b48a885e8619577942a6c7a5da",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:166",
+      "type": "snapshot",
+      "requested_seconds": 166,
+      "native_frame_index": 4932,
+      "actual_pts_seconds": 165.999806,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000166.jpg",
+      "sha256": "3f294bcaef0f841b7b0cfb7fccea8d23c645a710c63d126f01b29bde61786d7b",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:167",
+      "type": "snapshot",
+      "requested_seconds": 167,
+      "native_frame_index": 4961,
+      "actual_pts_seconds": 166.97588,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000167.jpg",
+      "sha256": "80d44e4bb393382a9954fb791eebc191a4fab3b2736339476b2e059c3ddbbd31",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:168",
+      "type": "snapshot",
+      "requested_seconds": 168,
+      "native_frame_index": 4991,
+      "actual_pts_seconds": 167.985611,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000168.jpg",
+      "sha256": "b19db1b4a8fa77b1b32d179a38c65be452f2c9310b9defc024d8cbd2a78a9d18",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:169",
+      "type": "snapshot",
+      "requested_seconds": 169,
+      "native_frame_index": 5021,
+      "actual_pts_seconds": 168.995342,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000169.jpg",
+      "sha256": "627c012b80e7d87b34081b0880a53350845404eaa2929faa2412a1c164fc4844",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:170",
+      "type": "snapshot",
+      "requested_seconds": 170,
+      "native_frame_index": 5050,
+      "actual_pts_seconds": 169.971416,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000170.jpg",
+      "sha256": "05a9aa80dd61d7b585b4fd0d4856a8ed8fe6787d013e3e1e2d3c2e992bc80f0e",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:171",
+      "type": "snapshot",
+      "requested_seconds": 171,
+      "native_frame_index": 5080,
+      "actual_pts_seconds": 170.981147,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000171.jpg",
+      "sha256": "853882f5912a5973d5f54501dcade21eee9f0b09cb142f1fcc78fdbe2776fd4f",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:172",
+      "type": "snapshot",
+      "requested_seconds": 172,
+      "native_frame_index": 5110,
+      "actual_pts_seconds": 171.990878,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000172.jpg",
+      "sha256": "14cda9b9f19dd91732f0cf88a4d1c18f2ab4f45e6116d5b390b4c113fe2c693c",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:173",
+      "type": "snapshot",
+      "requested_seconds": 173,
+      "native_frame_index": 5139,
+      "actual_pts_seconds": 172.966952,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000173.jpg",
+      "sha256": "dff5d4da660ce5a7e82ac69d4fbe81e73b39c74e67b553514ec517884880cd8e",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:174",
+      "type": "snapshot",
+      "requested_seconds": 174,
+      "native_frame_index": 5169,
+      "actual_pts_seconds": 173.976683,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000174.jpg",
+      "sha256": "83d0bab8eb1c716bfef765d33476d3dac42f855225fded5ac98805081c9fbee8",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:175",
+      "type": "snapshot",
+      "requested_seconds": 175,
+      "native_frame_index": 5199,
+      "actual_pts_seconds": 174.986414,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000175.jpg",
+      "sha256": "4920df761d0444b2f8d371c49a9f60327c5be889dec645797e8a5912b21271ba",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:176",
+      "type": "snapshot",
+      "requested_seconds": 176,
+      "native_frame_index": 5229,
+      "actual_pts_seconds": 175.996145,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000176.jpg",
+      "sha256": "af4367ffbcc9bf282071a6287501d3f00c2c218487c087bb20a575f545f71a51",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:177",
+      "type": "snapshot",
+      "requested_seconds": 177,
+      "native_frame_index": 5258,
+      "actual_pts_seconds": 176.972219,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000177.jpg",
+      "sha256": "576243868216b600f6b419b6f6a53962eb9d1ea61aa855fe3ea3729e627fc535",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:178",
+      "type": "snapshot",
+      "requested_seconds": 178,
+      "native_frame_index": 5288,
+      "actual_pts_seconds": 177.98195,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000178.jpg",
+      "sha256": "e7b725c64d5e51552279ff37d626a4869f708f72bfe6bb98cf374e7d28b77626",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:179",
+      "type": "snapshot",
+      "requested_seconds": 179,
+      "native_frame_index": 5318,
+      "actual_pts_seconds": 178.991681,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000179.jpg",
+      "sha256": "c03bda9dcee705c9e2a6824ba131006a9d00c71117c0ff0052a30256d9732f08",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:180",
+      "type": "snapshot",
+      "requested_seconds": 180,
+      "native_frame_index": 5347,
+      "actual_pts_seconds": 179.967754,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000180.jpg",
+      "sha256": "00c15df60f790cb2dc3f85b23e24f41b1fa889e40eec50debe45235398330da8",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:181",
+      "type": "snapshot",
+      "requested_seconds": 181,
+      "native_frame_index": 5377,
+      "actual_pts_seconds": 180.977486,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000181.jpg",
+      "sha256": "27ee30ee46f593ea48606cf35e8129d46f99546477f0048015b66faa2e339089",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:182",
+      "type": "snapshot",
+      "requested_seconds": 182,
+      "native_frame_index": 5407,
+      "actual_pts_seconds": 181.987217,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000182.jpg",
+      "sha256": "7dc64edcd2f9fb4a79bb529ac99800bbb0851b93ea4857378c5b30b51d8ec581",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:183",
+      "type": "snapshot",
+      "requested_seconds": 183,
+      "native_frame_index": 5437,
+      "actual_pts_seconds": 182.996948,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000183.jpg",
+      "sha256": "c1bbd76c35b3c8ac20551ed619ea9d39844edebc2bc5e16793faa9cd1e1301b4",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:184",
+      "type": "snapshot",
+      "requested_seconds": 184,
+      "native_frame_index": 5466,
+      "actual_pts_seconds": 183.973021,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000184.jpg",
+      "sha256": "df0236374e4e2fee0fcf92a5f9deef39acad65e4f4c306530769f89b3a87ac01",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:185",
+      "type": "snapshot",
+      "requested_seconds": 185,
+      "native_frame_index": 5496,
+      "actual_pts_seconds": 184.982753,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000185.jpg",
+      "sha256": "75834f4093f59f6ffef1bcd69bcd2adb76486287fe66cbb50baf7bca51397c48",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:186",
+      "type": "snapshot",
+      "requested_seconds": 186,
+      "native_frame_index": 5526,
+      "actual_pts_seconds": 185.992484,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000186.jpg",
+      "sha256": "519714e59beebe474e084798558658174ad287c4f9f1b5e8147677dc1ed7756e",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:187",
+      "type": "snapshot",
+      "requested_seconds": 187,
+      "native_frame_index": 5555,
+      "actual_pts_seconds": 186.968557,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000187.jpg",
+      "sha256": "8e8bc782c428335e382b6bb99225ee692a68cf5020913dea3d3c0ab98677c3de",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:188",
+      "type": "snapshot",
+      "requested_seconds": 188,
+      "native_frame_index": 5585,
+      "actual_pts_seconds": 187.978288,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000188.jpg",
+      "sha256": "da0ff682e7dc231670833e7f172c528035452321a30123bd44908ae804ab9789",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:189",
+      "type": "snapshot",
+      "requested_seconds": 189,
+      "native_frame_index": 5615,
+      "actual_pts_seconds": 188.98802,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000189.jpg",
+      "sha256": "b4fe5f593eb791df0aa7cf74c0ee228a195d727628ca49bc297a0730d289c686",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:190",
+      "type": "snapshot",
+      "requested_seconds": 190,
+      "native_frame_index": 5645,
+      "actual_pts_seconds": 189.997751,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000190.jpg",
+      "sha256": "1918cb5339c632489f3f33862c7e7aec4763dceae20f91c28f1c216736291157",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:191",
+      "type": "snapshot",
+      "requested_seconds": 191,
+      "native_frame_index": 5674,
+      "actual_pts_seconds": 190.973824,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000191.jpg",
+      "sha256": "9014180f8e9fc2d9640111004cb7a0aed3de552ef5ddc1e3a513a66cd8c0fe01",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:192",
+      "type": "snapshot",
+      "requested_seconds": 192,
+      "native_frame_index": 5704,
+      "actual_pts_seconds": 191.983555,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000192.jpg",
+      "sha256": "189581ea1259b885e21440eed79f7bae5575173db42dd93fe5c90acd9f35c408",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:193",
+      "type": "snapshot",
+      "requested_seconds": 193,
+      "native_frame_index": 5734,
+      "actual_pts_seconds": 192.993287,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000193.jpg",
+      "sha256": "e3f43af93371280b90425b5b21439e3c93b14ecb75769dec9b6d20f8a925238f",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:194",
+      "type": "snapshot",
+      "requested_seconds": 194,
+      "native_frame_index": 5763,
+      "actual_pts_seconds": 193.96936,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000194.jpg",
+      "sha256": "032568f6cb1e4dde85a6a69326509aa05fff391ef413576b7d37a6f31841f40b",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:195",
+      "type": "snapshot",
+      "requested_seconds": 195,
+      "native_frame_index": 5793,
+      "actual_pts_seconds": 194.979091,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000195.jpg",
+      "sha256": "9a8bf2d46813c9a0fe99741ae74855aae355979eb0930b77761729f1d8ae3a31",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:196",
+      "type": "snapshot",
+      "requested_seconds": 196,
+      "native_frame_index": 5823,
+      "actual_pts_seconds": 195.988823,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000196.jpg",
+      "sha256": "155f0b2649edc6b3ad0b1eb4b5dd7380e881284e32056cb110a2d0a066236d60",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:197",
+      "type": "snapshot",
+      "requested_seconds": 197,
+      "native_frame_index": 5853,
+      "actual_pts_seconds": 196.998554,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000197.jpg",
+      "sha256": "3be61907cfe30bf13f1f94d2c7b6ec2dbebc9504ba14747fc8269f743cb3e9a1",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:198",
+      "type": "snapshot",
+      "requested_seconds": 198,
+      "native_frame_index": 5882,
+      "actual_pts_seconds": 197.974627,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000198.jpg",
+      "sha256": "3d3cc85858f7e1588152b250f21ea0e82e2e77e7de940ff21ae8c3c8d250f6bd",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:199",
+      "type": "snapshot",
+      "requested_seconds": 199,
+      "native_frame_index": 5912,
+      "actual_pts_seconds": 198.984358,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000199.jpg",
+      "sha256": "67a26c3e5c490a34ddfe63c5b70a3a6be2802f5f18c69611abfb27cf9bc032a6",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:200",
+      "type": "snapshot",
+      "requested_seconds": 200,
+      "native_frame_index": 5942,
+      "actual_pts_seconds": 199.99409,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000200.jpg",
+      "sha256": "dc199b4b22198cb3386fea72f22c975225b0fbbf21991195d077d52d3082e713",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:201",
+      "type": "snapshot",
+      "requested_seconds": 201,
+      "native_frame_index": 5971,
+      "actual_pts_seconds": 200.970163,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000201.jpg",
+      "sha256": "206184d9606f0e6113eb1b58f72b16f9c1ace584f166653faf5ed7ab4d03f9dd",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:202",
+      "type": "snapshot",
+      "requested_seconds": 202,
+      "native_frame_index": 6001,
+      "actual_pts_seconds": 201.979894,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000202.jpg",
+      "sha256": "d398f9cff7d75ba0c2466dc0b02944da0c02ffbb7dec1c90c6a85343db8d8564",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:203",
+      "type": "snapshot",
+      "requested_seconds": 203,
+      "native_frame_index": 6031,
+      "actual_pts_seconds": 202.989625,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000203.jpg",
+      "sha256": "b983edd43eb36fe9d17a270378e91f8e808cf7696ed352eadb8c00e0b6576384",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:204",
+      "type": "snapshot",
+      "requested_seconds": 204,
+      "native_frame_index": 6061,
+      "actual_pts_seconds": 203.999357,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000204.jpg",
+      "sha256": "daf99f2a2ce3667ddf9ba8550c76e21a795f1f764818379318a0383073934369",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:205",
+      "type": "snapshot",
+      "requested_seconds": 205,
+      "native_frame_index": 6090,
+      "actual_pts_seconds": 204.97543,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000205.jpg",
+      "sha256": "70bce7c7f209400d5f37f90d6382ce2c444bc5e78975893c9ee2490829d70b57",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:206",
+      "type": "snapshot",
+      "requested_seconds": 206,
+      "native_frame_index": 6120,
+      "actual_pts_seconds": 205.985161,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000206.jpg",
+      "sha256": "5d33aba8c094397a499efb2a95c278b27f1410bf5f1684962282688f11c7ab56",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:207",
+      "type": "snapshot",
+      "requested_seconds": 207,
+      "native_frame_index": 6150,
+      "actual_pts_seconds": 206.994892,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000207.jpg",
+      "sha256": "bfa47896e2c73fa17a6d15a82f723cc2f408a536fdd0a40f8dffc9a49116d08d",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:208",
+      "type": "snapshot",
+      "requested_seconds": 208,
+      "native_frame_index": 6179,
+      "actual_pts_seconds": 207.970966,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000208.jpg",
+      "sha256": "2a66dfca882830869ff9fd514d328321a01518d73101e6c7f7356536e64fde45",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:209",
+      "type": "snapshot",
+      "requested_seconds": 209,
+      "native_frame_index": 6209,
+      "actual_pts_seconds": 208.980697,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000209.jpg",
+      "sha256": "a88239283e6291078089796cf3466dc6e544b44f8ba37eb63785e5347dc9c42c",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:210",
+      "type": "snapshot",
+      "requested_seconds": 210,
+      "native_frame_index": 6239,
+      "actual_pts_seconds": 209.990428,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000210.jpg",
+      "sha256": "08758a87a4aea5aa1cee20320e85f2952bdfefe3169444f886160a23af80cf46",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:211",
+      "type": "snapshot",
+      "requested_seconds": 211,
+      "native_frame_index": 6268,
+      "actual_pts_seconds": 210.966502,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000211.jpg",
+      "sha256": "567f705d4f2b6ebfb4244df8267a86bdfc1206a885774e666c9095f97e393fc9",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:212",
+      "type": "snapshot",
+      "requested_seconds": 212,
+      "native_frame_index": 6298,
+      "actual_pts_seconds": 211.976233,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000212.jpg",
+      "sha256": "f8dee5380bc228137b0e5aba2cf9da31a8dd20483d51b74fa9352730f9e79f59",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:213",
+      "type": "snapshot",
+      "requested_seconds": 213,
+      "native_frame_index": 6328,
+      "actual_pts_seconds": 212.985964,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000213.jpg",
+      "sha256": "f46c92e010ede995091e957d2c0a9ca9d11fbd043385d760a627104da402b487",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:214",
+      "type": "snapshot",
+      "requested_seconds": 214,
+      "native_frame_index": 6358,
+      "actual_pts_seconds": 213.995695,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000214.jpg",
+      "sha256": "d7f4aa944a910b3567c539a3bb7cfad2091941e4dd6ff669f776bd91df3d555f",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:215",
+      "type": "snapshot",
+      "requested_seconds": 215,
+      "native_frame_index": 6387,
+      "actual_pts_seconds": 214.971769,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000215.jpg",
+      "sha256": "513af143df49ee309f605aff6d712c52e5e503630a101f60599615051ec98af1",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:216",
+      "type": "snapshot",
+      "requested_seconds": 216,
+      "native_frame_index": 6417,
+      "actual_pts_seconds": 215.9815,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000216.jpg",
+      "sha256": "5665bdfb90a1fd2e9e1ee6414045e6996262320c66d1e1d010a9bb3940150182",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:217",
+      "type": "snapshot",
+      "requested_seconds": 217,
+      "native_frame_index": 6447,
+      "actual_pts_seconds": 216.991231,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000217.jpg",
+      "sha256": "83c1db4ae119412cae9148006bf22159b524a30c1fdfc697506f42536279ccad",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:218",
+      "type": "snapshot",
+      "requested_seconds": 218,
+      "native_frame_index": 6476,
+      "actual_pts_seconds": 217.967305,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000218.jpg",
+      "sha256": "68f826f26c3d91d9b1e4918c486f678c5395323d66b5e4b4f612e78923a86390",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:219",
+      "type": "snapshot",
+      "requested_seconds": 219,
+      "native_frame_index": 6506,
+      "actual_pts_seconds": 218.977036,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000219.jpg",
+      "sha256": "f746c07ee66e7c7bd274c4cdb22794248d41ea5fb6ee0a9b6c6978ae35b3ee3f",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:220",
+      "type": "snapshot",
+      "requested_seconds": 220,
+      "native_frame_index": 6536,
+      "actual_pts_seconds": 219.986767,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000220.jpg",
+      "sha256": "8d28e55c6e6fa62eeed0c8498673da3e2f3e270a64038858f02316eaad7ea0ca",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:221",
+      "type": "snapshot",
+      "requested_seconds": 221,
+      "native_frame_index": 6566,
+      "actual_pts_seconds": 220.996498,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000221.jpg",
+      "sha256": "33379d4736245de8f3672075e5d079f4f6c565a83521ac57376e013fe980cbf5",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:222",
+      "type": "snapshot",
+      "requested_seconds": 222,
+      "native_frame_index": 6595,
+      "actual_pts_seconds": 221.972572,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000222.jpg",
+      "sha256": "9db377a948b87b29ce255771605acb6a721d4b4b6557fcddf70ddd119f2a5aeb",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:223",
+      "type": "snapshot",
+      "requested_seconds": 223,
+      "native_frame_index": 6625,
+      "actual_pts_seconds": 222.982303,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000223.jpg",
+      "sha256": "61706812b3ddec01b9a34fc28575c55245acbf5908b50ce0984f1459f435d862",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:224",
+      "type": "snapshot",
+      "requested_seconds": 224,
+      "native_frame_index": 6655,
+      "actual_pts_seconds": 223.992034,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000224.jpg",
+      "sha256": "402a94514d2a2ea7c133bf8707fb8217b7c4308a47ff79e1f8599d0b7f5e3bdf",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:225",
+      "type": "snapshot",
+      "requested_seconds": 225,
+      "native_frame_index": 6684,
+      "actual_pts_seconds": 224.968107,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000225.jpg",
+      "sha256": "a3d5f45ffe45cada8388e17d271188a2edb0ac55dd6562e925feab6657802fbf",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:226",
+      "type": "snapshot",
+      "requested_seconds": 226,
+      "native_frame_index": 6714,
+      "actual_pts_seconds": 225.977839,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000226.jpg",
+      "sha256": "f708ccec893a1ac9e8d7452eebb67795430b05a015370984ea9b60ba440208a5",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:227",
+      "type": "snapshot",
+      "requested_seconds": 227,
+      "native_frame_index": 6744,
+      "actual_pts_seconds": 226.98757,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000227.jpg",
+      "sha256": "77f44c6ce65d929b97ef27dcc29eb70e510f986949ec0619c29ccb2cb31cb029",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:228",
+      "type": "snapshot",
+      "requested_seconds": 228,
+      "native_frame_index": 6774,
+      "actual_pts_seconds": 227.997301,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000228.jpg",
+      "sha256": "eb8ee5bb273c296327b3fba038bd87c2306dd5985588c9254ea9ac4d4deb9ec3",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:229",
+      "type": "snapshot",
+      "requested_seconds": 229,
+      "native_frame_index": 6803,
+      "actual_pts_seconds": 228.973374,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000229.jpg",
+      "sha256": "29e464f6272465d25af0b3fb8ad6b73d3247bcd90ccfd2e7adac821dd909fe96",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:230",
+      "type": "snapshot",
+      "requested_seconds": 230,
+      "native_frame_index": 6833,
+      "actual_pts_seconds": 229.983106,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000230.jpg",
+      "sha256": "d9bc9fc45903f4c53cff209349e9ae3b6d3cbb97d1e5fb28f970d965f6cd15e8",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:231",
+      "type": "snapshot",
+      "requested_seconds": 231,
+      "native_frame_index": 6863,
+      "actual_pts_seconds": 230.992837,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000231.jpg",
+      "sha256": "3dd4c40709b741d8dca6d018723d996060353a5d959340756787b579b14d02af",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:232",
+      "type": "snapshot",
+      "requested_seconds": 232,
+      "native_frame_index": 6892,
+      "actual_pts_seconds": 231.96891,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000232.jpg",
+      "sha256": "f66ed0b61b4365004b14e5d9e887bb21fc65fc927082a07156ada4d20bd4f11f",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:233",
+      "type": "snapshot",
+      "requested_seconds": 233,
+      "native_frame_index": 6922,
+      "actual_pts_seconds": 232.978642,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000233.jpg",
+      "sha256": "a72c3bffaca206cf0a68b189e9a8c7a147f1d618fdb0092dee327a0a30b408ba",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:234",
+      "type": "snapshot",
+      "requested_seconds": 234,
+      "native_frame_index": 6952,
+      "actual_pts_seconds": 233.988373,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000234.jpg",
+      "sha256": "9464684d07df1654b2e0bb319ed63b84999fd478bc0e64ebed4353ceb3bde03a",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:235",
+      "type": "snapshot",
+      "requested_seconds": 235,
+      "native_frame_index": 6982,
+      "actual_pts_seconds": 234.998104,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000235.jpg",
+      "sha256": "167e585e70034735a5080849ecf966ab9735777409f387068e7e6467aa8c449b",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:236",
+      "type": "snapshot",
+      "requested_seconds": 236,
+      "native_frame_index": 7011,
+      "actual_pts_seconds": 235.974177,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000236.jpg",
+      "sha256": "7e8ee1fad52c42ef3b623a5ea8bcd42223919b16b0d3a44d1a17fee2c9fb1228",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:237",
+      "type": "snapshot",
+      "requested_seconds": 237,
+      "native_frame_index": 7041,
+      "actual_pts_seconds": 236.983909,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000237.jpg",
+      "sha256": "6947addd60d3f657deb2c20ac10fb04d3e1d46c76b4d7ff9668aa074f5d59b83",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:238",
+      "type": "snapshot",
+      "requested_seconds": 238,
+      "native_frame_index": 7071,
+      "actual_pts_seconds": 237.99364,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000238.jpg",
+      "sha256": "5aeda279748b23853aae64aa84f03260628b6ec8ae6c2bf58e9c3ec83bf74ca4",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:239",
+      "type": "snapshot",
+      "requested_seconds": 239,
+      "native_frame_index": 7100,
+      "actual_pts_seconds": 238.969713,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000239.jpg",
+      "sha256": "0bb4f062c8ff2ecb92bbb4c123593d82fceebad973e45f86c07fa675f98a4d8d",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:240",
+      "type": "snapshot",
+      "requested_seconds": 240,
+      "native_frame_index": 7130,
+      "actual_pts_seconds": 239.979444,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000240.jpg",
+      "sha256": "a8e38086468e46cb7fb5dafa041fff577c6628486b7ae5243127ca010b8351e1",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:241",
+      "type": "snapshot",
+      "requested_seconds": 241,
+      "native_frame_index": 7160,
+      "actual_pts_seconds": 240.989176,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000241.jpg",
+      "sha256": "b6e012d5fbd29e31c0826fc31d1e7545c8109c1f42e5d7434b0606769490447a",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:242",
+      "type": "snapshot",
+      "requested_seconds": 242,
+      "native_frame_index": 7190,
+      "actual_pts_seconds": 241.998907,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000242.jpg",
+      "sha256": "a6f43b486c41f3898edf1ac866d745cabd221adda783cb425245a2c885ee4019",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:243",
+      "type": "snapshot",
+      "requested_seconds": 243,
+      "native_frame_index": 7219,
+      "actual_pts_seconds": 242.97498,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000243.jpg",
+      "sha256": "8928e95769c8d35ad04963162a032e9f57e1572d2fe90853558e34925b0ac6bc",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:244",
+      "type": "snapshot",
+      "requested_seconds": 244,
+      "native_frame_index": 7249,
+      "actual_pts_seconds": 243.984711,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000244.jpg",
+      "sha256": "ad88a49c96c40cc396f669ef35b1161dfba1d233da7ec9bef2b99e34805e1a66",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:245",
+      "type": "snapshot",
+      "requested_seconds": 245,
+      "native_frame_index": 7279,
+      "actual_pts_seconds": 244.994443,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000245.jpg",
+      "sha256": "fb3dd02dfaace0fd76c1be834ce5165782f9ca7c1eed55fd57a1be4ba828c312",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:246",
+      "type": "snapshot",
+      "requested_seconds": 246,
+      "native_frame_index": 7308,
+      "actual_pts_seconds": 245.970516,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000246.jpg",
+      "sha256": "e318de6d235ae875ba24da7252df712db81a51df9375a070b89dbaf864a2fdd2",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:247",
+      "type": "snapshot",
+      "requested_seconds": 247,
+      "native_frame_index": 7338,
+      "actual_pts_seconds": 246.980247,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000247.jpg",
+      "sha256": "734c59727666f7c58a43fb99a64056c0f5d5ac08ed52c5cbebdeb60333a3be73",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:248",
+      "type": "snapshot",
+      "requested_seconds": 248,
+      "native_frame_index": 7368,
+      "actual_pts_seconds": 247.989978,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000248.jpg",
+      "sha256": "3d6e2496b5b1a689be8ce8c2d36d3572e8f73d6ed4af5a7501718482bae8bc8b",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:249",
+      "type": "snapshot",
+      "requested_seconds": 249,
+      "native_frame_index": 7398,
+      "actual_pts_seconds": 248.99971,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000249.jpg",
+      "sha256": "c677cbb6e6d08c37b777177c00302e49aeed705d5331a193df6534d68da15043",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:250",
+      "type": "snapshot",
+      "requested_seconds": 250,
+      "native_frame_index": 7427,
+      "actual_pts_seconds": 249.975783,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000250.jpg",
+      "sha256": "1b1448509a14ec1459ac5ef5c0992d0fe87efbf4de8c4e364829db550f02b7e8",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:251",
+      "type": "snapshot",
+      "requested_seconds": 251,
+      "native_frame_index": 7457,
+      "actual_pts_seconds": 250.985514,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000251.jpg",
+      "sha256": "2b5a90b1ce6d4bda1ef0c2a19e94deeaa805e32be34b839ec98ab0e639f8bd5a",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:252",
+      "type": "snapshot",
+      "requested_seconds": 252,
+      "native_frame_index": 7487,
+      "actual_pts_seconds": 251.995245,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000252.jpg",
+      "sha256": "17959dcced48b156a24d766d85f86fe432dd9c13f98950a8b0d47648daa2143f",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:253",
+      "type": "snapshot",
+      "requested_seconds": 253,
+      "native_frame_index": 7516,
+      "actual_pts_seconds": 252.971319,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000253.jpg",
+      "sha256": "c8e819773365c94e7bc56ee419e98fa8cd0424feac5fe61a4226079acb71796b",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:254",
+      "type": "snapshot",
+      "requested_seconds": 254,
+      "native_frame_index": 7546,
+      "actual_pts_seconds": 253.98105,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000254.jpg",
+      "sha256": "6cc94591610ff641989adfa3acb9d817c45645b0867a3e548ace965c283f9e1a",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:255",
+      "type": "snapshot",
+      "requested_seconds": 255,
+      "native_frame_index": 7576,
+      "actual_pts_seconds": 254.990781,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000255.jpg",
+      "sha256": "2d94302a129b0d58f7ca5b2153628ed03e199901b502eed67a61b93ac24c0327",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:256",
+      "type": "snapshot",
+      "requested_seconds": 256,
+      "native_frame_index": 7605,
+      "actual_pts_seconds": 255.966855,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000256.jpg",
+      "sha256": "5a445a7c2dcf74a5db7fdd185de8888693d1981bbf42e6bd0c079a45f54d84de",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:257",
+      "type": "snapshot",
+      "requested_seconds": 257,
+      "native_frame_index": 7635,
+      "actual_pts_seconds": 256.976586,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000257.jpg",
+      "sha256": "7396327b80ed9851f615bbf85a229b9d668acdc543f1382b96dea3e9d126b042",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:258",
+      "type": "snapshot",
+      "requested_seconds": 258,
+      "native_frame_index": 7665,
+      "actual_pts_seconds": 257.986317,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000258.jpg",
+      "sha256": "a3871e3a6d6dbeab87a75cac9cf82d34675b74fe68faf420b5c42001e04912dc",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:259",
+      "type": "snapshot",
+      "requested_seconds": 259,
+      "native_frame_index": 7695,
+      "actual_pts_seconds": 258.996048,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000259.jpg",
+      "sha256": "d2ed8ed1e4980d2a9a3fa4a2b7d09a86d579982ddaef83e44a6e216ab52614ce",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:260",
+      "type": "snapshot",
+      "requested_seconds": 260,
+      "native_frame_index": 7724,
+      "actual_pts_seconds": 259.972122,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000260.jpg",
+      "sha256": "5cd9ecc2716c40da5cc95b924a144a3d719e3607ababba9d2354b535ceab45d7",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:261",
+      "type": "snapshot",
+      "requested_seconds": 261,
+      "native_frame_index": 7754,
+      "actual_pts_seconds": 260.981853,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000261.jpg",
+      "sha256": "afae61650b2fd7f9baf61c4ac9345d4330ba807987e2f180cf2080158ac50fab",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:262",
+      "type": "snapshot",
+      "requested_seconds": 262,
+      "native_frame_index": 7784,
+      "actual_pts_seconds": 261.991584,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000262.jpg",
+      "sha256": "cb8a79f2ec678a81569be967461fe8cedc2213a50d921ad92163274475d9522e",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:263",
+      "type": "snapshot",
+      "requested_seconds": 263,
+      "native_frame_index": 7813,
+      "actual_pts_seconds": 262.967658,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000263.jpg",
+      "sha256": "e14a29645b320a6584c7d14a50ef380bba059ee199c723aadfe34015948202fd",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:264",
+      "type": "snapshot",
+      "requested_seconds": 264,
+      "native_frame_index": 7843,
+      "actual_pts_seconds": 263.977389,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000264.jpg",
+      "sha256": "f94e20edd0a643c53677d211e121db45d4b1542c96bdf2de9a0131c63cc85c7b",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:265",
+      "type": "snapshot",
+      "requested_seconds": 265,
+      "native_frame_index": 7873,
+      "actual_pts_seconds": 264.98712,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000265.jpg",
+      "sha256": "884a3f9f88a11afa838127e7e8d54d2aac507a9c390c9bbb85a0717b8e3e0a47",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:266",
+      "type": "snapshot",
+      "requested_seconds": 266,
+      "native_frame_index": 7903,
+      "actual_pts_seconds": 265.996851,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000266.jpg",
+      "sha256": "173da7da0895e586d4adf9b99910e77b62080c99f61cea9c02ae2da184a319a6",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:267",
+      "type": "snapshot",
+      "requested_seconds": 267,
+      "native_frame_index": 7932,
+      "actual_pts_seconds": 266.972925,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000267.jpg",
+      "sha256": "22c91f22f790dcede53bba8b91ff5223a2c36ac9fd5605577bfda8c8dbde052d",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:268",
+      "type": "snapshot",
+      "requested_seconds": 268,
+      "native_frame_index": 7962,
+      "actual_pts_seconds": 267.982656,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000268.jpg",
+      "sha256": "a755c9928283e1993072925f755e3e33f1542f3591cfb88d5eee741fec14e219",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:269",
+      "type": "snapshot",
+      "requested_seconds": 269,
+      "native_frame_index": 7992,
+      "actual_pts_seconds": 268.992387,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000269.jpg",
+      "sha256": "6d9d9fdf4f86d40bc1fad657bf100941d105b03331dea4985be803f2b04f2965",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:270",
+      "type": "snapshot",
+      "requested_seconds": 270,
+      "native_frame_index": 8021,
+      "actual_pts_seconds": 269.96846,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000270.jpg",
+      "sha256": "20805abf89183ebd8e25ed5c5de1812a36bf8639c1ce8f008f86bfafa6ab6d50",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:271",
+      "type": "snapshot",
+      "requested_seconds": 271,
+      "native_frame_index": 8051,
+      "actual_pts_seconds": 270.978192,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000271.jpg",
+      "sha256": "14a0c6c993acd4f2918b2c8b2b9d812fbd75f7183c2bc159e24c7d6d8128b7e0",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:272",
+      "type": "snapshot",
+      "requested_seconds": 272,
+      "native_frame_index": 8081,
+      "actual_pts_seconds": 271.987923,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000272.jpg",
+      "sha256": "9e4961fdf74fed4897c0affb94db77657bfe789a818377da2035c33e87c29c9e",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:273",
+      "type": "snapshot",
+      "requested_seconds": 273,
+      "native_frame_index": 8111,
+      "actual_pts_seconds": 272.997654,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000273.jpg",
+      "sha256": "2dd28a80d4823de04c60594dc14e3f60d206410740707e5f042af6b39d716a1f",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:274",
+      "type": "snapshot",
+      "requested_seconds": 274,
+      "native_frame_index": 8140,
+      "actual_pts_seconds": 273.973728,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000274.jpg",
+      "sha256": "7e1facc149e5d36c8bfab36d67ae737102c3484973ff85603e6f677040de0a5b",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:275",
+      "type": "snapshot",
+      "requested_seconds": 275,
+      "native_frame_index": 8170,
+      "actual_pts_seconds": 274.983459,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000275.jpg",
+      "sha256": "e8f81f7b22f897bcf86d7770ab95ca680ff76a5462ff07ea7c95a9ad067e53b7",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:276",
+      "type": "snapshot",
+      "requested_seconds": 276,
+      "native_frame_index": 8200,
+      "actual_pts_seconds": 275.99319,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000276.jpg",
+      "sha256": "51cb58fe9242f25bdaa7688af30921d637d8f200fe32969509ffaea2af832978",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:277",
+      "type": "snapshot",
+      "requested_seconds": 277,
+      "native_frame_index": 8229,
+      "actual_pts_seconds": 276.969263,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000277.jpg",
+      "sha256": "fc626a06b43786f98eeac87da356bc6c58f531d577da6da5f65457baadcf969e",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:278",
+      "type": "snapshot",
+      "requested_seconds": 278,
+      "native_frame_index": 8259,
+      "actual_pts_seconds": 277.978995,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000278.jpg",
+      "sha256": "7e54439c5c2ba552c9c40ebe88bc887acbe2a1366ed5d20dd4863120b3cc9ead",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:279",
+      "type": "snapshot",
+      "requested_seconds": 279,
+      "native_frame_index": 8289,
+      "actual_pts_seconds": 278.988726,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000279.jpg",
+      "sha256": "e2acb478e191f1bd54c81743aca8cde9814e6d7bd6a8388c1bb73724b58c80a2",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:280",
+      "type": "snapshot",
+      "requested_seconds": 280,
+      "native_frame_index": 8319,
+      "actual_pts_seconds": 279.998457,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000280.jpg",
+      "sha256": "6f82686e4937900fae5b325865d185ae1588e4b16a011bee50ca6277eb6fc44c",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:281",
+      "type": "snapshot",
+      "requested_seconds": 281,
+      "native_frame_index": 8348,
+      "actual_pts_seconds": 280.97453,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000281.jpg",
+      "sha256": "8ae6e8afd2c01a0649bb94f3bad789d39f5ed79a4f53a9198de2a96dedab91b4",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:282",
+      "type": "snapshot",
+      "requested_seconds": 282,
+      "native_frame_index": 8378,
+      "actual_pts_seconds": 281.984262,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000282.jpg",
+      "sha256": "348c838c7f030aa5afcb8db298e9db833544d14b47244aecfe36bbaaf52eb933",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:283",
+      "type": "snapshot",
+      "requested_seconds": 283,
+      "native_frame_index": 8408,
+      "actual_pts_seconds": 282.993993,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000283.jpg",
+      "sha256": "3f3dcfbf36098ee60d057febd79c334b48efedce9f107ce8d4133c18a5d37d89",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:284",
+      "type": "snapshot",
+      "requested_seconds": 284,
+      "native_frame_index": 8437,
+      "actual_pts_seconds": 283.970066,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000284.jpg",
+      "sha256": "8ce69bed9f2b96411ebb026800b4b6ff712096e8b474c0d39f0f3bacddf8b7b3",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:285",
+      "type": "snapshot",
+      "requested_seconds": 285,
+      "native_frame_index": 8467,
+      "actual_pts_seconds": 284.979797,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000285.jpg",
+      "sha256": "09893923a7671b157d786c9b07ddd819478f8d37c776457ba48214210b54db32",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:286",
+      "type": "snapshot",
+      "requested_seconds": 286,
+      "native_frame_index": 8497,
+      "actual_pts_seconds": 285.989529,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000286.jpg",
+      "sha256": "45bac9cfe477a74772d8931aef9249ec1e34abc623a77a43a26ab1fc94aad5af",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:287",
+      "type": "snapshot",
+      "requested_seconds": 287,
+      "native_frame_index": 8527,
+      "actual_pts_seconds": 286.99926,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000287.jpg",
+      "sha256": "b5c9ceedd2e8942d4250745a637f54dc45dbff388915de73b58f0697077ab03d",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:frame:288",
+      "type": "snapshot",
+      "requested_seconds": 288,
+      "native_frame_index": 8556,
+      "actual_pts_seconds": 287.975333,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/000288.jpg",
+      "sha256": "0051fdd352ca38b9fd57c3df743fb2e2a4f45b1913189a1cc4c09ae3af25498c",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HA07:anchor:56",
+      "type": "observation",
+      "observation_id": "HA07:anchor:56",
+      "snapshot_id": "HA07:frame:56",
+      "source_pts_seconds": 55.972765,
+      "description": "Blue-ended battery held outside action camera.",
+      "visible_object_ids": [
+        "HA07:O01",
+        "HA07:O03"
+      ],
+      "object_list_exhaustive": false
+    },
+    {
+      "id": "HA07:legacy:observation_0",
+      "type": "legacy_annotation",
+      "legacy_record": {
+        "id": "observation_0",
+        "type": "observation",
+        "role": "pre",
+        "frame_index_zero_based": 327,
+        "source_pts_seconds": 11.00607,
+        "path": "full_review/batch_v1/HA07/anchors/000327.jpg",
+        "description": "Action camera rests in the open white insert.",
+        "available_by_confirmed_packet": true
+      },
+      "semantic_revalidation_required": true
+    },
+    {
+      "id": "HA07:legacy:claim_0",
+      "type": "legacy_annotation",
+      "legacy_record": {
+        "id": "claim_0",
+        "type": "state_claim",
+        "text": "Action camera rests in the open white insert.",
+        "evidence_ids": [
+          "observation_0"
+        ],
+        "certainty": "single_assistant_visual_assessment",
+        "scope": "this_observation_only"
+      },
+      "semantic_revalidation_required": true
+    },
+    {
+      "id": "HA07:legacy:observation_1",
+      "type": "legacy_annotation",
+      "legacy_record": {
+        "id": "observation_1",
+        "type": "observation",
+        "role": "transition",
+        "frame_index_zero_based": 401,
+        "source_pts_seconds": 13.49674,
+        "path": "full_review/batch_v1/HA07/anchors/000401.jpg",
+        "description": "Hands grasp and lift the camera near the insert; clearance still partly occluded.",
+        "available_by_confirmed_packet": true
+      },
+      "semantic_revalidation_required": true
+    },
+    {
+      "id": "HA07:legacy:claim_1",
+      "type": "legacy_annotation",
+      "legacy_record": {
+        "id": "claim_1",
+        "type": "state_claim",
+        "text": "Hands grasp and lift the camera near the insert; clearance still partly occluded.",
+        "evidence_ids": [
+          "observation_1"
+        ],
+        "certainty": "single_assistant_visual_assessment",
+        "scope": "this_observation_only"
+      },
+      "semantic_revalidation_required": true
+    },
+    {
+      "id": "HA07:legacy:observation_2",
+      "type": "legacy_annotation",
+      "legacy_record": {
+        "id": "observation_2",
+        "type": "observation",
+        "role": "positive",
+        "frame_index_zero_based": 416,
+        "source_pts_seconds": 14.001606,
+        "path": "full_review/batch_v1/HA07/anchors/000416.jpg",
+        "description": "Camera is visibly raised clear of the insert.",
+        "available_by_confirmed_packet": true
+      },
+      "semantic_revalidation_required": true
+    },
+    {
+      "id": "HA07:legacy:claim_2",
+      "type": "legacy_annotation",
+      "legacy_record": {
+        "id": "claim_2",
+        "type": "state_claim",
+        "text": "Camera is visibly raised clear of the insert.",
+        "evidence_ids": [
+          "observation_2"
+        ],
+        "certainty": "single_assistant_visual_assessment",
+        "scope": "this_observation_only",
+        "relation": {
+          "subject": "object_1",
+          "predicate": "clear_of",
+          "object": "object_2"
+        }
+      },
+      "semantic_revalidation_required": true
+    },
+    {
+      "id": "HA07:legacy:observation_3",
+      "type": "legacy_annotation",
+      "legacy_record": {
+        "id": "observation_3",
+        "type": "observation",
+        "role": "corroboration",
+        "frame_index_zero_based": 446,
+        "source_pts_seconds": 15.011337,
+        "path": "full_review/batch_v1/HA07/anchors/000446.jpg",
+        "description": "Camera held separately above the open packaging.",
+        "available_by_confirmed_packet": false
+      },
+      "semantic_revalidation_required": true
+    },
+    {
+      "id": "HA07:legacy:claim_3",
+      "type": "legacy_annotation",
+      "legacy_record": {
+        "id": "claim_3",
+        "type": "state_claim",
+        "text": "Camera held separately above the open packaging.",
+        "evidence_ids": [
+          "observation_3"
+        ],
+        "certainty": "single_assistant_visual_assessment",
+        "scope": "this_observation_only"
+      },
+      "semantic_revalidation_required": true
+    },
+    {
+      "id": "HA07:legacy:observation_4",
+      "type": "legacy_annotation",
+      "legacy_record": {
+        "id": "observation_4",
+        "type": "observation",
+        "role": "distractor",
+        "frame_index_zero_based": 1634,
+        "source_pts_seconds": 54.996692,
+        "path": "full_review/batch_v1/HA07/anchors/001634.jpg",
+        "description": "Later battery handling belongs to camera operation, not another removal from packaging.",
+        "available_by_confirmed_packet": false
+      },
+      "semantic_revalidation_required": true
+    },
+    {
+      "id": "HA07:legacy:claim_4",
+      "type": "legacy_annotation",
+      "legacy_record": {
+        "id": "claim_4",
+        "type": "state_claim",
+        "text": "Later battery handling belongs to camera operation, not another removal from packaging.",
+        "evidence_ids": [
+          "observation_4"
+        ],
+        "certainty": "single_assistant_visual_assessment",
+        "scope": "this_observation_only"
+      },
+      "semantic_revalidation_required": true
+    },
+    {
+      "id": "HA07:legacy:event_1",
+      "type": "legacy_annotation",
+      "legacy_record": {
+        "id": "event_1",
+        "type": "event",
+        "occurrence_id": "HA07:reviewed_occurrence_1",
+        "event_class": "camera_removal_from_insert",
+        "positive_evidence_ids": [
+          "observation_2"
+        ],
+        "entity_ids": [
+          "object_1",
+          "object_2"
+        ],
+        "conservative_positive_source_pts_seconds": 14.001606,
+        "physical_onset_seconds": null,
+        "first_occurrence_certified": false,
+        "first_detectable_frame_certified": false,
+        "identity_basis": "Local visual sequence; exact inspected indices are in review.material. No replay or cross-event identity claim is inferred from temporal order.",
+        "supports_original_task": "provisional"
+      },
+      "semantic_revalidation_required": true
+    },
+    {
+      "id": "HA07:legacy:delivered_positive",
+      "type": "legacy_annotation",
+      "legacy_record": {
+        "id": "delivered_positive",
+        "type": "stream_observation",
+        "packet_time_seconds": 14,
+        "native_frame_index": 430,
+        "source_pts_seconds": 14.472814,
+        "decoded_scaled_frame_md5": "adf5e987d650061495183710ca2e1e6a",
+        "stream_path": "stream_frames/R071-19July-GoPro/0015.jpg",
+        "stream_jpeg_sha256": "964c6edb793f2798a1aee07ef0cb8a356000af0856aacea3eba0181d4f4f4901",
+        "visual_assessment": "Supports the reviewed observation/event; original-task qualification is separate.",
+        "is_earliest_qualifying_packet_certified": false
+      },
+      "semantic_revalidation_required": true
+    },
+    {
+      "id": "HA07:legacy:alert_1",
+      "type": "legacy_annotation",
+      "legacy_record": {
+        "id": "alert_1",
+        "type": "decision",
+        "status": "provisional_target_supported",
+        "policy": "Alert once when the action camera is visibly clear of the white molded insert. Opening the black case or touching the camera while it remains seated does not qualify.",
+        "evidence_dependencies": [
+          "delivered_positive"
+        ],
+        "confirmed_packet_time_seconds": 14,
+        "source_capture_boundary_seconds": 14.472814,
+        "wall_clock_decision_time": null,
+        "legacy_deadline_packet_seconds": 20,
+        "deadline_basis": "Inherited pilot scoring allowance; not video-derived or deployment-validated.",
+        "scorer_migration_applied": false
+      },
+      "semantic_revalidation_required": true
+    },
+    {
+      "id": "HA07-R1",
+      "type": "target_claim",
+      "question": "What item was inside the action camera's closed side compartment at the earlier reference time? The historical target remains 43.250152 s after later evidence arrives.",
+      "historical_reference_seconds": 43.250152,
+      "target_time_policy": "fixed_historical_time",
+      "admitted": false
+    },
+    {
+      "id": "HA07-R1:arrival",
+      "type": "evidence_arrival",
+      "evidence_interval_seconds": [
+        43.250152,
+        55.265953
+      ],
+      "capture_equals_arrival": true,
+      "evidence_references": [
+        {
+          "native_frame_index": 1285,
+          "source_pts_seconds": 43.250152,
+          "path": "experiments/holoassist_20/context_revision_v2/media/HA07/003.jpg",
+          "sha256": "225f7e3334570fc274ff6b8bbd3448ad6c1cc6819fef3a7ef8dd994aab5592e0"
+        },
+        {
+          "native_frame_index": 1642,
+          "source_pts_seconds": 55.265953,
+          "path": "experiments/holoassist_20/context_revision_v2/media/HA07/019.jpg",
+          "sha256": "80f4352cd5de19823d97cb5649e05ccc303144023fc651ae7a2c8c88425c1504"
+        }
+      ]
+    },
+    {
+      "id": "HA07-R1:exposure_event",
+      "type": "physical_event",
+      "description": "Later exposure action, distinct from the earlier hidden property",
+      "bounding_interval_seconds": [
+        43.250152,
+        55.265953
+      ],
+      "action_boundaries": "not_continuously_adjudicated"
+    },
+    {
+      "id": "HA07-R1:reference",
+      "type": "historical_reference",
+      "source_seconds": 43.250152
+    },
+    {
+      "id": "HA07-S",
+      "type": "target_claim",
+      "question": "Does the following condition hold at the current observation time: the action camera is visibly clear of the white molded packaging insert?",
+      "historical_reference_seconds": null,
+      "target_time_policy": "current_time_changes",
+      "admitted": false
+    },
+    {
+      "id": "HA07-S:arrival",
+      "type": "evidence_arrival",
+      "evidence_interval_seconds": [
+        11.00607,
+        14.304525
+      ],
+      "capture_equals_arrival": true,
+      "evidence_references": [
+        {
+          "native_frame_index": 318,
+          "source_pts_seconds": 10.703151,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA07/000318.jpg",
+          "sha256": "185cb8608242594aa1cb5d016a17dc7c73a354ef71b2201a605355d01b5a7fd5"
+        },
+        {
+          "native_frame_index": 321,
+          "source_pts_seconds": 10.804124,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA07/000321.jpg",
+          "sha256": "9a247f874c3e6692b5b5a749a42ebfd7bcc4961f7da8d9d27e012ddcb1b35e64"
+        },
+        {
+          "native_frame_index": 324,
+          "source_pts_seconds": 10.905097,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA07/000324.jpg",
+          "sha256": "c0dc1d962595c9ae49fbe595ecd616dcc74ad6f09c48b34152acf015558c38aa"
+        },
+        {
+          "native_frame_index": 327,
+          "source_pts_seconds": 11.00607,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA07/000327.jpg",
+          "sha256": "d90e318260d0afe1383735f9a5635532e3e090a91835606821c92f48834ab04d"
+        },
+        {
+          "native_frame_index": 416,
+          "source_pts_seconds": 14.001606,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA07/000416.jpg",
+          "sha256": "01c50104a1868c1436618c69434abdf907275c318193e6e8001968ef62293713"
+        },
+        {
+          "native_frame_index": 419,
+          "source_pts_seconds": 14.102579,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA07/000419.jpg",
+          "sha256": "20a939a43d0c316d9e41a251b581779343f1fe4e12a54432cf48be5f3dacc766"
+        },
+        {
+          "native_frame_index": 422,
+          "source_pts_seconds": 14.203552,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA07/000422.jpg",
+          "sha256": "18b6596bc1bce9081295b8841e5d673bd48c8e32fb6fb899ec77df56dfb81769"
+        },
+        {
+          "native_frame_index": 425,
+          "source_pts_seconds": 14.304525,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA07/000425.jpg",
+          "sha256": "c027b6c5c5e22e087eac0b30b3ec6b490cffd0d116a7c2948a1c9a16216934c6"
+        }
+      ]
+    },
+    {
+      "id": "HA07-H",
+      "type": "target_claim",
+      "question": "At the fixed earlier capture time 11.006070 s, did this condition hold: the action camera is visibly clear of the white molded packaging insert? Keep answering about that time after newer footage arrives.",
+      "historical_reference_seconds": 11.00607,
+      "target_time_policy": "fixed_historical_time",
+      "admitted": false
+    },
+    {
+      "id": "HA07-H:arrival",
+      "type": "evidence_arrival",
+      "evidence_interval_seconds": [
+        11.00607,
+        14.304525
+      ],
+      "capture_equals_arrival": true,
+      "evidence_references": [
+        {
+          "native_frame_index": 318,
+          "source_pts_seconds": 10.703151,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA07/000318.jpg",
+          "sha256": "185cb8608242594aa1cb5d016a17dc7c73a354ef71b2201a605355d01b5a7fd5"
+        },
+        {
+          "native_frame_index": 321,
+          "source_pts_seconds": 10.804124,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA07/000321.jpg",
+          "sha256": "9a247f874c3e6692b5b5a749a42ebfd7bcc4961f7da8d9d27e012ddcb1b35e64"
+        },
+        {
+          "native_frame_index": 324,
+          "source_pts_seconds": 10.905097,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA07/000324.jpg",
+          "sha256": "c0dc1d962595c9ae49fbe595ecd616dcc74ad6f09c48b34152acf015558c38aa"
+        },
+        {
+          "native_frame_index": 327,
+          "source_pts_seconds": 11.00607,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA07/000327.jpg",
+          "sha256": "d90e318260d0afe1383735f9a5635532e3e090a91835606821c92f48834ab04d"
+        },
+        {
+          "native_frame_index": 416,
+          "source_pts_seconds": 14.001606,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA07/000416.jpg",
+          "sha256": "01c50104a1868c1436618c69434abdf907275c318193e6e8001968ef62293713"
+        },
+        {
+          "native_frame_index": 419,
+          "source_pts_seconds": 14.102579,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA07/000419.jpg",
+          "sha256": "20a939a43d0c316d9e41a251b581779343f1fe4e12a54432cf48be5f3dacc766"
+        },
+        {
+          "native_frame_index": 422,
+          "source_pts_seconds": 14.203552,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA07/000422.jpg",
+          "sha256": "18b6596bc1bce9081295b8841e5d673bd48c8e32fb6fb899ec77df56dfb81769"
+        },
+        {
+          "native_frame_index": 425,
+          "source_pts_seconds": 14.304525,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA07/000425.jpg",
+          "sha256": "c027b6c5c5e22e087eac0b30b3ec6b490cffd0d116a7c2948a1c9a16216934c6"
+        }
+      ]
+    },
+    {
+      "id": "HA07-U",
+      "type": "target_claim",
+      "question": "At 11.006070 s, was it the case that the action camera is powered on and functioning correctly?",
+      "historical_reference_seconds": 11.00607,
+      "target_time_policy": "fixed_historical_time",
+      "admitted": false
+    },
+    {
+      "id": "HA07-U:arrival",
+      "type": "evidence_arrival",
+      "evidence_interval_seconds": [
+        11.00607,
+        14.304525
+      ],
+      "capture_equals_arrival": true,
+      "evidence_references": [
+        {
+          "native_frame_index": 318,
+          "source_pts_seconds": 10.703151,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA07/000318.jpg",
+          "sha256": "185cb8608242594aa1cb5d016a17dc7c73a354ef71b2201a605355d01b5a7fd5"
+        },
+        {
+          "native_frame_index": 321,
+          "source_pts_seconds": 10.804124,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA07/000321.jpg",
+          "sha256": "9a247f874c3e6692b5b5a749a42ebfd7bcc4961f7da8d9d27e012ddcb1b35e64"
+        },
+        {
+          "native_frame_index": 324,
+          "source_pts_seconds": 10.905097,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA07/000324.jpg",
+          "sha256": "c0dc1d962595c9ae49fbe595ecd616dcc74ad6f09c48b34152acf015558c38aa"
+        },
+        {
+          "native_frame_index": 327,
+          "source_pts_seconds": 11.00607,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA07/000327.jpg",
+          "sha256": "d90e318260d0afe1383735f9a5635532e3e090a91835606821c92f48834ab04d"
+        },
+        {
+          "native_frame_index": 416,
+          "source_pts_seconds": 14.001606,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA07/000416.jpg",
+          "sha256": "01c50104a1868c1436618c69434abdf907275c318193e6e8001968ef62293713"
+        },
+        {
+          "native_frame_index": 419,
+          "source_pts_seconds": 14.102579,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA07/000419.jpg",
+          "sha256": "20a939a43d0c316d9e41a251b581779343f1fe4e12a54432cf48be5f3dacc766"
+        },
+        {
+          "native_frame_index": 422,
+          "source_pts_seconds": 14.203552,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA07/000422.jpg",
+          "sha256": "18b6596bc1bce9081295b8841e5d673bd48c8e32fb6fb899ec77df56dfb81769"
+        },
+        {
+          "native_frame_index": 425,
+          "source_pts_seconds": 14.304525,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA07/000425.jpg",
+          "sha256": "c027b6c5c5e22e087eac0b30b3ec6b490cffd0d116a7c2948a1c9a16216934c6"
+        }
+      ]
+    },
+    {
+      "id": "HA07-L",
+      "type": "target_claim",
+      "question": "Does later battery handling around 54.996692 s establish a second camera extraction from the white packaging insert?",
+      "historical_reference_seconds": null,
+      "target_time_policy": "explicit_times_in_question",
+      "admitted": false
+    },
+    {
+      "id": "HA07-L:arrival",
+      "type": "evidence_arrival",
+      "evidence_interval_seconds": [
+        14.001606,
+        54.996692
+      ],
+      "capture_equals_arrival": true,
+      "evidence_references": [
+        {
+          "graph_node_id": "observation_2",
+          "source_pts_seconds": 14.001606,
+          "native_frame_index": 416
+        },
+        {
+          "graph_node_id": "observation_4",
+          "source_pts_seconds": 54.996692,
+          "native_frame_index": 1634
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "source": "HA07:frame:56",
+      "target": "HA07:anchor:56",
+      "relation": "supports_provisional_visual_description"
+    },
+    {
+      "source": "HA07:anchor:56",
+      "target": "HA07:O01",
+      "relation": "observes"
+    },
+    {
+      "source": "HA07:anchor:56",
+      "target": "HA07:O03",
+      "relation": "observes"
+    },
+    {
+      "source": "HA07-R1:arrival",
+      "target": "HA07-R1:exposure_event",
+      "relation": "depicts_later_exposure",
+      "verified": false
+    },
+    {
+      "source": "HA07-R1:arrival",
+      "target": "HA07-R1",
+      "relation": "refines",
+      "evidence_effect": "refines",
+      "occurrence_relation": "new_event",
+      "inference": "later_exposure_of_stable_earlier_property",
+      "continuity_argument": "Track camera rotation, door opening and battery handling without confusing the foam-insert accessories with the internal battery.",
+      "stability_requirement": "The item must already be inside before this opening, without an intervening insertion.",
+      "verified": false
+    },
+    {
+      "source": "HA07-R1",
+      "target": "HA07-R1:reference",
+      "relation": "about_fixed_past"
+    },
+    {
+      "source": "HA07-S:arrival",
+      "target": "HA07-S",
+      "relation": "new_current_state",
+      "evidence_effect": "refines",
+      "occurrence_relation": "new_event",
+      "verified": false
+    },
+    {
+      "source": "HA07-H:arrival",
+      "target": "HA07-H",
+      "relation": "preservation_or_attribution_check",
+      "evidence_effect": "no_new_information",
+      "occurrence_relation": "unresolvable",
+      "verified": false
+    },
+    {
+      "source": "HA07-U:arrival",
+      "target": "HA07-U",
+      "relation": "unresolved",
+      "evidence_effect": "unresolved",
+      "occurrence_relation": "unresolvable",
+      "verified": false
+    },
+    {
+      "source": "HA07:legacy:observation_2",
+      "target": "HA07-L",
+      "relation": "legacy_proposed_evidence",
+      "verified": false
+    },
+    {
+      "source": "HA07:legacy:observation_4",
+      "target": "HA07-L",
+      "relation": "legacy_proposed_evidence",
+      "verified": false
+    },
+    {
+      "source": "HA07-L:arrival",
+      "target": "HA07-L",
+      "relation": "preservation_or_attribution_check",
+      "evidence_effect": "unresolved",
+      "occurrence_relation": "unresolvable",
+      "verified": false
+    }
+  ]
+}

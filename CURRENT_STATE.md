@@ -1,6 +1,6 @@
 # Stream-Eval-Bench: current state and work completed
 
-**As of 5 November 2026.** This is the canonical project handoff and status
+**As of 11 December 2026.** This is the canonical project handoff and status
 document. [RESEARCH_QUESTIONS.md](RESEARCH_QUESTIONS.md) defines the active questions;
 [dataset expansion](docs/DATASET_EXPANSION.md) defines the next collection process.
 Earlier plans remain in [docs/history](docs/history/README.md).
@@ -32,6 +32,10 @@ controls, including cases where a model succeeds.
 | Evaluated media | 160 selected JPEGs and 20 reviewed contact sheets in a transferable, hashed bundle | [Data instructions](experiments/holoassist_20/data/README.md) |
 | Failure report | Six-page report with evidence frames, exact state traces and an all-video appendix | [PDF](output/pdf/HOLOASSIST_20_FAILURE_ANALYSIS_EN.pdf), [Markdown](experiments/holoassist_20/belief_revision_v1/FAILURE_ANALYSIS.md) |
 | Failure taxonomy v1 | Exclusive claim/request outcomes, diagnostic facets, all-case annotations, gap register and tests | [Taxonomy](experiments/holoassist_20/belief_revision_v1/taxonomy/README.md) |
+| Further evaluation tasks | Five tasks per recording: 100 specifications; 51 provisionally scorable, 40 candidate extensions, nine blocked legacy targets; no new inference | [Task suite v1](experiments/holoassist_20/task_suite_v1/README.md) |
+| Natural context annotation design | HD-EPIC-reference review and all-20 re-screening; 93 annotations, 14 natural-reveal candidates across 13 videos; none released for core scoring | [Context revision v2](experiments/holoassist_20/context_revision_v2/README.md) |
+| Annotation-guide transformation and usefulness screen | All 20 full recordings screened at 1 Hz: 3,245 snapshots, 57 extra transition frames, 95 task drafts and 20 provisional graphs. Pursue 12 videos; five controls; three deferred. Exhaustive tracking and independent admission incomplete; no new inference | [Guide review v4](experiments/holoassist_20/guide_review_v4/ASSESSMENT.md) |
+| Annotated 12-video evaluation preparation | 12 entire recordings, 1,616 snapshot logs, 343 object/component/group IDs and 179 action phases integrated with 13 episode claim graphs; 65 claim specifications and 26 protected facts; 13 nonblind prefix reviews and 2,155 native continuity frames. Incremental/joint/replay/perception inputs prepared for 91 Qwen requests. Independent admission and actual model inference pending; full-recording tracking screened; independent semantic admission pending | [Annotated pilot v5](experiments/holoassist_20/annotated_12_v5/ANNOTATION_REPORT.md) |
 | New GPU execution | CUDA runner, checkpoint/input verification and separate output-directory procedure | [CUDA_RERUN.md](experiments/holoassist_20/belief_revision_v1/CUDA_RERUN.md) |
 | Generic environment | Schedule simulation, agent interfaces, use cases and mock tests | [stream_eval](stream_eval/) |
 
@@ -122,6 +126,40 @@ These counts are repeated observations from a small pilot, not independent
 failure events or population reliability estimates. The taxonomy is an analysis
 instrument, not new model measurements.
 
+### Further-evaluation task design
+
+The separate [task suite](experiments/holoassist_20/task_suite_v1/TASKS.md) now
+instantiates five tasks for every recording: atomic endpoint reading, delayed
+historical resolution with recent preservation, forward historical preservation,
+target/criterion discrimination, and selective multi-claim retention. Prompts use
+fixed claim IDs/timestamps and distinguish absent evidence from inconclusive
+received evidence. Evaluator labels and graph descriptions stay separate.
+
+T1–T3 give 51 provisionally scorable tasks (102 requests per trial) on the existing
+17 qualified samples; the three legacy exclusions give nine ungraded tasks.
+T4–T5 give 40 concrete candidate extensions using additional reviewed anchors.
+Their exact inputs and proposed labels require independent review before scoring;
+the three ambiguous sources have explicit candidate task repairs, not rewritten
+archived gold. A request compiler and provisional scorer are prepared, with 18
+boundary/provenance tests. No additional model evaluation has run. These tasks
+reuse the same recordings and preserve the known label imbalance; they do not
+establish natural event matching, unrelated-event preservation or graph benefit.
+
+On 6 November, the supplied HD-EPIC workbook clarified a narrower selection
+requirement: later evidence about a stable property or contents of an earlier
+object. The [v2 annotation design](experiments/holoassist_20/context_revision_v2/README.md)
+now provides 93 tasks (four or five per video) after re-inspecting all overview
+sheets and 526 newly extracted native frames. Fourteen rows across 13 sources
+are natural historical-reveal candidates; 79 are explicitly typed controls.
+Seven sources have no established core pair in this screen. The original source
+workbook is unchanged; its nine current-state-change rows, two conditional
+hidden-content reveals, two unknown controls and one weak spatial inference are
+distinguished, with source-ID/time-format issues recorded. Candidate prefix
+uncertainty, continuity and stability still need independent adjudication, and
+exact v2 model inputs are not frozen. No new model measurements or graph-memory
+results were produced. Use v2 for natural-context task selection and retain v1
+as a controlled diagnostic suite.
+
 ## 6. Earlier work and its disposition
 
 | Work | Recorded outcome | How to use it now |
@@ -203,6 +241,8 @@ that check.
 python3 -m unittest discover -s tests -p 'test_*.py'
 python3 -m unittest discover -s experiments/holoassist_20/belief_revision_v1 -p 'test_*.py'
 python3 -m unittest discover -s experiments/holoassist_20/belief_revision_v1/taxonomy -p 'test_*.py'
+python3 -m unittest discover -s experiments/holoassist_20/task_suite_v1 -p 'test_*.py'
+python3 -m unittest discover -s experiments/holoassist_20/context_revision_v2 -p 'test_*.py'
 python3 experiments/holoassist_20/belief_revision_v1/audit.py
 python3 experiments/holoassist_20/belief_revision_v1/taxonomy/build_taxonomy.py
 ```
@@ -210,3 +250,5 @@ python3 experiments/holoassist_20/belief_revision_v1/taxonomy/build_taxonomy.py
 Use the experiment README for media verification/restoration and the CUDA guide
 for a new measured run. New results must use a new output directory, explicit
 model/backend metadata, exact inputs and their own execution manifest.
+
+Annotation, evidence-graph, task and evaluation JSON exports are included in Git with source notes, provenance and reports. Videos, extracted images and model weights remain outside this commit. See [annotation rebuild instructions](docs/ANNOTATION_REBUILD.md). The Hugging Face upload is not complete.

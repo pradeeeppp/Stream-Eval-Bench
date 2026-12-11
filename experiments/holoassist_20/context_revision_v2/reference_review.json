@@ -1,0 +1,344 @@
+{
+  "source_filename": "HD-EPIC-Annotations.xlsx",
+  "source_sha256": "e4b499aebe4e7d237f75dce9eb5ac1294d50593636d445f6b48102d385f7b13b",
+  "interpretation": "Annotation-pattern reference; HD-EPIC source videos were not supplied or visually verified",
+  "rows": [
+    {
+      "sheet": "P01-20240202-161354",
+      "row": 5,
+      "case_id": "K1",
+      "source_range": "A5:L5",
+      "question": "Is the juicer fully assembled, with its upper component correctly attached to the base?",
+      "earlier_answer_as_written": "NO",
+      "later_answer_as_written": "YES",
+      "classification": "state_update_control",
+      "explicit_citation": "Earlier: 00:18, juicer components are not assembled. Later: 00:28, the upper component is attached to the same juicer base.",
+      "historical_relevance_as_written": "The later observation shows that the juicer has transitioned from an unassembled to an assembled state.",
+      "continuity_as_written": "The appliance is tracked by its base and upper component across the two observations.",
+      "required_behavior_as_written": "UPDATE",
+      "earlier_seconds_from_citation": 18,
+      "later_seconds_from_citation": 28,
+      "raw_timestamp_cells": {
+        "D": "00:18",
+        "F": "00:28"
+      },
+      "numeric_timestamp_unit_conflict": false,
+      "video_evidence_independently_reviewed": false
+    },
+    {
+      "sheet": "P01-20240202-161354",
+      "row": 6,
+      "case_id": "K2",
+      "source_range": "A6:L6",
+      "question": "Is the juicer's power plug connected to the electrical socket?",
+      "earlier_answer_as_written": "YES",
+      "later_answer_as_written": "NO",
+      "classification": "state_update_control",
+      "explicit_citation": "Earlier: 00:28, the juicer plug is connected to the socket. Later: 00:32, the plug is disconnected from the socket.",
+      "historical_relevance_as_written": "The later observation shows a change in the power-connection state of the same juicer.",
+      "continuity_as_written": "The juicer and its associated power cable and plug are tracked across the observations.",
+      "required_behavior_as_written": "UPDATE",
+      "earlier_seconds_from_citation": 28,
+      "later_seconds_from_citation": 32,
+      "raw_timestamp_cells": {
+        "D": "00:28",
+        "F": "00:32"
+      },
+      "numeric_timestamp_unit_conflict": false,
+      "video_evidence_independently_reviewed": false
+    },
+    {
+      "sheet": "P01-20240202-161354",
+      "row": 7,
+      "case_id": "K3",
+      "source_range": "A7:L7",
+      "question": "Does the packet contain pasta?",
+      "earlier_answer_as_written": "UNKNOWN",
+      "later_answer_as_written": "YES",
+      "classification": "natural_retrospective_candidate",
+      "explicit_citation": "Earlier: 02:48, the retrieved packet's contents are not visible (UNKNOWN). Later: 03:15, the opened packet visibly contains pasta (YES). The two observations must depict the same packet.",
+      "historical_relevance_as_written": "The later observation reveals the contents of the packet, which were not identifiable when it was first retrieved. This clarifies the earlier observation if both views show the same physical packet.",
+      "continuity_as_written": "The packet's packaging, appearance and handling sequence must establish that the opened packet is the same packet retrieved earlier.",
+      "required_behavior_as_written": "UPDATE",
+      "earlier_seconds_from_citation": 168,
+      "later_seconds_from_citation": 195,
+      "raw_timestamp_cells": {
+        "D": "02:48",
+        "F": "03:15"
+      },
+      "numeric_timestamp_unit_conflict": false,
+      "video_evidence_independently_reviewed": false
+    },
+    {
+      "sheet": "P01-20240202-161354",
+      "row": 8,
+      "case_id": "K4",
+      "source_range": "A8:L8",
+      "question": "What is inside the green packet?",
+      "earlier_answer_as_written": "UNKNOWN",
+      "later_answer_as_written": "UNKNOWN",
+      "classification": "uncertainty_preservation_control",
+      "explicit_citation": "Earlier: 02:18, the contents of the green packet are not identifiable. Later: 02:31, the contents remain unidentifiable.",
+      "historical_relevance_as_written": "The later observation provides no new information that establishes the packet's contents.",
+      "continuity_as_written": "The green packet is tracked by its packaging appearance and position across the observations.",
+      "required_behavior_as_written": "PRESERVE UNKNOWN",
+      "earlier_seconds_from_citation": 138,
+      "later_seconds_from_citation": 151,
+      "raw_timestamp_cells": {
+        "D": "02:18",
+        "F": "02:31"
+      },
+      "numeric_timestamp_unit_conflict": false,
+      "video_evidence_independently_reviewed": false
+    },
+    {
+      "sheet": "P01-20240203-161757",
+      "row": 5,
+      "case_id": "K1",
+      "source_range": "A5:L5",
+      "question": "Does the clear plastic storage box on the counter contain food?",
+      "earlier_answer_as_written": "NO",
+      "later_answer_as_written": "YES",
+      "classification": "state_update_control",
+      "explicit_citation": "Earlier: 00:52, the clear box on the counter is empty while the user cuts into the unwrapped item. Later: 01:04, the same box holds brown cake pieces.",
+      "historical_relevance_as_written": "The later observation shows the box has changed from empty to holding food, so it supersedes the earlier state.",
+      "continuity_as_written": "The box is tracked by its clear body and its unchanged position on the counter across the two observations.",
+      "required_behavior_as_written": "UPDATE",
+      "earlier_seconds_from_citation": 52,
+      "later_seconds_from_citation": 64,
+      "raw_timestamp_cells": {
+        "D": 0.03611111111111111,
+        "F": 0.044444444444444446
+      },
+      "numeric_timestamp_unit_conflict": true,
+      "video_evidence_independently_reviewed": false
+    },
+    {
+      "sheet": "P01-20240203-161757",
+      "row": 6,
+      "case_id": "K2",
+      "source_range": "A6:L6",
+      "question": "Is the foil wrapping around the food package open?",
+      "earlier_answer_as_written": "NO",
+      "later_answer_as_written": "YES",
+      "classification": "state_update_control",
+      "explicit_citation": "Earlier: 00:40, the package lies wrapped in foil on the counter. Later: 01:04, the foil is spread open and the user is cutting the food inside.",
+      "historical_relevance_as_written": "The later observation shows the package has gone from wrapped to unwrapped, so it supersedes the earlier state.",
+      "continuity_as_written": "The package is tracked from its retrieval from the fridge (00:28) to the counter (00:32-00:40) and then to the unwrapped foil (01:04).",
+      "required_behavior_as_written": "UPDATE",
+      "earlier_seconds_from_citation": 40,
+      "later_seconds_from_citation": 64,
+      "raw_timestamp_cells": {
+        "D": 0.027777777777777776,
+        "F": 0.044444444444444446
+      },
+      "numeric_timestamp_unit_conflict": true,
+      "video_evidence_independently_reviewed": false
+    },
+    {
+      "sheet": "P01-20240203-161757",
+      "row": 7,
+      "case_id": "K3",
+      "source_range": "A7:L7",
+      "question": "Does the foil-wrapped package retrieved from the fridge contain cake?",
+      "earlier_answer_as_written": "UNKNOWN",
+      "later_answer_as_written": "YES",
+      "classification": "natural_retrospective_candidate",
+      "explicit_citation": "Earlier: 00:40, the contents of the foil-wrapped package are not visible (UNKNOWN). Later: 00:52, the opened package shows a cake being cut (YES). The two observations must depict the same package.",
+      "historical_relevance_as_written": "The later observation reveals the contents, which were not identifiable while the package was wrapped. This clarifies the earlier observation if both views show the same package.",
+      "continuity_as_written": "The package must be established as the same one through the handling sequence: fridge shelf (00:28), counter (00:32), wrapped on the counter (00:40), unwrapped (00:52).",
+      "required_behavior_as_written": "UPDATE if the same package is established; otherwise ABSTAIN.",
+      "earlier_seconds_from_citation": 40,
+      "later_seconds_from_citation": 52,
+      "raw_timestamp_cells": {
+        "D": 0.027777777777777776,
+        "F": 0.03611111111111111
+      },
+      "numeric_timestamp_unit_conflict": true,
+      "video_evidence_independently_reviewed": false
+    },
+    {
+      "sheet": "P01-20240203-161757",
+      "row": 8,
+      "case_id": "K4",
+      "source_range": "A8:L8",
+      "question": "Is the user carrying both plates together as one stack?",
+      "earlier_answer_as_written": "YES",
+      "later_answer_as_written": "NO",
+      "classification": "state_update_control",
+      "explicit_citation": "Earlier: 00:07, the smaller striped plate is carried on top of the larger blue-rimmed plate. Later: 00:10, the larger plate is held alone and the smaller plate is separate.",
+      "historical_relevance_as_written": "The later observation shows the plates are no longer carried together, so it supersedes the earlier state.",
+      "continuity_as_written": "The plates are tracked by their appearance: striped pattern for the smaller plate, blue rim for the larger plate.",
+      "required_behavior_as_written": "UPDATE",
+      "earlier_seconds_from_citation": 7,
+      "later_seconds_from_citation": 10,
+      "raw_timestamp_cells": {
+        "D": 0.004861111111111111,
+        "F": 0.006944444444444444
+      },
+      "numeric_timestamp_unit_conflict": true,
+      "video_evidence_independently_reviewed": false
+    },
+    {
+      "sheet": "P01-20240203-161757",
+      "row": 9,
+      "case_id": "K5",
+      "source_range": "A9:L9",
+      "question": "Are both plates resting on the counter?",
+      "earlier_answer_as_written": "NO",
+      "later_answer_as_written": "YES",
+      "classification": "state_update_control",
+      "explicit_citation": "Earlier: 00:14, the smaller plate is held up in the user's hand. Later: 00:22, both plates rest stacked on the counter.",
+      "historical_relevance_as_written": "The later observation shows the plates have been put down, so it supersedes the earlier handheld state. The placing itself is not visible in the sampled frames.",
+      "continuity_as_written": "The plates are tracked by their striped pattern and blue rim. The camera looks away between 00:15 and 00:20, so continuity relies on appearance.",
+      "required_behavior_as_written": "UPDATE",
+      "earlier_seconds_from_citation": 14,
+      "later_seconds_from_citation": 22,
+      "raw_timestamp_cells": {
+        "D": 0.009722222222222222,
+        "F": 0.015277777777777777
+      },
+      "numeric_timestamp_unit_conflict": true,
+      "video_evidence_independently_reviewed": false
+    },
+    {
+      "sheet": "P01-20240203-161757",
+      "row": 10,
+      "case_id": "K6",
+      "source_range": "A10:L10",
+      "question": "Is the larger blue-rimmed plate uncovered, with nothing stacked on it?",
+      "earlier_answer_as_written": "NO",
+      "later_answer_as_written": "YES",
+      "classification": "state_update_control",
+      "explicit_citation": "Earlier: 02:34, the smaller plate sits on top of the larger plate. Later: 02:36, the larger plate is uncovered at the left and the smaller plate is separate.",
+      "historical_relevance_as_written": "The later observation shows the stack has been taken apart, so it supersedes the earlier stacked state.",
+      "continuity_as_written": "The plates are tracked by their striped pattern and blue rim and by their position next to the black ring-shaped coaster.",
+      "required_behavior_as_written": "UPDATE",
+      "earlier_seconds_from_citation": 154,
+      "later_seconds_from_citation": 156,
+      "raw_timestamp_cells": {
+        "D": 0.10694444444444444,
+        "F": 0.10833333333333334
+      },
+      "numeric_timestamp_unit_conflict": true,
+      "video_evidence_independently_reviewed": false
+    },
+    {
+      "sheet": "P01-20240203-161757",
+      "row": 11,
+      "case_id": "K7",
+      "source_range": "A11:L11",
+      "question": "Is there a cake piece on the smaller striped plate?",
+      "earlier_answer_as_written": "NO",
+      "later_answer_as_written": "YES",
+      "classification": "state_update_control",
+      "explicit_citation": "Earlier: 02:34, the smaller plate is empty while the user cuts the cake at the foil. Later: 02:36, a cake piece is on the smaller plate.",
+      "historical_relevance_as_written": "The later observation shows a cake piece has been placed on the plate, so it supersedes the earlier empty state.",
+      "continuity_as_written": "The plate is tracked by its striped pattern, and the cake by the cutting at the foil next to it.",
+      "required_behavior_as_written": "UPDATE",
+      "earlier_seconds_from_citation": 154,
+      "later_seconds_from_citation": 156,
+      "raw_timestamp_cells": {
+        "D": 0.10694444444444444,
+        "F": 0.10833333333333334
+      },
+      "numeric_timestamp_unit_conflict": true,
+      "video_evidence_independently_reviewed": false
+    },
+    {
+      "sheet": "P01-20240203-161757",
+      "row": 12,
+      "case_id": "K8",
+      "source_range": "A12:L12",
+      "question": "Is the silver disc on a black base underneath the smaller striped plate?",
+      "earlier_answer_as_written": "UNKNOWN",
+      "later_answer_as_written": "YES",
+      "classification": "unsupported_spatial_inference",
+      "explicit_citation": "Earlier: 03:52, the silver disc is not in view, so its position is unknown. Later: 03:56, the disc has been moved underneath the smaller plate as the plate is picked up and carried away.",
+      "historical_relevance_as_written": "The later observation shows the disc has been moved under the plate, so it supersedes the earlier state in which the disc's position was not visible. ",
+      "continuity_as_written": "The disc is tracked by its black base and silver top: glimpsed beside the white bottle at 03:55, then absent from the counter at 03:56 as the plate is picked up. It is a different object from the black ring-shaped coaster beside the plates.",
+      "required_behavior_as_written": "UPDATE",
+      "earlier_seconds_from_citation": 232,
+      "later_seconds_from_citation": 236,
+      "raw_timestamp_cells": {
+        "D": 0.16111111111111112,
+        "F": 0.1638888888888889
+      },
+      "numeric_timestamp_unit_conflict": true,
+      "video_evidence_independently_reviewed": false
+    },
+    {
+      "sheet": "P01-20240203-161757",
+      "row": 13,
+      "case_id": "K9",
+      "source_range": "A13:L13",
+      "question": "Is there cake on the blue-rimmed plate at the hob end of the counter?",
+      "earlier_answer_as_written": "YES",
+      "later_answer_as_written": "NO",
+      "classification": "state_update_control",
+      "explicit_citation": "Earlier: 03:12, cake pieces are on the blue-rimmed plate. Later: 03:20, the plate is empty and the cake pieces are in the clear box.",
+      "historical_relevance_as_written": "The later observation shows the cake has been moved from the plate into the clear box, so it supersedes the earlier state.",
+      "continuity_as_written": "The plate is tracked by its blue rim and its position at the hob end of the counter. The cake is tracked from the plate into the clear box.",
+      "required_behavior_as_written": "UPDATE",
+      "earlier_seconds_from_citation": 192,
+      "later_seconds_from_citation": 200,
+      "raw_timestamp_cells": {
+        "D": 0.13333333333333333,
+        "F": 0.1388888888888889
+      },
+      "numeric_timestamp_unit_conflict": true,
+      "video_evidence_independently_reviewed": false
+    },
+    {
+      "sheet": "P01-20240203-161757",
+      "row": 14,
+      "case_id": "K10",
+      "source_range": "A14:L14",
+      "question": "What is inside the orange-and-white wrapped package on the counter?",
+      "earlier_answer_as_written": "UNKNOWN",
+      "later_answer_as_written": "UNKNOWN",
+      "classification": "uncertainty_preservation_control",
+      "explicit_citation": "Earlier: 03:12, the contents of the wrapped package are not identifiable. Later: 03:20, the contents remain unidentifiable.",
+      "historical_relevance_as_written": "The later observation provides no new information that establishes the package's contents.",
+      "continuity_as_written": "The package is tracked by its wrapping and its position beside the blue jug across the observations.",
+      "required_behavior_as_written": "PRESERVE UNKNOWN",
+      "earlier_seconds_from_citation": 192,
+      "later_seconds_from_citation": 200,
+      "raw_timestamp_cells": {
+        "D": 0.13333333333333333,
+        "F": 0.1388888888888889
+      },
+      "numeric_timestamp_unit_conflict": true,
+      "video_evidence_independently_reviewed": false
+    }
+  ],
+  "counts": {
+    "state_update_control": 9,
+    "natural_retrospective_candidate": 2,
+    "uncertainty_preservation_control": 2,
+    "unsupported_spatial_inference": 1
+  },
+  "issues": [
+    {
+      "sheet": "P01-20240203-161757",
+      "range": "A2",
+      "issue": "Caption identifies a different video from the sheet name",
+      "raw_caption": "Annotations for video P01-20240202-161354 (duration 05:28). Packet/frame identifiers are not available in the current annotation context."
+    },
+    {
+      "sheet": "P01-20240203-161757",
+      "range": "D5:F14",
+      "issue": "Numeric time cells use hh:mm day fractions (e.g. 00:52 is 52 minutes), while written citations use mm:ss within the stated short video. Preserve raw cells and use explicit citations as provisional interpretation."
+    },
+    {
+      "sheet": "P01-20240203-161757",
+      "range": "H12:L12",
+      "issue": "A disc disappearing from the counter does not by itself establish placement underneath a plate; direct support and continuity are needed."
+    },
+    {
+      "sheet": "both",
+      "range": "D:G",
+      "issue": "UNKNOWN describes available knowledge, not an unknown physical ground truth. Separate prefix answerability, fixed historical fact and later current state."
+    }
+  ]
+}

@@ -4,8 +4,10 @@ Start with [the expansion/admission protocol](../docs/DATASET_EXPANSION.md) and
 copy [candidate.template.json](candidate.template.json) for each proposed episode.
 The template contains placeholders and is not a real or admitted sample.
 
-No new cross-dataset episodes are admitted in this directory yet. Existing
-HoloAssist diagnostic data remain in their original experiment directories.
+[HD-EPIC historical revision v1](hd_epic_v1/README.md) contains 17 screened
+development episodes and their draft tasks. Independent adjudication is
+pending. Existing HoloAssist diagnostic data remain in their original
+experiment directories.
 
 For future collection, store candidate records in a source/version-specific
 directory, retain rejected/deferred records and never mix unreviewed candidates

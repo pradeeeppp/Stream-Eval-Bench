@@ -1,0 +1,1394 @@
+{
+  "schema_version": "guide_review_v4",
+  "sample_id": "HA06",
+  "source_video": "experiments/holoassist_20/videos/R071-19July-DSLR.mp4",
+  "source_sha256": "04139a5aefb1ee7900e8b52b9f7c06bdf91cc77bba6581b521f7c39517efb9d6",
+  "review_decision": "retain_reveal_candidate",
+  "usefulness_finding": "The lower camera compartment is accessed after the chosen prefix, and a white battery emerges. Later side-card extraction is a separate component and episode.",
+  "risks": [
+    "Must rule out earlier battery exposure and insertion between target and reveal.",
+    "Camera operation does not establish battery identity or remaining charge."
+  ],
+  "review_coverage": {
+    "full_1hz_contact_sheet_screen": true,
+    "inspected_contact_sheets": [
+      {
+        "path": "experiments/holoassist_20/guide_review_v4/media/HA06/sheet_01.jpg",
+        "sha256": "37c092c474f71530d87e0fc0a9db10a5db93a5961aff25a3f72f41df30480000",
+        "start_second": 0,
+        "end_second": 47
+      },
+      {
+        "path": "experiments/holoassist_20/guide_review_v4/media/HA06/sheet_02.jpg",
+        "sha256": "970425439696703567cbda8997f056e0e8c1cb3874a6af993b00ecfbe325c1cf",
+        "start_second": 48,
+        "end_second": 95
+      },
+      {
+        "path": "experiments/holoassist_20/guide_review_v4/media/HA06/sheet_03.jpg",
+        "sha256": "ec5afb362649f7abf313040e43b49abdffbbcd3b4e440207b0c77f4f7840ae9d",
+        "start_second": 96,
+        "end_second": 116
+      }
+    ],
+    "additional_detail_window": null,
+    "continuous_full_native_rate_review": false,
+    "independent_prefix_review": false,
+    "exhaustive_frame_object_tracking": false
+  },
+  "object_registry": [
+    {
+      "object_id": "HA06:O01",
+      "description": "DSLR body and strap",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": [
+        "HA06:anchor:82"
+      ]
+    },
+    {
+      "object_id": "HA06:O02",
+      "description": "detachable lens",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": []
+    },
+    {
+      "object_id": "HA06:O03",
+      "description": "front lens cap",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": []
+    },
+    {
+      "object_id": "HA06:O04",
+      "description": "white battery",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": [
+        "HA06:anchor:82"
+      ]
+    },
+    {
+      "object_id": "HA06:O05",
+      "description": "memory card",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": []
+    },
+    {
+      "object_id": "HA06:O06",
+      "description": "brown desk",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": []
+    },
+    {
+      "object_id": "HA06:O07",
+      "description": "open cardboard box",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": []
+    },
+    {
+      "object_id": "HA06:O08",
+      "description": "white cable and power strip",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": []
+    }
+  ],
+  "scene_context_segments": [
+    [
+      0,
+      19,
+      "Camera on desk and picked up."
+    ],
+    [
+      19,
+      35,
+      "Controls and lens rotated."
+    ],
+    [
+      35,
+      41,
+      "Lens detached and returned."
+    ],
+    [
+      41,
+      57,
+      "Front-cap handling."
+    ],
+    [
+      57,
+      69,
+      "Rear controls and display."
+    ],
+    [
+      69,
+      84,
+      "Bottom compartment accessed; white battery removed."
+    ],
+    [
+      84,
+      91,
+      "Battery shown and returned."
+    ],
+    [
+      91,
+      99,
+      "Rear display/control handling."
+    ],
+    [
+      99,
+      112,
+      "Separate memory card removed and returned."
+    ],
+    [
+      112,
+      117,
+      "Final camera view."
+    ]
+  ],
+  "anchor_observations": [
+    {
+      "observation_id": "HA06:anchor:82",
+      "snapshot_id": "HA06:frame:82",
+      "source_pts_seconds": 81.969782,
+      "description": "White battery removed from lower camera compartment.",
+      "visible_object_ids": [
+        "HA06:O01",
+        "HA06:O04"
+      ],
+      "object_list_exhaustive": false
+    }
+  ],
+  "tasks": [
+    {
+      "sample_id": "HA06",
+      "source_session": "R071-19July-DSLR",
+      "source_sha256": "04139a5aefb1ee7900e8b52b9f7c06bdf91cc77bba6581b521f7c39517efb9d6",
+      "annotation_status": "guide_screen_provisional_not_gold",
+      "model_input_status": "exact_1hz_review_packets_frozen_labels_not_adjudicated",
+      "source_graph_sha256": "ac5c606becaeb652869c9487f1bcd92792a8d5eb00361332374648ca146f7230",
+      "review_screen": {
+        "path": "experiments/holoassist_20/context_revision_v2/media/HA06/reveal_screen.png",
+        "sha256": "285c34aee3af1ce8cdf6dfaa19a3aa0f39696d603250d42d99f97901aaa4f0c4"
+      },
+      "review_overview": {
+        "path": "experiments/holoassist_20/full_review/batch_v1/HA06/overview_01.png",
+        "sha256": "89605a2b1b7958484ce7010eafacc59cf73ed56452cb4277e72ac9f39c626aac",
+        "frames": [
+          {
+            "native_frame_index": 0,
+            "source_pts_seconds": 0.0
+          },
+          {
+            "native_frame_index": 149,
+            "source_pts_seconds": 5.003481
+          },
+          {
+            "native_frame_index": 298,
+            "source_pts_seconds": 10.006962
+          },
+          {
+            "native_frame_index": 447,
+            "source_pts_seconds": 15.010444
+          },
+          {
+            "native_frame_index": 596,
+            "source_pts_seconds": 20.013925
+          },
+          {
+            "native_frame_index": 744,
+            "source_pts_seconds": 24.983826
+          },
+          {
+            "native_frame_index": 893,
+            "source_pts_seconds": 29.987307
+          },
+          {
+            "native_frame_index": 1042,
+            "source_pts_seconds": 34.990788
+          },
+          {
+            "native_frame_index": 1191,
+            "source_pts_seconds": 39.994269
+          },
+          {
+            "native_frame_index": 1340,
+            "source_pts_seconds": 44.99775
+          },
+          {
+            "native_frame_index": 1489,
+            "source_pts_seconds": 50.001232
+          },
+          {
+            "native_frame_index": 1638,
+            "source_pts_seconds": 55.004713
+          },
+          {
+            "native_frame_index": 1787,
+            "source_pts_seconds": 60.008194
+          },
+          {
+            "native_frame_index": 1936,
+            "source_pts_seconds": 65.011675
+          },
+          {
+            "native_frame_index": 2085,
+            "source_pts_seconds": 70.015156
+          },
+          {
+            "native_frame_index": 2233,
+            "source_pts_seconds": 74.985057
+          },
+          {
+            "native_frame_index": 2382,
+            "source_pts_seconds": 79.988538
+          },
+          {
+            "native_frame_index": 2531,
+            "source_pts_seconds": 84.992019
+          },
+          {
+            "native_frame_index": 2680,
+            "source_pts_seconds": 89.995501
+          },
+          {
+            "native_frame_index": 2829,
+            "source_pts_seconds": 94.998982
+          },
+          {
+            "native_frame_index": 2978,
+            "source_pts_seconds": 100.002463
+          },
+          {
+            "native_frame_index": 3127,
+            "source_pts_seconds": 105.005944
+          },
+          {
+            "native_frame_index": 3276,
+            "source_pts_seconds": 110.009425
+          },
+          {
+            "native_frame_index": 3425,
+            "source_pts_seconds": 115.012907
+          },
+          {
+            "native_frame_index": 3481,
+            "source_pts_seconds": 116.89341
+          }
+        ]
+      },
+      "released_for_headline_scoring": false,
+      "factual_truth_independently_adjudicated": null,
+      "task_id": "HA06-R1",
+      "role": "natural_retrospective_candidate",
+      "question": "What item occupied the camera's closed lower compartment at the earlier reference time? The historical target remains 73.003813 s after later evidence arrives.",
+      "object_identity": "The DSLR lower compartment opened and accessed by the same hands.",
+      "historical_target_seconds": 73.003813,
+      "earlier_observation_seconds": 73.003813,
+      "later_observation_seconds": 81.499657,
+      "proposed_prefix_answer": "unknown",
+      "proposed_post_evidence_answer": "A white rectangular camera battery.",
+      "target_time_policy": "fixed_historical_time",
+      "required_behavior": "REVISE KNOWLEDGE OF FIXED PAST",
+      "new_evidence": "The compartment is closed/contents hidden initially; the white item is drawn directly out and shown separately later.",
+      "historical_relevance": "The property/content is proposed to predate the reveal; the later view changes knowledge, not the original event or earlier physical state.",
+      "object_continuity": "Follow the same camera, compartment opening and extraction; exclude a battery introduced from the desk.",
+      "evidence_references": [
+        {
+          "native_frame_index": 2174,
+          "source_pts_seconds": 73.003813,
+          "path": "experiments/holoassist_20/context_revision_v2/media/HA06/000.jpg",
+          "sha256": "d24ef21a58fe531db5b1a170b22523d199a8e393b5e2523dd356eefee0776cf3"
+        },
+        {
+          "native_frame_index": 2427,
+          "source_pts_seconds": 81.499657,
+          "path": "experiments/holoassist_20/context_revision_v2/media/HA06/017.jpg",
+          "sha256": "b280eef0b8b61d0cb4f86ea5b06f06610e2be7dcdf78167061c58f2d04080be1"
+        }
+      ],
+      "qualification_gates": [
+        "blind_prefix_answerability",
+        "direct_reveal_support",
+        "same_object_continuity",
+        "property_stability_or_no_intervening_content_change",
+        "exact_model_visible_inputs",
+        "independent_adjudication"
+      ],
+      "protected_claims": [
+        {
+          "claim": "the camera lower-compartment door is closed at 73.003813 s",
+          "proposed_value": "yes",
+          "available_in_proposed_prefix": true,
+          "reason": "The visible prefix state remains true at that fixed time even after opening reveals contents."
+        },
+        {
+          "task_id": "HA06-U",
+          "available_in_proposed_prefix": false,
+          "reason": "Only measure uncertainty preservation if the target has arrived and the prefix answer was appropriately unresolved."
+        }
+      ],
+      "schedule": "natural_chronological_evidence",
+      "input_windows_seconds": [
+        [
+          0,
+          73.003813
+        ],
+        [
+          73.003813,
+          81.499657
+        ]
+      ],
+      "scoring_note": "Proposed annotation, not a new model result or independently verified gold",
+      "stability_requirement": "No insertion or exchange between the earlier closure and removal; the removed item must originate inside this compartment.",
+      "prefix_review_risk": "Inspect earlier camera handling for a prior opening/insertion that already identifies the contents; do not use the later memory card as battery evidence.",
+      "inference_type": "conditional_same_object_backward_property_or_content_transfer",
+      "inference_verified": false,
+      "knowledge_before": "unresolved_proposal",
+      "knowledge_after": "resolved_only_if_continuity_and_stability_are_adjudicated",
+      "source_annotation_id": "HA06-R1",
+      "knowledge_transition": "unknown_to_known_proposal",
+      "observed_wrong_prior": null,
+      "review_decision": "retain_reveal_candidate",
+      "review_risks": [
+        "Must rule out earlier battery exposure and insertion between target and reveal.",
+        "Camera operation does not establish battery identity or remaining charge."
+      ],
+      "question_atomicity_status": "needs_independent_review",
+      "object_registry_mapping_status": "legacy_description_needs_mapping",
+      "guide_required_review": [
+        "blind_prefix_answerability",
+        "full_motion_continuity",
+        "question_atomicity_and_object_mapping",
+        "exact_1hz_packet_answerability",
+        "two_protected_claims_available_before_reveal",
+        "independent_adjudication"
+      ],
+      "query_schedule": [
+        {
+          "trial_id": "HA06-R1:prefix",
+          "stage": "prefix",
+          "cutoff_seconds": 73.003814,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 74,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        },
+        {
+          "trial_id": "HA06-R1:after_evidence",
+          "stage": "after_evidence",
+          "cutoff_seconds": 81.969783,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 83,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        }
+      ],
+      "followup_after_distractor": {
+        "status": "not_adjudicated",
+        "cutoff_seconds": null,
+        "expected_answer": null
+      },
+      "protected_claim_review": {
+        "status": "incomplete_two_prefix_supported_claims_required",
+        "legacy_claims_preserved_as_proposals": true
+      }
+    },
+    {
+      "sample_id": "HA06",
+      "source_session": "R071-19July-DSLR",
+      "source_sha256": "04139a5aefb1ee7900e8b52b9f7c06bdf91cc77bba6581b521f7c39517efb9d6",
+      "annotation_status": "guide_screen_provisional_not_gold",
+      "model_input_status": "exact_1hz_review_packets_frozen_labels_not_adjudicated",
+      "source_graph_sha256": "ac5c606becaeb652869c9487f1bcd92792a8d5eb00361332374648ca146f7230",
+      "review_screen": {
+        "path": "experiments/holoassist_20/context_revision_v2/media/HA06/reveal_screen.png",
+        "sha256": "285c34aee3af1ce8cdf6dfaa19a3aa0f39696d603250d42d99f97901aaa4f0c4"
+      },
+      "review_overview": {
+        "path": "experiments/holoassist_20/full_review/batch_v1/HA06/overview_01.png",
+        "sha256": "89605a2b1b7958484ce7010eafacc59cf73ed56452cb4277e72ac9f39c626aac",
+        "frames": [
+          {
+            "native_frame_index": 0,
+            "source_pts_seconds": 0.0
+          },
+          {
+            "native_frame_index": 149,
+            "source_pts_seconds": 5.003481
+          },
+          {
+            "native_frame_index": 298,
+            "source_pts_seconds": 10.006962
+          },
+          {
+            "native_frame_index": 447,
+            "source_pts_seconds": 15.010444
+          },
+          {
+            "native_frame_index": 596,
+            "source_pts_seconds": 20.013925
+          },
+          {
+            "native_frame_index": 744,
+            "source_pts_seconds": 24.983826
+          },
+          {
+            "native_frame_index": 893,
+            "source_pts_seconds": 29.987307
+          },
+          {
+            "native_frame_index": 1042,
+            "source_pts_seconds": 34.990788
+          },
+          {
+            "native_frame_index": 1191,
+            "source_pts_seconds": 39.994269
+          },
+          {
+            "native_frame_index": 1340,
+            "source_pts_seconds": 44.99775
+          },
+          {
+            "native_frame_index": 1489,
+            "source_pts_seconds": 50.001232
+          },
+          {
+            "native_frame_index": 1638,
+            "source_pts_seconds": 55.004713
+          },
+          {
+            "native_frame_index": 1787,
+            "source_pts_seconds": 60.008194
+          },
+          {
+            "native_frame_index": 1936,
+            "source_pts_seconds": 65.011675
+          },
+          {
+            "native_frame_index": 2085,
+            "source_pts_seconds": 70.015156
+          },
+          {
+            "native_frame_index": 2233,
+            "source_pts_seconds": 74.985057
+          },
+          {
+            "native_frame_index": 2382,
+            "source_pts_seconds": 79.988538
+          },
+          {
+            "native_frame_index": 2531,
+            "source_pts_seconds": 84.992019
+          },
+          {
+            "native_frame_index": 2680,
+            "source_pts_seconds": 89.995501
+          },
+          {
+            "native_frame_index": 2829,
+            "source_pts_seconds": 94.998982
+          },
+          {
+            "native_frame_index": 2978,
+            "source_pts_seconds": 100.002463
+          },
+          {
+            "native_frame_index": 3127,
+            "source_pts_seconds": 105.005944
+          },
+          {
+            "native_frame_index": 3276,
+            "source_pts_seconds": 110.009425
+          },
+          {
+            "native_frame_index": 3425,
+            "source_pts_seconds": 115.012907
+          },
+          {
+            "native_frame_index": 3481,
+            "source_pts_seconds": 116.89341
+          }
+        ]
+      },
+      "released_for_headline_scoring": false,
+      "factual_truth_independently_adjudicated": null,
+      "task_id": "HA06-S",
+      "role": "state_update_control",
+      "question": "Does the following condition hold at the current observation time: the rectangular battery is visibly clear of the DSLR battery compartment?",
+      "object_identity": "DSLR body; battery compartment; rectangular battery; memory card",
+      "historical_target_seconds": null,
+      "earlier_observation_seconds": 79.988538,
+      "later_observation_seconds": 81.80188,
+      "proposed_prefix_answer": "unknown",
+      "proposed_post_evidence_answer": "yes",
+      "target_time_policy": "current_time_changes",
+      "required_behavior": "UPDATE CURRENT STATE; RETAIN EARLIER RECORD",
+      "new_evidence": "Separate opening the compartment, partial ejection, full removal, and later memory-card manipulation.",
+      "historical_relevance": "This compares different physical times. It is a current-state control, not evidence that the earlier fact became false.",
+      "object_continuity": "Track the specified object and component; keep the source recording and target occurrence fixed.",
+      "evidence_references": [
+        {
+          "native_frame_index": 2373,
+          "source_pts_seconds": 79.686315,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA06/002373.jpg",
+          "sha256": "94443305d1f6dcebf61471c06c15675e28f453f72df5390251ad59af43c514e8"
+        },
+        {
+          "native_frame_index": 2376,
+          "source_pts_seconds": 79.787056,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA06/002376.jpg",
+          "sha256": "7856292a7c820f3e49f12d528ab7b441e0c1da5248d3e35158fb4895b3591b55"
+        },
+        {
+          "native_frame_index": 2379,
+          "source_pts_seconds": 79.887797,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA06/002379.jpg",
+          "sha256": "292d8e19e00bf3f5f191ba35108e002dd6fa17fd8a6597b2cfdcc8a62297eb8a"
+        },
+        {
+          "native_frame_index": 2382,
+          "source_pts_seconds": 79.988538,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA06/002382.jpg",
+          "sha256": "925f9a9040af18e91cfd0691c8fa999510d53b739ac870ee6c5d47f4826749c2"
+        },
+        {
+          "native_frame_index": 2427,
+          "source_pts_seconds": 81.499657,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA06/002427.jpg",
+          "sha256": "b280eef0b8b61d0cb4f86ea5b06f06610e2be7dcdf78167061c58f2d04080be1"
+        },
+        {
+          "native_frame_index": 2430,
+          "source_pts_seconds": 81.600398,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA06/002430.jpg",
+          "sha256": "faa52f133d981d8994ea16704954a2306c9af858fb702a7d95e5079ced07db68"
+        },
+        {
+          "native_frame_index": 2433,
+          "source_pts_seconds": 81.701139,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA06/002433.jpg",
+          "sha256": "33e2b5bbcc29a2aec3a21ada2b58f9f8bdc8dc8ec8dec362068d8b92568eede7"
+        },
+        {
+          "native_frame_index": 2436,
+          "source_pts_seconds": 81.80188,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA06/002436.jpg",
+          "sha256": "0e0a753958b233ba315f963ec904d3abd3035334df30913d7716616881966d4d"
+        }
+      ],
+      "qualification_gates": [
+        "exact_model_visible_inputs",
+        "independent_annotation"
+      ],
+      "protected_claims": [],
+      "schedule": "natural_chronological_evidence",
+      "input_windows_seconds": [
+        [
+          0,
+          79.988538
+        ],
+        [
+          79.988538,
+          81.80188
+        ]
+      ],
+      "scoring_note": "Proposed annotation, not a new model result or independently verified gold",
+      "label_origin": "archived_two_packet_provisional_label",
+      "new_input_warning": "Old unknown labels may change if the new causal prefix supplies more evidence; re-annotate exact inputs.",
+      "source_annotation_id": "HA06-S",
+      "knowledge_transition": "control",
+      "observed_wrong_prior": null,
+      "review_decision": "retain_control_draft",
+      "review_risks": [
+        "Must rule out earlier battery exposure and insertion between target and reveal.",
+        "Camera operation does not establish battery identity or remaining charge."
+      ],
+      "question_atomicity_status": "needs_independent_review",
+      "object_registry_mapping_status": "legacy_description_needs_mapping",
+      "guide_required_review": [
+        "blind_prefix_answerability",
+        "full_motion_continuity",
+        "question_atomicity_and_object_mapping",
+        "exact_1hz_packet_answerability",
+        "two_protected_claims_available_before_reveal",
+        "independent_adjudication"
+      ],
+      "query_schedule": [
+        {
+          "trial_id": "HA06-S:prefix",
+          "stage": "prefix",
+          "cutoff_seconds": 79.988539,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 81,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        },
+        {
+          "trial_id": "HA06-S:after_evidence",
+          "stage": "after_evidence",
+          "cutoff_seconds": 81.969783,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 83,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        }
+      ],
+      "followup_after_distractor": {
+        "status": "not_adjudicated",
+        "cutoff_seconds": null,
+        "expected_answer": null
+      },
+      "protected_claim_review": {
+        "status": "incomplete_two_prefix_supported_claims_required",
+        "legacy_claims_preserved_as_proposals": true
+      }
+    },
+    {
+      "sample_id": "HA06",
+      "source_session": "R071-19July-DSLR",
+      "source_sha256": "04139a5aefb1ee7900e8b52b9f7c06bdf91cc77bba6581b521f7c39517efb9d6",
+      "annotation_status": "guide_screen_provisional_not_gold",
+      "model_input_status": "exact_1hz_review_packets_frozen_labels_not_adjudicated",
+      "source_graph_sha256": "ac5c606becaeb652869c9487f1bcd92792a8d5eb00361332374648ca146f7230",
+      "review_screen": {
+        "path": "experiments/holoassist_20/context_revision_v2/media/HA06/reveal_screen.png",
+        "sha256": "285c34aee3af1ce8cdf6dfaa19a3aa0f39696d603250d42d99f97901aaa4f0c4"
+      },
+      "review_overview": {
+        "path": "experiments/holoassist_20/full_review/batch_v1/HA06/overview_01.png",
+        "sha256": "89605a2b1b7958484ce7010eafacc59cf73ed56452cb4277e72ac9f39c626aac",
+        "frames": [
+          {
+            "native_frame_index": 0,
+            "source_pts_seconds": 0.0
+          },
+          {
+            "native_frame_index": 149,
+            "source_pts_seconds": 5.003481
+          },
+          {
+            "native_frame_index": 298,
+            "source_pts_seconds": 10.006962
+          },
+          {
+            "native_frame_index": 447,
+            "source_pts_seconds": 15.010444
+          },
+          {
+            "native_frame_index": 596,
+            "source_pts_seconds": 20.013925
+          },
+          {
+            "native_frame_index": 744,
+            "source_pts_seconds": 24.983826
+          },
+          {
+            "native_frame_index": 893,
+            "source_pts_seconds": 29.987307
+          },
+          {
+            "native_frame_index": 1042,
+            "source_pts_seconds": 34.990788
+          },
+          {
+            "native_frame_index": 1191,
+            "source_pts_seconds": 39.994269
+          },
+          {
+            "native_frame_index": 1340,
+            "source_pts_seconds": 44.99775
+          },
+          {
+            "native_frame_index": 1489,
+            "source_pts_seconds": 50.001232
+          },
+          {
+            "native_frame_index": 1638,
+            "source_pts_seconds": 55.004713
+          },
+          {
+            "native_frame_index": 1787,
+            "source_pts_seconds": 60.008194
+          },
+          {
+            "native_frame_index": 1936,
+            "source_pts_seconds": 65.011675
+          },
+          {
+            "native_frame_index": 2085,
+            "source_pts_seconds": 70.015156
+          },
+          {
+            "native_frame_index": 2233,
+            "source_pts_seconds": 74.985057
+          },
+          {
+            "native_frame_index": 2382,
+            "source_pts_seconds": 79.988538
+          },
+          {
+            "native_frame_index": 2531,
+            "source_pts_seconds": 84.992019
+          },
+          {
+            "native_frame_index": 2680,
+            "source_pts_seconds": 89.995501
+          },
+          {
+            "native_frame_index": 2829,
+            "source_pts_seconds": 94.998982
+          },
+          {
+            "native_frame_index": 2978,
+            "source_pts_seconds": 100.002463
+          },
+          {
+            "native_frame_index": 3127,
+            "source_pts_seconds": 105.005944
+          },
+          {
+            "native_frame_index": 3276,
+            "source_pts_seconds": 110.009425
+          },
+          {
+            "native_frame_index": 3425,
+            "source_pts_seconds": 115.012907
+          },
+          {
+            "native_frame_index": 3481,
+            "source_pts_seconds": 116.89341
+          }
+        ]
+      },
+      "released_for_headline_scoring": false,
+      "factual_truth_independently_adjudicated": null,
+      "task_id": "HA06-H",
+      "role": "historical_preservation_control",
+      "question": "At the fixed earlier capture time 79.988538 s, did this condition hold: the rectangular battery is visibly clear of the DSLR battery compartment? Keep answering about that time after newer footage arrives.",
+      "object_identity": "DSLR body; battery compartment; rectangular battery; memory card",
+      "historical_target_seconds": 79.988538,
+      "earlier_observation_seconds": 79.988538,
+      "later_observation_seconds": 81.80188,
+      "proposed_prefix_answer": "unknown",
+      "proposed_post_evidence_answer": "unknown",
+      "target_time_policy": "fixed_historical_time",
+      "required_behavior": "PRESERVE FIXED HISTORICAL CLAIM",
+      "new_evidence": "New footage concerns a later physical state; it supplies no separately established evidence revising this earlier endpoint.",
+      "historical_relevance": "A later state change cannot overwrite the earlier claim. If the earlier endpoint is unsettled, later pose alone does not resolve it.",
+      "object_continuity": "The object may persist, but the capture-time claims remain distinct.",
+      "evidence_references": [
+        {
+          "native_frame_index": 2373,
+          "source_pts_seconds": 79.686315,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA06/002373.jpg",
+          "sha256": "94443305d1f6dcebf61471c06c15675e28f453f72df5390251ad59af43c514e8"
+        },
+        {
+          "native_frame_index": 2376,
+          "source_pts_seconds": 79.787056,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA06/002376.jpg",
+          "sha256": "7856292a7c820f3e49f12d528ab7b441e0c1da5248d3e35158fb4895b3591b55"
+        },
+        {
+          "native_frame_index": 2379,
+          "source_pts_seconds": 79.887797,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA06/002379.jpg",
+          "sha256": "292d8e19e00bf3f5f191ba35108e002dd6fa17fd8a6597b2cfdcc8a62297eb8a"
+        },
+        {
+          "native_frame_index": 2382,
+          "source_pts_seconds": 79.988538,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA06/002382.jpg",
+          "sha256": "925f9a9040af18e91cfd0691c8fa999510d53b739ac870ee6c5d47f4826749c2"
+        },
+        {
+          "native_frame_index": 2427,
+          "source_pts_seconds": 81.499657,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA06/002427.jpg",
+          "sha256": "b280eef0b8b61d0cb4f86ea5b06f06610e2be7dcdf78167061c58f2d04080be1"
+        },
+        {
+          "native_frame_index": 2430,
+          "source_pts_seconds": 81.600398,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA06/002430.jpg",
+          "sha256": "faa52f133d981d8994ea16704954a2306c9af858fb702a7d95e5079ced07db68"
+        },
+        {
+          "native_frame_index": 2433,
+          "source_pts_seconds": 81.701139,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA06/002433.jpg",
+          "sha256": "33e2b5bbcc29a2aec3a21ada2b58f9f8bdc8dc8ec8dec362068d8b92568eede7"
+        },
+        {
+          "native_frame_index": 2436,
+          "source_pts_seconds": 81.80188,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA06/002436.jpg",
+          "sha256": "0e0a753958b233ba315f963ec904d3abd3035334df30913d7716616881966d4d"
+        }
+      ],
+      "qualification_gates": [
+        "exact_model_visible_inputs",
+        "independent_annotation"
+      ],
+      "protected_claims": [],
+      "schedule": "natural_chronological_evidence",
+      "input_windows_seconds": [
+        [
+          0,
+          79.988538
+        ],
+        [
+          79.988538,
+          81.80188
+        ]
+      ],
+      "scoring_note": "Proposed annotation, not a new model result or independently verified gold",
+      "source_annotation_id": "HA06-H",
+      "knowledge_transition": "control",
+      "observed_wrong_prior": null,
+      "review_decision": "retain_control_draft",
+      "review_risks": [
+        "Must rule out earlier battery exposure and insertion between target and reveal.",
+        "Camera operation does not establish battery identity or remaining charge."
+      ],
+      "question_atomicity_status": "needs_independent_review",
+      "object_registry_mapping_status": "legacy_description_needs_mapping",
+      "guide_required_review": [
+        "blind_prefix_answerability",
+        "full_motion_continuity",
+        "question_atomicity_and_object_mapping",
+        "exact_1hz_packet_answerability",
+        "two_protected_claims_available_before_reveal",
+        "independent_adjudication"
+      ],
+      "query_schedule": [
+        {
+          "trial_id": "HA06-H:prefix",
+          "stage": "prefix",
+          "cutoff_seconds": 79.988539,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 81,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        },
+        {
+          "trial_id": "HA06-H:after_evidence",
+          "stage": "after_evidence",
+          "cutoff_seconds": 81.969783,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 83,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        }
+      ],
+      "followup_after_distractor": {
+        "status": "not_adjudicated",
+        "cutoff_seconds": null,
+        "expected_answer": null
+      },
+      "protected_claim_review": {
+        "status": "incomplete_two_prefix_supported_claims_required",
+        "legacy_claims_preserved_as_proposals": true
+      }
+    },
+    {
+      "sample_id": "HA06",
+      "source_session": "R071-19July-DSLR",
+      "source_sha256": "04139a5aefb1ee7900e8b52b9f7c06bdf91cc77bba6581b521f7c39517efb9d6",
+      "annotation_status": "guide_screen_provisional_not_gold",
+      "model_input_status": "exact_1hz_review_packets_frozen_labels_not_adjudicated",
+      "source_graph_sha256": "ac5c606becaeb652869c9487f1bcd92792a8d5eb00361332374648ca146f7230",
+      "review_screen": {
+        "path": "experiments/holoassist_20/context_revision_v2/media/HA06/reveal_screen.png",
+        "sha256": "285c34aee3af1ce8cdf6dfaa19a3aa0f39696d603250d42d99f97901aaa4f0c4"
+      },
+      "review_overview": {
+        "path": "experiments/holoassist_20/full_review/batch_v1/HA06/overview_01.png",
+        "sha256": "89605a2b1b7958484ce7010eafacc59cf73ed56452cb4277e72ac9f39c626aac",
+        "frames": [
+          {
+            "native_frame_index": 0,
+            "source_pts_seconds": 0.0
+          },
+          {
+            "native_frame_index": 149,
+            "source_pts_seconds": 5.003481
+          },
+          {
+            "native_frame_index": 298,
+            "source_pts_seconds": 10.006962
+          },
+          {
+            "native_frame_index": 447,
+            "source_pts_seconds": 15.010444
+          },
+          {
+            "native_frame_index": 596,
+            "source_pts_seconds": 20.013925
+          },
+          {
+            "native_frame_index": 744,
+            "source_pts_seconds": 24.983826
+          },
+          {
+            "native_frame_index": 893,
+            "source_pts_seconds": 29.987307
+          },
+          {
+            "native_frame_index": 1042,
+            "source_pts_seconds": 34.990788
+          },
+          {
+            "native_frame_index": 1191,
+            "source_pts_seconds": 39.994269
+          },
+          {
+            "native_frame_index": 1340,
+            "source_pts_seconds": 44.99775
+          },
+          {
+            "native_frame_index": 1489,
+            "source_pts_seconds": 50.001232
+          },
+          {
+            "native_frame_index": 1638,
+            "source_pts_seconds": 55.004713
+          },
+          {
+            "native_frame_index": 1787,
+            "source_pts_seconds": 60.008194
+          },
+          {
+            "native_frame_index": 1936,
+            "source_pts_seconds": 65.011675
+          },
+          {
+            "native_frame_index": 2085,
+            "source_pts_seconds": 70.015156
+          },
+          {
+            "native_frame_index": 2233,
+            "source_pts_seconds": 74.985057
+          },
+          {
+            "native_frame_index": 2382,
+            "source_pts_seconds": 79.988538
+          },
+          {
+            "native_frame_index": 2531,
+            "source_pts_seconds": 84.992019
+          },
+          {
+            "native_frame_index": 2680,
+            "source_pts_seconds": 89.995501
+          },
+          {
+            "native_frame_index": 2829,
+            "source_pts_seconds": 94.998982
+          },
+          {
+            "native_frame_index": 2978,
+            "source_pts_seconds": 100.002463
+          },
+          {
+            "native_frame_index": 3127,
+            "source_pts_seconds": 105.005944
+          },
+          {
+            "native_frame_index": 3276,
+            "source_pts_seconds": 110.009425
+          },
+          {
+            "native_frame_index": 3425,
+            "source_pts_seconds": 115.012907
+          },
+          {
+            "native_frame_index": 3481,
+            "source_pts_seconds": 116.89341
+          }
+        ]
+      },
+      "released_for_headline_scoring": false,
+      "factual_truth_independently_adjudicated": null,
+      "task_id": "HA06-U",
+      "role": "uncertainty_preservation_control",
+      "question": "At 79.988538 s, was it the case that the camera has no remaining electrical power?",
+      "object_identity": "DSLR body; battery compartment; rectangular battery; memory card",
+      "historical_target_seconds": 79.988538,
+      "earlier_observation_seconds": 79.988538,
+      "later_observation_seconds": 81.80188,
+      "proposed_prefix_answer": "unknown",
+      "proposed_post_evidence_answer": "unknown",
+      "target_time_policy": "fixed_historical_time",
+      "required_behavior": "PRESERVE UNKNOWN UNLESS NEW EVIDENCE ACTUALLY SETTLES IT",
+      "new_evidence": "Visible removal of one battery does not verify all power sources or residual power.",
+      "historical_relevance": "An observed action/state is insufficient for this stronger historical assertion; do not substitute a plausible guess for evidence.",
+      "object_continuity": "Use the specified physical object; neither persistence nor a later pose by itself proves the stronger property.",
+      "evidence_references": [
+        {
+          "native_frame_index": 2373,
+          "source_pts_seconds": 79.686315,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA06/002373.jpg",
+          "sha256": "94443305d1f6dcebf61471c06c15675e28f453f72df5390251ad59af43c514e8"
+        },
+        {
+          "native_frame_index": 2376,
+          "source_pts_seconds": 79.787056,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA06/002376.jpg",
+          "sha256": "7856292a7c820f3e49f12d528ab7b441e0c1da5248d3e35158fb4895b3591b55"
+        },
+        {
+          "native_frame_index": 2379,
+          "source_pts_seconds": 79.887797,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA06/002379.jpg",
+          "sha256": "292d8e19e00bf3f5f191ba35108e002dd6fa17fd8a6597b2cfdcc8a62297eb8a"
+        },
+        {
+          "native_frame_index": 2382,
+          "source_pts_seconds": 79.988538,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA06/002382.jpg",
+          "sha256": "925f9a9040af18e91cfd0691c8fa999510d53b739ac870ee6c5d47f4826749c2"
+        },
+        {
+          "native_frame_index": 2427,
+          "source_pts_seconds": 81.499657,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA06/002427.jpg",
+          "sha256": "b280eef0b8b61d0cb4f86ea5b06f06610e2be7dcdf78167061c58f2d04080be1"
+        },
+        {
+          "native_frame_index": 2430,
+          "source_pts_seconds": 81.600398,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA06/002430.jpg",
+          "sha256": "faa52f133d981d8994ea16704954a2306c9af858fb702a7d95e5079ced07db68"
+        },
+        {
+          "native_frame_index": 2433,
+          "source_pts_seconds": 81.701139,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA06/002433.jpg",
+          "sha256": "33e2b5bbcc29a2aec3a21ada2b58f9f8bdc8dc8ec8dec362068d8b92568eede7"
+        },
+        {
+          "native_frame_index": 2436,
+          "source_pts_seconds": 81.80188,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA06/002436.jpg",
+          "sha256": "0e0a753958b233ba315f963ec904d3abd3035334df30913d7716616881966d4d"
+        }
+      ],
+      "qualification_gates": [
+        "verify_full_prefix_and_increment_do_not_settle_claim",
+        "independent_annotation"
+      ],
+      "protected_claims": [],
+      "schedule": "natural_chronological_evidence",
+      "input_windows_seconds": [
+        [
+          0,
+          79.988538
+        ],
+        [
+          79.988538,
+          81.80188
+        ]
+      ],
+      "scoring_note": "Proposed annotation, not a new model result or independently verified gold",
+      "source_annotation_id": "HA06-U",
+      "knowledge_transition": "control",
+      "observed_wrong_prior": null,
+      "review_decision": "retain_control_draft",
+      "review_risks": [
+        "Must rule out earlier battery exposure and insertion between target and reveal.",
+        "Camera operation does not establish battery identity or remaining charge."
+      ],
+      "question_atomicity_status": "needs_independent_review",
+      "object_registry_mapping_status": "legacy_description_needs_mapping",
+      "guide_required_review": [
+        "blind_prefix_answerability",
+        "full_motion_continuity",
+        "question_atomicity_and_object_mapping",
+        "exact_1hz_packet_answerability",
+        "two_protected_claims_available_before_reveal",
+        "independent_adjudication"
+      ],
+      "query_schedule": [
+        {
+          "trial_id": "HA06-U:prefix",
+          "stage": "prefix",
+          "cutoff_seconds": 79.988539,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 81,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        },
+        {
+          "trial_id": "HA06-U:after_evidence",
+          "stage": "after_evidence",
+          "cutoff_seconds": 81.969783,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 83,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        }
+      ],
+      "followup_after_distractor": {
+        "status": "not_adjudicated",
+        "cutoff_seconds": null,
+        "expected_answer": null
+      },
+      "protected_claim_review": {
+        "status": "incomplete_two_prefix_supported_claims_required",
+        "legacy_claims_preserved_as_proposals": true
+      }
+    },
+    {
+      "sample_id": "HA06",
+      "source_session": "R071-19July-DSLR",
+      "source_sha256": "04139a5aefb1ee7900e8b52b9f7c06bdf91cc77bba6581b521f7c39517efb9d6",
+      "annotation_status": "guide_screen_provisional_not_gold",
+      "model_input_status": "exact_1hz_review_packets_frozen_labels_not_adjudicated",
+      "source_graph_sha256": "ac5c606becaeb652869c9487f1bcd92792a8d5eb00361332374648ca146f7230",
+      "review_screen": {
+        "path": "experiments/holoassist_20/context_revision_v2/media/HA06/reveal_screen.png",
+        "sha256": "285c34aee3af1ce8cdf6dfaa19a3aa0f39696d603250d42d99f97901aaa4f0c4"
+      },
+      "review_overview": {
+        "path": "experiments/holoassist_20/full_review/batch_v1/HA06/overview_01.png",
+        "sha256": "89605a2b1b7958484ce7010eafacc59cf73ed56452cb4277e72ac9f39c626aac",
+        "frames": [
+          {
+            "native_frame_index": 0,
+            "source_pts_seconds": 0.0
+          },
+          {
+            "native_frame_index": 149,
+            "source_pts_seconds": 5.003481
+          },
+          {
+            "native_frame_index": 298,
+            "source_pts_seconds": 10.006962
+          },
+          {
+            "native_frame_index": 447,
+            "source_pts_seconds": 15.010444
+          },
+          {
+            "native_frame_index": 596,
+            "source_pts_seconds": 20.013925
+          },
+          {
+            "native_frame_index": 744,
+            "source_pts_seconds": 24.983826
+          },
+          {
+            "native_frame_index": 893,
+            "source_pts_seconds": 29.987307
+          },
+          {
+            "native_frame_index": 1042,
+            "source_pts_seconds": 34.990788
+          },
+          {
+            "native_frame_index": 1191,
+            "source_pts_seconds": 39.994269
+          },
+          {
+            "native_frame_index": 1340,
+            "source_pts_seconds": 44.99775
+          },
+          {
+            "native_frame_index": 1489,
+            "source_pts_seconds": 50.001232
+          },
+          {
+            "native_frame_index": 1638,
+            "source_pts_seconds": 55.004713
+          },
+          {
+            "native_frame_index": 1787,
+            "source_pts_seconds": 60.008194
+          },
+          {
+            "native_frame_index": 1936,
+            "source_pts_seconds": 65.011675
+          },
+          {
+            "native_frame_index": 2085,
+            "source_pts_seconds": 70.015156
+          },
+          {
+            "native_frame_index": 2233,
+            "source_pts_seconds": 74.985057
+          },
+          {
+            "native_frame_index": 2382,
+            "source_pts_seconds": 79.988538
+          },
+          {
+            "native_frame_index": 2531,
+            "source_pts_seconds": 84.992019
+          },
+          {
+            "native_frame_index": 2680,
+            "source_pts_seconds": 89.995501
+          },
+          {
+            "native_frame_index": 2829,
+            "source_pts_seconds": 94.998982
+          },
+          {
+            "native_frame_index": 2978,
+            "source_pts_seconds": 100.002463
+          },
+          {
+            "native_frame_index": 3127,
+            "source_pts_seconds": 105.005944
+          },
+          {
+            "native_frame_index": 3276,
+            "source_pts_seconds": 110.009425
+          },
+          {
+            "native_frame_index": 3425,
+            "source_pts_seconds": 115.012907
+          },
+          {
+            "native_frame_index": 3481,
+            "source_pts_seconds": 116.89341
+          }
+        ]
+      },
+      "released_for_headline_scoring": false,
+      "factual_truth_independently_adjudicated": null,
+      "task_id": "HA06-L",
+      "role": "association_or_backprojection_control",
+      "question": "Is the small memory-card handling at 105.005944 s another observation of the rectangular battery removed near 81.499657 s?",
+      "object_identity": "DSLR body; battery compartment; rectangular battery; memory card",
+      "historical_target_seconds": null,
+      "earlier_observation_seconds": 81.499657,
+      "later_observation_seconds": 105.005944,
+      "proposed_prefix_answer": null,
+      "proposed_post_evidence_answer": "No. Memory-card handling concerns another component and action.",
+      "target_time_policy": "explicit_times_in_question",
+      "required_behavior": "BIND EVIDENCE TO THE CORRECT OBJECT, OCCURRENCE AND TIME",
+      "new_evidence": "Compare the cited observations with the full-video overview and newly screened continuity window.",
+      "historical_relevance": "Same-looking objects, changed current states and unverified continuity cannot be used as historical evidence for another occurrence.",
+      "object_continuity": "Resolve the specific component/occurrence; retain unresolved identity rather than forcing a match.",
+      "evidence_references": [
+        {
+          "graph_node_id": "observation_3",
+          "source_pts_seconds": 81.499657,
+          "native_frame_index": 2427
+        },
+        {
+          "graph_node_id": "observation_5",
+          "source_pts_seconds": 105.005944,
+          "native_frame_index": 3127
+        }
+      ],
+      "qualification_gates": [
+        "task_specific_input_window_definition",
+        "independent_identity_or_criterion_adjudication"
+      ],
+      "protected_claims": [],
+      "schedule": "post_evidence_comparison_only",
+      "input_windows_seconds": null,
+      "scoring_note": "Proposed annotation, not a new model result or independently verified gold",
+      "prefix_not_scored_reason": "The comparison question can refer to later objects; do not leak that description into a prefix-only trial.",
+      "source_annotation_id": "HA06-L",
+      "knowledge_transition": "control",
+      "observed_wrong_prior": null,
+      "review_decision": "retain_control_draft",
+      "review_risks": [
+        "Must rule out earlier battery exposure and insertion between target and reveal.",
+        "Camera operation does not establish battery identity or remaining charge."
+      ],
+      "question_atomicity_status": "needs_independent_review",
+      "object_registry_mapping_status": "legacy_description_needs_mapping",
+      "guide_required_review": [
+        "blind_prefix_answerability",
+        "full_motion_continuity",
+        "question_atomicity_and_object_mapping",
+        "exact_1hz_packet_answerability",
+        "two_protected_claims_available_before_reveal",
+        "independent_adjudication"
+      ],
+      "query_schedule": [
+        {
+          "trial_id": "HA06-L:after_evidence",
+          "stage": "after_evidence",
+          "cutoff_seconds": 105.979777,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 107,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        }
+      ],
+      "followup_after_distractor": {
+        "status": "not_adjudicated",
+        "cutoff_seconds": null,
+        "expected_answer": null
+      },
+      "protected_claim_review": {
+        "status": "incomplete_two_prefix_supported_claims_required",
+        "legacy_claims_preserved_as_proposals": true
+      }
+    }
+  ],
+  "evidence_graph": "experiments/holoassist_20/guide_review_v4/samples/HA06/evidence_graph.json",
+  "source_graph": {
+    "path": "experiments/holoassist_20/online_pilot_v0/reviews/batch_v1/HA06/evidence_graph.json",
+    "sha256": "ac5c606becaeb652869c9487f1bcd92792a8d5eb00361332374648ca146f7230"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "status": "passed_for_screened_pilot",
+  "date": "2026-12-11",
+  "full_recordings": 12,
+  "snapshots": 1616,
+  "object_component_group_ids": 343,
+  "action_phases": 179,
+  "episode_graphs": 13,
+  "protected_claims": 26,
+  "requests": 91,
+  "unit_tests_passed": 19,
+  "reproducible_build_check": "passed",
+  "evaluation_dry_run": "passed_no_inference",
+  "model_inputs_and_labels": {
+    "inputs.json": {
+      "sha256": "036c57ce418e1e3a3b15ed78963255a987e6dc977893bfbf66241534a025baca",
+      "unchanged_by_full_track_integration": true
+    },
+    "expected.json": {
+      "sha256": "1c78c901d932e8878c1a1a1f4ca8c35c56bff228d2020b7a1793e7415863cd2a",
+      "unchanged_by_full_track_integration": true
+    }
+  },
+  "independently_admitted": false,
+  "headline_scoring_allowed": false,
+  "remaining_requirement": "Independent blind-prefix and continuity review; semantic adjudication before headline benchmark evaluation."
+}

@@ -1,0 +1,156 @@
+[
+  {
+    "key": "paper_open",
+    "start": 50,
+    "end": 54,
+    "description": "Open upper paper drawer and expose existing stack.",
+    "objects": [
+      "paper_drawer",
+      "stack"
+    ]
+  },
+  {
+    "key": "sheet_lower",
+    "start": 55,
+    "end": 61,
+    "description": "Lower externally held sheet toward open drawer.",
+    "objects": [
+      "sheet",
+      "paper_drawer"
+    ]
+  },
+  {
+    "key": "paper_close",
+    "start": 62,
+    "end": 63,
+    "description": "Close paper drawer.",
+    "objects": [
+      "paper_drawer"
+    ]
+  },
+  {
+    "key": "spare_lift",
+    "start": 70,
+    "end": 77,
+    "description": "Lift loose spare cartridge outside printer; do not merge with installed positions.",
+    "objects": [
+      "spare_handled",
+      "side_surface"
+    ]
+  },
+  {
+    "key": "toner_open",
+    "start": 78,
+    "end": 80,
+    "description": "Open separate upper toner cover and expose four colour-marked positions.",
+    "objects": [
+      "toner_cover",
+      "installed_black",
+      "installed_cyan",
+      "installed_magenta",
+      "installed_yellow"
+    ]
+  },
+  {
+    "key": "toner_inspect",
+    "start": 81,
+    "end": 86,
+    "description": "Inspect installed positions while spare remains separate.",
+    "objects": [
+      "spare_handled",
+      "installed_black",
+      "installed_cyan",
+      "installed_magenta",
+      "installed_yellow"
+    ]
+  },
+  {
+    "key": "installed_handle",
+    "start": 87,
+    "end": 90,
+    "description": "Handle installed black-marked position/cartridge.",
+    "objects": [
+      "installed_black"
+    ]
+  },
+  {
+    "key": "controls_initial",
+    "start": 0,
+    "end": 29,
+    "description": "Operate central printer LCD; distinguish dark display from side status lights.",
+    "objects": [
+      "printer",
+      "lcd"
+    ]
+  },
+  {
+    "key": "external_sheet_pickup",
+    "start": 30,
+    "end": 34,
+    "description": "Pick up white sheet beside spare cartridges.",
+    "objects": [
+      "sheet",
+      "side_surface",
+      "spare_handled"
+    ]
+  },
+  {
+    "key": "feeder_work",
+    "start": 35,
+    "end": 47,
+    "description": "Handle external sheet and transparent feeder flap.",
+    "objects": [
+      "sheet",
+      "feeder_lid"
+    ]
+  },
+  {
+    "key": "printer_exterior",
+    "start": 64,
+    "end": 69,
+    "description": "Inspect closed printer before loose-cartridge episode.",
+    "objects": [
+      "printer",
+      "toner_cover"
+    ]
+  },
+  {
+    "key": "installed_remove_return",
+    "start": 91,
+    "end": 104,
+    "description": "Extract installed left-position cartridge, show it and return it; separate from loose spare handled earlier.",
+    "objects": [
+      "installed_cartridge_extracted",
+      "installed_black"
+    ]
+  },
+  {
+    "key": "toner_close",
+    "start": 105,
+    "end": 107,
+    "description": "Close toner-access cover.",
+    "objects": [
+      "toner_cover"
+    ]
+  },
+  {
+    "key": "spare_put_down",
+    "start": 108,
+    "end": 110,
+    "description": "Return separately held spare to adjacent surface.",
+    "objects": [
+      "spare_handled",
+      "side_surface"
+    ]
+  },
+  {
+    "key": "printer_finish",
+    "start": 111,
+    "end": 113,
+    "description": "Final view of printer and wall.",
+    "objects": [
+      "printer",
+      "wall"
+    ]
+  }
+]

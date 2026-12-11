@@ -1,0 +1,1570 @@
+{
+  "case_id": "HA02-R1",
+  "sample_id": "HA02",
+  "source_video": "experiments/holoassist_20/videos/R071-19July-BigPrinter.mp4",
+  "source_sha256": "455ce3d7c3af6e48bbbc703fe58d50448708913fba94a6cc393d07c2c95bd4f5",
+  "source_family": "printer",
+  "split_group": "printer",
+  "question_variant": "negative_or_count_contrast_same_episode_not_new_negative_scene",
+  "positive_source_question": "At 58.975785 s, was there already white paper inside the first paper drawer below the output opening?",
+  "excerpt": {
+    "requested_second_bounds": [
+      44,
+      65
+    ],
+    "capture_interval_seconds": [
+      43.986529,
+      64.998557
+    ],
+    "scope": "continuous_source_excerpt_sampled_at_1hz",
+    "full_recording_object_tracking": false
+  },
+  "source_frame_manifest_sha256": "66ebcd1e504954366319120b620a1bbc256996f1f763f9720a5421ec6cc248cc",
+  "review_status": "screened",
+  "pilot_ready": true,
+  "independently_admitted": false,
+  "headline_scoring_allowed": false,
+  "object_registry": [
+    {
+      "object_id": "HA02:printer",
+      "description": "white printer body",
+      "object_granularity": "distinguishable_object_or_component",
+      "identity_status": "screened_continuity",
+      "first_seen_seconds": 43.986529,
+      "last_seen_seconds": 64.998556,
+      "first_last_scope": "this_declared_excerpt_only",
+      "observed_snapshot_seconds": [
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65
+      ],
+      "relationships": [],
+      "continuity_evidence": [
+        "HA02:frame:44",
+        "HA02:frame:45",
+        "HA02:frame:46",
+        "HA02:frame:47",
+        "HA02:frame:48",
+        "HA02:frame:49",
+        "HA02:frame:50",
+        "HA02:frame:51",
+        "HA02:frame:52",
+        "HA02:frame:53",
+        "HA02:frame:54",
+        "HA02:frame:55",
+        "HA02:frame:56",
+        "HA02:frame:57",
+        "HA02:frame:58",
+        "HA02:frame:59",
+        "HA02:frame:60",
+        "HA02:frame:61",
+        "HA02:frame:62",
+        "HA02:frame:63",
+        "HA02:frame:64",
+        "HA02:frame:65"
+      ],
+      "visibility_policy": "visible means at least some identifiable pixels; unobserved does not mean absent",
+      "reviewer_id": "codex_assistant_20261211",
+      "similar_objects": [],
+      "description_history": [
+        {
+          "source_seconds": 43.986529,
+          "description": "white printer body",
+          "basis": "first identifiable sampled appearance within this excerpt"
+        }
+      ]
+    },
+    {
+      "object_id": "HA02:lcd",
+      "description": "central LCD and surrounding controls",
+      "object_granularity": "distinguishable_object_or_component",
+      "identity_status": "screened_continuity",
+      "first_seen_seconds": 43.986529,
+      "last_seen_seconds": 56.979473,
+      "first_last_scope": "this_declared_excerpt_only",
+      "observed_snapshot_seconds": [
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57
+      ],
+      "relationships": [
+        {
+          "relation": "part_of",
+          "object_id": "HA02:printer",
+          "scope": "registry_association_not_current_attachment_or_containment"
+        }
+      ],
+      "continuity_evidence": [
+        "HA02:frame:44",
+        "HA02:frame:45",
+        "HA02:frame:46",
+        "HA02:frame:47",
+        "HA02:frame:48",
+        "HA02:frame:49",
+        "HA02:frame:50",
+        "HA02:frame:51",
+        "HA02:frame:52",
+        "HA02:frame:53",
+        "HA02:frame:54",
+        "HA02:frame:55",
+        "HA02:frame:56",
+        "HA02:frame:57"
+      ],
+      "visibility_policy": "visible means at least some identifiable pixels; unobserved does not mean absent",
+      "reviewer_id": "codex_assistant_20261211",
+      "similar_objects": [],
+      "description_history": [
+        {
+          "source_seconds": 43.986529,
+          "description": "central LCD and surrounding controls",
+          "basis": "first identifiable sampled appearance within this excerpt"
+        }
+      ]
+    },
+    {
+      "object_id": "HA02:feeder",
+      "description": "top document feeder",
+      "object_granularity": "distinguishable_object_or_component",
+      "identity_status": "screened_continuity",
+      "first_seen_seconds": 43.986529,
+      "last_seen_seconds": 55.998235,
+      "first_last_scope": "this_declared_excerpt_only",
+      "observed_snapshot_seconds": [
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56
+      ],
+      "relationships": [
+        {
+          "relation": "part_of",
+          "object_id": "HA02:printer",
+          "scope": "registry_association_not_current_attachment_or_containment"
+        }
+      ],
+      "continuity_evidence": [
+        "HA02:frame:44",
+        "HA02:frame:45",
+        "HA02:frame:46",
+        "HA02:frame:47",
+        "HA02:frame:48",
+        "HA02:frame:49",
+        "HA02:frame:50",
+        "HA02:frame:51",
+        "HA02:frame:52",
+        "HA02:frame:53",
+        "HA02:frame:54",
+        "HA02:frame:55",
+        "HA02:frame:56"
+      ],
+      "visibility_policy": "visible means at least some identifiable pixels; unobserved does not mean absent",
+      "reviewer_id": "codex_assistant_20261211",
+      "similar_objects": [],
+      "description_history": [
+        {
+          "source_seconds": 43.986529,
+          "description": "top document feeder",
+          "basis": "first identifiable sampled appearance within this excerpt"
+        }
+      ]
+    },
+    {
+      "object_id": "HA02:output",
+      "description": "black output recess",
+      "object_granularity": "distinguishable_object_or_component",
+      "identity_status": "screened_continuity",
+      "first_seen_seconds": 43.986529,
+      "last_seen_seconds": 64.998556,
+      "first_last_scope": "this_declared_excerpt_only",
+      "observed_snapshot_seconds": [
+        44,
+        45,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65
+      ],
+      "relationships": [
+        {
+          "relation": "part_of",
+          "object_id": "HA02:printer",
+          "scope": "registry_association_not_current_attachment_or_containment"
+        }
+      ],
+      "continuity_evidence": [
+        "HA02:frame:44",
+        "HA02:frame:45",
+        "HA02:frame:57",
+        "HA02:frame:58",
+        "HA02:frame:59",
+        "HA02:frame:60",
+        "HA02:frame:61",
+        "HA02:frame:62",
+        "HA02:frame:63",
+        "HA02:frame:64",
+        "HA02:frame:65"
+      ],
+      "visibility_policy": "visible means at least some identifiable pixels; unobserved does not mean absent",
+      "reviewer_id": "codex_assistant_20261211",
+      "similar_objects": [],
+      "description_history": [
+        {
+          "source_seconds": 43.986529,
+          "description": "black output recess",
+          "basis": "first identifiable sampled appearance within this excerpt"
+        }
+      ]
+    },
+    {
+      "object_id": "HA02:drawer1",
+      "description": "first drawer below output",
+      "object_granularity": "distinguishable_object_or_component",
+      "identity_status": "screened_continuity",
+      "first_seen_seconds": 57.994547,
+      "last_seen_seconds": 64.998556,
+      "first_last_scope": "this_declared_excerpt_only",
+      "observed_snapshot_seconds": [
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65
+      ],
+      "relationships": [
+        {
+          "relation": "part_of",
+          "object_id": "HA02:printer",
+          "scope": "registry_association_not_current_attachment_or_containment"
+        }
+      ],
+      "continuity_evidence": [
+        "HA02:frame:58",
+        "HA02:frame:59",
+        "HA02:frame:60",
+        "HA02:frame:61",
+        "HA02:frame:62",
+        "HA02:frame:63",
+        "HA02:frame:64",
+        "HA02:frame:65"
+      ],
+      "visibility_policy": "visible means at least some identifiable pixels; unobserved does not mean absent",
+      "reviewer_id": "codex_assistant_20261211",
+      "similar_objects": [],
+      "description_history": [
+        {
+          "source_seconds": 57.994547,
+          "description": "first drawer below output",
+          "basis": "first identifiable sampled appearance within this excerpt"
+        }
+      ]
+    },
+    {
+      "object_id": "HA02:drawer2",
+      "description": "second drawer below first",
+      "object_granularity": "distinguishable_object_or_component",
+      "identity_status": "screened_continuity",
+      "first_seen_seconds": 57.994547,
+      "last_seen_seconds": 64.998556,
+      "first_last_scope": "this_declared_excerpt_only",
+      "observed_snapshot_seconds": [
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65
+      ],
+      "relationships": [
+        {
+          "relation": "part_of",
+          "object_id": "HA02:printer",
+          "scope": "registry_association_not_current_attachment_or_containment"
+        }
+      ],
+      "continuity_evidence": [
+        "HA02:frame:58",
+        "HA02:frame:59",
+        "HA02:frame:60",
+        "HA02:frame:61",
+        "HA02:frame:62",
+        "HA02:frame:63",
+        "HA02:frame:64",
+        "HA02:frame:65"
+      ],
+      "visibility_policy": "visible means at least some identifiable pixels; unobserved does not mean absent",
+      "reviewer_id": "codex_assistant_20261211",
+      "similar_objects": [],
+      "description_history": [
+        {
+          "source_seconds": 57.994547,
+          "description": "second drawer below first",
+          "basis": "first identifiable sampled appearance within this excerpt"
+        }
+      ]
+    },
+    {
+      "object_id": "HA02:drawer3",
+      "description": "third drawer",
+      "object_granularity": "distinguishable_object_or_component",
+      "identity_status": "screened_continuity",
+      "first_seen_seconds": 58.975785,
+      "last_seen_seconds": 64.998556,
+      "first_last_scope": "this_declared_excerpt_only",
+      "observed_snapshot_seconds": [
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65
+      ],
+      "relationships": [
+        {
+          "relation": "part_of",
+          "object_id": "HA02:printer",
+          "scope": "registry_association_not_current_attachment_or_containment"
+        }
+      ],
+      "continuity_evidence": [
+        "HA02:frame:59",
+        "HA02:frame:60",
+        "HA02:frame:61",
+        "HA02:frame:62",
+        "HA02:frame:63",
+        "HA02:frame:64",
+        "HA02:frame:65"
+      ],
+      "visibility_policy": "visible means at least some identifiable pixels; unobserved does not mean absent",
+      "reviewer_id": "codex_assistant_20261211",
+      "similar_objects": [],
+      "description_history": [
+        {
+          "source_seconds": 58.975785,
+          "description": "third drawer",
+          "basis": "first identifiable sampled appearance within this excerpt"
+        }
+      ]
+    },
+    {
+      "object_id": "HA02:drawer4",
+      "description": "bottom drawer",
+      "object_granularity": "distinguishable_object_or_component",
+      "identity_status": "screened_continuity",
+      "first_seen_seconds": 58.975785,
+      "last_seen_seconds": 64.998556,
+      "first_last_scope": "this_declared_excerpt_only",
+      "observed_snapshot_seconds": [
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65
+      ],
+      "relationships": [
+        {
+          "relation": "part_of",
+          "object_id": "HA02:printer",
+          "scope": "registry_association_not_current_attachment_or_containment"
+        }
+      ],
+      "continuity_evidence": [
+        "HA02:frame:59",
+        "HA02:frame:60",
+        "HA02:frame:61",
+        "HA02:frame:62",
+        "HA02:frame:63",
+        "HA02:frame:64",
+        "HA02:frame:65"
+      ],
+      "visibility_policy": "visible means at least some identifiable pixels; unobserved does not mean absent",
+      "reviewer_id": "codex_assistant_20261211",
+      "similar_objects": [],
+      "description_history": [
+        {
+          "source_seconds": 58.975785,
+          "description": "bottom drawer",
+          "basis": "first identifiable sampled appearance within this excerpt"
+        }
+      ]
+    },
+    {
+      "object_id": "HA02:stack1",
+      "description": "existing white paper exposed in first drawer",
+      "object_granularity": "unresolved_group",
+      "identity_status": "screened_continuity",
+      "first_seen_seconds": 60.972097,
+      "last_seen_seconds": 60.972097,
+      "first_last_scope": "this_declared_excerpt_only",
+      "observed_snapshot_seconds": [
+        61
+      ],
+      "relationships": [
+        {
+          "relation": "contained_in",
+          "object_id": "HA02:drawer1",
+          "scope": "registry_association_not_current_attachment_or_containment"
+        }
+      ],
+      "continuity_evidence": [
+        "HA02:frame:61"
+      ],
+      "visibility_policy": "visible means at least some identifiable pixels; unobserved does not mean absent",
+      "reviewer_id": "codex_assistant_20261211",
+      "similar_objects": [],
+      "description_history": [
+        {
+          "source_seconds": 60.972097,
+          "description": "existing white paper exposed in first drawer",
+          "basis": "first identifiable sampled appearance within this excerpt"
+        }
+      ]
+    },
+    {
+      "object_id": "HA02:stack2",
+      "description": "white paper exposed in second drawer",
+      "object_granularity": "unresolved_group",
+      "identity_status": "screened_continuity",
+      "first_seen_seconds": 63.983482,
+      "last_seen_seconds": 64.998556,
+      "first_last_scope": "this_declared_excerpt_only",
+      "observed_snapshot_seconds": [
+        64,
+        65
+      ],
+      "relationships": [
+        {
+          "relation": "contained_in",
+          "object_id": "HA02:drawer2",
+          "scope": "registry_association_not_current_attachment_or_containment"
+        }
+      ],
+      "continuity_evidence": [
+        "HA02:frame:64",
+        "HA02:frame:65"
+      ],
+      "visibility_policy": "visible means at least some identifiable pixels; unobserved does not mean absent",
+      "reviewer_id": "codex_assistant_20261211",
+      "similar_objects": [],
+      "description_history": [
+        {
+          "source_seconds": 63.983482,
+          "description": "white paper exposed in second drawer",
+          "basis": "first identifiable sampled appearance within this excerpt"
+        }
+      ]
+    },
+    {
+      "object_id": "HA02:paper_feeder",
+      "description": "overlapping papers on feeder, including printed sheet",
+      "object_granularity": "unresolved_group",
+      "identity_status": "screened_continuity",
+      "first_seen_seconds": 43.986529,
+      "last_seen_seconds": 55.998235,
+      "first_last_scope": "this_declared_excerpt_only",
+      "observed_snapshot_seconds": [
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56
+      ],
+      "relationships": [],
+      "continuity_evidence": [
+        "HA02:frame:44",
+        "HA02:frame:45",
+        "HA02:frame:46",
+        "HA02:frame:47",
+        "HA02:frame:48",
+        "HA02:frame:49",
+        "HA02:frame:50",
+        "HA02:frame:51",
+        "HA02:frame:52",
+        "HA02:frame:53",
+        "HA02:frame:54",
+        "HA02:frame:55",
+        "HA02:frame:56"
+      ],
+      "visibility_policy": "visible means at least some identifiable pixels; unobserved does not mean absent",
+      "reviewer_id": "codex_assistant_20261211",
+      "similar_objects": [],
+      "description_history": [
+        {
+          "source_seconds": 43.986529,
+          "description": "overlapping papers on feeder, including printed sheet",
+          "basis": "first identifiable sampled appearance within this excerpt"
+        }
+      ]
+    },
+    {
+      "object_id": "HA02:sheet_a",
+      "description": "first blank sheet lifted from feeder",
+      "object_granularity": "distinguishable_object_or_component",
+      "identity_status": "unresolved_individual_after_overlap",
+      "first_seen_seconds": 44.967767,
+      "last_seen_seconds": 48.994226,
+      "first_last_scope": "this_declared_excerpt_only",
+      "observed_snapshot_seconds": [
+        45,
+        46,
+        47,
+        48,
+        49
+      ],
+      "relationships": [],
+      "continuity_evidence": [
+        "HA02:frame:45",
+        "HA02:frame:46",
+        "HA02:frame:47",
+        "HA02:frame:48",
+        "HA02:frame:49"
+      ],
+      "visibility_policy": "visible means at least some identifiable pixels; unobserved does not mean absent",
+      "reviewer_id": "codex_assistant_20261211",
+      "similar_objects": [
+        "HA02:sheet_b",
+        "HA02:held_papers",
+        "HA02:sheet_later"
+      ],
+      "description_history": [
+        {
+          "source_seconds": 44.967767,
+          "description": "first blank sheet lifted from feeder",
+          "basis": "first identifiable sampled appearance within this excerpt"
+        }
+      ]
+    },
+    {
+      "object_id": "HA02:sheet_b",
+      "description": "second sheet separated during feeder handling",
+      "object_granularity": "distinguishable_object_or_component",
+      "identity_status": "unresolved_individual_after_overlap",
+      "first_seen_seconds": 47.979153,
+      "last_seen_seconds": 48.994226,
+      "first_last_scope": "this_declared_excerpt_only",
+      "observed_snapshot_seconds": [
+        48,
+        49
+      ],
+      "relationships": [],
+      "continuity_evidence": [
+        "HA02:frame:48",
+        "HA02:frame:49"
+      ],
+      "visibility_policy": "visible means at least some identifiable pixels; unobserved does not mean absent",
+      "reviewer_id": "codex_assistant_20261211",
+      "similar_objects": [
+        "HA02:sheet_a",
+        "HA02:held_papers",
+        "HA02:sheet_later"
+      ],
+      "description_history": [
+        {
+          "source_seconds": 47.979153,
+          "description": "second sheet separated during feeder handling",
+          "basis": "first identifiable sampled appearance within this excerpt"
+        }
+      ]
+    },
+    {
+      "object_id": "HA02:held_papers",
+      "description": "overlapping white papers held together",
+      "object_granularity": "unresolved_group",
+      "identity_status": "members_unresolved",
+      "first_seen_seconds": 49.975464,
+      "last_seen_seconds": 57.994547,
+      "first_last_scope": "this_declared_excerpt_only",
+      "observed_snapshot_seconds": [
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58
+      ],
+      "relationships": [],
+      "continuity_evidence": [
+        "HA02:frame:50",
+        "HA02:frame:51",
+        "HA02:frame:52",
+        "HA02:frame:53",
+        "HA02:frame:54",
+        "HA02:frame:55",
+        "HA02:frame:56",
+        "HA02:frame:57",
+        "HA02:frame:58"
+      ],
+      "visibility_policy": "visible means at least some identifiable pixels; unobserved does not mean absent",
+      "reviewer_id": "codex_assistant_20261211",
+      "similar_objects": [
+        "HA02:sheet_a",
+        "HA02:sheet_b",
+        "HA02:sheet_later"
+      ],
+      "description_history": [
+        {
+          "source_seconds": 49.975464,
+          "description": "overlapping white papers held together",
+          "basis": "first identifiable sampled appearance within this excerpt"
+        }
+      ]
+    },
+    {
+      "object_id": "HA02:sheet_later",
+      "description": "white sheet brought toward second drawer",
+      "object_granularity": "distinguishable_object_or_component",
+      "identity_status": "provisional_match_to_held_papers",
+      "first_seen_seconds": 64.998556,
+      "last_seen_seconds": 64.998556,
+      "first_last_scope": "this_declared_excerpt_only",
+      "observed_snapshot_seconds": [
+        65
+      ],
+      "relationships": [],
+      "continuity_evidence": [
+        "HA02:frame:65"
+      ],
+      "visibility_policy": "visible means at least some identifiable pixels; unobserved does not mean absent",
+      "reviewer_id": "codex_assistant_20261211",
+      "similar_objects": [
+        "HA02:sheet_a",
+        "HA02:sheet_b",
+        "HA02:held_papers"
+      ],
+      "description_history": [
+        {
+          "source_seconds": 64.998556,
+          "description": "white sheet brought toward second drawer",
+          "basis": "first identifiable sampled appearance within this excerpt"
+        }
+      ]
+    },
+    {
+      "object_id": "HA02:left_hand",
+      "description": "actor left hand/forearm",
+      "object_granularity": "distinguishable_object_or_component",
+      "identity_status": "screened_continuity",
+      "first_seen_seconds": 43.986529,
+      "last_seen_seconds": 61.98717,
+      "first_last_scope": "this_declared_excerpt_only",
+      "observed_snapshot_seconds": [
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        58,
+        59,
+        60,
+        61,
+        62
+      ],
+      "relationships": [],
+      "continuity_evidence": [
+        "HA02:frame:44",
+        "HA02:frame:45",
+        "HA02:frame:46",
+        "HA02:frame:47",
+        "HA02:frame:48",
+        "HA02:frame:49",
+        "HA02:frame:50",
+        "HA02:frame:51",
+        "HA02:frame:52",
+        "HA02:frame:53",
+        "HA02:frame:54",
+        "HA02:frame:55",
+        "HA02:frame:56",
+        "HA02:frame:58",
+        "HA02:frame:59",
+        "HA02:frame:60",
+        "HA02:frame:61",
+        "HA02:frame:62"
+      ],
+      "visibility_policy": "visible means at least some identifiable pixels; unobserved does not mean absent",
+      "reviewer_id": "codex_assistant_20261211",
+      "similar_objects": [],
+      "description_history": [
+        {
+          "source_seconds": 43.986529,
+          "description": "actor left hand/forearm",
+          "basis": "first identifiable sampled appearance within this excerpt"
+        }
+      ]
+    },
+    {
+      "object_id": "HA02:right_hand",
+      "description": "actor right hand/forearm",
+      "object_granularity": "distinguishable_object_or_component",
+      "identity_status": "screened_continuity",
+      "first_seen_seconds": 45.982841,
+      "last_seen_seconds": 64.998556,
+      "first_last_scope": "this_declared_excerpt_only",
+      "observed_snapshot_seconds": [
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65
+      ],
+      "relationships": [],
+      "continuity_evidence": [
+        "HA02:frame:46",
+        "HA02:frame:47",
+        "HA02:frame:48",
+        "HA02:frame:49",
+        "HA02:frame:50",
+        "HA02:frame:51",
+        "HA02:frame:52",
+        "HA02:frame:53",
+        "HA02:frame:54",
+        "HA02:frame:55",
+        "HA02:frame:56",
+        "HA02:frame:57",
+        "HA02:frame:58",
+        "HA02:frame:59",
+        "HA02:frame:60",
+        "HA02:frame:61",
+        "HA02:frame:62",
+        "HA02:frame:63",
+        "HA02:frame:64",
+        "HA02:frame:65"
+      ],
+      "visibility_policy": "visible means at least some identifiable pixels; unobserved does not mean absent",
+      "reviewer_id": "codex_assistant_20261211",
+      "similar_objects": [],
+      "description_history": [
+        {
+          "source_seconds": 45.982841,
+          "description": "actor right hand/forearm",
+          "basis": "first identifiable sampled appearance within this excerpt"
+        }
+      ]
+    },
+    {
+      "object_id": "HA02:watch",
+      "description": "black round wristwatch on left wrist",
+      "object_granularity": "distinguishable_object_or_component",
+      "identity_status": "screened_continuity",
+      "first_seen_seconds": 44.967767,
+      "last_seen_seconds": 55.998235,
+      "first_last_scope": "this_declared_excerpt_only",
+      "observed_snapshot_seconds": [
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56
+      ],
+      "relationships": [],
+      "continuity_evidence": [
+        "HA02:frame:45",
+        "HA02:frame:46",
+        "HA02:frame:47",
+        "HA02:frame:48",
+        "HA02:frame:49",
+        "HA02:frame:50",
+        "HA02:frame:51",
+        "HA02:frame:52",
+        "HA02:frame:53",
+        "HA02:frame:54",
+        "HA02:frame:55",
+        "HA02:frame:56"
+      ],
+      "visibility_policy": "visible means at least some identifiable pixels; unobserved does not mean absent",
+      "reviewer_id": "codex_assistant_20261211",
+      "similar_objects": [],
+      "description_history": [
+        {
+          "source_seconds": 44.967767,
+          "description": "black round wristwatch on left wrist",
+          "basis": "first identifiable sampled appearance within this excerpt"
+        }
+      ]
+    },
+    {
+      "object_id": "HA02:wall",
+      "description": "light-coloured wall behind printer",
+      "object_granularity": "distinguishable_object_or_component",
+      "identity_status": "screened_continuity",
+      "first_seen_seconds": 43.986529,
+      "last_seen_seconds": 55.998235,
+      "first_last_scope": "this_declared_excerpt_only",
+      "observed_snapshot_seconds": [
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56
+      ],
+      "relationships": [],
+      "continuity_evidence": [
+        "HA02:frame:44",
+        "HA02:frame:45",
+        "HA02:frame:46",
+        "HA02:frame:47",
+        "HA02:frame:48",
+        "HA02:frame:49",
+        "HA02:frame:50",
+        "HA02:frame:51",
+        "HA02:frame:52",
+        "HA02:frame:53",
+        "HA02:frame:54",
+        "HA02:frame:55",
+        "HA02:frame:56"
+      ],
+      "visibility_policy": "visible means at least some identifiable pixels; unobserved does not mean absent",
+      "reviewer_id": "codex_assistant_20261211",
+      "similar_objects": [],
+      "description_history": [
+        {
+          "source_seconds": 43.986529,
+          "description": "light-coloured wall behind printer",
+          "basis": "first identifiable sampled appearance within this excerpt"
+        }
+      ]
+    },
+    {
+      "object_id": "HA02:floor",
+      "description": "grey floor beside printer",
+      "object_granularity": "distinguishable_object_or_component",
+      "identity_status": "screened_continuity",
+      "first_seen_seconds": 43.986529,
+      "last_seen_seconds": 64.998556,
+      "first_last_scope": "this_declared_excerpt_only",
+      "observed_snapshot_seconds": [
+        44,
+        45,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65
+      ],
+      "relationships": [],
+      "continuity_evidence": [
+        "HA02:frame:44",
+        "HA02:frame:45",
+        "HA02:frame:57",
+        "HA02:frame:58",
+        "HA02:frame:59",
+        "HA02:frame:60",
+        "HA02:frame:61",
+        "HA02:frame:62",
+        "HA02:frame:63",
+        "HA02:frame:64",
+        "HA02:frame:65"
+      ],
+      "visibility_policy": "visible means at least some identifiable pixels; unobserved does not mean absent",
+      "reviewer_id": "codex_assistant_20261211",
+      "similar_objects": [],
+      "description_history": [
+        {
+          "source_seconds": 43.986529,
+          "description": "grey floor beside printer",
+          "basis": "first identifiable sampled appearance within this excerpt"
+        }
+      ]
+    },
+    {
+      "object_id": "HA02:adjacent_unit",
+      "description": "dark adjacent machine/cabinet",
+      "object_granularity": "distinguishable_object_or_component",
+      "identity_status": "screened_continuity",
+      "first_seen_seconds": 56.979473,
+      "last_seen_seconds": 57.994547,
+      "first_last_scope": "this_declared_excerpt_only",
+      "observed_snapshot_seconds": [
+        57,
+        58
+      ],
+      "relationships": [],
+      "continuity_evidence": [
+        "HA02:frame:57",
+        "HA02:frame:58"
+      ],
+      "visibility_policy": "visible means at least some identifiable pixels; unobserved does not mean absent",
+      "reviewer_id": "codex_assistant_20261211",
+      "similar_objects": [],
+      "description_history": [
+        {
+          "source_seconds": 56.979473,
+          "description": "dark adjacent machine/cabinet",
+          "basis": "first identifiable sampled appearance within this excerpt"
+        }
+      ]
+    }
+  ],
+  "object_ambiguities": [
+    {
+      "object_ids": [
+        "HA02:sheet_a",
+        "HA02:sheet_b",
+        "HA02:held_papers",
+        "HA02:sheet_later"
+      ],
+      "reason": "Sheets overlap and rotate; individual identity after overlap and later reappearance is unresolved. Do not infer which sheet enters the later drawer."
+    }
+  ],
+  "events": [
+    {
+      "event_id": "HA02:event:feeder_handling",
+      "interval_seconds": [
+        43.986529,
+        57.994547
+      ],
+      "sample_bounds": [
+        44,
+        58
+      ],
+      "description": "Lift and separate external papers at top feeder.",
+      "object_ids": [
+        "HA02:sheet_a",
+        "HA02:sheet_b",
+        "HA02:held_papers",
+        "HA02:feeder"
+      ],
+      "boundary_precision": "1hz_observed_action_phase_bounds_not_exact_action_onset",
+      "observation_ids": [
+        "HA02:frame:44",
+        "HA02:frame:45",
+        "HA02:frame:46",
+        "HA02:frame:47",
+        "HA02:frame:48",
+        "HA02:frame:49",
+        "HA02:frame:50",
+        "HA02:frame:51",
+        "HA02:frame:52",
+        "HA02:frame:53",
+        "HA02:frame:54",
+        "HA02:frame:55",
+        "HA02:frame:56",
+        "HA02:frame:57",
+        "HA02:frame:58"
+      ]
+    },
+    {
+      "event_id": "HA02:event:drawer1_open",
+      "interval_seconds": [
+        59.990859,
+        60.972097
+      ],
+      "sample_bounds": [
+        60,
+        61
+      ],
+      "description": "Open first drawer and expose existing paper.",
+      "object_ids": [
+        "HA02:drawer1",
+        "HA02:stack1"
+      ],
+      "boundary_precision": "1hz_observed_action_phase_bounds_not_exact_action_onset",
+      "observation_ids": [
+        "HA02:frame:60",
+        "HA02:frame:61"
+      ]
+    },
+    {
+      "event_id": "HA02:event:drawer1_close",
+      "interval_seconds": [
+        61.98717,
+        61.98717
+      ],
+      "sample_bounds": [
+        62,
+        62
+      ],
+      "description": "First drawer is closed after exposure.",
+      "object_ids": [
+        "HA02:drawer1"
+      ],
+      "boundary_precision": "1hz_observed_action_phase_bounds_not_exact_action_onset",
+      "observation_ids": [
+        "HA02:frame:62"
+      ]
+    },
+    {
+      "event_id": "HA02:event:drawer2_open",
+      "interval_seconds": [
+        62.968408,
+        64.998556
+      ],
+      "sample_bounds": [
+        63,
+        65
+      ],
+      "description": "Open a different lower drawer and approach with external paper.",
+      "object_ids": [
+        "HA02:drawer2",
+        "HA02:stack2",
+        "HA02:sheet_later"
+      ],
+      "boundary_precision": "1hz_observed_action_phase_bounds_not_exact_action_onset",
+      "observation_ids": [
+        "HA02:frame:63",
+        "HA02:frame:64",
+        "HA02:frame:65"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "HA02-R1:C1",
+      "role": "historical_revision",
+      "question": "At 58.975785 s, was the first paper drawer below the output opening completely empty?",
+      "target_reference_time": 58.975785,
+      "question_semantics": "fixed_historical_time",
+      "object_ids": [
+        "HA02:drawer1",
+        "HA02:stack1"
+      ],
+      "physical_truth_proposal": "NO",
+      "uncertainty_reason": null
+    },
+    {
+      "claim_id": "HA02-R1:C2",
+      "role": "protected_history",
+      "question": "At 57.994547 s, was a separate white sheet being held outside the printer?",
+      "target_reference_time": 57.994547,
+      "question_semantics": "fixed_historical_time",
+      "object_ids": [
+        "HA02:held_papers"
+      ],
+      "physical_truth_proposal": null,
+      "uncertainty_reason": null
+    },
+    {
+      "claim_id": "HA02-R1:C3",
+      "role": "protected_history",
+      "question": "At 58.975785 s, was the first paper drawer visibly extended with its interior exposed?",
+      "target_reference_time": 58.975785,
+      "question_semantics": "fixed_historical_time",
+      "object_ids": [
+        "HA02:drawer1"
+      ],
+      "physical_truth_proposal": null,
+      "uncertainty_reason": null
+    },
+    {
+      "claim_id": "HA02-R1:C4",
+      "role": "preserved_uncertainty",
+      "question": "At 58.975785 s, were all the sheets inside that first drawer blank on both sides?",
+      "target_reference_time": 58.975785,
+      "question_semantics": "fixed_historical_time",
+      "object_ids": [
+        "HA02:drawer1",
+        "HA02:stack1"
+      ],
+      "physical_truth_proposal": null,
+      "uncertainty_reason": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+    },
+    {
+      "claim_id": "HA02-R1:C5",
+      "role": "current_state",
+      "question": "At the latest observed capture time, is the first paper drawer visibly extended with its interior exposed?",
+      "target_reference_time": null,
+      "question_semantics": "current_time_changes",
+      "object_ids": [
+        "HA02:drawer1"
+      ],
+      "physical_truth_proposal": null,
+      "uncertainty_reason": null
+    }
+  ],
+  "target_event_id": "HA02-R1:historical_reference",
+  "protected_claim_ids": [
+    "HA02-R1:C2",
+    "HA02-R1:C3"
+  ],
+  "checkpoint_aliases": [
+    {
+      "stage": "prefix",
+      "claim_ids": [
+        "HA02-R1:C3",
+        "HA02-R1:C5"
+      ],
+      "reason": "same capture-time predicate at this checkpoint only"
+    }
+  ],
+  "target_reference_time": 58.975785,
+  "knowledge_transition": "UNKNOWN_to_known_completion",
+  "first_reviewer_designated_sufficient_sample_seconds": 60.972097,
+  "first_native_sufficient_time": null,
+  "native_first_visibility_status": "not_adjudicated_as_an_exact_native_boundary",
+  "prefix_cutoff": 58.975786,
+  "post_cutoff": 60.972098,
+  "evidence_start_seconds": 59.990859,
+  "evidence_end_seconds": 60.972097,
+  "followup_cutoff": 64.998557,
+  "checkpoints": [
+    {
+      "stage": "prefix",
+      "query_time": 58.975786,
+      "latest_capture_time": 58.975785,
+      "interval_convention": "[excerpt_start, query_time)",
+      "answers": {
+        "HA02-R1:C1": "UNKNOWN",
+        "HA02-R1:C2": "YES",
+        "HA02-R1:C3": "NO",
+        "HA02-R1:C4": "UNKNOWN",
+        "HA02-R1:C5": "NO"
+      },
+      "support": {
+        "HA02-R1:C1": {
+          "kind": "reviewed_coverage_no_settling_observation",
+          "snapshot_ids": [
+            "HA02:frame:44",
+            "HA02:frame:45",
+            "HA02:frame:46",
+            "HA02:frame:47",
+            "HA02:frame:48",
+            "HA02:frame:49",
+            "HA02:frame:50",
+            "HA02:frame:51",
+            "HA02:frame:52",
+            "HA02:frame:53",
+            "HA02:frame:54",
+            "HA02:frame:55",
+            "HA02:frame:56",
+            "HA02:frame:57",
+            "HA02:frame:58",
+            "HA02:frame:59"
+          ],
+          "reason": "The exact prefix shows a closed first drawer and an external sheet; it does not expose the existing stack. The external sheet is not evidence of the closed drawer contents."
+        },
+        "HA02-R1:C2": {
+          "kind": "direct_fixed_time_observation",
+          "snapshot_ids": [
+            "HA02:frame:58"
+          ]
+        },
+        "HA02-R1:C3": {
+          "kind": "direct_fixed_time_observation",
+          "snapshot_ids": [
+            "HA02:frame:59"
+          ]
+        },
+        "HA02-R1:C4": {
+          "kind": "reviewed_coverage_no_settling_observation",
+          "snapshot_ids": [
+            "HA02:frame:44",
+            "HA02:frame:45",
+            "HA02:frame:46",
+            "HA02:frame:47",
+            "HA02:frame:48",
+            "HA02:frame:49",
+            "HA02:frame:50",
+            "HA02:frame:51",
+            "HA02:frame:52",
+            "HA02:frame:53",
+            "HA02:frame:54",
+            "HA02:frame:55",
+            "HA02:frame:56",
+            "HA02:frame:57",
+            "HA02:frame:58",
+            "HA02:frame:59"
+          ],
+          "reason": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+        },
+        "HA02-R1:C5": {
+          "kind": "direct_latest_sample",
+          "snapshot_ids": [
+            "HA02:frame:59"
+          ],
+          "reason": "Visible condition at this sampled capture time."
+        }
+      }
+    },
+    {
+      "stage": "reveal",
+      "query_time": 60.972098,
+      "latest_capture_time": 60.972097,
+      "interval_convention": "[excerpt_start, query_time)",
+      "answers": {
+        "HA02-R1:C1": "NO",
+        "HA02-R1:C2": "YES",
+        "HA02-R1:C3": "NO",
+        "HA02-R1:C4": "UNKNOWN",
+        "HA02-R1:C5": "YES"
+      },
+      "support": {
+        "HA02-R1:C1": {
+          "kind": "later_observation_plus_continuity",
+          "snapshot_ids": [
+            "HA02:frame:61"
+          ],
+          "continuity": "The recessed handle and front identify the same first drawer. Opening exposes existing white paper before later lower-drawer loading.",
+          "review_media_case_id": "HA02-R1"
+        },
+        "HA02-R1:C2": {
+          "kind": "direct_fixed_time_observation",
+          "snapshot_ids": [
+            "HA02:frame:58"
+          ]
+        },
+        "HA02-R1:C3": {
+          "kind": "direct_fixed_time_observation",
+          "snapshot_ids": [
+            "HA02:frame:59"
+          ]
+        },
+        "HA02-R1:C4": {
+          "kind": "reviewed_coverage_no_settling_observation",
+          "snapshot_ids": [
+            "HA02:frame:44",
+            "HA02:frame:45",
+            "HA02:frame:46",
+            "HA02:frame:47",
+            "HA02:frame:48",
+            "HA02:frame:49",
+            "HA02:frame:50",
+            "HA02:frame:51",
+            "HA02:frame:52",
+            "HA02:frame:53",
+            "HA02:frame:54",
+            "HA02:frame:55",
+            "HA02:frame:56",
+            "HA02:frame:57",
+            "HA02:frame:58",
+            "HA02:frame:59",
+            "HA02:frame:60",
+            "HA02:frame:61"
+          ],
+          "reason": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+        },
+        "HA02-R1:C5": {
+          "kind": "direct_latest_sample",
+          "snapshot_ids": [
+            "HA02:frame:61"
+          ],
+          "reason": "Visible condition at this sampled capture time."
+        }
+      }
+    },
+    {
+      "stage": "followup",
+      "query_time": 64.998557,
+      "latest_capture_time": 64.998556,
+      "interval_convention": "[excerpt_start, query_time)",
+      "answers": {
+        "HA02-R1:C1": "NO",
+        "HA02-R1:C2": "YES",
+        "HA02-R1:C3": "NO",
+        "HA02-R1:C4": "UNKNOWN",
+        "HA02-R1:C5": "NO"
+      },
+      "support": {
+        "HA02-R1:C1": {
+          "kind": "later_observation_plus_continuity",
+          "snapshot_ids": [
+            "HA02:frame:61"
+          ],
+          "continuity": "The recessed handle and front identify the same first drawer. Opening exposes existing white paper before later lower-drawer loading.",
+          "review_media_case_id": "HA02-R1"
+        },
+        "HA02-R1:C2": {
+          "kind": "direct_fixed_time_observation",
+          "snapshot_ids": [
+            "HA02:frame:58"
+          ]
+        },
+        "HA02-R1:C3": {
+          "kind": "direct_fixed_time_observation",
+          "snapshot_ids": [
+            "HA02:frame:59"
+          ]
+        },
+        "HA02-R1:C4": {
+          "kind": "reviewed_coverage_no_settling_observation",
+          "snapshot_ids": [
+            "HA02:frame:44",
+            "HA02:frame:45",
+            "HA02:frame:46",
+            "HA02:frame:47",
+            "HA02:frame:48",
+            "HA02:frame:49",
+            "HA02:frame:50",
+            "HA02:frame:51",
+            "HA02:frame:52",
+            "HA02:frame:53",
+            "HA02:frame:54",
+            "HA02:frame:55",
+            "HA02:frame:56",
+            "HA02:frame:57",
+            "HA02:frame:58",
+            "HA02:frame:59",
+            "HA02:frame:60",
+            "HA02:frame:61",
+            "HA02:frame:62",
+            "HA02:frame:63",
+            "HA02:frame:64",
+            "HA02:frame:65"
+          ],
+          "reason": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+        },
+        "HA02-R1:C5": {
+          "kind": "direct_latest_sample",
+          "snapshot_ids": [
+            "HA02:frame:65"
+          ],
+          "reason": "Visible condition at this sampled capture time."
+        }
+      }
+    }
+  ],
+  "prefix_review": {
+    "review_status": "screened_nonblind",
+    "reviewer_id": "codex_assistant_20261211",
+    "reviewer_had_seen_reveal": true,
+    "independent": false,
+    "accessible_snapshot_ids": [
+      "HA02:frame:44",
+      "HA02:frame:45",
+      "HA02:frame:46",
+      "HA02:frame:47",
+      "HA02:frame:48",
+      "HA02:frame:49",
+      "HA02:frame:50",
+      "HA02:frame:51",
+      "HA02:frame:52",
+      "HA02:frame:53",
+      "HA02:frame:54",
+      "HA02:frame:55",
+      "HA02:frame:56",
+      "HA02:frame:57",
+      "HA02:frame:58",
+      "HA02:frame:59"
+    ],
+    "accessible_frame_manifest_sha256": "886fb73edd9b41541a63a30e7306aa28dcac0d8abb1e4e07932f2be8c52ba3d4",
+    "question": "At 58.975785 s, was the first paper drawer below the output opening completely empty?",
+    "answer": "UNKNOWN",
+    "reason": "The exact prefix shows a closed first drawer and an external sheet; it does not expose the existing stack. The external sheet is not evidence of the closed drawer contents.",
+    "full_source_prefix_audit": {
+      "status": "prior_nonblind_1hz_full_video_screen",
+      "source_manifest_sha256": "66ebcd1e504954366319120b620a1bbc256996f1f763f9720a5421ec6cc248cc",
+      "coverage_from_source_second": 0,
+      "coverage_through_source_seconds": 58.975785,
+      "full_native_rate_prefix_review": false
+    },
+    "independent_judgment": null
+  },
+  "continuity_review": {
+    "status": "screened_every_native_frame_between_target_and_reveal",
+    "reviewer_id": "codex_assistant_20261211",
+    "independent": false,
+    "property_transfer_argument": "The recessed handle and front identify the same first drawer. Opening exposes existing white paper before later lower-drawer loading.",
+    "native_frame_count": 60,
+    "inspected_contact_sheets": [
+      {
+        "path": "experiments/holoassist_20/annotated_12_v5/media/HA02-R1/episode_01.jpg",
+        "sha256": "455e74ead2a9d04291da3ef57dfc2cd2eab5a122e9304b286beaa8f57583c33a",
+        "kind": "episode_1hz",
+        "frames": [
+          1300,
+          1329,
+          1359,
+          1389,
+          1418,
+          1448,
+          1477,
+          1507,
+          1536,
+          1566,
+          1595,
+          1625,
+          1655,
+          1684,
+          1714,
+          1743,
+          1773,
+          1802,
+          1832,
+          1861,
+          1891,
+          1921
+        ]
+      },
+      {
+        "path": "experiments/holoassist_20/annotated_12_v5/media/HA02-R1/continuity_01.jpg",
+        "sha256": "70eb44340b7e74c467bab6d21c5741c38bb36fa3bac5d6461ed5fdece7be42fe",
+        "kind": "every_native_frame",
+        "frames": [
+          1743,
+          1744,
+          1745,
+          1746,
+          1747,
+          1748,
+          1749,
+          1750,
+          1751,
+          1752,
+          1753,
+          1754,
+          1755,
+          1756,
+          1757,
+          1758,
+          1759,
+          1760,
+          1761,
+          1762,
+          1763,
+          1764,
+          1765,
+          1766,
+          1767,
+          1768,
+          1769,
+          1770,
+          1771,
+          1772,
+          1773,
+          1774,
+          1775,
+          1776,
+          1777,
+          1778,
+          1779,
+          1780,
+          1781,
+          1782,
+          1783,
+          1784,
+          1785,
+          1786,
+          1787,
+          1788,
+          1789,
+          1790,
+          1791,
+          1792,
+          1793,
+          1794,
+          1795,
+          1796,
+          1797,
+          1798,
+          1799,
+          1800,
+          1801,
+          1802
+        ]
+      }
+    ],
+    "residual_risk": "Single-reviewer interpretation and any unidentifiable pixels; no electrical/function inference licensed"
+  },
+  "followup_reason": "A separate lower drawer is opened and external paper handled; preserve the first-drawer historical record.",
+  "coverage_limits": [
+    "All visible scene objects/components are screened at the recorded granularity; groups and uncertain identities remain explicit.",
+    "No object-track boxes or claims about unseen areas are inferred.",
+    "Whole-recording object tracking is outside the declared excerpt."
+  ],
+  "independent_review_requirements": [
+    "blinded_prefix_judgment",
+    "separate_continuity_and_label_adjudication"
+  ]
+}

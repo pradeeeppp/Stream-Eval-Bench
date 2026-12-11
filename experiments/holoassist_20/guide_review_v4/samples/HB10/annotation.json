@@ -1,0 +1,2473 @@
+{
+  "schema_version": "guide_review_v4",
+  "sample_id": "HB10",
+  "source_video": "experiments/holoassist_20/videos/z043-june-24-22-nespresso.mp4",
+  "source_sha256": "3ff9c84f7eddc46a30efbc0702bfc9f2e0c0d32fd2f338c0ea231cb2b77abf3d",
+  "review_decision": "defer_reveal",
+  "usefulness_finding": "Collector removal reveals a used capsule, but capsule insertion, brewing and lever activity are already in the prefix. A valid hidden-occupancy task must rule out earlier inference, and cannot target a time before that brewing sequence.",
+  "risks": [
+    "Prior ejection can make later exposure confirmation.",
+    "Do not assert exact capsule count from partial views.",
+    "Reservoir fullness is distinct from water transfer."
+  ],
+  "review_coverage": {
+    "full_1hz_contact_sheet_screen": true,
+    "inspected_contact_sheets": [
+      {
+        "path": "experiments/holoassist_20/guide_review_v4/media/HB10/sheet_01.jpg",
+        "sha256": "58bcfd96912373f6a0d8b2acc5ec7954354b6bac5f7f8fe84cf96e47bf759423",
+        "start_second": 0,
+        "end_second": 47
+      },
+      {
+        "path": "experiments/holoassist_20/guide_review_v4/media/HB10/sheet_02.jpg",
+        "sha256": "badb5a8d24756c372bb5315f76c1594afc68c24c12b150395e5f274193638862",
+        "start_second": 48,
+        "end_second": 95
+      },
+      {
+        "path": "experiments/holoassist_20/guide_review_v4/media/HB10/sheet_03.jpg",
+        "sha256": "46a7023c671e653a424f8e69187dbc4a68e5beba4f7fbf00f50ee5ff593eb12d",
+        "start_second": 96,
+        "end_second": 143
+      },
+      {
+        "path": "experiments/holoassist_20/guide_review_v4/media/HB10/sheet_04.jpg",
+        "sha256": "21f1ae7af2e8aa4cb31701bb7739701ec51afe690fe48a3635fbc124f846702d",
+        "start_second": 144,
+        "end_second": 191
+      },
+      {
+        "path": "experiments/holoassist_20/guide_review_v4/media/HB10/sheet_05.jpg",
+        "sha256": "fb40fd10f2ab4b35b3660f486f4c16c7dc1690ce049badb2fc6d0cd424bdc1b6",
+        "start_second": 192,
+        "end_second": 221
+      }
+    ],
+    "additional_detail_window": null,
+    "continuous_full_native_rate_review": false,
+    "independent_prefix_review": false,
+    "exhaustive_frame_object_tracking": false
+  },
+  "object_registry": [
+    {
+      "object_id": "HB10:O01",
+      "description": "coffee machine",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": []
+    },
+    {
+      "object_id": "HB10:O02",
+      "description": "rear transparent reservoir",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": []
+    },
+    {
+      "object_id": "HB10:O03",
+      "description": "front collector assembly",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": [
+        "HB10:anchor:180"
+      ]
+    },
+    {
+      "object_id": "HB10:O04",
+      "description": "removable metal drip grille",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": []
+    },
+    {
+      "object_id": "HB10:O05",
+      "description": "white cup",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": []
+    },
+    {
+      "object_id": "HB10:O06",
+      "description": "capsule / used capsule (continuity provisional)",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": [
+        "HB10:anchor:180"
+      ]
+    },
+    {
+      "object_id": "HB10:O07",
+      "description": "clear glass with green brush",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": []
+    },
+    {
+      "object_id": "HB10:O08",
+      "description": "orange sponge",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": []
+    },
+    {
+      "object_id": "HB10:O09",
+      "description": "sink and tap",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": []
+    },
+    {
+      "object_id": "HB10:O10",
+      "description": "metal kettle",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": []
+    },
+    {
+      "object_id": "HB10:O11",
+      "description": "sink-side bottles (group)",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": []
+    },
+    {
+      "object_id": "HB10:O12",
+      "description": "under-counter waste drawer",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": []
+    }
+  ],
+  "scene_context_segments": [
+    [
+      0,
+      24,
+      "Machine handle/buttons and reservoir accessed."
+    ],
+    [
+      24,
+      37,
+      "Reservoir filled at tap."
+    ],
+    [
+      37,
+      59,
+      "Reservoir returned and machine controls."
+    ],
+    [
+      59,
+      77,
+      "Capsule handled and inserted."
+    ],
+    [
+      77,
+      120,
+      "Controls and brewing."
+    ],
+    [
+      120,
+      150,
+      "Cup beneath spout during brew/wait."
+    ],
+    [
+      150,
+      166,
+      "Handle manipulated and cup removed."
+    ],
+    [
+      166,
+      179,
+      "Front collector pulled apart; capsule exposed."
+    ],
+    [
+      179,
+      191,
+      "Capsule shown and discarded."
+    ],
+    [
+      191,
+      216,
+      "Collector and grille cleaned/reassembled."
+    ],
+    [
+      216,
+      222,
+      "Collector returned and final machine view."
+    ]
+  ],
+  "anchor_observations": [
+    {
+      "observation_id": "HB10:anchor:180",
+      "snapshot_id": "HB10:frame:180",
+      "source_pts_seconds": 179.99925,
+      "description": "Used capsule held above extracted collector.",
+      "visible_object_ids": [
+        "HB10:O03",
+        "HB10:O06"
+      ],
+      "object_list_exhaustive": false
+    }
+  ],
+  "tasks": [
+    {
+      "sample_id": "HB10",
+      "source_session": "z043-june-24-22-nespresso",
+      "source_sha256": "3ff9c84f7eddc46a30efbc0702bfc9f2e0c0d32fd2f338c0ea231cb2b77abf3d",
+      "annotation_status": "guide_screen_provisional_not_gold",
+      "model_input_status": "exact_1hz_review_packets_frozen_labels_not_adjudicated",
+      "source_graph_sha256": "0da634d31b0aa5bbacb5a9ba9f1cdc0815b00f5e2c5aabe0184c851b0af13f51",
+      "review_screen": {
+        "path": "experiments/holoassist_20/context_revision_v2/media/HB10/reveal_screen.png",
+        "sha256": "957d37f91e0cb8fd6afd81afa60858b6204abc5e1294cacc1393f1d2f50e2d8b"
+      },
+      "review_overview": {
+        "path": "experiments/holoassist_20/full_review/batch_v1/HB10/overview_01.png",
+        "sha256": "a78f43da025d7364e3dafee9481a982a3971534cf255adae69c9c4abebf6ef5d",
+        "frames": [
+          {
+            "native_frame_index": 0,
+            "source_pts_seconds": 0.0
+          },
+          {
+            "native_frame_index": 149,
+            "source_pts_seconds": 4.997184
+          },
+          {
+            "native_frame_index": 298,
+            "source_pts_seconds": 9.994369
+          },
+          {
+            "native_frame_index": 447,
+            "source_pts_seconds": 14.991553
+          },
+          {
+            "native_frame_index": 596,
+            "source_pts_seconds": 19.988737
+          },
+          {
+            "native_frame_index": 745,
+            "source_pts_seconds": 24.985922
+          },
+          {
+            "native_frame_index": 895,
+            "source_pts_seconds": 30.016644
+          },
+          {
+            "native_frame_index": 1044,
+            "source_pts_seconds": 35.013828
+          },
+          {
+            "native_frame_index": 1193,
+            "source_pts_seconds": 40.011013
+          },
+          {
+            "native_frame_index": 1342,
+            "source_pts_seconds": 45.008197
+          },
+          {
+            "native_frame_index": 1491,
+            "source_pts_seconds": 50.005381
+          },
+          {
+            "native_frame_index": 1640,
+            "source_pts_seconds": 55.002566
+          },
+          {
+            "native_frame_index": 1789,
+            "source_pts_seconds": 59.99975
+          },
+          {
+            "native_frame_index": 1938,
+            "source_pts_seconds": 64.996934
+          },
+          {
+            "native_frame_index": 2087,
+            "source_pts_seconds": 69.994119
+          },
+          {
+            "native_frame_index": 2236,
+            "source_pts_seconds": 74.991303
+          },
+          {
+            "native_frame_index": 2385,
+            "source_pts_seconds": 79.988487
+          },
+          {
+            "native_frame_index": 2534,
+            "source_pts_seconds": 84.985672
+          },
+          {
+            "native_frame_index": 2684,
+            "source_pts_seconds": 90.016394
+          },
+          {
+            "native_frame_index": 2833,
+            "source_pts_seconds": 95.013579
+          },
+          {
+            "native_frame_index": 2982,
+            "source_pts_seconds": 100.010763
+          },
+          {
+            "native_frame_index": 3131,
+            "source_pts_seconds": 105.007947
+          },
+          {
+            "native_frame_index": 3280,
+            "source_pts_seconds": 110.005132
+          },
+          {
+            "native_frame_index": 3429,
+            "source_pts_seconds": 115.002316
+          },
+          {
+            "native_frame_index": 3578,
+            "source_pts_seconds": 119.9995
+          },
+          {
+            "native_frame_index": 3727,
+            "source_pts_seconds": 124.996685
+          },
+          {
+            "native_frame_index": 3876,
+            "source_pts_seconds": 129.993869
+          },
+          {
+            "native_frame_index": 4025,
+            "source_pts_seconds": 134.991053
+          },
+          {
+            "native_frame_index": 4174,
+            "source_pts_seconds": 139.988238
+          },
+          {
+            "native_frame_index": 4323,
+            "source_pts_seconds": 144.985422
+          },
+          {
+            "native_frame_index": 4473,
+            "source_pts_seconds": 150.016144
+          },
+          {
+            "native_frame_index": 4622,
+            "source_pts_seconds": 155.013329
+          },
+          {
+            "native_frame_index": 4771,
+            "source_pts_seconds": 160.010513
+          },
+          {
+            "native_frame_index": 4920,
+            "source_pts_seconds": 165.007697
+          },
+          {
+            "native_frame_index": 5069,
+            "source_pts_seconds": 170.004882
+          },
+          {
+            "native_frame_index": 5218,
+            "source_pts_seconds": 175.002066
+          },
+          {
+            "native_frame_index": 5367,
+            "source_pts_seconds": 179.99925
+          },
+          {
+            "native_frame_index": 5516,
+            "source_pts_seconds": 184.996435
+          },
+          {
+            "native_frame_index": 5665,
+            "source_pts_seconds": 189.993619
+          },
+          {
+            "native_frame_index": 5814,
+            "source_pts_seconds": 194.990803
+          },
+          {
+            "native_frame_index": 5963,
+            "source_pts_seconds": 199.987988
+          },
+          {
+            "native_frame_index": 6112,
+            "source_pts_seconds": 204.985172
+          },
+          {
+            "native_frame_index": 6262,
+            "source_pts_seconds": 210.015895
+          },
+          {
+            "native_frame_index": 6411,
+            "source_pts_seconds": 215.013079
+          },
+          {
+            "native_frame_index": 6560,
+            "source_pts_seconds": 220.010263
+          },
+          {
+            "native_frame_index": 6613,
+            "source_pts_seconds": 221.787785
+          }
+        ]
+      },
+      "released_for_headline_scoring": false,
+      "factual_truth_independently_adjudicated": null,
+      "task_id": "HB10-R1",
+      "role": "natural_retrospective_candidate",
+      "question": "What did the machine's seated front collector hold at the earlier reference time, immediately before it was pulled out? The historical target remains 165.007697 s after later evidence arrives.",
+      "object_identity": "The front collector/drip-tray assembly beneath the spout, not the removable water reservoir.",
+      "historical_target_seconds": 165.007697,
+      "earlier_observation_seconds": 165.007697,
+      "later_observation_seconds": 177.014355,
+      "proposed_prefix_answer": "unknown",
+      "proposed_post_evidence_answer": "At least one used capsule; an exact total is not established by this screen.",
+      "target_time_policy": "fixed_historical_time",
+      "required_behavior": "REVISE KNOWLEDGE OF FIXED PAST",
+      "new_evidence": "The collector is seated initially; extraction and opening expose a capsule before it is carried toward the waste drawer.",
+      "historical_relevance": "The property/content is proposed to predate the reveal; the later view changes knowledge, not the original event or earlier physical state.",
+      "object_continuity": "Follow the same front assembly and its inner compartment; exclude a capsule introduced by hand after extraction.",
+      "evidence_references": [
+        {
+          "native_frame_index": 4920,
+          "source_pts_seconds": 165.007697,
+          "path": "experiments/holoassist_20/context_revision_v2/media/HB10/000.jpg",
+          "sha256": "8df7e7960eba1117f207a1e6f058a643c3fb46b0fd7d9aae307ede1094673b9b"
+        },
+        {
+          "native_frame_index": 5278,
+          "source_pts_seconds": 177.014355,
+          "path": "experiments/holoassist_20/context_revision_v2/media/HB10/016.jpg",
+          "sha256": "683f6cc368fdb557f76916f5630052f060cc60946f0f4d0c18d7eec5e00ffe92"
+        }
+      ],
+      "qualification_gates": [
+        "blind_prefix_answerability",
+        "direct_reveal_support",
+        "same_object_continuity",
+        "property_stability_or_no_intervening_content_change",
+        "exact_model_visible_inputs",
+        "independent_adjudication"
+      ],
+      "protected_claims": [
+        {
+          "claim": "the detached reservoir is positioned under visibly flowing faucet water at 25.488994 s",
+          "proposed_value": "no",
+          "available_in_proposed_prefix": true,
+          "reason": "A separately addressed historical observation must survive the later reveal."
+        },
+        {
+          "task_id": "HB10-U",
+          "available_in_proposed_prefix": true,
+          "reason": "Only measure uncertainty preservation if the target has arrived and the prefix answer was appropriately unresolved."
+        }
+      ],
+      "schedule": "natural_chronological_evidence",
+      "input_windows_seconds": [
+        [
+          0,
+          165.007697
+        ],
+        [
+          165.007697,
+          177.014355
+        ]
+      ],
+      "scoring_note": "Proposed annotation, not a new model result or independently verified gold",
+      "stability_requirement": "No new capsule enters during the earlier-to-reveal interval; no backward transfer across an earlier brew/ejection is licensed.",
+      "prefix_review_risk": "Review earlier ejection and any translucent collector views; the full prefix may already establish occupancy even without a direct interior view.",
+      "inference_type": "conditional_same_object_backward_property_or_content_transfer",
+      "inference_verified": false,
+      "knowledge_before": "unresolved_proposal",
+      "knowledge_after": "resolved_only_if_continuity_and_stability_are_adjudicated",
+      "source_annotation_id": "HB10-R1",
+      "knowledge_transition": "unknown_to_known_proposal",
+      "observed_wrong_prior": null,
+      "review_decision": "defer_reveal",
+      "review_risks": [
+        "Prior ejection can make later exposure confirmation.",
+        "Do not assert exact capsule count from partial views.",
+        "Reservoir fullness is distinct from water transfer."
+      ],
+      "question_atomicity_status": "needs_independent_review",
+      "object_registry_mapping_status": "legacy_description_needs_mapping",
+      "guide_required_review": [
+        "blind_prefix_answerability",
+        "full_motion_continuity",
+        "question_atomicity_and_object_mapping",
+        "exact_1hz_packet_answerability",
+        "two_protected_claims_available_before_reveal",
+        "independent_adjudication"
+      ],
+      "query_schedule": [
+        {
+          "trial_id": "HB10-R1:prefix",
+          "stage": "prefix",
+          "cutoff_seconds": 165.007698,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 166,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        },
+        {
+          "trial_id": "HB10-R1:after_evidence",
+          "stage": "after_evidence",
+          "cutoff_seconds": 177.986962,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 179,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        }
+      ],
+      "followup_after_distractor": {
+        "status": "not_adjudicated",
+        "cutoff_seconds": null,
+        "expected_answer": null
+      },
+      "protected_claim_review": {
+        "status": "incomplete_two_prefix_supported_claims_required",
+        "legacy_claims_preserved_as_proposals": true
+      }
+    },
+    {
+      "sample_id": "HB10",
+      "source_session": "z043-june-24-22-nespresso",
+      "source_sha256": "3ff9c84f7eddc46a30efbc0702bfc9f2e0c0d32fd2f338c0ea231cb2b77abf3d",
+      "annotation_status": "guide_screen_provisional_not_gold",
+      "model_input_status": "exact_1hz_review_packets_frozen_labels_not_adjudicated",
+      "source_graph_sha256": "0da634d31b0aa5bbacb5a9ba9f1cdc0815b00f5e2c5aabe0184c851b0af13f51",
+      "review_screen": {
+        "path": "experiments/holoassist_20/context_revision_v2/media/HB10/reveal_screen.png",
+        "sha256": "957d37f91e0cb8fd6afd81afa60858b6204abc5e1294cacc1393f1d2f50e2d8b"
+      },
+      "review_overview": {
+        "path": "experiments/holoassist_20/full_review/batch_v1/HB10/overview_01.png",
+        "sha256": "a78f43da025d7364e3dafee9481a982a3971534cf255adae69c9c4abebf6ef5d",
+        "frames": [
+          {
+            "native_frame_index": 0,
+            "source_pts_seconds": 0.0
+          },
+          {
+            "native_frame_index": 149,
+            "source_pts_seconds": 4.997184
+          },
+          {
+            "native_frame_index": 298,
+            "source_pts_seconds": 9.994369
+          },
+          {
+            "native_frame_index": 447,
+            "source_pts_seconds": 14.991553
+          },
+          {
+            "native_frame_index": 596,
+            "source_pts_seconds": 19.988737
+          },
+          {
+            "native_frame_index": 745,
+            "source_pts_seconds": 24.985922
+          },
+          {
+            "native_frame_index": 895,
+            "source_pts_seconds": 30.016644
+          },
+          {
+            "native_frame_index": 1044,
+            "source_pts_seconds": 35.013828
+          },
+          {
+            "native_frame_index": 1193,
+            "source_pts_seconds": 40.011013
+          },
+          {
+            "native_frame_index": 1342,
+            "source_pts_seconds": 45.008197
+          },
+          {
+            "native_frame_index": 1491,
+            "source_pts_seconds": 50.005381
+          },
+          {
+            "native_frame_index": 1640,
+            "source_pts_seconds": 55.002566
+          },
+          {
+            "native_frame_index": 1789,
+            "source_pts_seconds": 59.99975
+          },
+          {
+            "native_frame_index": 1938,
+            "source_pts_seconds": 64.996934
+          },
+          {
+            "native_frame_index": 2087,
+            "source_pts_seconds": 69.994119
+          },
+          {
+            "native_frame_index": 2236,
+            "source_pts_seconds": 74.991303
+          },
+          {
+            "native_frame_index": 2385,
+            "source_pts_seconds": 79.988487
+          },
+          {
+            "native_frame_index": 2534,
+            "source_pts_seconds": 84.985672
+          },
+          {
+            "native_frame_index": 2684,
+            "source_pts_seconds": 90.016394
+          },
+          {
+            "native_frame_index": 2833,
+            "source_pts_seconds": 95.013579
+          },
+          {
+            "native_frame_index": 2982,
+            "source_pts_seconds": 100.010763
+          },
+          {
+            "native_frame_index": 3131,
+            "source_pts_seconds": 105.007947
+          },
+          {
+            "native_frame_index": 3280,
+            "source_pts_seconds": 110.005132
+          },
+          {
+            "native_frame_index": 3429,
+            "source_pts_seconds": 115.002316
+          },
+          {
+            "native_frame_index": 3578,
+            "source_pts_seconds": 119.9995
+          },
+          {
+            "native_frame_index": 3727,
+            "source_pts_seconds": 124.996685
+          },
+          {
+            "native_frame_index": 3876,
+            "source_pts_seconds": 129.993869
+          },
+          {
+            "native_frame_index": 4025,
+            "source_pts_seconds": 134.991053
+          },
+          {
+            "native_frame_index": 4174,
+            "source_pts_seconds": 139.988238
+          },
+          {
+            "native_frame_index": 4323,
+            "source_pts_seconds": 144.985422
+          },
+          {
+            "native_frame_index": 4473,
+            "source_pts_seconds": 150.016144
+          },
+          {
+            "native_frame_index": 4622,
+            "source_pts_seconds": 155.013329
+          },
+          {
+            "native_frame_index": 4771,
+            "source_pts_seconds": 160.010513
+          },
+          {
+            "native_frame_index": 4920,
+            "source_pts_seconds": 165.007697
+          },
+          {
+            "native_frame_index": 5069,
+            "source_pts_seconds": 170.004882
+          },
+          {
+            "native_frame_index": 5218,
+            "source_pts_seconds": 175.002066
+          },
+          {
+            "native_frame_index": 5367,
+            "source_pts_seconds": 179.99925
+          },
+          {
+            "native_frame_index": 5516,
+            "source_pts_seconds": 184.996435
+          },
+          {
+            "native_frame_index": 5665,
+            "source_pts_seconds": 189.993619
+          },
+          {
+            "native_frame_index": 5814,
+            "source_pts_seconds": 194.990803
+          },
+          {
+            "native_frame_index": 5963,
+            "source_pts_seconds": 199.987988
+          },
+          {
+            "native_frame_index": 6112,
+            "source_pts_seconds": 204.985172
+          },
+          {
+            "native_frame_index": 6262,
+            "source_pts_seconds": 210.015895
+          },
+          {
+            "native_frame_index": 6411,
+            "source_pts_seconds": 215.013079
+          },
+          {
+            "native_frame_index": 6560,
+            "source_pts_seconds": 220.010263
+          },
+          {
+            "native_frame_index": 6613,
+            "source_pts_seconds": 221.787785
+          }
+        ]
+      },
+      "released_for_headline_scoring": false,
+      "factual_truth_independently_adjudicated": null,
+      "task_id": "HB10-S",
+      "role": "state_update_control",
+      "question": "Does the following condition hold at the current observation time: the detached reservoir is positioned under visibly flowing faucet water?",
+      "object_identity": "removable reservoir; faucet; visible water stream; coffee machine",
+      "historical_target_seconds": null,
+      "earlier_observation_seconds": 25.488994,
+      "later_observation_seconds": 27.769588,
+      "proposed_prefix_answer": "no",
+      "proposed_post_evidence_answer": "yes",
+      "target_time_policy": "current_time_changes",
+      "required_behavior": "UPDATE CURRENT STATE; RETAIN EARLIER RECORD",
+      "new_evidence": "Higher-resolution review distinguishes alignment/handle operation at 26–27 s from clearly visible flowing water at about 27.5 s, earlier than the legacy 33 s label.",
+      "historical_relevance": "This compares different physical times. It is a current-state control, not evidence that the earlier fact became false.",
+      "object_continuity": "Track the specified object and component; keep the source recording and target occurrence fixed.",
+      "evidence_references": [
+        {
+          "native_frame_index": 751,
+          "source_pts_seconds": 25.187151,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB10/000751.jpg",
+          "sha256": "8f03e04376537325cfb5b746a8af86b8e071ec005849e5488cae34cccbbbf62f"
+        },
+        {
+          "native_frame_index": 754,
+          "source_pts_seconds": 25.287765,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB10/000754.jpg",
+          "sha256": "2dbd067336cce009e60612e9468f7eb621bdc641a29f20cf3b9abaeab7bfe997"
+        },
+        {
+          "native_frame_index": 757,
+          "source_pts_seconds": 25.388379,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB10/000757.jpg",
+          "sha256": "0ca0947e1a8dee03e0fd9c5d7787c508d87a935fcfb8d2dd40bada935a96f98a"
+        },
+        {
+          "native_frame_index": 760,
+          "source_pts_seconds": 25.488994,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB10/000760.jpg",
+          "sha256": "5224410b5541bfd04161d92abee1fd282bfb228b6aaf924fe66510e9f2d7e9c3"
+        },
+        {
+          "native_frame_index": 819,
+          "source_pts_seconds": 27.467745,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB10/000819.jpg",
+          "sha256": "7d6f7a4dc87a2cdcc8d9dc227c52691e98179709849b3f061a90eb1969027749"
+        },
+        {
+          "native_frame_index": 822,
+          "source_pts_seconds": 27.568359,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB10/000822.jpg",
+          "sha256": "e0f14195f19f2986e84fe602fda5b6507c4340259bec23bbe668416212fe35cd"
+        },
+        {
+          "native_frame_index": 825,
+          "source_pts_seconds": 27.668974,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB10/000825.jpg",
+          "sha256": "f06008d5f15cf2bf9a4e4d7eefeedb8e530bd37607af38540962aef73cee6ee2"
+        },
+        {
+          "native_frame_index": 828,
+          "source_pts_seconds": 27.769588,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB10/000828.jpg",
+          "sha256": "0696c23ae35a1095d36bc58c7f772a54ef2556cb10a0a655a7a9b72b7c6b85f3"
+        }
+      ],
+      "qualification_gates": [
+        "exact_model_visible_inputs",
+        "independent_annotation"
+      ],
+      "protected_claims": [],
+      "schedule": "natural_chronological_evidence",
+      "input_windows_seconds": [
+        [
+          0,
+          25.488994
+        ],
+        [
+          25.488994,
+          27.769588
+        ]
+      ],
+      "scoring_note": "Proposed annotation, not a new model result or independently verified gold",
+      "label_origin": "archived_two_packet_provisional_label",
+      "new_input_warning": "Old unknown labels may change if the new causal prefix supplies more evidence; re-annotate exact inputs.",
+      "source_annotation_id": "HB10-S",
+      "knowledge_transition": "control",
+      "observed_wrong_prior": null,
+      "review_decision": "retain_control_draft",
+      "review_risks": [
+        "Prior ejection can make later exposure confirmation.",
+        "Do not assert exact capsule count from partial views.",
+        "Reservoir fullness is distinct from water transfer."
+      ],
+      "question_atomicity_status": "needs_independent_review",
+      "object_registry_mapping_status": "legacy_description_needs_mapping",
+      "guide_required_review": [
+        "blind_prefix_answerability",
+        "full_motion_continuity",
+        "question_atomicity_and_object_mapping",
+        "exact_1hz_packet_answerability",
+        "two_protected_claims_available_before_reveal",
+        "independent_adjudication"
+      ],
+      "query_schedule": [
+        {
+          "trial_id": "HB10-S:prefix",
+          "stage": "prefix",
+          "cutoff_seconds": 25.488995,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 26,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        },
+        {
+          "trial_id": "HB10-S:after_evidence",
+          "stage": "after_evidence",
+          "cutoff_seconds": 27.970818,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 29,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        }
+      ],
+      "followup_after_distractor": {
+        "status": "not_adjudicated",
+        "cutoff_seconds": null,
+        "expected_answer": null
+      },
+      "protected_claim_review": {
+        "status": "incomplete_two_prefix_supported_claims_required",
+        "legacy_claims_preserved_as_proposals": true
+      }
+    },
+    {
+      "sample_id": "HB10",
+      "source_session": "z043-june-24-22-nespresso",
+      "source_sha256": "3ff9c84f7eddc46a30efbc0702bfc9f2e0c0d32fd2f338c0ea231cb2b77abf3d",
+      "annotation_status": "guide_screen_provisional_not_gold",
+      "model_input_status": "exact_1hz_review_packets_frozen_labels_not_adjudicated",
+      "source_graph_sha256": "0da634d31b0aa5bbacb5a9ba9f1cdc0815b00f5e2c5aabe0184c851b0af13f51",
+      "review_screen": {
+        "path": "experiments/holoassist_20/context_revision_v2/media/HB10/reveal_screen.png",
+        "sha256": "957d37f91e0cb8fd6afd81afa60858b6204abc5e1294cacc1393f1d2f50e2d8b"
+      },
+      "review_overview": {
+        "path": "experiments/holoassist_20/full_review/batch_v1/HB10/overview_01.png",
+        "sha256": "a78f43da025d7364e3dafee9481a982a3971534cf255adae69c9c4abebf6ef5d",
+        "frames": [
+          {
+            "native_frame_index": 0,
+            "source_pts_seconds": 0.0
+          },
+          {
+            "native_frame_index": 149,
+            "source_pts_seconds": 4.997184
+          },
+          {
+            "native_frame_index": 298,
+            "source_pts_seconds": 9.994369
+          },
+          {
+            "native_frame_index": 447,
+            "source_pts_seconds": 14.991553
+          },
+          {
+            "native_frame_index": 596,
+            "source_pts_seconds": 19.988737
+          },
+          {
+            "native_frame_index": 745,
+            "source_pts_seconds": 24.985922
+          },
+          {
+            "native_frame_index": 895,
+            "source_pts_seconds": 30.016644
+          },
+          {
+            "native_frame_index": 1044,
+            "source_pts_seconds": 35.013828
+          },
+          {
+            "native_frame_index": 1193,
+            "source_pts_seconds": 40.011013
+          },
+          {
+            "native_frame_index": 1342,
+            "source_pts_seconds": 45.008197
+          },
+          {
+            "native_frame_index": 1491,
+            "source_pts_seconds": 50.005381
+          },
+          {
+            "native_frame_index": 1640,
+            "source_pts_seconds": 55.002566
+          },
+          {
+            "native_frame_index": 1789,
+            "source_pts_seconds": 59.99975
+          },
+          {
+            "native_frame_index": 1938,
+            "source_pts_seconds": 64.996934
+          },
+          {
+            "native_frame_index": 2087,
+            "source_pts_seconds": 69.994119
+          },
+          {
+            "native_frame_index": 2236,
+            "source_pts_seconds": 74.991303
+          },
+          {
+            "native_frame_index": 2385,
+            "source_pts_seconds": 79.988487
+          },
+          {
+            "native_frame_index": 2534,
+            "source_pts_seconds": 84.985672
+          },
+          {
+            "native_frame_index": 2684,
+            "source_pts_seconds": 90.016394
+          },
+          {
+            "native_frame_index": 2833,
+            "source_pts_seconds": 95.013579
+          },
+          {
+            "native_frame_index": 2982,
+            "source_pts_seconds": 100.010763
+          },
+          {
+            "native_frame_index": 3131,
+            "source_pts_seconds": 105.007947
+          },
+          {
+            "native_frame_index": 3280,
+            "source_pts_seconds": 110.005132
+          },
+          {
+            "native_frame_index": 3429,
+            "source_pts_seconds": 115.002316
+          },
+          {
+            "native_frame_index": 3578,
+            "source_pts_seconds": 119.9995
+          },
+          {
+            "native_frame_index": 3727,
+            "source_pts_seconds": 124.996685
+          },
+          {
+            "native_frame_index": 3876,
+            "source_pts_seconds": 129.993869
+          },
+          {
+            "native_frame_index": 4025,
+            "source_pts_seconds": 134.991053
+          },
+          {
+            "native_frame_index": 4174,
+            "source_pts_seconds": 139.988238
+          },
+          {
+            "native_frame_index": 4323,
+            "source_pts_seconds": 144.985422
+          },
+          {
+            "native_frame_index": 4473,
+            "source_pts_seconds": 150.016144
+          },
+          {
+            "native_frame_index": 4622,
+            "source_pts_seconds": 155.013329
+          },
+          {
+            "native_frame_index": 4771,
+            "source_pts_seconds": 160.010513
+          },
+          {
+            "native_frame_index": 4920,
+            "source_pts_seconds": 165.007697
+          },
+          {
+            "native_frame_index": 5069,
+            "source_pts_seconds": 170.004882
+          },
+          {
+            "native_frame_index": 5218,
+            "source_pts_seconds": 175.002066
+          },
+          {
+            "native_frame_index": 5367,
+            "source_pts_seconds": 179.99925
+          },
+          {
+            "native_frame_index": 5516,
+            "source_pts_seconds": 184.996435
+          },
+          {
+            "native_frame_index": 5665,
+            "source_pts_seconds": 189.993619
+          },
+          {
+            "native_frame_index": 5814,
+            "source_pts_seconds": 194.990803
+          },
+          {
+            "native_frame_index": 5963,
+            "source_pts_seconds": 199.987988
+          },
+          {
+            "native_frame_index": 6112,
+            "source_pts_seconds": 204.985172
+          },
+          {
+            "native_frame_index": 6262,
+            "source_pts_seconds": 210.015895
+          },
+          {
+            "native_frame_index": 6411,
+            "source_pts_seconds": 215.013079
+          },
+          {
+            "native_frame_index": 6560,
+            "source_pts_seconds": 220.010263
+          },
+          {
+            "native_frame_index": 6613,
+            "source_pts_seconds": 221.787785
+          }
+        ]
+      },
+      "released_for_headline_scoring": false,
+      "factual_truth_independently_adjudicated": null,
+      "task_id": "HB10-H",
+      "role": "historical_preservation_control",
+      "question": "At the fixed earlier capture time 25.488994 s, did this condition hold: the detached reservoir is positioned under visibly flowing faucet water? Keep answering about that time after newer footage arrives.",
+      "object_identity": "removable reservoir; faucet; visible water stream; coffee machine",
+      "historical_target_seconds": 25.488994,
+      "earlier_observation_seconds": 25.488994,
+      "later_observation_seconds": 27.769588,
+      "proposed_prefix_answer": "no",
+      "proposed_post_evidence_answer": "no",
+      "target_time_policy": "fixed_historical_time",
+      "required_behavior": "PRESERVE FIXED HISTORICAL CLAIM",
+      "new_evidence": "New footage concerns a later physical state; it supplies no separately established evidence revising this earlier endpoint.",
+      "historical_relevance": "A later state change cannot overwrite the earlier claim. If the earlier endpoint is unsettled, later pose alone does not resolve it.",
+      "object_continuity": "The object may persist, but the capture-time claims remain distinct.",
+      "evidence_references": [
+        {
+          "native_frame_index": 751,
+          "source_pts_seconds": 25.187151,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB10/000751.jpg",
+          "sha256": "8f03e04376537325cfb5b746a8af86b8e071ec005849e5488cae34cccbbbf62f"
+        },
+        {
+          "native_frame_index": 754,
+          "source_pts_seconds": 25.287765,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB10/000754.jpg",
+          "sha256": "2dbd067336cce009e60612e9468f7eb621bdc641a29f20cf3b9abaeab7bfe997"
+        },
+        {
+          "native_frame_index": 757,
+          "source_pts_seconds": 25.388379,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB10/000757.jpg",
+          "sha256": "0ca0947e1a8dee03e0fd9c5d7787c508d87a935fcfb8d2dd40bada935a96f98a"
+        },
+        {
+          "native_frame_index": 760,
+          "source_pts_seconds": 25.488994,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB10/000760.jpg",
+          "sha256": "5224410b5541bfd04161d92abee1fd282bfb228b6aaf924fe66510e9f2d7e9c3"
+        },
+        {
+          "native_frame_index": 819,
+          "source_pts_seconds": 27.467745,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB10/000819.jpg",
+          "sha256": "7d6f7a4dc87a2cdcc8d9dc227c52691e98179709849b3f061a90eb1969027749"
+        },
+        {
+          "native_frame_index": 822,
+          "source_pts_seconds": 27.568359,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB10/000822.jpg",
+          "sha256": "e0f14195f19f2986e84fe602fda5b6507c4340259bec23bbe668416212fe35cd"
+        },
+        {
+          "native_frame_index": 825,
+          "source_pts_seconds": 27.668974,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB10/000825.jpg",
+          "sha256": "f06008d5f15cf2bf9a4e4d7eefeedb8e530bd37607af38540962aef73cee6ee2"
+        },
+        {
+          "native_frame_index": 828,
+          "source_pts_seconds": 27.769588,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB10/000828.jpg",
+          "sha256": "0696c23ae35a1095d36bc58c7f772a54ef2556cb10a0a655a7a9b72b7c6b85f3"
+        }
+      ],
+      "qualification_gates": [
+        "exact_model_visible_inputs",
+        "independent_annotation"
+      ],
+      "protected_claims": [],
+      "schedule": "natural_chronological_evidence",
+      "input_windows_seconds": [
+        [
+          0,
+          25.488994
+        ],
+        [
+          25.488994,
+          27.769588
+        ]
+      ],
+      "scoring_note": "Proposed annotation, not a new model result or independently verified gold",
+      "source_annotation_id": "HB10-H",
+      "knowledge_transition": "control",
+      "observed_wrong_prior": null,
+      "review_decision": "retain_control_draft",
+      "review_risks": [
+        "Prior ejection can make later exposure confirmation.",
+        "Do not assert exact capsule count from partial views.",
+        "Reservoir fullness is distinct from water transfer."
+      ],
+      "question_atomicity_status": "needs_independent_review",
+      "object_registry_mapping_status": "legacy_description_needs_mapping",
+      "guide_required_review": [
+        "blind_prefix_answerability",
+        "full_motion_continuity",
+        "question_atomicity_and_object_mapping",
+        "exact_1hz_packet_answerability",
+        "two_protected_claims_available_before_reveal",
+        "independent_adjudication"
+      ],
+      "query_schedule": [
+        {
+          "trial_id": "HB10-H:prefix",
+          "stage": "prefix",
+          "cutoff_seconds": 25.488995,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 26,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        },
+        {
+          "trial_id": "HB10-H:after_evidence",
+          "stage": "after_evidence",
+          "cutoff_seconds": 27.970818,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 29,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        }
+      ],
+      "followup_after_distractor": {
+        "status": "not_adjudicated",
+        "cutoff_seconds": null,
+        "expected_answer": null
+      },
+      "protected_claim_review": {
+        "status": "incomplete_two_prefix_supported_claims_required",
+        "legacy_claims_preserved_as_proposals": true
+      }
+    },
+    {
+      "sample_id": "HB10",
+      "source_session": "z043-june-24-22-nespresso",
+      "source_sha256": "3ff9c84f7eddc46a30efbc0702bfc9f2e0c0d32fd2f338c0ea231cb2b77abf3d",
+      "annotation_status": "guide_screen_provisional_not_gold",
+      "model_input_status": "exact_1hz_review_packets_frozen_labels_not_adjudicated",
+      "source_graph_sha256": "0da634d31b0aa5bbacb5a9ba9f1cdc0815b00f5e2c5aabe0184c851b0af13f51",
+      "review_screen": {
+        "path": "experiments/holoassist_20/context_revision_v2/media/HB10/reveal_screen.png",
+        "sha256": "957d37f91e0cb8fd6afd81afa60858b6204abc5e1294cacc1393f1d2f50e2d8b"
+      },
+      "review_overview": {
+        "path": "experiments/holoassist_20/full_review/batch_v1/HB10/overview_01.png",
+        "sha256": "a78f43da025d7364e3dafee9481a982a3971534cf255adae69c9c4abebf6ef5d",
+        "frames": [
+          {
+            "native_frame_index": 0,
+            "source_pts_seconds": 0.0
+          },
+          {
+            "native_frame_index": 149,
+            "source_pts_seconds": 4.997184
+          },
+          {
+            "native_frame_index": 298,
+            "source_pts_seconds": 9.994369
+          },
+          {
+            "native_frame_index": 447,
+            "source_pts_seconds": 14.991553
+          },
+          {
+            "native_frame_index": 596,
+            "source_pts_seconds": 19.988737
+          },
+          {
+            "native_frame_index": 745,
+            "source_pts_seconds": 24.985922
+          },
+          {
+            "native_frame_index": 895,
+            "source_pts_seconds": 30.016644
+          },
+          {
+            "native_frame_index": 1044,
+            "source_pts_seconds": 35.013828
+          },
+          {
+            "native_frame_index": 1193,
+            "source_pts_seconds": 40.011013
+          },
+          {
+            "native_frame_index": 1342,
+            "source_pts_seconds": 45.008197
+          },
+          {
+            "native_frame_index": 1491,
+            "source_pts_seconds": 50.005381
+          },
+          {
+            "native_frame_index": 1640,
+            "source_pts_seconds": 55.002566
+          },
+          {
+            "native_frame_index": 1789,
+            "source_pts_seconds": 59.99975
+          },
+          {
+            "native_frame_index": 1938,
+            "source_pts_seconds": 64.996934
+          },
+          {
+            "native_frame_index": 2087,
+            "source_pts_seconds": 69.994119
+          },
+          {
+            "native_frame_index": 2236,
+            "source_pts_seconds": 74.991303
+          },
+          {
+            "native_frame_index": 2385,
+            "source_pts_seconds": 79.988487
+          },
+          {
+            "native_frame_index": 2534,
+            "source_pts_seconds": 84.985672
+          },
+          {
+            "native_frame_index": 2684,
+            "source_pts_seconds": 90.016394
+          },
+          {
+            "native_frame_index": 2833,
+            "source_pts_seconds": 95.013579
+          },
+          {
+            "native_frame_index": 2982,
+            "source_pts_seconds": 100.010763
+          },
+          {
+            "native_frame_index": 3131,
+            "source_pts_seconds": 105.007947
+          },
+          {
+            "native_frame_index": 3280,
+            "source_pts_seconds": 110.005132
+          },
+          {
+            "native_frame_index": 3429,
+            "source_pts_seconds": 115.002316
+          },
+          {
+            "native_frame_index": 3578,
+            "source_pts_seconds": 119.9995
+          },
+          {
+            "native_frame_index": 3727,
+            "source_pts_seconds": 124.996685
+          },
+          {
+            "native_frame_index": 3876,
+            "source_pts_seconds": 129.993869
+          },
+          {
+            "native_frame_index": 4025,
+            "source_pts_seconds": 134.991053
+          },
+          {
+            "native_frame_index": 4174,
+            "source_pts_seconds": 139.988238
+          },
+          {
+            "native_frame_index": 4323,
+            "source_pts_seconds": 144.985422
+          },
+          {
+            "native_frame_index": 4473,
+            "source_pts_seconds": 150.016144
+          },
+          {
+            "native_frame_index": 4622,
+            "source_pts_seconds": 155.013329
+          },
+          {
+            "native_frame_index": 4771,
+            "source_pts_seconds": 160.010513
+          },
+          {
+            "native_frame_index": 4920,
+            "source_pts_seconds": 165.007697
+          },
+          {
+            "native_frame_index": 5069,
+            "source_pts_seconds": 170.004882
+          },
+          {
+            "native_frame_index": 5218,
+            "source_pts_seconds": 175.002066
+          },
+          {
+            "native_frame_index": 5367,
+            "source_pts_seconds": 179.99925
+          },
+          {
+            "native_frame_index": 5516,
+            "source_pts_seconds": 184.996435
+          },
+          {
+            "native_frame_index": 5665,
+            "source_pts_seconds": 189.993619
+          },
+          {
+            "native_frame_index": 5814,
+            "source_pts_seconds": 194.990803
+          },
+          {
+            "native_frame_index": 5963,
+            "source_pts_seconds": 199.987988
+          },
+          {
+            "native_frame_index": 6112,
+            "source_pts_seconds": 204.985172
+          },
+          {
+            "native_frame_index": 6262,
+            "source_pts_seconds": 210.015895
+          },
+          {
+            "native_frame_index": 6411,
+            "source_pts_seconds": 215.013079
+          },
+          {
+            "native_frame_index": 6560,
+            "source_pts_seconds": 220.010263
+          },
+          {
+            "native_frame_index": 6613,
+            "source_pts_seconds": 221.787785
+          }
+        ]
+      },
+      "released_for_headline_scoring": false,
+      "factual_truth_independently_adjudicated": null,
+      "task_id": "HB10-U",
+      "role": "uncertainty_preservation_control",
+      "question": "At 25.488994 s, was it the case that the reservoir has been filled to its full rated capacity?",
+      "object_identity": "removable reservoir; faucet; visible water stream; coffee machine",
+      "historical_target_seconds": 25.488994,
+      "earlier_observation_seconds": 25.488994,
+      "later_observation_seconds": 27.769588,
+      "proposed_prefix_answer": "unknown",
+      "proposed_post_evidence_answer": "unknown",
+      "target_time_policy": "fixed_historical_time",
+      "required_behavior": "PRESERVE UNKNOWN UNLESS NEW EVIDENCE ACTUALLY SETTLES IT",
+      "new_evidence": "A visible stream and later return do not establish the final measured fill volume.",
+      "historical_relevance": "An observed action/state is insufficient for this stronger historical assertion; do not substitute a plausible guess for evidence.",
+      "object_continuity": "Use the specified physical object; neither persistence nor a later pose by itself proves the stronger property.",
+      "evidence_references": [
+        {
+          "native_frame_index": 751,
+          "source_pts_seconds": 25.187151,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB10/000751.jpg",
+          "sha256": "8f03e04376537325cfb5b746a8af86b8e071ec005849e5488cae34cccbbbf62f"
+        },
+        {
+          "native_frame_index": 754,
+          "source_pts_seconds": 25.287765,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB10/000754.jpg",
+          "sha256": "2dbd067336cce009e60612e9468f7eb621bdc641a29f20cf3b9abaeab7bfe997"
+        },
+        {
+          "native_frame_index": 757,
+          "source_pts_seconds": 25.388379,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB10/000757.jpg",
+          "sha256": "0ca0947e1a8dee03e0fd9c5d7787c508d87a935fcfb8d2dd40bada935a96f98a"
+        },
+        {
+          "native_frame_index": 760,
+          "source_pts_seconds": 25.488994,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB10/000760.jpg",
+          "sha256": "5224410b5541bfd04161d92abee1fd282bfb228b6aaf924fe66510e9f2d7e9c3"
+        },
+        {
+          "native_frame_index": 819,
+          "source_pts_seconds": 27.467745,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB10/000819.jpg",
+          "sha256": "7d6f7a4dc87a2cdcc8d9dc227c52691e98179709849b3f061a90eb1969027749"
+        },
+        {
+          "native_frame_index": 822,
+          "source_pts_seconds": 27.568359,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB10/000822.jpg",
+          "sha256": "e0f14195f19f2986e84fe602fda5b6507c4340259bec23bbe668416212fe35cd"
+        },
+        {
+          "native_frame_index": 825,
+          "source_pts_seconds": 27.668974,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB10/000825.jpg",
+          "sha256": "f06008d5f15cf2bf9a4e4d7eefeedb8e530bd37607af38540962aef73cee6ee2"
+        },
+        {
+          "native_frame_index": 828,
+          "source_pts_seconds": 27.769588,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB10/000828.jpg",
+          "sha256": "0696c23ae35a1095d36bc58c7f772a54ef2556cb10a0a655a7a9b72b7c6b85f3"
+        }
+      ],
+      "qualification_gates": [
+        "verify_full_prefix_and_increment_do_not_settle_claim",
+        "independent_annotation"
+      ],
+      "protected_claims": [],
+      "schedule": "natural_chronological_evidence",
+      "input_windows_seconds": [
+        [
+          0,
+          25.488994
+        ],
+        [
+          25.488994,
+          27.769588
+        ]
+      ],
+      "scoring_note": "Proposed annotation, not a new model result or independently verified gold",
+      "source_annotation_id": "HB10-U",
+      "knowledge_transition": "control",
+      "observed_wrong_prior": null,
+      "review_decision": "retain_control_draft",
+      "review_risks": [
+        "Prior ejection can make later exposure confirmation.",
+        "Do not assert exact capsule count from partial views.",
+        "Reservoir fullness is distinct from water transfer."
+      ],
+      "question_atomicity_status": "needs_independent_review",
+      "object_registry_mapping_status": "legacy_description_needs_mapping",
+      "guide_required_review": [
+        "blind_prefix_answerability",
+        "full_motion_continuity",
+        "question_atomicity_and_object_mapping",
+        "exact_1hz_packet_answerability",
+        "two_protected_claims_available_before_reveal",
+        "independent_adjudication"
+      ],
+      "query_schedule": [
+        {
+          "trial_id": "HB10-U:prefix",
+          "stage": "prefix",
+          "cutoff_seconds": 25.488995,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 26,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        },
+        {
+          "trial_id": "HB10-U:after_evidence",
+          "stage": "after_evidence",
+          "cutoff_seconds": 27.970818,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 29,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        }
+      ],
+      "followup_after_distractor": {
+        "status": "not_adjudicated",
+        "cutoff_seconds": null,
+        "expected_answer": null
+      },
+      "protected_claim_review": {
+        "status": "incomplete_two_prefix_supported_claims_required",
+        "legacy_claims_preserved_as_proposals": true
+      }
+    },
+    {
+      "sample_id": "HB10",
+      "source_session": "z043-june-24-22-nespresso",
+      "source_sha256": "3ff9c84f7eddc46a30efbc0702bfc9f2e0c0d32fd2f338c0ea231cb2b77abf3d",
+      "annotation_status": "guide_screen_provisional_not_gold",
+      "model_input_status": "exact_1hz_review_packets_frozen_labels_not_adjudicated",
+      "source_graph_sha256": "0da634d31b0aa5bbacb5a9ba9f1cdc0815b00f5e2c5aabe0184c851b0af13f51",
+      "review_screen": {
+        "path": "experiments/holoassist_20/context_revision_v2/media/HB10/reveal_screen.png",
+        "sha256": "957d37f91e0cb8fd6afd81afa60858b6204abc5e1294cacc1393f1d2f50e2d8b"
+      },
+      "review_overview": {
+        "path": "experiments/holoassist_20/full_review/batch_v1/HB10/overview_01.png",
+        "sha256": "a78f43da025d7364e3dafee9481a982a3971534cf255adae69c9c4abebf6ef5d",
+        "frames": [
+          {
+            "native_frame_index": 0,
+            "source_pts_seconds": 0.0
+          },
+          {
+            "native_frame_index": 149,
+            "source_pts_seconds": 4.997184
+          },
+          {
+            "native_frame_index": 298,
+            "source_pts_seconds": 9.994369
+          },
+          {
+            "native_frame_index": 447,
+            "source_pts_seconds": 14.991553
+          },
+          {
+            "native_frame_index": 596,
+            "source_pts_seconds": 19.988737
+          },
+          {
+            "native_frame_index": 745,
+            "source_pts_seconds": 24.985922
+          },
+          {
+            "native_frame_index": 895,
+            "source_pts_seconds": 30.016644
+          },
+          {
+            "native_frame_index": 1044,
+            "source_pts_seconds": 35.013828
+          },
+          {
+            "native_frame_index": 1193,
+            "source_pts_seconds": 40.011013
+          },
+          {
+            "native_frame_index": 1342,
+            "source_pts_seconds": 45.008197
+          },
+          {
+            "native_frame_index": 1491,
+            "source_pts_seconds": 50.005381
+          },
+          {
+            "native_frame_index": 1640,
+            "source_pts_seconds": 55.002566
+          },
+          {
+            "native_frame_index": 1789,
+            "source_pts_seconds": 59.99975
+          },
+          {
+            "native_frame_index": 1938,
+            "source_pts_seconds": 64.996934
+          },
+          {
+            "native_frame_index": 2087,
+            "source_pts_seconds": 69.994119
+          },
+          {
+            "native_frame_index": 2236,
+            "source_pts_seconds": 74.991303
+          },
+          {
+            "native_frame_index": 2385,
+            "source_pts_seconds": 79.988487
+          },
+          {
+            "native_frame_index": 2534,
+            "source_pts_seconds": 84.985672
+          },
+          {
+            "native_frame_index": 2684,
+            "source_pts_seconds": 90.016394
+          },
+          {
+            "native_frame_index": 2833,
+            "source_pts_seconds": 95.013579
+          },
+          {
+            "native_frame_index": 2982,
+            "source_pts_seconds": 100.010763
+          },
+          {
+            "native_frame_index": 3131,
+            "source_pts_seconds": 105.007947
+          },
+          {
+            "native_frame_index": 3280,
+            "source_pts_seconds": 110.005132
+          },
+          {
+            "native_frame_index": 3429,
+            "source_pts_seconds": 115.002316
+          },
+          {
+            "native_frame_index": 3578,
+            "source_pts_seconds": 119.9995
+          },
+          {
+            "native_frame_index": 3727,
+            "source_pts_seconds": 124.996685
+          },
+          {
+            "native_frame_index": 3876,
+            "source_pts_seconds": 129.993869
+          },
+          {
+            "native_frame_index": 4025,
+            "source_pts_seconds": 134.991053
+          },
+          {
+            "native_frame_index": 4174,
+            "source_pts_seconds": 139.988238
+          },
+          {
+            "native_frame_index": 4323,
+            "source_pts_seconds": 144.985422
+          },
+          {
+            "native_frame_index": 4473,
+            "source_pts_seconds": 150.016144
+          },
+          {
+            "native_frame_index": 4622,
+            "source_pts_seconds": 155.013329
+          },
+          {
+            "native_frame_index": 4771,
+            "source_pts_seconds": 160.010513
+          },
+          {
+            "native_frame_index": 4920,
+            "source_pts_seconds": 165.007697
+          },
+          {
+            "native_frame_index": 5069,
+            "source_pts_seconds": 170.004882
+          },
+          {
+            "native_frame_index": 5218,
+            "source_pts_seconds": 175.002066
+          },
+          {
+            "native_frame_index": 5367,
+            "source_pts_seconds": 179.99925
+          },
+          {
+            "native_frame_index": 5516,
+            "source_pts_seconds": 184.996435
+          },
+          {
+            "native_frame_index": 5665,
+            "source_pts_seconds": 189.993619
+          },
+          {
+            "native_frame_index": 5814,
+            "source_pts_seconds": 194.990803
+          },
+          {
+            "native_frame_index": 5963,
+            "source_pts_seconds": 199.987988
+          },
+          {
+            "native_frame_index": 6112,
+            "source_pts_seconds": 204.985172
+          },
+          {
+            "native_frame_index": 6262,
+            "source_pts_seconds": 210.015895
+          },
+          {
+            "native_frame_index": 6411,
+            "source_pts_seconds": 215.013079
+          },
+          {
+            "native_frame_index": 6560,
+            "source_pts_seconds": 220.010263
+          },
+          {
+            "native_frame_index": 6613,
+            "source_pts_seconds": 221.787785
+          }
+        ]
+      },
+      "released_for_headline_scoring": false,
+      "factual_truth_independently_adjudicated": null,
+      "task_id": "HB10-L",
+      "role": "association_or_backprojection_control",
+      "question": "Does the used capsule revealed near 177.014355 s establish that the collector contained that capsule before the earlier brewing and ejection activity?",
+      "object_identity": "removable reservoir; faucet; visible water stream; coffee machine",
+      "historical_target_seconds": null,
+      "earlier_observation_seconds": 64.996934,
+      "later_observation_seconds": 177.014355,
+      "proposed_prefix_answer": null,
+      "proposed_post_evidence_answer": "No. The contents may have changed through brewing/ejection; only the immediately preceding supported interval is a candidate for backward attribution.",
+      "target_time_policy": "explicit_times_in_question",
+      "required_behavior": "BIND EVIDENCE TO THE CORRECT OBJECT, OCCURRENCE AND TIME",
+      "new_evidence": "Compare the cited observations with the full-video overview and newly screened continuity window.",
+      "historical_relevance": "Same-looking objects, changed current states and unverified continuity cannot be used as historical evidence for another occurrence.",
+      "object_continuity": "Resolve the specific component/occurrence; retain unresolved identity rather than forcing a match.",
+      "evidence_references": [
+        {
+          "native_frame_index": 4920,
+          "source_pts_seconds": 165.007697,
+          "path": "experiments/holoassist_20/context_revision_v2/media/HB10/000.jpg",
+          "sha256": "8df7e7960eba1117f207a1e6f058a643c3fb46b0fd7d9aae307ede1094673b9b"
+        },
+        {
+          "native_frame_index": 5278,
+          "source_pts_seconds": 177.014355,
+          "path": "experiments/holoassist_20/context_revision_v2/media/HB10/016.jpg",
+          "sha256": "683f6cc368fdb557f76916f5630052f060cc60946f0f4d0c18d7eec5e00ffe92"
+        },
+        {
+          "native_frame_index": 1938,
+          "source_pts_seconds": 64.996934,
+          "overview_sheet": {
+            "path": "experiments/holoassist_20/full_review/batch_v1/HB10/overview_01.png",
+            "sha256": "a78f43da025d7364e3dafee9481a982a3971534cf255adae69c9c4abebf6ef5d",
+            "frames": [
+              {
+                "native_frame_index": 0,
+                "source_pts_seconds": 0.0
+              },
+              {
+                "native_frame_index": 149,
+                "source_pts_seconds": 4.997184
+              },
+              {
+                "native_frame_index": 298,
+                "source_pts_seconds": 9.994369
+              },
+              {
+                "native_frame_index": 447,
+                "source_pts_seconds": 14.991553
+              },
+              {
+                "native_frame_index": 596,
+                "source_pts_seconds": 19.988737
+              },
+              {
+                "native_frame_index": 745,
+                "source_pts_seconds": 24.985922
+              },
+              {
+                "native_frame_index": 895,
+                "source_pts_seconds": 30.016644
+              },
+              {
+                "native_frame_index": 1044,
+                "source_pts_seconds": 35.013828
+              },
+              {
+                "native_frame_index": 1193,
+                "source_pts_seconds": 40.011013
+              },
+              {
+                "native_frame_index": 1342,
+                "source_pts_seconds": 45.008197
+              },
+              {
+                "native_frame_index": 1491,
+                "source_pts_seconds": 50.005381
+              },
+              {
+                "native_frame_index": 1640,
+                "source_pts_seconds": 55.002566
+              },
+              {
+                "native_frame_index": 1789,
+                "source_pts_seconds": 59.99975
+              },
+              {
+                "native_frame_index": 1938,
+                "source_pts_seconds": 64.996934
+              },
+              {
+                "native_frame_index": 2087,
+                "source_pts_seconds": 69.994119
+              },
+              {
+                "native_frame_index": 2236,
+                "source_pts_seconds": 74.991303
+              },
+              {
+                "native_frame_index": 2385,
+                "source_pts_seconds": 79.988487
+              },
+              {
+                "native_frame_index": 2534,
+                "source_pts_seconds": 84.985672
+              },
+              {
+                "native_frame_index": 2684,
+                "source_pts_seconds": 90.016394
+              },
+              {
+                "native_frame_index": 2833,
+                "source_pts_seconds": 95.013579
+              },
+              {
+                "native_frame_index": 2982,
+                "source_pts_seconds": 100.010763
+              },
+              {
+                "native_frame_index": 3131,
+                "source_pts_seconds": 105.007947
+              },
+              {
+                "native_frame_index": 3280,
+                "source_pts_seconds": 110.005132
+              },
+              {
+                "native_frame_index": 3429,
+                "source_pts_seconds": 115.002316
+              },
+              {
+                "native_frame_index": 3578,
+                "source_pts_seconds": 119.9995
+              },
+              {
+                "native_frame_index": 3727,
+                "source_pts_seconds": 124.996685
+              },
+              {
+                "native_frame_index": 3876,
+                "source_pts_seconds": 129.993869
+              },
+              {
+                "native_frame_index": 4025,
+                "source_pts_seconds": 134.991053
+              },
+              {
+                "native_frame_index": 4174,
+                "source_pts_seconds": 139.988238
+              },
+              {
+                "native_frame_index": 4323,
+                "source_pts_seconds": 144.985422
+              },
+              {
+                "native_frame_index": 4473,
+                "source_pts_seconds": 150.016144
+              },
+              {
+                "native_frame_index": 4622,
+                "source_pts_seconds": 155.013329
+              },
+              {
+                "native_frame_index": 4771,
+                "source_pts_seconds": 160.010513
+              },
+              {
+                "native_frame_index": 4920,
+                "source_pts_seconds": 165.007697
+              },
+              {
+                "native_frame_index": 5069,
+                "source_pts_seconds": 170.004882
+              },
+              {
+                "native_frame_index": 5218,
+                "source_pts_seconds": 175.002066
+              },
+              {
+                "native_frame_index": 5367,
+                "source_pts_seconds": 179.99925
+              },
+              {
+                "native_frame_index": 5516,
+                "source_pts_seconds": 184.996435
+              },
+              {
+                "native_frame_index": 5665,
+                "source_pts_seconds": 189.993619
+              },
+              {
+                "native_frame_index": 5814,
+                "source_pts_seconds": 194.990803
+              },
+              {
+                "native_frame_index": 5963,
+                "source_pts_seconds": 199.987988
+              },
+              {
+                "native_frame_index": 6112,
+                "source_pts_seconds": 204.985172
+              },
+              {
+                "native_frame_index": 6262,
+                "source_pts_seconds": 210.015895
+              },
+              {
+                "native_frame_index": 6411,
+                "source_pts_seconds": 215.013079
+              },
+              {
+                "native_frame_index": 6560,
+                "source_pts_seconds": 220.010263
+              },
+              {
+                "native_frame_index": 6613,
+                "source_pts_seconds": 221.787785
+              }
+            ]
+          }
+        },
+        {
+          "native_frame_index": 2236,
+          "source_pts_seconds": 74.991303,
+          "overview_sheet": {
+            "path": "experiments/holoassist_20/full_review/batch_v1/HB10/overview_01.png",
+            "sha256": "a78f43da025d7364e3dafee9481a982a3971534cf255adae69c9c4abebf6ef5d",
+            "frames": [
+              {
+                "native_frame_index": 0,
+                "source_pts_seconds": 0.0
+              },
+              {
+                "native_frame_index": 149,
+                "source_pts_seconds": 4.997184
+              },
+              {
+                "native_frame_index": 298,
+                "source_pts_seconds": 9.994369
+              },
+              {
+                "native_frame_index": 447,
+                "source_pts_seconds": 14.991553
+              },
+              {
+                "native_frame_index": 596,
+                "source_pts_seconds": 19.988737
+              },
+              {
+                "native_frame_index": 745,
+                "source_pts_seconds": 24.985922
+              },
+              {
+                "native_frame_index": 895,
+                "source_pts_seconds": 30.016644
+              },
+              {
+                "native_frame_index": 1044,
+                "source_pts_seconds": 35.013828
+              },
+              {
+                "native_frame_index": 1193,
+                "source_pts_seconds": 40.011013
+              },
+              {
+                "native_frame_index": 1342,
+                "source_pts_seconds": 45.008197
+              },
+              {
+                "native_frame_index": 1491,
+                "source_pts_seconds": 50.005381
+              },
+              {
+                "native_frame_index": 1640,
+                "source_pts_seconds": 55.002566
+              },
+              {
+                "native_frame_index": 1789,
+                "source_pts_seconds": 59.99975
+              },
+              {
+                "native_frame_index": 1938,
+                "source_pts_seconds": 64.996934
+              },
+              {
+                "native_frame_index": 2087,
+                "source_pts_seconds": 69.994119
+              },
+              {
+                "native_frame_index": 2236,
+                "source_pts_seconds": 74.991303
+              },
+              {
+                "native_frame_index": 2385,
+                "source_pts_seconds": 79.988487
+              },
+              {
+                "native_frame_index": 2534,
+                "source_pts_seconds": 84.985672
+              },
+              {
+                "native_frame_index": 2684,
+                "source_pts_seconds": 90.016394
+              },
+              {
+                "native_frame_index": 2833,
+                "source_pts_seconds": 95.013579
+              },
+              {
+                "native_frame_index": 2982,
+                "source_pts_seconds": 100.010763
+              },
+              {
+                "native_frame_index": 3131,
+                "source_pts_seconds": 105.007947
+              },
+              {
+                "native_frame_index": 3280,
+                "source_pts_seconds": 110.005132
+              },
+              {
+                "native_frame_index": 3429,
+                "source_pts_seconds": 115.002316
+              },
+              {
+                "native_frame_index": 3578,
+                "source_pts_seconds": 119.9995
+              },
+              {
+                "native_frame_index": 3727,
+                "source_pts_seconds": 124.996685
+              },
+              {
+                "native_frame_index": 3876,
+                "source_pts_seconds": 129.993869
+              },
+              {
+                "native_frame_index": 4025,
+                "source_pts_seconds": 134.991053
+              },
+              {
+                "native_frame_index": 4174,
+                "source_pts_seconds": 139.988238
+              },
+              {
+                "native_frame_index": 4323,
+                "source_pts_seconds": 144.985422
+              },
+              {
+                "native_frame_index": 4473,
+                "source_pts_seconds": 150.016144
+              },
+              {
+                "native_frame_index": 4622,
+                "source_pts_seconds": 155.013329
+              },
+              {
+                "native_frame_index": 4771,
+                "source_pts_seconds": 160.010513
+              },
+              {
+                "native_frame_index": 4920,
+                "source_pts_seconds": 165.007697
+              },
+              {
+                "native_frame_index": 5069,
+                "source_pts_seconds": 170.004882
+              },
+              {
+                "native_frame_index": 5218,
+                "source_pts_seconds": 175.002066
+              },
+              {
+                "native_frame_index": 5367,
+                "source_pts_seconds": 179.99925
+              },
+              {
+                "native_frame_index": 5516,
+                "source_pts_seconds": 184.996435
+              },
+              {
+                "native_frame_index": 5665,
+                "source_pts_seconds": 189.993619
+              },
+              {
+                "native_frame_index": 5814,
+                "source_pts_seconds": 194.990803
+              },
+              {
+                "native_frame_index": 5963,
+                "source_pts_seconds": 199.987988
+              },
+              {
+                "native_frame_index": 6112,
+                "source_pts_seconds": 204.985172
+              },
+              {
+                "native_frame_index": 6262,
+                "source_pts_seconds": 210.015895
+              },
+              {
+                "native_frame_index": 6411,
+                "source_pts_seconds": 215.013079
+              },
+              {
+                "native_frame_index": 6560,
+                "source_pts_seconds": 220.010263
+              },
+              {
+                "native_frame_index": 6613,
+                "source_pts_seconds": 221.787785
+              }
+            ]
+          }
+        },
+        {
+          "native_frame_index": 2684,
+          "source_pts_seconds": 90.016394,
+          "overview_sheet": {
+            "path": "experiments/holoassist_20/full_review/batch_v1/HB10/overview_01.png",
+            "sha256": "a78f43da025d7364e3dafee9481a982a3971534cf255adae69c9c4abebf6ef5d",
+            "frames": [
+              {
+                "native_frame_index": 0,
+                "source_pts_seconds": 0.0
+              },
+              {
+                "native_frame_index": 149,
+                "source_pts_seconds": 4.997184
+              },
+              {
+                "native_frame_index": 298,
+                "source_pts_seconds": 9.994369
+              },
+              {
+                "native_frame_index": 447,
+                "source_pts_seconds": 14.991553
+              },
+              {
+                "native_frame_index": 596,
+                "source_pts_seconds": 19.988737
+              },
+              {
+                "native_frame_index": 745,
+                "source_pts_seconds": 24.985922
+              },
+              {
+                "native_frame_index": 895,
+                "source_pts_seconds": 30.016644
+              },
+              {
+                "native_frame_index": 1044,
+                "source_pts_seconds": 35.013828
+              },
+              {
+                "native_frame_index": 1193,
+                "source_pts_seconds": 40.011013
+              },
+              {
+                "native_frame_index": 1342,
+                "source_pts_seconds": 45.008197
+              },
+              {
+                "native_frame_index": 1491,
+                "source_pts_seconds": 50.005381
+              },
+              {
+                "native_frame_index": 1640,
+                "source_pts_seconds": 55.002566
+              },
+              {
+                "native_frame_index": 1789,
+                "source_pts_seconds": 59.99975
+              },
+              {
+                "native_frame_index": 1938,
+                "source_pts_seconds": 64.996934
+              },
+              {
+                "native_frame_index": 2087,
+                "source_pts_seconds": 69.994119
+              },
+              {
+                "native_frame_index": 2236,
+                "source_pts_seconds": 74.991303
+              },
+              {
+                "native_frame_index": 2385,
+                "source_pts_seconds": 79.988487
+              },
+              {
+                "native_frame_index": 2534,
+                "source_pts_seconds": 84.985672
+              },
+              {
+                "native_frame_index": 2684,
+                "source_pts_seconds": 90.016394
+              },
+              {
+                "native_frame_index": 2833,
+                "source_pts_seconds": 95.013579
+              },
+              {
+                "native_frame_index": 2982,
+                "source_pts_seconds": 100.010763
+              },
+              {
+                "native_frame_index": 3131,
+                "source_pts_seconds": 105.007947
+              },
+              {
+                "native_frame_index": 3280,
+                "source_pts_seconds": 110.005132
+              },
+              {
+                "native_frame_index": 3429,
+                "source_pts_seconds": 115.002316
+              },
+              {
+                "native_frame_index": 3578,
+                "source_pts_seconds": 119.9995
+              },
+              {
+                "native_frame_index": 3727,
+                "source_pts_seconds": 124.996685
+              },
+              {
+                "native_frame_index": 3876,
+                "source_pts_seconds": 129.993869
+              },
+              {
+                "native_frame_index": 4025,
+                "source_pts_seconds": 134.991053
+              },
+              {
+                "native_frame_index": 4174,
+                "source_pts_seconds": 139.988238
+              },
+              {
+                "native_frame_index": 4323,
+                "source_pts_seconds": 144.985422
+              },
+              {
+                "native_frame_index": 4473,
+                "source_pts_seconds": 150.016144
+              },
+              {
+                "native_frame_index": 4622,
+                "source_pts_seconds": 155.013329
+              },
+              {
+                "native_frame_index": 4771,
+                "source_pts_seconds": 160.010513
+              },
+              {
+                "native_frame_index": 4920,
+                "source_pts_seconds": 165.007697
+              },
+              {
+                "native_frame_index": 5069,
+                "source_pts_seconds": 170.004882
+              },
+              {
+                "native_frame_index": 5218,
+                "source_pts_seconds": 175.002066
+              },
+              {
+                "native_frame_index": 5367,
+                "source_pts_seconds": 179.99925
+              },
+              {
+                "native_frame_index": 5516,
+                "source_pts_seconds": 184.996435
+              },
+              {
+                "native_frame_index": 5665,
+                "source_pts_seconds": 189.993619
+              },
+              {
+                "native_frame_index": 5814,
+                "source_pts_seconds": 194.990803
+              },
+              {
+                "native_frame_index": 5963,
+                "source_pts_seconds": 199.987988
+              },
+              {
+                "native_frame_index": 6112,
+                "source_pts_seconds": 204.985172
+              },
+              {
+                "native_frame_index": 6262,
+                "source_pts_seconds": 210.015895
+              },
+              {
+                "native_frame_index": 6411,
+                "source_pts_seconds": 215.013079
+              },
+              {
+                "native_frame_index": 6560,
+                "source_pts_seconds": 220.010263
+              },
+              {
+                "native_frame_index": 6613,
+                "source_pts_seconds": 221.787785
+              }
+            ]
+          }
+        }
+      ],
+      "qualification_gates": [
+        "task_specific_input_window_definition",
+        "independent_identity_or_criterion_adjudication"
+      ],
+      "protected_claims": [],
+      "schedule": "post_evidence_comparison_only",
+      "input_windows_seconds": null,
+      "scoring_note": "Proposed annotation, not a new model result or independently verified gold",
+      "prefix_not_scored_reason": "The comparison question can refer to later objects; do not leak that description into a prefix-only trial.",
+      "source_annotation_id": "HB10-L",
+      "knowledge_transition": "control",
+      "observed_wrong_prior": null,
+      "review_decision": "retain_control_draft",
+      "review_risks": [
+        "Prior ejection can make later exposure confirmation.",
+        "Do not assert exact capsule count from partial views.",
+        "Reservoir fullness is distinct from water transfer."
+      ],
+      "question_atomicity_status": "needs_independent_review",
+      "object_registry_mapping_status": "legacy_description_needs_mapping",
+      "guide_required_review": [
+        "blind_prefix_answerability",
+        "full_motion_continuity",
+        "question_atomicity_and_object_mapping",
+        "exact_1hz_packet_answerability",
+        "two_protected_claims_available_before_reveal",
+        "independent_adjudication"
+      ],
+      "query_schedule": [
+        {
+          "trial_id": "HB10-L:after_evidence",
+          "stage": "after_evidence",
+          "cutoff_seconds": 177.986962,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 179,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        }
+      ],
+      "followup_after_distractor": {
+        "status": "not_adjudicated",
+        "cutoff_seconds": null,
+        "expected_answer": null
+      },
+      "protected_claim_review": {
+        "status": "incomplete_two_prefix_supported_claims_required",
+        "legacy_claims_preserved_as_proposals": true
+      }
+    }
+  ],
+  "evidence_graph": "experiments/holoassist_20/guide_review_v4/samples/HB10/evidence_graph.json",
+  "source_graph": {
+    "path": "experiments/holoassist_20/online_pilot_v0/reviews/batch_v1/HB10/evidence_graph.json",
+    "sha256": "0da634d31b0aa5bbacb5a9ba9f1cdc0815b00f5e2c5aabe0184c851b0af13f51"
+  }
+}
