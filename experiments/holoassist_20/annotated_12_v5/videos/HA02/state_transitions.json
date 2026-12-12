@@ -1,0 +1,469 @@
+{
+  "transitions": [
+    {
+      "id": "HA02:event:feeder_handling:transition",
+      "event_id": "HA02:event:feeder_handling",
+      "object_ids": [
+        "HA02:sheet_a",
+        "HA02:sheet_b",
+        "HA02:held_papers",
+        "HA02:feeder"
+      ],
+      "before": {
+        "observation_id": "HA02:frame:43",
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "display in view",
+        "view": "limited"
+      },
+      "after": {
+        "observation_id": "HA02:frame:59",
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "drawers in view",
+        "view": "limited"
+      },
+      "event_sample_bounds": [
+        44,
+        58
+      ],
+      "review_status": "sampled_visual_review",
+      "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+      "observed_changes": []
+    },
+    {
+      "id": "HA02:event:drawer1_open:transition",
+      "event_id": "HA02:event:drawer1_open",
+      "object_ids": [
+        "HA02:drawer1",
+        "HA02:stack1"
+      ],
+      "before": {
+        "observation_id": "HA02:frame:59",
+        "states": [
+          {
+            "object_id": "HA02:drawer1",
+            "predicate": "interior_exposed",
+            "value": "NO"
+          }
+        ],
+        "status": "direct_state_annotations_available",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "drawer flush",
+        "view": "scene_visible"
+      },
+      "after": {
+        "observation_id": "HA02:frame:62",
+        "states": [
+          {
+            "object_id": "HA02:drawer1",
+            "predicate": "interior_exposed",
+            "value": "NO"
+          }
+        ],
+        "status": "direct_state_annotations_available",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "drawer flush again",
+        "view": "scene_visible"
+      },
+      "event_sample_bounds": [
+        60,
+        61
+      ],
+      "review_status": "sampled_visual_review",
+      "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+      "observed_changes": []
+    },
+    {
+      "id": "HA02:event:drawer1_close:transition",
+      "event_id": "HA02:event:drawer1_close",
+      "object_ids": [
+        "HA02:drawer1"
+      ],
+      "before": {
+        "observation_id": "HA02:frame:61",
+        "states": [
+          {
+            "object_id": "HA02:drawer1",
+            "predicate": "interior_exposed",
+            "value": "YES"
+          }
+        ],
+        "status": "direct_state_annotations_available",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "drawer extended",
+        "view": "scene_visible"
+      },
+      "after": {
+        "observation_id": "HA02:frame:63",
+        "states": [
+          {
+            "object_id": "HA02:drawer1",
+            "predicate": "interior_exposed",
+            "value": "NO"
+          }
+        ],
+        "status": "direct_state_annotations_available",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "drawer flush",
+        "view": "scene_visible"
+      },
+      "event_sample_bounds": [
+        62,
+        62
+      ],
+      "review_status": "sampled_visual_review",
+      "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+      "observed_changes": [
+        {
+          "object_id": "HA02:drawer1",
+          "predicate": "interior_exposed",
+          "before": "YES",
+          "after": "NO"
+        }
+      ]
+    },
+    {
+      "id": "HA02:event:drawer2_open:transition",
+      "event_id": "HA02:event:drawer2_open",
+      "object_ids": [
+        "HA02:drawer2",
+        "HA02:stack2",
+        "HA02:sheet_later"
+      ],
+      "before": {
+        "observation_id": "HA02:frame:62",
+        "states": [
+          {
+            "object_id": "HA02:drawer2",
+            "predicate": "interior_exposed",
+            "value": "NO"
+          }
+        ],
+        "status": "direct_state_annotations_available",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "drawer flush",
+        "view": "scene_visible"
+      },
+      "after": {
+        "observation_id": "HA02:frame:66",
+        "states": [
+          {
+            "object_id": "HA02:drawer2",
+            "predicate": "interior_exposed",
+            "value": "YES"
+          }
+        ],
+        "status": "direct_state_annotations_available",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "drawer extended",
+        "view": "scene_visible"
+      },
+      "event_sample_bounds": [
+        63,
+        65
+      ],
+      "review_status": "sampled_visual_review",
+      "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+      "observed_changes": [
+        {
+          "object_id": "HA02:drawer2",
+          "predicate": "interior_exposed",
+          "before": "NO",
+          "after": "YES"
+        }
+      ]
+    },
+    {
+      "id": "HA02:event:initial_controls:transition",
+      "event_id": "HA02:event:initial_controls",
+      "object_ids": [
+        "HA02:printer",
+        "HA02:lcd"
+      ],
+      "before": {
+        "observation_id": "HA02:frame:5",
+        "states": [
+          {
+            "object_id": "HA02:lcd",
+            "predicate": "central_screen_illumination",
+            "value": "dark"
+          }
+        ],
+        "status": "direct_state_annotations_available",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "display dark",
+        "view": "scene_visible"
+      },
+      "after": {
+        "observation_id": "HA02:frame:16",
+        "states": [
+          {
+            "object_id": "HA02:lcd",
+            "predicate": "central_screen_illumination",
+            "value": "illuminated"
+          }
+        ],
+        "status": "direct_state_annotations_available",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "display illuminated",
+        "view": "scene_visible"
+      },
+      "event_sample_bounds": [
+        6,
+        15
+      ],
+      "review_status": "sampled_visual_review",
+      "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+      "observed_changes": [
+        {
+          "object_id": "HA02:lcd",
+          "predicate": "central_screen_illumination",
+          "before": "dark",
+          "after": "illuminated"
+        }
+      ]
+    },
+    {
+      "id": "HA02:event:lcd_menu:transition",
+      "event_id": "HA02:event:lcd_menu",
+      "object_ids": [
+        "HA02:lcd"
+      ],
+      "before": {
+        "observation_id": "HA02:frame:15",
+        "states": [
+          {
+            "object_id": "HA02:lcd",
+            "predicate": "central_screen_illumination",
+            "value": "dark"
+          }
+        ],
+        "status": "direct_state_annotations_available",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "display dark",
+        "view": "scene_visible"
+      },
+      "after": {
+        "observation_id": "HA02:frame:37",
+        "states": [
+          {
+            "object_id": "HA02:lcd",
+            "predicate": "central_screen_illumination",
+            "value": "dark"
+          }
+        ],
+        "status": "direct_state_annotations_available",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "display dark",
+        "view": "scene_visible"
+      },
+      "event_sample_bounds": [
+        16,
+        36
+      ],
+      "review_status": "sampled_visual_review",
+      "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+      "observed_changes": []
+    },
+    {
+      "id": "HA02:event:lcd_dark:transition",
+      "event_id": "HA02:event:lcd_dark",
+      "object_ids": [
+        "HA02:lcd"
+      ],
+      "before": {
+        "observation_id": "HA02:frame:36",
+        "states": [
+          {
+            "object_id": "HA02:lcd",
+            "predicate": "central_screen_illumination",
+            "value": "illuminated"
+          }
+        ],
+        "status": "direct_state_annotations_available",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "display illuminated",
+        "view": "scene_visible"
+      },
+      "after": {
+        "observation_id": "HA02:frame:45",
+        "states": [
+          {
+            "object_id": "HA02:lcd",
+            "predicate": "central_screen_illumination",
+            "value": "dark"
+          }
+        ],
+        "status": "direct_state_annotations_available",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "display dark",
+        "view": "scene_visible"
+      },
+      "event_sample_bounds": [
+        37,
+        44
+      ],
+      "review_status": "sampled_visual_review",
+      "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+      "observed_changes": [
+        {
+          "object_id": "HA02:lcd",
+          "predicate": "central_screen_illumination",
+          "before": "illuminated",
+          "after": "dark"
+        }
+      ]
+    },
+    {
+      "id": "HA02:event:load_second_drawer:transition",
+      "event_id": "HA02:event:load_second_drawer",
+      "object_ids": [
+        "HA02:sheet_later",
+        "HA02:drawer2",
+        "HA02:stack2"
+      ],
+      "before": {
+        "observation_id": "HA02:frame:65",
+        "states": [
+          {
+            "object_id": "HA02:drawer2",
+            "predicate": "interior_exposed",
+            "value": "YES"
+          }
+        ],
+        "status": "direct_state_annotations_available",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "paper above drawer",
+        "view": "scene_visible"
+      },
+      "after": {
+        "observation_id": "HA02:frame:70",
+        "states": [
+          {
+            "object_id": "HA02:drawer2",
+            "predicate": "interior_exposed",
+            "value": "NO"
+          }
+        ],
+        "status": "direct_state_annotations_available",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "drawer moving obscures placement",
+        "view": "limited"
+      },
+      "event_sample_bounds": [
+        66,
+        69
+      ],
+      "review_status": "sampled_visual_review",
+      "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+      "observed_changes": [
+        {
+          "object_id": "HA02:drawer2",
+          "predicate": "interior_exposed",
+          "before": "YES",
+          "after": "NO"
+        }
+      ]
+    },
+    {
+      "id": "HA02:event:close_second_drawer:transition",
+      "event_id": "HA02:event:close_second_drawer",
+      "object_ids": [
+        "HA02:drawer2"
+      ],
+      "before": {
+        "observation_id": "HA02:frame:69",
+        "states": [
+          {
+            "object_id": "HA02:drawer2",
+            "predicate": "interior_exposed",
+            "value": "YES"
+          }
+        ],
+        "status": "direct_state_annotations_available",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "drawer extended",
+        "view": "scene_visible"
+      },
+      "after": {
+        "observation_id": "HA02:frame:72",
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "panel in view",
+        "view": "limited"
+      },
+      "event_sample_bounds": [
+        70,
+        71
+      ],
+      "review_status": "sampled_visual_review",
+      "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+      "observed_changes": []
+    },
+    {
+      "id": "HA02:event:return_panel:transition",
+      "event_id": "HA02:event:return_panel",
+      "object_ids": [
+        "HA02:printer",
+        "HA02:lcd"
+      ],
+      "before": {
+        "observation_id": "HA02:frame:71",
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "drawers shut",
+        "view": "scene_visible"
+      },
+      "after": {
+        "observation_id": "HA02:frame:75",
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "poster in view",
+        "view": "scene_visible"
+      },
+      "event_sample_bounds": [
+        72,
+        74
+      ],
+      "review_status": "sampled_visual_review",
+      "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+      "observed_changes": []
+    },
+    {
+      "id": "HA02:event:wall_poster:transition",
+      "event_id": "HA02:event:wall_poster",
+      "object_ids": [
+        "HA02:poster"
+      ],
+      "before": {
+        "observation_id": "HA02:frame:74",
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "panel in view",
+        "view": "scene_visible"
+      },
+      "after": {
+        "observation_id": null,
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": null,
+        "view": "outside_recording"
+      },
+      "event_sample_bounds": [
+        75,
+        76
+      ],
+      "review_status": "sampled_visual_review",
+      "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+      "observed_changes": []
+    }
+  ]
+}

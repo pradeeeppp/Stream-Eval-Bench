@@ -1,0 +1,175 @@
+{
+  "outcomes": [
+    {
+      "id": "HA02:event:feeder_handling:outcome",
+      "event_id": "HA02:event:feeder_handling",
+      "outcome": "unobservable",
+      "observable_goal": "separate sheets",
+      "evidence_snapshot_ids": [
+        "HA02:frame:43",
+        "HA02:frame:51",
+        "HA02:frame:59"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "Goal cannot be verified from this sample set. No failure inferred.",
+      "review_status": "sampled_visual_review",
+      "reversed": null
+    },
+    {
+      "id": "HA02:event:drawer1_open:outcome",
+      "event_id": "HA02:event:drawer1_open",
+      "outcome": "succeeded",
+      "observable_goal": {
+        "object_id": "HA02:drawer1",
+        "predicate": "interior_exposed",
+        "value": "YES"
+      },
+      "evidence_snapshot_ids": [
+        "HA02:frame:61"
+      ],
+      "later_reversal_event_ids": [
+        "HA02:event:drawer1_close"
+      ],
+      "assessment_scope": "Only this observable state goal is established; functional success is not inferred.",
+      "review_status": "derived_from_screened_direct_state_witness",
+      "reversed": true,
+      "case_id": "HA02-R1"
+    },
+    {
+      "id": "HA02:event:drawer1_close:outcome",
+      "event_id": "HA02:event:drawer1_close",
+      "outcome": "succeeded",
+      "observable_goal": {
+        "object_id": "HA02:drawer1",
+        "predicate": "interior_exposed",
+        "value": "NO"
+      },
+      "evidence_snapshot_ids": [
+        "HA02:frame:62"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "Only this observable state goal is established; functional success is not inferred.",
+      "review_status": "derived_from_screened_direct_state_witness",
+      "reversed": null
+    },
+    {
+      "id": "HA02:event:drawer2_open:outcome",
+      "event_id": "HA02:event:drawer2_open",
+      "outcome": "succeeded",
+      "observable_goal": {
+        "object_id": "HA02:drawer2",
+        "predicate": "interior_exposed",
+        "value": "YES"
+      },
+      "evidence_snapshot_ids": [
+        "HA02:frame:65"
+      ],
+      "later_reversal_event_ids": [
+        "HA02:event:close_second_drawer"
+      ],
+      "assessment_scope": "Only this observable state goal is established; functional success is not inferred.",
+      "review_status": "derived_from_screened_direct_state_witness",
+      "reversed": true
+    },
+    {
+      "id": "HA02:event:initial_controls:outcome",
+      "event_id": "HA02:event:initial_controls",
+      "outcome": "succeeded",
+      "observable_goal": "illuminate display",
+      "evidence_snapshot_ids": [
+        "HA02:frame:16"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "Adjacent endpoint only. No attribution to a unique action.",
+      "review_status": "sampled_visual_review",
+      "reversed": null
+    },
+    {
+      "id": "HA02:event:lcd_menu:outcome",
+      "event_id": "HA02:event:lcd_menu",
+      "outcome": "succeeded",
+      "observable_goal": "illuminate display",
+      "evidence_snapshot_ids": [
+        "HA02:frame:26"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "Intermediate visible milestone only.",
+      "review_status": "sampled_visual_review",
+      "reversed": null
+    },
+    {
+      "id": "HA02:event:lcd_dark:outcome",
+      "event_id": "HA02:event:lcd_dark",
+      "outcome": "succeeded",
+      "observable_goal": "darken display",
+      "evidence_snapshot_ids": [
+        "HA02:frame:45"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "Adjacent endpoint only. No attribution to a unique action.",
+      "review_status": "sampled_visual_review",
+      "reversed": null
+    },
+    {
+      "id": "HA02:event:load_second_drawer:outcome",
+      "event_id": "HA02:event:load_second_drawer",
+      "outcome": "unobservable",
+      "observable_goal": "seat paper inside",
+      "evidence_snapshot_ids": [
+        "HA02:frame:65",
+        "HA02:frame:67",
+        "HA02:frame:70"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "Goal cannot be verified from this sample set. No failure inferred.",
+      "review_status": "sampled_visual_review",
+      "reversed": null
+    },
+    {
+      "id": "HA02:event:close_second_drawer:outcome",
+      "event_id": "HA02:event:close_second_drawer",
+      "outcome": "succeeded",
+      "observable_goal": {
+        "object_id": "HA02:drawer2",
+        "predicate": "interior_exposed",
+        "value": "NO"
+      },
+      "evidence_snapshot_ids": [
+        "HA02:frame:71"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "Only this observable state goal is established; functional success is not inferred.",
+      "review_status": "derived_from_screened_direct_state_witness",
+      "reversed": null
+    },
+    {
+      "id": "HA02:event:return_panel:outcome",
+      "event_id": "HA02:event:return_panel",
+      "outcome": "not_applicable",
+      "observable_goal": null,
+      "evidence_snapshot_ids": [
+        "HA02:frame:71",
+        "HA02:frame:73",
+        "HA02:frame:75"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "No physical goal scored for this view or inspection.",
+      "review_status": "sampled_visual_review",
+      "reversed": null
+    },
+    {
+      "id": "HA02:event:wall_poster:outcome",
+      "event_id": "HA02:event:wall_poster",
+      "outcome": "not_applicable",
+      "observable_goal": null,
+      "evidence_snapshot_ids": [
+        "HA02:frame:74",
+        "HA02:frame:75"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "No physical goal scored for this view or inspection.",
+      "review_status": "sampled_visual_review",
+      "reversed": null
+    }
+  ]
+}

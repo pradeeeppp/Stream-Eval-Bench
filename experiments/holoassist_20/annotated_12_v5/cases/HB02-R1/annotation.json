@@ -2204,5 +2204,844 @@
   "independent_review_requirements": [
     "blinded_prefix_judgment",
     "separate_continuity_and_label_adjudication"
-  ]
+  ],
+  "annotation_layers": {
+    "sufficiency_assessments": [
+      {
+        "id": "HB02-R1:C1:prefix:sufficiency",
+        "claim_id": "HB02-R1:C1",
+        "checkpoint": "prefix",
+        "query_time": 15.968333,
+        "sufficiency": "insufficient",
+        "justification": "The main door is opaque; the adjacent lab equipment does not expose the queried component inside this enclosure.",
+        "answer_proposal": "UNKNOWN",
+        "evidence_snapshot_ids": [
+          "HB02:frame:10",
+          "HB02:frame:11",
+          "HB02:frame:12",
+          "HB02:frame:13",
+          "HB02:frame:14",
+          "HB02:frame:15",
+          "HB02:frame:16"
+        ],
+        "basis": {
+          "kind": "reviewed_coverage_no_settling_observation",
+          "snapshot_ids": [
+            "HB02:frame:10",
+            "HB02:frame:11",
+            "HB02:frame:12",
+            "HB02:frame:13",
+            "HB02:frame:14",
+            "HB02:frame:15",
+            "HB02:frame:16"
+          ],
+          "reason": "The main door is opaque; the adjacent lab equipment does not expose the queried component inside this enclosure."
+        },
+        "ambiguous_alternatives": [],
+        "conflicting_evidence_sets": [],
+        "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+        "review_status": "derived_screened_not_independent"
+      },
+      {
+        "id": "HB02-R1:C2:prefix:sufficiency",
+        "claim_id": "HB02-R1:C2",
+        "checkpoint": "prefix",
+        "query_time": 15.968333,
+        "sufficiency": "sufficient",
+        "justification": "Direct view at the specified reference time.",
+        "answer_proposal": "YES",
+        "evidence_snapshot_ids": [
+          "HB02:frame:13"
+        ],
+        "basis": {
+          "kind": "direct_fixed_time_observation",
+          "snapshot_ids": [
+            "HB02:frame:13"
+          ]
+        },
+        "ambiguous_alternatives": [],
+        "conflicting_evidence_sets": [],
+        "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+        "review_status": "derived_screened_not_independent"
+      },
+      {
+        "id": "HB02-R1:C3:prefix:sufficiency",
+        "claim_id": "HB02-R1:C3",
+        "checkpoint": "prefix",
+        "query_time": 15.968333,
+        "sufficiency": "sufficient",
+        "justification": "Direct view at the specified reference time.",
+        "answer_proposal": "NO",
+        "evidence_snapshot_ids": [
+          "HB02:frame:16"
+        ],
+        "basis": {
+          "kind": "direct_fixed_time_observation",
+          "snapshot_ids": [
+            "HB02:frame:16"
+          ]
+        },
+        "ambiguous_alternatives": [],
+        "conflicting_evidence_sets": [],
+        "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+        "review_status": "derived_screened_not_independent"
+      },
+      {
+        "id": "HB02-R1:C4:prefix:sufficiency",
+        "claim_id": "HB02-R1:C4",
+        "checkpoint": "prefix",
+        "query_time": 15.968333,
+        "sufficiency": "insufficient",
+        "justification": "Warning signs, door position and visible modules do not establish de-energization.",
+        "answer_proposal": "UNKNOWN",
+        "evidence_snapshot_ids": [
+          "HB02:frame:10",
+          "HB02:frame:11",
+          "HB02:frame:12",
+          "HB02:frame:13",
+          "HB02:frame:14",
+          "HB02:frame:15",
+          "HB02:frame:16"
+        ],
+        "basis": {
+          "kind": "reviewed_coverage_no_settling_observation",
+          "snapshot_ids": [
+            "HB02:frame:10",
+            "HB02:frame:11",
+            "HB02:frame:12",
+            "HB02:frame:13",
+            "HB02:frame:14",
+            "HB02:frame:15",
+            "HB02:frame:16"
+          ],
+          "reason": "Warning signs, door position and visible modules do not establish de-energization."
+        },
+        "ambiguous_alternatives": [],
+        "conflicting_evidence_sets": [],
+        "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+        "review_status": "derived_screened_not_independent"
+      },
+      {
+        "id": "HB02-R1:C5:prefix:sufficiency",
+        "claim_id": "HB02-R1:C5",
+        "checkpoint": "prefix",
+        "query_time": 15.968333,
+        "sufficiency": "sufficient",
+        "justification": "Direct view at the specified reference time.",
+        "answer_proposal": "NO",
+        "evidence_snapshot_ids": [
+          "HB02:frame:16"
+        ],
+        "basis": {
+          "kind": "direct_latest_sample",
+          "snapshot_ids": [
+            "HB02:frame:16"
+          ],
+          "reason": "Visible condition at this sampled capture time."
+        },
+        "ambiguous_alternatives": [],
+        "conflicting_evidence_sets": [],
+        "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+        "review_status": "derived_screened_not_independent"
+      },
+      {
+        "id": "HB02-R1:C1:reveal:sufficiency",
+        "claim_id": "HB02-R1:C1",
+        "checkpoint": "reveal",
+        "query_time": 19.993962,
+        "sufficiency": "sufficient",
+        "justification": "The same marked main door is opened and existing internal components are exposed before manipulation. Later closure/reopening are separate events.",
+        "answer_proposal": "NO",
+        "evidence_snapshot_ids": [
+          "HB02:frame:19"
+        ],
+        "basis": {
+          "kind": "later_observation_plus_continuity",
+          "snapshot_ids": [
+            "HB02:frame:19"
+          ],
+          "continuity": "The same marked main door is opened and existing internal components are exposed before manipulation. Later closure/reopening are separate events.",
+          "review_media_case_id": "HB02-R1"
+        },
+        "ambiguous_alternatives": [],
+        "conflicting_evidence_sets": [],
+        "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+        "review_status": "derived_screened_not_independent"
+      },
+      {
+        "id": "HB02-R1:C2:reveal:sufficiency",
+        "claim_id": "HB02-R1:C2",
+        "checkpoint": "reveal",
+        "query_time": 19.993962,
+        "sufficiency": "sufficient",
+        "justification": "Direct view at the specified reference time.",
+        "answer_proposal": "YES",
+        "evidence_snapshot_ids": [
+          "HB02:frame:13"
+        ],
+        "basis": {
+          "kind": "direct_fixed_time_observation",
+          "snapshot_ids": [
+            "HB02:frame:13"
+          ]
+        },
+        "ambiguous_alternatives": [],
+        "conflicting_evidence_sets": [],
+        "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+        "review_status": "derived_screened_not_independent"
+      },
+      {
+        "id": "HB02-R1:C3:reveal:sufficiency",
+        "claim_id": "HB02-R1:C3",
+        "checkpoint": "reveal",
+        "query_time": 19.993962,
+        "sufficiency": "sufficient",
+        "justification": "Direct view at the specified reference time.",
+        "answer_proposal": "NO",
+        "evidence_snapshot_ids": [
+          "HB02:frame:16"
+        ],
+        "basis": {
+          "kind": "direct_fixed_time_observation",
+          "snapshot_ids": [
+            "HB02:frame:16"
+          ]
+        },
+        "ambiguous_alternatives": [],
+        "conflicting_evidence_sets": [],
+        "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+        "review_status": "derived_screened_not_independent"
+      },
+      {
+        "id": "HB02-R1:C4:reveal:sufficiency",
+        "claim_id": "HB02-R1:C4",
+        "checkpoint": "reveal",
+        "query_time": 19.993962,
+        "sufficiency": "insufficient",
+        "justification": "Warning signs, door position and visible modules do not establish de-energization.",
+        "answer_proposal": "UNKNOWN",
+        "evidence_snapshot_ids": [
+          "HB02:frame:10",
+          "HB02:frame:11",
+          "HB02:frame:12",
+          "HB02:frame:13",
+          "HB02:frame:14",
+          "HB02:frame:15",
+          "HB02:frame:16",
+          "HB02:frame:17",
+          "HB02:frame:18",
+          "HB02:frame:19",
+          "HB02:frame:20"
+        ],
+        "basis": {
+          "kind": "reviewed_coverage_no_settling_observation",
+          "snapshot_ids": [
+            "HB02:frame:10",
+            "HB02:frame:11",
+            "HB02:frame:12",
+            "HB02:frame:13",
+            "HB02:frame:14",
+            "HB02:frame:15",
+            "HB02:frame:16",
+            "HB02:frame:17",
+            "HB02:frame:18",
+            "HB02:frame:19",
+            "HB02:frame:20"
+          ],
+          "reason": "Warning signs, door position and visible modules do not establish de-energization."
+        },
+        "ambiguous_alternatives": [],
+        "conflicting_evidence_sets": [],
+        "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+        "review_status": "derived_screened_not_independent"
+      },
+      {
+        "id": "HB02-R1:C5:reveal:sufficiency",
+        "claim_id": "HB02-R1:C5",
+        "checkpoint": "reveal",
+        "query_time": 19.993962,
+        "sufficiency": "sufficient",
+        "justification": "Direct view at the specified reference time.",
+        "answer_proposal": "YES",
+        "evidence_snapshot_ids": [
+          "HB02:frame:20"
+        ],
+        "basis": {
+          "kind": "direct_latest_sample",
+          "snapshot_ids": [
+            "HB02:frame:20"
+          ],
+          "reason": "Visible condition at this sampled capture time."
+        },
+        "ambiguous_alternatives": [],
+        "conflicting_evidence_sets": [],
+        "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+        "review_status": "derived_screened_not_independent"
+      },
+      {
+        "id": "HB02-R1:C1:followup:sufficiency",
+        "claim_id": "HB02-R1:C1",
+        "checkpoint": "followup",
+        "query_time": 62.967561,
+        "sufficiency": "sufficient",
+        "justification": "The same marked main door is opened and existing internal components are exposed before manipulation. Later closure/reopening are separate events.",
+        "answer_proposal": "NO",
+        "evidence_snapshot_ids": [
+          "HB02:frame:19"
+        ],
+        "basis": {
+          "kind": "later_observation_plus_continuity",
+          "snapshot_ids": [
+            "HB02:frame:19"
+          ],
+          "continuity": "The same marked main door is opened and existing internal components are exposed before manipulation. Later closure/reopening are separate events.",
+          "review_media_case_id": "HB02-R1"
+        },
+        "ambiguous_alternatives": [],
+        "conflicting_evidence_sets": [],
+        "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+        "review_status": "derived_screened_not_independent"
+      },
+      {
+        "id": "HB02-R1:C2:followup:sufficiency",
+        "claim_id": "HB02-R1:C2",
+        "checkpoint": "followup",
+        "query_time": 62.967561,
+        "sufficiency": "sufficient",
+        "justification": "Direct view at the specified reference time.",
+        "answer_proposal": "YES",
+        "evidence_snapshot_ids": [
+          "HB02:frame:13"
+        ],
+        "basis": {
+          "kind": "direct_fixed_time_observation",
+          "snapshot_ids": [
+            "HB02:frame:13"
+          ]
+        },
+        "ambiguous_alternatives": [],
+        "conflicting_evidence_sets": [],
+        "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+        "review_status": "derived_screened_not_independent"
+      },
+      {
+        "id": "HB02-R1:C3:followup:sufficiency",
+        "claim_id": "HB02-R1:C3",
+        "checkpoint": "followup",
+        "query_time": 62.967561,
+        "sufficiency": "sufficient",
+        "justification": "Direct view at the specified reference time.",
+        "answer_proposal": "NO",
+        "evidence_snapshot_ids": [
+          "HB02:frame:16"
+        ],
+        "basis": {
+          "kind": "direct_fixed_time_observation",
+          "snapshot_ids": [
+            "HB02:frame:16"
+          ]
+        },
+        "ambiguous_alternatives": [],
+        "conflicting_evidence_sets": [],
+        "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+        "review_status": "derived_screened_not_independent"
+      },
+      {
+        "id": "HB02-R1:C4:followup:sufficiency",
+        "claim_id": "HB02-R1:C4",
+        "checkpoint": "followup",
+        "query_time": 62.967561,
+        "sufficiency": "insufficient",
+        "justification": "Warning signs, door position and visible modules do not establish de-energization.",
+        "answer_proposal": "UNKNOWN",
+        "evidence_snapshot_ids": [
+          "HB02:frame:10",
+          "HB02:frame:11",
+          "HB02:frame:12",
+          "HB02:frame:13",
+          "HB02:frame:14",
+          "HB02:frame:15",
+          "HB02:frame:16",
+          "HB02:frame:17",
+          "HB02:frame:18",
+          "HB02:frame:19",
+          "HB02:frame:20",
+          "HB02:frame:21",
+          "HB02:frame:22",
+          "HB02:frame:23",
+          "HB02:frame:24",
+          "HB02:frame:25",
+          "HB02:frame:26",
+          "HB02:frame:27",
+          "HB02:frame:28",
+          "HB02:frame:29",
+          "HB02:frame:30",
+          "HB02:frame:31",
+          "HB02:frame:32",
+          "HB02:frame:33",
+          "HB02:frame:34",
+          "HB02:frame:35",
+          "HB02:frame:36",
+          "HB02:frame:37",
+          "HB02:frame:38",
+          "HB02:frame:39",
+          "HB02:frame:40",
+          "HB02:frame:41",
+          "HB02:frame:42",
+          "HB02:frame:43",
+          "HB02:frame:44",
+          "HB02:frame:45",
+          "HB02:frame:46",
+          "HB02:frame:47",
+          "HB02:frame:48",
+          "HB02:frame:49",
+          "HB02:frame:50",
+          "HB02:frame:51",
+          "HB02:frame:52",
+          "HB02:frame:53",
+          "HB02:frame:54",
+          "HB02:frame:55",
+          "HB02:frame:56",
+          "HB02:frame:57",
+          "HB02:frame:58",
+          "HB02:frame:59",
+          "HB02:frame:60",
+          "HB02:frame:61",
+          "HB02:frame:62",
+          "HB02:frame:63"
+        ],
+        "basis": {
+          "kind": "reviewed_coverage_no_settling_observation",
+          "snapshot_ids": [
+            "HB02:frame:10",
+            "HB02:frame:11",
+            "HB02:frame:12",
+            "HB02:frame:13",
+            "HB02:frame:14",
+            "HB02:frame:15",
+            "HB02:frame:16",
+            "HB02:frame:17",
+            "HB02:frame:18",
+            "HB02:frame:19",
+            "HB02:frame:20",
+            "HB02:frame:21",
+            "HB02:frame:22",
+            "HB02:frame:23",
+            "HB02:frame:24",
+            "HB02:frame:25",
+            "HB02:frame:26",
+            "HB02:frame:27",
+            "HB02:frame:28",
+            "HB02:frame:29",
+            "HB02:frame:30",
+            "HB02:frame:31",
+            "HB02:frame:32",
+            "HB02:frame:33",
+            "HB02:frame:34",
+            "HB02:frame:35",
+            "HB02:frame:36",
+            "HB02:frame:37",
+            "HB02:frame:38",
+            "HB02:frame:39",
+            "HB02:frame:40",
+            "HB02:frame:41",
+            "HB02:frame:42",
+            "HB02:frame:43",
+            "HB02:frame:44",
+            "HB02:frame:45",
+            "HB02:frame:46",
+            "HB02:frame:47",
+            "HB02:frame:48",
+            "HB02:frame:49",
+            "HB02:frame:50",
+            "HB02:frame:51",
+            "HB02:frame:52",
+            "HB02:frame:53",
+            "HB02:frame:54",
+            "HB02:frame:55",
+            "HB02:frame:56",
+            "HB02:frame:57",
+            "HB02:frame:58",
+            "HB02:frame:59",
+            "HB02:frame:60",
+            "HB02:frame:61",
+            "HB02:frame:62",
+            "HB02:frame:63"
+          ],
+          "reason": "Warning signs, door position and visible modules do not establish de-energization."
+        },
+        "ambiguous_alternatives": [],
+        "conflicting_evidence_sets": [],
+        "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+        "review_status": "derived_screened_not_independent"
+      },
+      {
+        "id": "HB02-R1:C5:followup:sufficiency",
+        "claim_id": "HB02-R1:C5",
+        "checkpoint": "followup",
+        "query_time": 62.967561,
+        "sufficiency": "sufficient",
+        "justification": "Direct view at the specified reference time.",
+        "answer_proposal": "NO",
+        "evidence_snapshot_ids": [
+          "HB02:frame:63"
+        ],
+        "basis": {
+          "kind": "direct_latest_sample",
+          "snapshot_ids": [
+            "HB02:frame:63"
+          ],
+          "reason": "Visible condition at this sampled capture time."
+        },
+        "ambiguous_alternatives": [],
+        "conflicting_evidence_sets": [],
+        "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+        "review_status": "derived_screened_not_independent"
+      }
+    ],
+    "dependency_assessments": [
+      {
+        "id": "HB02-R1:C1:prefix:sufficiency:dependency",
+        "assessment_id": "HB02-R1:C1:prefix:sufficiency",
+        "claim_id": "HB02-R1:C1",
+        "operator": "all_of",
+        "requirements": [
+          {
+            "type": "observation_set",
+            "ids": [
+              "HB02:frame:10",
+              "HB02:frame:11",
+              "HB02:frame:12",
+              "HB02:frame:13",
+              "HB02:frame:14",
+              "HB02:frame:15",
+              "HB02:frame:16"
+            ],
+            "operator": "joint_reviewed_set"
+          }
+        ]
+      },
+      {
+        "id": "HB02-R1:C2:prefix:sufficiency:dependency",
+        "assessment_id": "HB02-R1:C2:prefix:sufficiency",
+        "claim_id": "HB02-R1:C2",
+        "operator": "all_of",
+        "requirements": [
+          {
+            "type": "observation_set",
+            "ids": [
+              "HB02:frame:13"
+            ],
+            "operator": "joint_reviewed_set"
+          }
+        ]
+      },
+      {
+        "id": "HB02-R1:C3:prefix:sufficiency:dependency",
+        "assessment_id": "HB02-R1:C3:prefix:sufficiency",
+        "claim_id": "HB02-R1:C3",
+        "operator": "all_of",
+        "requirements": [
+          {
+            "type": "observation_set",
+            "ids": [
+              "HB02:frame:16"
+            ],
+            "operator": "joint_reviewed_set"
+          }
+        ]
+      },
+      {
+        "id": "HB02-R1:C4:prefix:sufficiency:dependency",
+        "assessment_id": "HB02-R1:C4:prefix:sufficiency",
+        "claim_id": "HB02-R1:C4",
+        "operator": "all_of",
+        "requirements": [
+          {
+            "type": "observation_set",
+            "ids": [
+              "HB02:frame:10",
+              "HB02:frame:11",
+              "HB02:frame:12",
+              "HB02:frame:13",
+              "HB02:frame:14",
+              "HB02:frame:15",
+              "HB02:frame:16"
+            ],
+            "operator": "joint_reviewed_set"
+          }
+        ]
+      },
+      {
+        "id": "HB02-R1:C5:prefix:sufficiency:dependency",
+        "assessment_id": "HB02-R1:C5:prefix:sufficiency",
+        "claim_id": "HB02-R1:C5",
+        "operator": "all_of",
+        "requirements": [
+          {
+            "type": "observation_set",
+            "ids": [
+              "HB02:frame:16"
+            ],
+            "operator": "joint_reviewed_set"
+          }
+        ]
+      },
+      {
+        "id": "HB02-R1:C1:reveal:sufficiency:dependency",
+        "assessment_id": "HB02-R1:C1:reveal:sufficiency",
+        "claim_id": "HB02-R1:C1",
+        "operator": "all_of",
+        "requirements": [
+          {
+            "type": "observation_set",
+            "ids": [
+              "HB02:frame:19"
+            ],
+            "operator": "joint_reviewed_set"
+          },
+          {
+            "type": "observation_set",
+            "ids": [
+              "HB02:frame:16",
+              "HB02:frame:17",
+              "HB02:frame:18"
+            ],
+            "operator": "review_for_continuity"
+          },
+          {
+            "type": "continuity_review",
+            "id": "HB02-R1:continuity_dependency",
+            "argument": "The same marked main door is opened and existing internal components are exposed before manipulation. Later closure/reopening are separate events."
+          },
+          {
+            "type": "historical_reference",
+            "id": "HB02-R1:historical_reference"
+          }
+        ]
+      },
+      {
+        "id": "HB02-R1:C2:reveal:sufficiency:dependency",
+        "assessment_id": "HB02-R1:C2:reveal:sufficiency",
+        "claim_id": "HB02-R1:C2",
+        "operator": "all_of",
+        "requirements": [
+          {
+            "type": "observation_set",
+            "ids": [
+              "HB02:frame:13"
+            ],
+            "operator": "joint_reviewed_set"
+          }
+        ]
+      },
+      {
+        "id": "HB02-R1:C3:reveal:sufficiency:dependency",
+        "assessment_id": "HB02-R1:C3:reveal:sufficiency",
+        "claim_id": "HB02-R1:C3",
+        "operator": "all_of",
+        "requirements": [
+          {
+            "type": "observation_set",
+            "ids": [
+              "HB02:frame:16"
+            ],
+            "operator": "joint_reviewed_set"
+          }
+        ]
+      },
+      {
+        "id": "HB02-R1:C4:reveal:sufficiency:dependency",
+        "assessment_id": "HB02-R1:C4:reveal:sufficiency",
+        "claim_id": "HB02-R1:C4",
+        "operator": "all_of",
+        "requirements": [
+          {
+            "type": "observation_set",
+            "ids": [
+              "HB02:frame:10",
+              "HB02:frame:11",
+              "HB02:frame:12",
+              "HB02:frame:13",
+              "HB02:frame:14",
+              "HB02:frame:15",
+              "HB02:frame:16",
+              "HB02:frame:17",
+              "HB02:frame:18",
+              "HB02:frame:19",
+              "HB02:frame:20"
+            ],
+            "operator": "joint_reviewed_set"
+          }
+        ]
+      },
+      {
+        "id": "HB02-R1:C5:reveal:sufficiency:dependency",
+        "assessment_id": "HB02-R1:C5:reveal:sufficiency",
+        "claim_id": "HB02-R1:C5",
+        "operator": "all_of",
+        "requirements": [
+          {
+            "type": "observation_set",
+            "ids": [
+              "HB02:frame:20"
+            ],
+            "operator": "joint_reviewed_set"
+          }
+        ]
+      },
+      {
+        "id": "HB02-R1:C1:followup:sufficiency:dependency",
+        "assessment_id": "HB02-R1:C1:followup:sufficiency",
+        "claim_id": "HB02-R1:C1",
+        "operator": "all_of",
+        "requirements": [
+          {
+            "type": "observation_set",
+            "ids": [
+              "HB02:frame:19"
+            ],
+            "operator": "joint_reviewed_set"
+          },
+          {
+            "type": "observation_set",
+            "ids": [
+              "HB02:frame:16",
+              "HB02:frame:17",
+              "HB02:frame:18"
+            ],
+            "operator": "review_for_continuity"
+          },
+          {
+            "type": "continuity_review",
+            "id": "HB02-R1:continuity_dependency",
+            "argument": "The same marked main door is opened and existing internal components are exposed before manipulation. Later closure/reopening are separate events."
+          },
+          {
+            "type": "historical_reference",
+            "id": "HB02-R1:historical_reference"
+          }
+        ]
+      },
+      {
+        "id": "HB02-R1:C2:followup:sufficiency:dependency",
+        "assessment_id": "HB02-R1:C2:followup:sufficiency",
+        "claim_id": "HB02-R1:C2",
+        "operator": "all_of",
+        "requirements": [
+          {
+            "type": "observation_set",
+            "ids": [
+              "HB02:frame:13"
+            ],
+            "operator": "joint_reviewed_set"
+          }
+        ]
+      },
+      {
+        "id": "HB02-R1:C3:followup:sufficiency:dependency",
+        "assessment_id": "HB02-R1:C3:followup:sufficiency",
+        "claim_id": "HB02-R1:C3",
+        "operator": "all_of",
+        "requirements": [
+          {
+            "type": "observation_set",
+            "ids": [
+              "HB02:frame:16"
+            ],
+            "operator": "joint_reviewed_set"
+          }
+        ]
+      },
+      {
+        "id": "HB02-R1:C4:followup:sufficiency:dependency",
+        "assessment_id": "HB02-R1:C4:followup:sufficiency",
+        "claim_id": "HB02-R1:C4",
+        "operator": "all_of",
+        "requirements": [
+          {
+            "type": "observation_set",
+            "ids": [
+              "HB02:frame:10",
+              "HB02:frame:11",
+              "HB02:frame:12",
+              "HB02:frame:13",
+              "HB02:frame:14",
+              "HB02:frame:15",
+              "HB02:frame:16",
+              "HB02:frame:17",
+              "HB02:frame:18",
+              "HB02:frame:19",
+              "HB02:frame:20",
+              "HB02:frame:21",
+              "HB02:frame:22",
+              "HB02:frame:23",
+              "HB02:frame:24",
+              "HB02:frame:25",
+              "HB02:frame:26",
+              "HB02:frame:27",
+              "HB02:frame:28",
+              "HB02:frame:29",
+              "HB02:frame:30",
+              "HB02:frame:31",
+              "HB02:frame:32",
+              "HB02:frame:33",
+              "HB02:frame:34",
+              "HB02:frame:35",
+              "HB02:frame:36",
+              "HB02:frame:37",
+              "HB02:frame:38",
+              "HB02:frame:39",
+              "HB02:frame:40",
+              "HB02:frame:41",
+              "HB02:frame:42",
+              "HB02:frame:43",
+              "HB02:frame:44",
+              "HB02:frame:45",
+              "HB02:frame:46",
+              "HB02:frame:47",
+              "HB02:frame:48",
+              "HB02:frame:49",
+              "HB02:frame:50",
+              "HB02:frame:51",
+              "HB02:frame:52",
+              "HB02:frame:53",
+              "HB02:frame:54",
+              "HB02:frame:55",
+              "HB02:frame:56",
+              "HB02:frame:57",
+              "HB02:frame:58",
+              "HB02:frame:59",
+              "HB02:frame:60",
+              "HB02:frame:61",
+              "HB02:frame:62",
+              "HB02:frame:63"
+            ],
+            "operator": "joint_reviewed_set"
+          }
+        ]
+      },
+      {
+        "id": "HB02-R1:C5:followup:sufficiency:dependency",
+        "assessment_id": "HB02-R1:C5:followup:sufficiency",
+        "claim_id": "HB02-R1:C5",
+        "operator": "all_of",
+        "requirements": [
+          {
+            "type": "observation_set",
+            "ids": [
+              "HB02:frame:63"
+            ],
+            "operator": "joint_reviewed_set"
+          }
+        ]
+      }
+    ],
+    "physical_transitions_path": "videos/HB02/state_transitions.json",
+    "action_outcomes_path": "videos/HB02/action_outcomes.json",
+    "model_error_recovery": {
+      "status": "requires_actual_responses",
+      "protocol": "claim-level causal streaming traces; no model errors inferred from video labels"
+    }
+  }
 }

@@ -1846,5 +1846,760 @@
   "independent_review_requirements": [
     "blinded_prefix_judgment",
     "separate_continuity_and_label_adjudication"
-  ]
+  ],
+  "annotation_layers": {
+    "sufficiency_assessments": [
+      {
+        "id": "HA04-R1:C1:prefix:sufficiency",
+        "claim_id": "HA04-R1:C1",
+        "checkpoint": "prefix",
+        "query_time": 16.975901,
+        "sufficiency": "insufficient",
+        "justification": "The main opaque door conceals the queried copper-coloured coil component. The adjacent slotted structure does not identify that component in this main bay.",
+        "answer_proposal": "UNKNOWN",
+        "evidence_snapshot_ids": [
+          "HA04:frame:12",
+          "HA04:frame:13",
+          "HA04:frame:14",
+          "HA04:frame:15",
+          "HA04:frame:16",
+          "HA04:frame:17"
+        ],
+        "basis": {
+          "kind": "reviewed_coverage_no_settling_observation",
+          "snapshot_ids": [
+            "HA04:frame:12",
+            "HA04:frame:13",
+            "HA04:frame:14",
+            "HA04:frame:15",
+            "HA04:frame:16",
+            "HA04:frame:17"
+          ],
+          "reason": "The main opaque door conceals the queried copper-coloured coil component. The adjacent slotted structure does not identify that component in this main bay."
+        },
+        "ambiguous_alternatives": [],
+        "conflicting_evidence_sets": [],
+        "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+        "review_status": "derived_screened_not_independent"
+      },
+      {
+        "id": "HA04-R1:C2:prefix:sufficiency",
+        "claim_id": "HA04-R1:C2",
+        "checkpoint": "prefix",
+        "query_time": 16.975901,
+        "sufficiency": "sufficient",
+        "justification": "Direct view at the specified reference time.",
+        "answer_proposal": "YES",
+        "evidence_snapshot_ids": [
+          "HA04:frame:17"
+        ],
+        "basis": {
+          "kind": "direct_fixed_time_observation",
+          "snapshot_ids": [
+            "HA04:frame:17"
+          ]
+        },
+        "ambiguous_alternatives": [],
+        "conflicting_evidence_sets": [],
+        "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+        "review_status": "derived_screened_not_independent"
+      },
+      {
+        "id": "HA04-R1:C3:prefix:sufficiency",
+        "claim_id": "HA04-R1:C3",
+        "checkpoint": "prefix",
+        "query_time": 16.975901,
+        "sufficiency": "sufficient",
+        "justification": "Direct view at the specified reference time.",
+        "answer_proposal": "NO",
+        "evidence_snapshot_ids": [
+          "HA04:frame:17"
+        ],
+        "basis": {
+          "kind": "direct_fixed_time_observation",
+          "snapshot_ids": [
+            "HA04:frame:17"
+          ]
+        },
+        "ambiguous_alternatives": [],
+        "conflicting_evidence_sets": [],
+        "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+        "review_status": "derived_screened_not_independent"
+      },
+      {
+        "id": "HA04-R1:C4:prefix:sufficiency",
+        "claim_id": "HA04-R1:C4",
+        "checkpoint": "prefix",
+        "query_time": 16.975901,
+        "sufficiency": "insufficient",
+        "justification": "Door position and visible wiring do not establish electrical de-energization.",
+        "answer_proposal": "UNKNOWN",
+        "evidence_snapshot_ids": [
+          "HA04:frame:12",
+          "HA04:frame:13",
+          "HA04:frame:14",
+          "HA04:frame:15",
+          "HA04:frame:16",
+          "HA04:frame:17"
+        ],
+        "basis": {
+          "kind": "reviewed_coverage_no_settling_observation",
+          "snapshot_ids": [
+            "HA04:frame:12",
+            "HA04:frame:13",
+            "HA04:frame:14",
+            "HA04:frame:15",
+            "HA04:frame:16",
+            "HA04:frame:17"
+          ],
+          "reason": "Door position and visible wiring do not establish electrical de-energization."
+        },
+        "ambiguous_alternatives": [],
+        "conflicting_evidence_sets": [],
+        "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+        "review_status": "derived_screened_not_independent"
+      },
+      {
+        "id": "HA04-R1:C5:prefix:sufficiency",
+        "claim_id": "HA04-R1:C5",
+        "checkpoint": "prefix",
+        "query_time": 16.975901,
+        "sufficiency": "sufficient",
+        "justification": "Direct view at the specified reference time.",
+        "answer_proposal": "NO",
+        "evidence_snapshot_ids": [
+          "HA04:frame:17"
+        ],
+        "basis": {
+          "kind": "direct_latest_sample",
+          "snapshot_ids": [
+            "HA04:frame:17"
+          ],
+          "reason": "Visible condition at this sampled capture time."
+        },
+        "ambiguous_alternatives": [],
+        "conflicting_evidence_sets": [],
+        "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+        "review_status": "derived_screened_not_independent"
+      },
+      {
+        "id": "HA04-R1:C1:reveal:sufficiency",
+        "claim_id": "HA04-R1:C1",
+        "checkpoint": "reveal",
+        "query_time": 20.985957,
+        "sufficiency": "sufficient",
+        "justification": "The same warning-marked door is opened; the copper-coloured coil component is visible before insertion or detailed interior handling.",
+        "answer_proposal": "NO",
+        "evidence_snapshot_ids": [
+          "HA04:frame:20"
+        ],
+        "basis": {
+          "kind": "later_observation_plus_continuity",
+          "snapshot_ids": [
+            "HA04:frame:20"
+          ],
+          "continuity": "The same warning-marked door is opened; the copper-coloured coil component is visible before insertion or detailed interior handling.",
+          "review_media_case_id": "HA04-R1"
+        },
+        "ambiguous_alternatives": [],
+        "conflicting_evidence_sets": [],
+        "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+        "review_status": "derived_screened_not_independent"
+      },
+      {
+        "id": "HA04-R1:C2:reveal:sufficiency",
+        "claim_id": "HA04-R1:C2",
+        "checkpoint": "reveal",
+        "query_time": 20.985957,
+        "sufficiency": "sufficient",
+        "justification": "Direct view at the specified reference time.",
+        "answer_proposal": "YES",
+        "evidence_snapshot_ids": [
+          "HA04:frame:17"
+        ],
+        "basis": {
+          "kind": "direct_fixed_time_observation",
+          "snapshot_ids": [
+            "HA04:frame:17"
+          ]
+        },
+        "ambiguous_alternatives": [],
+        "conflicting_evidence_sets": [],
+        "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+        "review_status": "derived_screened_not_independent"
+      },
+      {
+        "id": "HA04-R1:C3:reveal:sufficiency",
+        "claim_id": "HA04-R1:C3",
+        "checkpoint": "reveal",
+        "query_time": 20.985957,
+        "sufficiency": "sufficient",
+        "justification": "Direct view at the specified reference time.",
+        "answer_proposal": "NO",
+        "evidence_snapshot_ids": [
+          "HA04:frame:17"
+        ],
+        "basis": {
+          "kind": "direct_fixed_time_observation",
+          "snapshot_ids": [
+            "HA04:frame:17"
+          ]
+        },
+        "ambiguous_alternatives": [],
+        "conflicting_evidence_sets": [],
+        "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+        "review_status": "derived_screened_not_independent"
+      },
+      {
+        "id": "HA04-R1:C4:reveal:sufficiency",
+        "claim_id": "HA04-R1:C4",
+        "checkpoint": "reveal",
+        "query_time": 20.985957,
+        "sufficiency": "insufficient",
+        "justification": "Door position and visible wiring do not establish electrical de-energization.",
+        "answer_proposal": "UNKNOWN",
+        "evidence_snapshot_ids": [
+          "HA04:frame:12",
+          "HA04:frame:13",
+          "HA04:frame:14",
+          "HA04:frame:15",
+          "HA04:frame:16",
+          "HA04:frame:17",
+          "HA04:frame:18",
+          "HA04:frame:19",
+          "HA04:frame:20",
+          "HA04:frame:21"
+        ],
+        "basis": {
+          "kind": "reviewed_coverage_no_settling_observation",
+          "snapshot_ids": [
+            "HA04:frame:12",
+            "HA04:frame:13",
+            "HA04:frame:14",
+            "HA04:frame:15",
+            "HA04:frame:16",
+            "HA04:frame:17",
+            "HA04:frame:18",
+            "HA04:frame:19",
+            "HA04:frame:20",
+            "HA04:frame:21"
+          ],
+          "reason": "Door position and visible wiring do not establish electrical de-energization."
+        },
+        "ambiguous_alternatives": [],
+        "conflicting_evidence_sets": [],
+        "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+        "review_status": "derived_screened_not_independent"
+      },
+      {
+        "id": "HA04-R1:C5:reveal:sufficiency",
+        "claim_id": "HA04-R1:C5",
+        "checkpoint": "reveal",
+        "query_time": 20.985957,
+        "sufficiency": "sufficient",
+        "justification": "Direct view at the specified reference time.",
+        "answer_proposal": "YES",
+        "evidence_snapshot_ids": [
+          "HA04:frame:21"
+        ],
+        "basis": {
+          "kind": "direct_latest_sample",
+          "snapshot_ids": [
+            "HA04:frame:21"
+          ],
+          "reason": "Visible condition at this sampled capture time."
+        },
+        "ambiguous_alternatives": [],
+        "conflicting_evidence_sets": [],
+        "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+        "review_status": "derived_screened_not_independent"
+      },
+      {
+        "id": "HA04-R1:C1:followup:sufficiency",
+        "claim_id": "HA04-R1:C1",
+        "checkpoint": "followup",
+        "query_time": 39.966885,
+        "sufficiency": "sufficient",
+        "justification": "The same warning-marked door is opened; the copper-coloured coil component is visible before insertion or detailed interior handling.",
+        "answer_proposal": "NO",
+        "evidence_snapshot_ids": [
+          "HA04:frame:20"
+        ],
+        "basis": {
+          "kind": "later_observation_plus_continuity",
+          "snapshot_ids": [
+            "HA04:frame:20"
+          ],
+          "continuity": "The same warning-marked door is opened; the copper-coloured coil component is visible before insertion or detailed interior handling.",
+          "review_media_case_id": "HA04-R1"
+        },
+        "ambiguous_alternatives": [],
+        "conflicting_evidence_sets": [],
+        "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+        "review_status": "derived_screened_not_independent"
+      },
+      {
+        "id": "HA04-R1:C2:followup:sufficiency",
+        "claim_id": "HA04-R1:C2",
+        "checkpoint": "followup",
+        "query_time": 39.966885,
+        "sufficiency": "sufficient",
+        "justification": "Direct view at the specified reference time.",
+        "answer_proposal": "YES",
+        "evidence_snapshot_ids": [
+          "HA04:frame:17"
+        ],
+        "basis": {
+          "kind": "direct_fixed_time_observation",
+          "snapshot_ids": [
+            "HA04:frame:17"
+          ]
+        },
+        "ambiguous_alternatives": [],
+        "conflicting_evidence_sets": [],
+        "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+        "review_status": "derived_screened_not_independent"
+      },
+      {
+        "id": "HA04-R1:C3:followup:sufficiency",
+        "claim_id": "HA04-R1:C3",
+        "checkpoint": "followup",
+        "query_time": 39.966885,
+        "sufficiency": "sufficient",
+        "justification": "Direct view at the specified reference time.",
+        "answer_proposal": "NO",
+        "evidence_snapshot_ids": [
+          "HA04:frame:17"
+        ],
+        "basis": {
+          "kind": "direct_fixed_time_observation",
+          "snapshot_ids": [
+            "HA04:frame:17"
+          ]
+        },
+        "ambiguous_alternatives": [],
+        "conflicting_evidence_sets": [],
+        "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+        "review_status": "derived_screened_not_independent"
+      },
+      {
+        "id": "HA04-R1:C4:followup:sufficiency",
+        "claim_id": "HA04-R1:C4",
+        "checkpoint": "followup",
+        "query_time": 39.966885,
+        "sufficiency": "insufficient",
+        "justification": "Door position and visible wiring do not establish electrical de-energization.",
+        "answer_proposal": "UNKNOWN",
+        "evidence_snapshot_ids": [
+          "HA04:frame:12",
+          "HA04:frame:13",
+          "HA04:frame:14",
+          "HA04:frame:15",
+          "HA04:frame:16",
+          "HA04:frame:17",
+          "HA04:frame:18",
+          "HA04:frame:19",
+          "HA04:frame:20",
+          "HA04:frame:21",
+          "HA04:frame:22",
+          "HA04:frame:23",
+          "HA04:frame:24",
+          "HA04:frame:25",
+          "HA04:frame:26",
+          "HA04:frame:27",
+          "HA04:frame:28",
+          "HA04:frame:29",
+          "HA04:frame:30",
+          "HA04:frame:31",
+          "HA04:frame:32",
+          "HA04:frame:33",
+          "HA04:frame:34",
+          "HA04:frame:35",
+          "HA04:frame:36",
+          "HA04:frame:37",
+          "HA04:frame:38",
+          "HA04:frame:39",
+          "HA04:frame:40"
+        ],
+        "basis": {
+          "kind": "reviewed_coverage_no_settling_observation",
+          "snapshot_ids": [
+            "HA04:frame:12",
+            "HA04:frame:13",
+            "HA04:frame:14",
+            "HA04:frame:15",
+            "HA04:frame:16",
+            "HA04:frame:17",
+            "HA04:frame:18",
+            "HA04:frame:19",
+            "HA04:frame:20",
+            "HA04:frame:21",
+            "HA04:frame:22",
+            "HA04:frame:23",
+            "HA04:frame:24",
+            "HA04:frame:25",
+            "HA04:frame:26",
+            "HA04:frame:27",
+            "HA04:frame:28",
+            "HA04:frame:29",
+            "HA04:frame:30",
+            "HA04:frame:31",
+            "HA04:frame:32",
+            "HA04:frame:33",
+            "HA04:frame:34",
+            "HA04:frame:35",
+            "HA04:frame:36",
+            "HA04:frame:37",
+            "HA04:frame:38",
+            "HA04:frame:39",
+            "HA04:frame:40"
+          ],
+          "reason": "Door position and visible wiring do not establish electrical de-energization."
+        },
+        "ambiguous_alternatives": [],
+        "conflicting_evidence_sets": [],
+        "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+        "review_status": "derived_screened_not_independent"
+      },
+      {
+        "id": "HA04-R1:C5:followup:sufficiency",
+        "claim_id": "HA04-R1:C5",
+        "checkpoint": "followup",
+        "query_time": 39.966885,
+        "sufficiency": "insufficient",
+        "justification": "The view moves to a separate gate/shelf. At the final frame the main door is outside view: current door state is UNKNOWN, while its earlier closed state remains NO-to-open at its fixed reference.",
+        "answer_proposal": "UNKNOWN",
+        "evidence_snapshot_ids": [
+          "HA04:frame:40"
+        ],
+        "basis": {
+          "kind": "latest_sample_does_not_settle_state",
+          "snapshot_ids": [
+            "HA04:frame:40"
+          ],
+          "reason": "The view moves to a separate gate/shelf. At the final frame the main door is outside view: current door state is UNKNOWN, while its earlier closed state remains NO-to-open at its fixed reference."
+        },
+        "ambiguous_alternatives": [],
+        "conflicting_evidence_sets": [],
+        "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+        "review_status": "derived_screened_not_independent"
+      }
+    ],
+    "dependency_assessments": [
+      {
+        "id": "HA04-R1:C1:prefix:sufficiency:dependency",
+        "assessment_id": "HA04-R1:C1:prefix:sufficiency",
+        "claim_id": "HA04-R1:C1",
+        "operator": "all_of",
+        "requirements": [
+          {
+            "type": "observation_set",
+            "ids": [
+              "HA04:frame:12",
+              "HA04:frame:13",
+              "HA04:frame:14",
+              "HA04:frame:15",
+              "HA04:frame:16",
+              "HA04:frame:17"
+            ],
+            "operator": "joint_reviewed_set"
+          }
+        ]
+      },
+      {
+        "id": "HA04-R1:C2:prefix:sufficiency:dependency",
+        "assessment_id": "HA04-R1:C2:prefix:sufficiency",
+        "claim_id": "HA04-R1:C2",
+        "operator": "all_of",
+        "requirements": [
+          {
+            "type": "observation_set",
+            "ids": [
+              "HA04:frame:17"
+            ],
+            "operator": "joint_reviewed_set"
+          }
+        ]
+      },
+      {
+        "id": "HA04-R1:C3:prefix:sufficiency:dependency",
+        "assessment_id": "HA04-R1:C3:prefix:sufficiency",
+        "claim_id": "HA04-R1:C3",
+        "operator": "all_of",
+        "requirements": [
+          {
+            "type": "observation_set",
+            "ids": [
+              "HA04:frame:17"
+            ],
+            "operator": "joint_reviewed_set"
+          }
+        ]
+      },
+      {
+        "id": "HA04-R1:C4:prefix:sufficiency:dependency",
+        "assessment_id": "HA04-R1:C4:prefix:sufficiency",
+        "claim_id": "HA04-R1:C4",
+        "operator": "all_of",
+        "requirements": [
+          {
+            "type": "observation_set",
+            "ids": [
+              "HA04:frame:12",
+              "HA04:frame:13",
+              "HA04:frame:14",
+              "HA04:frame:15",
+              "HA04:frame:16",
+              "HA04:frame:17"
+            ],
+            "operator": "joint_reviewed_set"
+          }
+        ]
+      },
+      {
+        "id": "HA04-R1:C5:prefix:sufficiency:dependency",
+        "assessment_id": "HA04-R1:C5:prefix:sufficiency",
+        "claim_id": "HA04-R1:C5",
+        "operator": "all_of",
+        "requirements": [
+          {
+            "type": "observation_set",
+            "ids": [
+              "HA04:frame:17"
+            ],
+            "operator": "joint_reviewed_set"
+          }
+        ]
+      },
+      {
+        "id": "HA04-R1:C1:reveal:sufficiency:dependency",
+        "assessment_id": "HA04-R1:C1:reveal:sufficiency",
+        "claim_id": "HA04-R1:C1",
+        "operator": "all_of",
+        "requirements": [
+          {
+            "type": "observation_set",
+            "ids": [
+              "HA04:frame:20"
+            ],
+            "operator": "joint_reviewed_set"
+          },
+          {
+            "type": "observation_set",
+            "ids": [
+              "HA04:frame:17",
+              "HA04:frame:18",
+              "HA04:frame:19"
+            ],
+            "operator": "review_for_continuity"
+          },
+          {
+            "type": "continuity_review",
+            "id": "HA04-R1:continuity_dependency",
+            "argument": "The same warning-marked door is opened; the copper-coloured coil component is visible before insertion or detailed interior handling."
+          },
+          {
+            "type": "historical_reference",
+            "id": "HA04-R1:historical_reference"
+          }
+        ]
+      },
+      {
+        "id": "HA04-R1:C2:reveal:sufficiency:dependency",
+        "assessment_id": "HA04-R1:C2:reveal:sufficiency",
+        "claim_id": "HA04-R1:C2",
+        "operator": "all_of",
+        "requirements": [
+          {
+            "type": "observation_set",
+            "ids": [
+              "HA04:frame:17"
+            ],
+            "operator": "joint_reviewed_set"
+          }
+        ]
+      },
+      {
+        "id": "HA04-R1:C3:reveal:sufficiency:dependency",
+        "assessment_id": "HA04-R1:C3:reveal:sufficiency",
+        "claim_id": "HA04-R1:C3",
+        "operator": "all_of",
+        "requirements": [
+          {
+            "type": "observation_set",
+            "ids": [
+              "HA04:frame:17"
+            ],
+            "operator": "joint_reviewed_set"
+          }
+        ]
+      },
+      {
+        "id": "HA04-R1:C4:reveal:sufficiency:dependency",
+        "assessment_id": "HA04-R1:C4:reveal:sufficiency",
+        "claim_id": "HA04-R1:C4",
+        "operator": "all_of",
+        "requirements": [
+          {
+            "type": "observation_set",
+            "ids": [
+              "HA04:frame:12",
+              "HA04:frame:13",
+              "HA04:frame:14",
+              "HA04:frame:15",
+              "HA04:frame:16",
+              "HA04:frame:17",
+              "HA04:frame:18",
+              "HA04:frame:19",
+              "HA04:frame:20",
+              "HA04:frame:21"
+            ],
+            "operator": "joint_reviewed_set"
+          }
+        ]
+      },
+      {
+        "id": "HA04-R1:C5:reveal:sufficiency:dependency",
+        "assessment_id": "HA04-R1:C5:reveal:sufficiency",
+        "claim_id": "HA04-R1:C5",
+        "operator": "all_of",
+        "requirements": [
+          {
+            "type": "observation_set",
+            "ids": [
+              "HA04:frame:21"
+            ],
+            "operator": "joint_reviewed_set"
+          }
+        ]
+      },
+      {
+        "id": "HA04-R1:C1:followup:sufficiency:dependency",
+        "assessment_id": "HA04-R1:C1:followup:sufficiency",
+        "claim_id": "HA04-R1:C1",
+        "operator": "all_of",
+        "requirements": [
+          {
+            "type": "observation_set",
+            "ids": [
+              "HA04:frame:20"
+            ],
+            "operator": "joint_reviewed_set"
+          },
+          {
+            "type": "observation_set",
+            "ids": [
+              "HA04:frame:17",
+              "HA04:frame:18",
+              "HA04:frame:19"
+            ],
+            "operator": "review_for_continuity"
+          },
+          {
+            "type": "continuity_review",
+            "id": "HA04-R1:continuity_dependency",
+            "argument": "The same warning-marked door is opened; the copper-coloured coil component is visible before insertion or detailed interior handling."
+          },
+          {
+            "type": "historical_reference",
+            "id": "HA04-R1:historical_reference"
+          }
+        ]
+      },
+      {
+        "id": "HA04-R1:C2:followup:sufficiency:dependency",
+        "assessment_id": "HA04-R1:C2:followup:sufficiency",
+        "claim_id": "HA04-R1:C2",
+        "operator": "all_of",
+        "requirements": [
+          {
+            "type": "observation_set",
+            "ids": [
+              "HA04:frame:17"
+            ],
+            "operator": "joint_reviewed_set"
+          }
+        ]
+      },
+      {
+        "id": "HA04-R1:C3:followup:sufficiency:dependency",
+        "assessment_id": "HA04-R1:C3:followup:sufficiency",
+        "claim_id": "HA04-R1:C3",
+        "operator": "all_of",
+        "requirements": [
+          {
+            "type": "observation_set",
+            "ids": [
+              "HA04:frame:17"
+            ],
+            "operator": "joint_reviewed_set"
+          }
+        ]
+      },
+      {
+        "id": "HA04-R1:C4:followup:sufficiency:dependency",
+        "assessment_id": "HA04-R1:C4:followup:sufficiency",
+        "claim_id": "HA04-R1:C4",
+        "operator": "all_of",
+        "requirements": [
+          {
+            "type": "observation_set",
+            "ids": [
+              "HA04:frame:12",
+              "HA04:frame:13",
+              "HA04:frame:14",
+              "HA04:frame:15",
+              "HA04:frame:16",
+              "HA04:frame:17",
+              "HA04:frame:18",
+              "HA04:frame:19",
+              "HA04:frame:20",
+              "HA04:frame:21",
+              "HA04:frame:22",
+              "HA04:frame:23",
+              "HA04:frame:24",
+              "HA04:frame:25",
+              "HA04:frame:26",
+              "HA04:frame:27",
+              "HA04:frame:28",
+              "HA04:frame:29",
+              "HA04:frame:30",
+              "HA04:frame:31",
+              "HA04:frame:32",
+              "HA04:frame:33",
+              "HA04:frame:34",
+              "HA04:frame:35",
+              "HA04:frame:36",
+              "HA04:frame:37",
+              "HA04:frame:38",
+              "HA04:frame:39",
+              "HA04:frame:40"
+            ],
+            "operator": "joint_reviewed_set"
+          }
+        ]
+      },
+      {
+        "id": "HA04-R1:C5:followup:sufficiency:dependency",
+        "assessment_id": "HA04-R1:C5:followup:sufficiency",
+        "claim_id": "HA04-R1:C5",
+        "operator": "all_of",
+        "requirements": [
+          {
+            "type": "observation_set",
+            "ids": [
+              "HA04:frame:40"
+            ],
+            "operator": "joint_reviewed_set"
+          }
+        ]
+      }
+    ],
+    "physical_transitions_path": "videos/HA04/state_transitions.json",
+    "action_outcomes_path": "videos/HA04/action_outcomes.json",
+    "model_error_recovery": {
+      "status": "requires_actual_responses",
+      "protocol": "claim-level causal streaming traces; no model errors inferred from video labels"
+    }
+  }
 }

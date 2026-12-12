@@ -53,7 +53,11 @@ def integrate(outputs,episodes,summary):
     summary['counts']['tracked_object_ids']=sum(s['object_ids'] for s in status['sources'])
     summary['counts']['full_recording_action_phases']=sum(s['events'] for s in status['sources'])
     summary['scope']='12 entire recordings tracked at 1 Hz; 13 fixed evaluation episodes'
-    for name in ['full_video_notes.py','build_full_tracking.py','integrate_full_tracking.py']:
+    from annotation_layers import add_layers
+    add_layers(outputs,episodes,summary)
+    from layer_probes import build_probes
+    build_probes(outputs,episodes)
+    for name in ['full_video_notes.py','build_full_tracking.py','integrate_full_tracking.py','annotation_layers.py','visual_review.py','recovery_analysis.py','layer_probes.py','annotation_layer_baseline.json']:
         summary['provenance'][name]=hashlib.sha256((HERE/name).read_bytes()).hexdigest()
     summary['provenance']['full_tracking_status']=hashlib.sha256((HERE/'full_recording_tracking/status.json').read_bytes()).hexdigest()
     outputs['summary.json']=json.dumps(summary,ensure_ascii=False,indent=2)+'\n'

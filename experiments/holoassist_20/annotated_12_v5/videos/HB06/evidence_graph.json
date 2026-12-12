@@ -1989,7 +1989,8 @@
       "data": {
         "requested_seconds": 0,
         "actual_pts_seconds": 0.0
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HB06:frame:1",
@@ -1997,7 +1998,8 @@
       "data": {
         "requested_seconds": 1,
         "actual_pts_seconds": 0.99273
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HB06:frame:2",
@@ -2005,7 +2007,8 @@
       "data": {
         "requested_seconds": 2,
         "actual_pts_seconds": 1.98546
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HB06:frame:3",
@@ -2013,7 +2016,8 @@
       "data": {
         "requested_seconds": 3,
         "actual_pts_seconds": 2.97819
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HB06:frame:4",
@@ -2021,7 +2025,8 @@
       "data": {
         "requested_seconds": 4,
         "actual_pts_seconds": 3.97092
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HB06:frame:5",
@@ -2029,7 +2034,8 @@
       "data": {
         "requested_seconds": 5,
         "actual_pts_seconds": 4.96365
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HB06:frame:6",
@@ -2037,7 +2043,8 @@
       "data": {
         "requested_seconds": 6,
         "actual_pts_seconds": 5.993148
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HB06:frame:7",
@@ -2045,7 +2052,8 @@
       "data": {
         "requested_seconds": 7,
         "actual_pts_seconds": 6.985878
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HB06:frame:8",
@@ -2053,7 +2061,8 @@
       "data": {
         "requested_seconds": 8,
         "actual_pts_seconds": 7.978608
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HB06:frame:9",
@@ -2061,7 +2070,8 @@
       "data": {
         "requested_seconds": 9,
         "actual_pts_seconds": 8.971338
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HB06:frame:10",
@@ -2069,7 +2079,8 @@
       "data": {
         "requested_seconds": 10,
         "actual_pts_seconds": 9.964068
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HB06:frame:11",
@@ -2077,7 +2088,14 @@
       "data": {
         "requested_seconds": 11,
         "actual_pts_seconds": 10.993566
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HB06:chassis",
+          "predicate": "interior_exposed",
+          "value": "NO"
+        }
+      ]
     },
     {
       "id": "HB06:frame:12",
@@ -2085,7 +2103,14 @@
       "data": {
         "requested_seconds": 12,
         "actual_pts_seconds": 11.986296
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HB06:chassis",
+          "predicate": "interior_exposed",
+          "value": "NO"
+        }
+      ]
     },
     {
       "id": "HB06:frame:13",
@@ -2093,7 +2118,14 @@
       "data": {
         "requested_seconds": 13,
         "actual_pts_seconds": 12.979026
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HB06:chassis",
+          "predicate": "interior_exposed",
+          "value": "NO"
+        }
+      ]
     },
     {
       "id": "HB06:frame:14",
@@ -2101,7 +2133,8 @@
       "data": {
         "requested_seconds": 14,
         "actual_pts_seconds": 13.971756
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HB06:frame:15",
@@ -2109,7 +2142,8 @@
       "data": {
         "requested_seconds": 15,
         "actual_pts_seconds": 14.964486
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HB06:frame:16",
@@ -2117,7 +2151,14 @@
       "data": {
         "requested_seconds": 16,
         "actual_pts_seconds": 15.993983
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HB06:chassis",
+          "predicate": "interior_exposed",
+          "value": "YES"
+        }
+      ]
     },
     {
       "id": "HB06:frame:17",
@@ -2125,7 +2166,14 @@
       "data": {
         "requested_seconds": 17,
         "actual_pts_seconds": 16.986713
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HB06:chassis",
+          "predicate": "interior_exposed",
+          "value": "YES"
+        }
+      ]
     },
     {
       "id": "HB06:frame:18",
@@ -2133,7 +2181,14 @@
       "data": {
         "requested_seconds": 18,
         "actual_pts_seconds": 17.979443
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HB06:chassis",
+          "predicate": "interior_exposed",
+          "value": "YES"
+        }
+      ]
     },
     {
       "id": "HB06:frame:19",
@@ -2141,7 +2196,14 @@
       "data": {
         "requested_seconds": 19,
         "actual_pts_seconds": 18.972173
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HB06:chassis",
+          "predicate": "interior_exposed",
+          "value": "YES"
+        }
+      ]
     },
     {
       "id": "HB06:frame:20",
@@ -2149,7 +2211,14 @@
       "data": {
         "requested_seconds": 20,
         "actual_pts_seconds": 19.964903
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HB06:chassis",
+          "predicate": "interior_exposed",
+          "value": "YES"
+        }
+      ]
     },
     {
       "id": "HB06:frame:21",
@@ -2157,7 +2226,14 @@
       "data": {
         "requested_seconds": 21,
         "actual_pts_seconds": 20.994401
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HB06:chassis",
+          "predicate": "interior_exposed",
+          "value": "YES"
+        }
+      ]
     },
     {
       "id": "HB06:frame:22",
@@ -2165,7 +2241,14 @@
       "data": {
         "requested_seconds": 22,
         "actual_pts_seconds": 21.987131
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HB06:chassis",
+          "predicate": "interior_exposed",
+          "value": "YES"
+        }
+      ]
     },
     {
       "id": "HB06:frame:23",
@@ -2173,7 +2256,14 @@
       "data": {
         "requested_seconds": 23,
         "actual_pts_seconds": 22.979861
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HB06:chassis",
+          "predicate": "interior_exposed",
+          "value": "YES"
+        }
+      ]
     },
     {
       "id": "HB06:frame:24",
@@ -2181,7 +2271,14 @@
       "data": {
         "requested_seconds": 24,
         "actual_pts_seconds": 23.972591
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HB06:chassis",
+          "predicate": "interior_exposed",
+          "value": "YES"
+        }
+      ]
     },
     {
       "id": "HB06:frame:25",
@@ -2189,7 +2286,14 @@
       "data": {
         "requested_seconds": 25,
         "actual_pts_seconds": 24.965321
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HB06:chassis",
+          "predicate": "interior_exposed",
+          "value": "YES"
+        }
+      ]
     },
     {
       "id": "HB06:frame:26",
@@ -2197,7 +2301,14 @@
       "data": {
         "requested_seconds": 26,
         "actual_pts_seconds": 25.994819
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HB06:chassis",
+          "predicate": "interior_exposed",
+          "value": "YES"
+        }
+      ]
     },
     {
       "id": "HB06:frame:27",
@@ -2205,7 +2316,14 @@
       "data": {
         "requested_seconds": 27,
         "actual_pts_seconds": 26.987549
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HB06:chassis",
+          "predicate": "interior_exposed",
+          "value": "YES"
+        }
+      ]
     },
     {
       "id": "HB06:frame:28",
@@ -2213,7 +2331,14 @@
       "data": {
         "requested_seconds": 28,
         "actual_pts_seconds": 27.980279
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HB06:chassis",
+          "predicate": "interior_exposed",
+          "value": "YES"
+        }
+      ]
     },
     {
       "id": "HB06:frame:29",
@@ -2221,7 +2346,14 @@
       "data": {
         "requested_seconds": 29,
         "actual_pts_seconds": 28.973009
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HB06:chassis",
+          "predicate": "interior_exposed",
+          "value": "YES"
+        }
+      ]
     },
     {
       "id": "HB06:frame:30",
@@ -2229,7 +2361,14 @@
       "data": {
         "requested_seconds": 30,
         "actual_pts_seconds": 29.965739
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HB06:chassis",
+          "predicate": "interior_exposed",
+          "value": "YES"
+        }
+      ]
     },
     {
       "id": "HB06:frame:31",
@@ -2237,7 +2376,14 @@
       "data": {
         "requested_seconds": 31,
         "actual_pts_seconds": 30.995237
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HB06:chassis",
+          "predicate": "interior_exposed",
+          "value": "YES"
+        }
+      ]
     },
     {
       "id": "HB06:frame:32",
@@ -2245,7 +2391,14 @@
       "data": {
         "requested_seconds": 32,
         "actual_pts_seconds": 31.987967
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HB06:chassis",
+          "predicate": "interior_exposed",
+          "value": "YES"
+        }
+      ]
     },
     {
       "id": "HB06:frame:33",
@@ -2253,7 +2406,14 @@
       "data": {
         "requested_seconds": 33,
         "actual_pts_seconds": 32.980697
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HB06:chassis",
+          "predicate": "interior_exposed",
+          "value": "YES"
+        }
+      ]
     },
     {
       "id": "HB06:frame:34",
@@ -2261,7 +2421,14 @@
       "data": {
         "requested_seconds": 34,
         "actual_pts_seconds": 33.973427
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HB06:chassis",
+          "predicate": "interior_exposed",
+          "value": "YES"
+        }
+      ]
     },
     {
       "id": "HB06:frame:35",
@@ -2269,7 +2436,14 @@
       "data": {
         "requested_seconds": 35,
         "actual_pts_seconds": 34.966157
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HB06:chassis",
+          "predicate": "interior_exposed",
+          "value": "YES"
+        }
+      ]
     },
     {
       "id": "HB06:frame:36",
@@ -2277,7 +2451,14 @@
       "data": {
         "requested_seconds": 36,
         "actual_pts_seconds": 35.995655
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HB06:chassis",
+          "predicate": "interior_exposed",
+          "value": "YES"
+        }
+      ]
     },
     {
       "id": "HB06:frame:37",
@@ -2285,7 +2466,14 @@
       "data": {
         "requested_seconds": 37,
         "actual_pts_seconds": 36.988385
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HB06:chassis",
+          "predicate": "interior_exposed",
+          "value": "YES"
+        }
+      ]
     },
     {
       "id": "HB06:frame:38",
@@ -2293,7 +2481,14 @@
       "data": {
         "requested_seconds": 38,
         "actual_pts_seconds": 37.981115
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HB06:chassis",
+          "predicate": "interior_exposed",
+          "value": "YES"
+        }
+      ]
     },
     {
       "id": "HB06:frame:39",
@@ -2301,7 +2496,14 @@
       "data": {
         "requested_seconds": 39,
         "actual_pts_seconds": 38.973845
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HB06:chassis",
+          "predicate": "interior_exposed",
+          "value": "YES"
+        }
+      ]
     },
     {
       "id": "HB06:frame:40",
@@ -2309,7 +2511,14 @@
       "data": {
         "requested_seconds": 40,
         "actual_pts_seconds": 39.966575
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HB06:chassis",
+          "predicate": "interior_exposed",
+          "value": "YES"
+        }
+      ]
     },
     {
       "id": "HB06:frame:41",
@@ -2317,7 +2526,14 @@
       "data": {
         "requested_seconds": 41,
         "actual_pts_seconds": 40.996072
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HB06:chassis",
+          "predicate": "interior_exposed",
+          "value": "YES"
+        }
+      ]
     },
     {
       "id": "HB06:frame:42",
@@ -2325,7 +2541,14 @@
       "data": {
         "requested_seconds": 42,
         "actual_pts_seconds": 41.988802
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HB06:chassis",
+          "predicate": "interior_exposed",
+          "value": "YES"
+        }
+      ]
     },
     {
       "id": "HB06:frame:43",
@@ -2333,7 +2556,14 @@
       "data": {
         "requested_seconds": 43,
         "actual_pts_seconds": 42.981532
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HB06:chassis",
+          "predicate": "interior_exposed",
+          "value": "YES"
+        }
+      ]
     },
     {
       "id": "HB06:frame:44",
@@ -2341,7 +2571,14 @@
       "data": {
         "requested_seconds": 44,
         "actual_pts_seconds": 43.974262
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HB06:chassis",
+          "predicate": "interior_exposed",
+          "value": "YES"
+        }
+      ]
     },
     {
       "id": "HB06:frame:45",
@@ -2349,7 +2586,14 @@
       "data": {
         "requested_seconds": 45,
         "actual_pts_seconds": 44.966992
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HB06:chassis",
+          "predicate": "interior_exposed",
+          "value": "YES"
+        }
+      ]
     },
     {
       "id": "HB06:frame:46",
@@ -2357,7 +2601,14 @@
       "data": {
         "requested_seconds": 46,
         "actual_pts_seconds": 45.99649
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HB06:chassis",
+          "predicate": "interior_exposed",
+          "value": "YES"
+        }
+      ]
     },
     {
       "id": "HB06:frame:47",
@@ -2365,7 +2616,14 @@
       "data": {
         "requested_seconds": 47,
         "actual_pts_seconds": 46.98922
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HB06:chassis",
+          "predicate": "interior_exposed",
+          "value": "YES"
+        }
+      ]
     },
     {
       "id": "HB06:frame:48",
@@ -2373,7 +2631,14 @@
       "data": {
         "requested_seconds": 48,
         "actual_pts_seconds": 47.98195
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HB06:chassis",
+          "predicate": "interior_exposed",
+          "value": "YES"
+        }
+      ]
     },
     {
       "id": "HB06:frame:49",
@@ -2381,7 +2646,14 @@
       "data": {
         "requested_seconds": 49,
         "actual_pts_seconds": 48.97468
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HB06:chassis",
+          "predicate": "interior_exposed",
+          "value": "YES"
+        }
+      ]
     },
     {
       "id": "HB06:frame:50",
@@ -2389,7 +2661,14 @@
       "data": {
         "requested_seconds": 50,
         "actual_pts_seconds": 49.96741
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HB06:chassis",
+          "predicate": "interior_exposed",
+          "value": "YES"
+        }
+      ]
     },
     {
       "id": "HB06:frame:51",
@@ -2397,7 +2676,14 @@
       "data": {
         "requested_seconds": 51,
         "actual_pts_seconds": 50.996908
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HB06:chassis",
+          "predicate": "interior_exposed",
+          "value": "YES"
+        }
+      ]
     },
     {
       "id": "HB06:frame:52",
@@ -2405,7 +2691,14 @@
       "data": {
         "requested_seconds": 52,
         "actual_pts_seconds": 51.989638
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HB06:chassis",
+          "predicate": "interior_exposed",
+          "value": "YES"
+        }
+      ]
     },
     {
       "id": "HB06:frame:53",
@@ -2413,7 +2706,14 @@
       "data": {
         "requested_seconds": 53,
         "actual_pts_seconds": 52.982368
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HB06:chassis",
+          "predicate": "interior_exposed",
+          "value": "YES"
+        }
+      ]
     },
     {
       "id": "HB06:frame:54",
@@ -2421,7 +2721,14 @@
       "data": {
         "requested_seconds": 54,
         "actual_pts_seconds": 53.975098
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HB06:chassis",
+          "predicate": "interior_exposed",
+          "value": "YES"
+        }
+      ]
     },
     {
       "id": "HB06:frame:55",
@@ -2429,7 +2736,14 @@
       "data": {
         "requested_seconds": 55,
         "actual_pts_seconds": 54.967828
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HB06:chassis",
+          "predicate": "interior_exposed",
+          "value": "YES"
+        }
+      ]
     },
     {
       "id": "HB06:frame:56",
@@ -2437,7 +2751,14 @@
       "data": {
         "requested_seconds": 56,
         "actual_pts_seconds": 55.997326
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HB06:chassis",
+          "predicate": "interior_exposed",
+          "value": "YES"
+        }
+      ]
     },
     {
       "id": "HB06:frame:57",
@@ -2445,7 +2766,14 @@
       "data": {
         "requested_seconds": 57,
         "actual_pts_seconds": 56.990056
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HB06:chassis",
+          "predicate": "interior_exposed",
+          "value": "YES"
+        }
+      ]
     },
     {
       "id": "HB06:frame:58",
@@ -2453,7 +2781,14 @@
       "data": {
         "requested_seconds": 58,
         "actual_pts_seconds": 57.982786
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HB06:chassis",
+          "predicate": "interior_exposed",
+          "value": "YES"
+        }
+      ]
     },
     {
       "id": "HB06:frame:59",
@@ -2461,7 +2796,14 @@
       "data": {
         "requested_seconds": 59,
         "actual_pts_seconds": 58.975516
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HB06:chassis",
+          "predicate": "interior_exposed",
+          "value": "YES"
+        }
+      ]
     },
     {
       "id": "HB06:frame:60",
@@ -2469,7 +2811,14 @@
       "data": {
         "requested_seconds": 60,
         "actual_pts_seconds": 59.968246
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HB06:chassis",
+          "predicate": "interior_exposed",
+          "value": "YES"
+        }
+      ]
     },
     {
       "id": "HB06:frame:61",
@@ -2477,7 +2826,14 @@
       "data": {
         "requested_seconds": 61,
         "actual_pts_seconds": 60.997744
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HB06:chassis",
+          "predicate": "interior_exposed",
+          "value": "YES"
+        }
+      ]
     },
     {
       "id": "HB06:frame:62",
@@ -2485,7 +2841,14 @@
       "data": {
         "requested_seconds": 62,
         "actual_pts_seconds": 61.990474
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HB06:chassis",
+          "predicate": "interior_exposed",
+          "value": "YES"
+        }
+      ]
     },
     {
       "id": "HB06:frame:63",
@@ -2493,7 +2856,14 @@
       "data": {
         "requested_seconds": 63,
         "actual_pts_seconds": 62.983204
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HB06:chassis",
+          "predicate": "interior_exposed",
+          "value": "YES"
+        }
+      ]
     },
     {
       "id": "HB06:frame:64",
@@ -2501,7 +2871,14 @@
       "data": {
         "requested_seconds": 64,
         "actual_pts_seconds": 63.975934
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HB06:chassis",
+          "predicate": "interior_exposed",
+          "value": "YES"
+        }
+      ]
     },
     {
       "id": "HB06:frame:65",
@@ -2509,7 +2886,14 @@
       "data": {
         "requested_seconds": 65,
         "actual_pts_seconds": 64.968664
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HB06:chassis",
+          "predicate": "interior_exposed",
+          "value": "YES"
+        }
+      ]
     },
     {
       "id": "HB06:frame:66",
@@ -2517,7 +2901,14 @@
       "data": {
         "requested_seconds": 66,
         "actual_pts_seconds": 65.998161
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HB06:chassis",
+          "predicate": "interior_exposed",
+          "value": "YES"
+        }
+      ]
     },
     {
       "id": "HB06:frame:67",
@@ -2525,7 +2916,14 @@
       "data": {
         "requested_seconds": 67,
         "actual_pts_seconds": 66.990891
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HB06:chassis",
+          "predicate": "interior_exposed",
+          "value": "YES"
+        }
+      ]
     },
     {
       "id": "HB06:frame:68",
@@ -2533,7 +2931,14 @@
       "data": {
         "requested_seconds": 68,
         "actual_pts_seconds": 67.983621
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HB06:chassis",
+          "predicate": "interior_exposed",
+          "value": "YES"
+        }
+      ]
     },
     {
       "id": "HB06:frame:69",
@@ -2541,7 +2946,14 @@
       "data": {
         "requested_seconds": 69,
         "actual_pts_seconds": 68.976351
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HB06:chassis",
+          "predicate": "interior_exposed",
+          "value": "YES"
+        }
+      ]
     },
     {
       "id": "HB06:frame:70",
@@ -2549,7 +2961,14 @@
       "data": {
         "requested_seconds": 70,
         "actual_pts_seconds": 69.969081
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HB06:chassis",
+          "predicate": "interior_exposed",
+          "value": "YES"
+        }
+      ]
     },
     {
       "id": "HB06:frame:71",
@@ -2557,7 +2976,14 @@
       "data": {
         "requested_seconds": 71,
         "actual_pts_seconds": 70.998579
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HB06:chassis",
+          "predicate": "interior_exposed",
+          "value": "YES"
+        }
+      ]
     },
     {
       "id": "HB06:frame:72",
@@ -2565,7 +2991,14 @@
       "data": {
         "requested_seconds": 72,
         "actual_pts_seconds": 71.991309
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HB06:chassis",
+          "predicate": "interior_exposed",
+          "value": "YES"
+        }
+      ]
     },
     {
       "id": "HB06:frame:73",
@@ -2573,7 +3006,14 @@
       "data": {
         "requested_seconds": 73,
         "actual_pts_seconds": 72.984039
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HB06:chassis",
+          "predicate": "interior_exposed",
+          "value": "YES"
+        }
+      ]
     },
     {
       "id": "HB06:frame:74",
@@ -2581,7 +3021,14 @@
       "data": {
         "requested_seconds": 74,
         "actual_pts_seconds": 73.976769
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HB06:chassis",
+          "predicate": "interior_exposed",
+          "value": "YES"
+        }
+      ]
     },
     {
       "id": "HB06:frame:75",
@@ -2589,7 +3036,14 @@
       "data": {
         "requested_seconds": 75,
         "actual_pts_seconds": 74.969499
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HB06:chassis",
+          "predicate": "interior_exposed",
+          "value": "YES"
+        }
+      ]
     },
     {
       "id": "HB06:frame:76",
@@ -2597,7 +3051,14 @@
       "data": {
         "requested_seconds": 76,
         "actual_pts_seconds": 75.998997
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HB06:chassis",
+          "predicate": "interior_exposed",
+          "value": "YES"
+        }
+      ]
     },
     {
       "id": "HB06:frame:77",
@@ -2605,7 +3066,14 @@
       "data": {
         "requested_seconds": 77,
         "actual_pts_seconds": 76.991727
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HB06:chassis",
+          "predicate": "interior_exposed",
+          "value": "YES"
+        }
+      ]
     },
     {
       "id": "HB06:frame:78",
@@ -2613,7 +3081,14 @@
       "data": {
         "requested_seconds": 78,
         "actual_pts_seconds": 77.984457
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HB06:chassis",
+          "predicate": "interior_exposed",
+          "value": "YES"
+        }
+      ]
     },
     {
       "id": "HB06:frame:79",
@@ -2621,7 +3096,14 @@
       "data": {
         "requested_seconds": 79,
         "actual_pts_seconds": 78.977187
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HB06:chassis",
+          "predicate": "interior_exposed",
+          "value": "YES"
+        }
+      ]
     },
     {
       "id": "HB06:frame:80",
@@ -2629,7 +3111,14 @@
       "data": {
         "requested_seconds": 80,
         "actual_pts_seconds": 79.969917
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HB06:chassis",
+          "predicate": "interior_exposed",
+          "value": "YES"
+        }
+      ]
     },
     {
       "id": "HB06:frame:81",
@@ -2637,7 +3126,14 @@
       "data": {
         "requested_seconds": 81,
         "actual_pts_seconds": 80.999415
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HB06:chassis",
+          "predicate": "interior_exposed",
+          "value": "YES"
+        }
+      ]
     },
     {
       "id": "HB06:frame:82",
@@ -2645,7 +3141,14 @@
       "data": {
         "requested_seconds": 82,
         "actual_pts_seconds": 81.992145
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HB06:chassis",
+          "predicate": "interior_exposed",
+          "value": "YES"
+        }
+      ]
     },
     {
       "id": "HB06:frame:83",
@@ -2653,7 +3156,14 @@
       "data": {
         "requested_seconds": 83,
         "actual_pts_seconds": 82.984875
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HB06:chassis",
+          "predicate": "interior_exposed",
+          "value": "YES"
+        }
+      ]
     },
     {
       "id": "HB06:frame:84",
@@ -2661,7 +3171,14 @@
       "data": {
         "requested_seconds": 84,
         "actual_pts_seconds": 83.977605
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HB06:chassis",
+          "predicate": "interior_exposed",
+          "value": "YES"
+        }
+      ]
     },
     {
       "id": "HB06:frame:85",
@@ -2669,7 +3186,14 @@
       "data": {
         "requested_seconds": 85,
         "actual_pts_seconds": 84.970335
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HB06:chassis",
+          "predicate": "interior_exposed",
+          "value": "YES"
+        }
+      ]
     },
     {
       "id": "HB06:frame:86",
@@ -2677,7 +3201,14 @@
       "data": {
         "requested_seconds": 86,
         "actual_pts_seconds": 85.999832
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HB06:chassis",
+          "predicate": "interior_exposed",
+          "value": "YES"
+        }
+      ]
     },
     {
       "id": "HB06:frame:87",
@@ -2685,7 +3216,14 @@
       "data": {
         "requested_seconds": 87,
         "actual_pts_seconds": 86.992562
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HB06:chassis",
+          "predicate": "interior_exposed",
+          "value": "YES"
+        }
+      ]
     },
     {
       "id": "HB06:frame:88",
@@ -2693,7 +3231,14 @@
       "data": {
         "requested_seconds": 88,
         "actual_pts_seconds": 87.985292
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HB06:chassis",
+          "predicate": "interior_exposed",
+          "value": "YES"
+        }
+      ]
     },
     {
       "id": "HB06:frame:89",
@@ -2701,7 +3246,14 @@
       "data": {
         "requested_seconds": 89,
         "actual_pts_seconds": 88.978022
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HB06:chassis",
+          "predicate": "interior_exposed",
+          "value": "YES"
+        }
+      ]
     },
     {
       "id": "HB06:frame:90",
@@ -2709,7 +3261,14 @@
       "data": {
         "requested_seconds": 90,
         "actual_pts_seconds": 89.970752
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HB06:chassis",
+          "predicate": "interior_exposed",
+          "value": "YES"
+        }
+      ]
     },
     {
       "id": "HB06:frame:91",
@@ -2717,7 +3276,14 @@
       "data": {
         "requested_seconds": 91,
         "actual_pts_seconds": 90.963482
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HB06:chassis",
+          "predicate": "interior_exposed",
+          "value": "YES"
+        }
+      ]
     },
     {
       "id": "HB06:frame:92",
@@ -2725,7 +3291,14 @@
       "data": {
         "requested_seconds": 92,
         "actual_pts_seconds": 91.99298
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HB06:chassis",
+          "predicate": "interior_exposed",
+          "value": "YES"
+        }
+      ]
     },
     {
       "id": "HB06:frame:93",
@@ -2733,7 +3306,14 @@
       "data": {
         "requested_seconds": 93,
         "actual_pts_seconds": 92.98571
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HB06:chassis",
+          "predicate": "interior_exposed",
+          "value": "YES"
+        }
+      ]
     },
     {
       "id": "HB06:frame:94",
@@ -2741,7 +3321,14 @@
       "data": {
         "requested_seconds": 94,
         "actual_pts_seconds": 93.97844
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HB06:chassis",
+          "predicate": "interior_exposed",
+          "value": "YES"
+        }
+      ]
     },
     {
       "id": "HB06:frame:95",
@@ -2749,7 +3336,14 @@
       "data": {
         "requested_seconds": 95,
         "actual_pts_seconds": 94.97117
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HB06:chassis",
+          "predicate": "interior_exposed",
+          "value": "YES"
+        }
+      ]
     },
     {
       "id": "HB06:frame:96",
@@ -2757,7 +3351,14 @@
       "data": {
         "requested_seconds": 96,
         "actual_pts_seconds": 95.9639
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HB06:chassis",
+          "predicate": "interior_exposed",
+          "value": "YES"
+        }
+      ]
     },
     {
       "id": "HB06:frame:97",
@@ -2765,7 +3366,14 @@
       "data": {
         "requested_seconds": 97,
         "actual_pts_seconds": 96.993398
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HB06:chassis",
+          "predicate": "interior_exposed",
+          "value": "YES"
+        }
+      ]
     },
     {
       "id": "HB06:frame:98",
@@ -2773,7 +3381,14 @@
       "data": {
         "requested_seconds": 98,
         "actual_pts_seconds": 97.986128
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HB06:chassis",
+          "predicate": "interior_exposed",
+          "value": "YES"
+        }
+      ]
     },
     {
       "id": "HB06:frame:99",
@@ -2781,7 +3396,14 @@
       "data": {
         "requested_seconds": 99,
         "actual_pts_seconds": 98.978858
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HB06:chassis",
+          "predicate": "interior_exposed",
+          "value": "YES"
+        }
+      ]
     },
     {
       "id": "HB06:frame:100",
@@ -2789,7 +3411,14 @@
       "data": {
         "requested_seconds": 100,
         "actual_pts_seconds": 99.971588
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HB06:chassis",
+          "predicate": "interior_exposed",
+          "value": "YES"
+        }
+      ]
     },
     {
       "id": "HB06:frame:101",
@@ -2797,7 +3426,8 @@
       "data": {
         "requested_seconds": 101,
         "actual_pts_seconds": 100.964318
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HB06:frame:102",
@@ -2805,7 +3435,8 @@
       "data": {
         "requested_seconds": 102,
         "actual_pts_seconds": 101.993816
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HB06:frame:103",
@@ -2813,7 +3444,8 @@
       "data": {
         "requested_seconds": 103,
         "actual_pts_seconds": 102.986546
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HB06:frame:104",
@@ -2821,7 +3453,14 @@
       "data": {
         "requested_seconds": 104,
         "actual_pts_seconds": 103.979276
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HB06:chassis",
+          "predicate": "interior_exposed",
+          "value": "NO"
+        }
+      ]
     },
     {
       "id": "HB06:frame:105",
@@ -2829,7 +3468,14 @@
       "data": {
         "requested_seconds": 105,
         "actual_pts_seconds": 104.972006
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HB06:chassis",
+          "predicate": "interior_exposed",
+          "value": "NO"
+        }
+      ]
     },
     {
       "id": "HB06:frame:106",
@@ -2837,7 +3483,14 @@
       "data": {
         "requested_seconds": 106,
         "actual_pts_seconds": 105.964736
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HB06:chassis",
+          "predicate": "interior_exposed",
+          "value": "NO"
+        }
+      ]
     },
     {
       "id": "HB06:frame:107",
@@ -2845,7 +3498,14 @@
       "data": {
         "requested_seconds": 107,
         "actual_pts_seconds": 106.994234
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HB06:chassis",
+          "predicate": "interior_exposed",
+          "value": "NO"
+        }
+      ]
     },
     {
       "id": "HB06:frame:108",
@@ -2853,7 +3513,14 @@
       "data": {
         "requested_seconds": 108,
         "actual_pts_seconds": 107.986964
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HB06:chassis",
+          "predicate": "interior_exposed",
+          "value": "NO"
+        }
+      ]
     },
     {
       "id": "HB06:frame:109",
@@ -2861,7 +3528,14 @@
       "data": {
         "requested_seconds": 109,
         "actual_pts_seconds": 108.979694
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HB06:chassis",
+          "predicate": "interior_exposed",
+          "value": "NO"
+        }
+      ]
     },
     {
       "id": "HB06:frame:110",
@@ -2869,7 +3543,14 @@
       "data": {
         "requested_seconds": 110,
         "actual_pts_seconds": 109.972424
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HB06:chassis",
+          "predicate": "interior_exposed",
+          "value": "NO"
+        }
+      ]
     },
     {
       "id": "HB06:frame:111",
@@ -2877,7 +3558,14 @@
       "data": {
         "requested_seconds": 111,
         "actual_pts_seconds": 110.965154
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HB06:chassis",
+          "predicate": "interior_exposed",
+          "value": "NO"
+        }
+      ]
     },
     {
       "id": "HB06:frame:112",
@@ -2885,7 +3573,14 @@
       "data": {
         "requested_seconds": 112,
         "actual_pts_seconds": 111.994651
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HB06:chassis",
+          "predicate": "interior_exposed",
+          "value": "NO"
+        }
+      ]
     },
     {
       "id": "HB06:frame:113",
@@ -2893,7 +3588,14 @@
       "data": {
         "requested_seconds": 113,
         "actual_pts_seconds": 112.987381
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HB06:chassis",
+          "predicate": "interior_exposed",
+          "value": "NO"
+        }
+      ]
     },
     {
       "id": "HB06:frame:114",
@@ -2901,7 +3603,14 @@
       "data": {
         "requested_seconds": 114,
         "actual_pts_seconds": 113.980111
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HB06:chassis",
+          "predicate": "interior_exposed",
+          "value": "NO"
+        }
+      ]
     },
     {
       "id": "HB06:frame:115",
@@ -2909,7 +3618,14 @@
       "data": {
         "requested_seconds": 115,
         "actual_pts_seconds": 114.972841
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HB06:chassis",
+          "predicate": "interior_exposed",
+          "value": "NO"
+        }
+      ]
     },
     {
       "id": "HB06:frame:116",
@@ -2917,7 +3633,14 @@
       "data": {
         "requested_seconds": 116,
         "actual_pts_seconds": 115.965571
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HB06:chassis",
+          "predicate": "interior_exposed",
+          "value": "NO"
+        }
+      ]
     },
     {
       "id": "HB06:frame:117",
@@ -2925,7 +3648,14 @@
       "data": {
         "requested_seconds": 117,
         "actual_pts_seconds": 116.995069
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HB06:chassis",
+          "predicate": "interior_exposed",
+          "value": "NO"
+        }
+      ]
     },
     {
       "id": "HB06:frame:118",
@@ -2933,7 +3663,14 @@
       "data": {
         "requested_seconds": 118,
         "actual_pts_seconds": 117.987799
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HB06:chassis",
+          "predicate": "interior_exposed",
+          "value": "NO"
+        }
+      ]
     },
     {
       "id": "HB06:frame:119",
@@ -2941,7 +3678,14 @@
       "data": {
         "requested_seconds": 119,
         "actual_pts_seconds": 118.980529
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HB06:chassis",
+          "predicate": "interior_exposed",
+          "value": "NO"
+        }
+      ]
     },
     {
       "id": "HB06:frame:120",
@@ -2949,7 +3693,14 @@
       "data": {
         "requested_seconds": 120,
         "actual_pts_seconds": 119.973259
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HB06:chassis",
+          "predicate": "interior_exposed",
+          "value": "NO"
+        }
+      ]
     },
     {
       "id": "HB06:frame:121",
@@ -2957,7 +3708,14 @@
       "data": {
         "requested_seconds": 121,
         "actual_pts_seconds": 120.965989
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HB06:chassis",
+          "predicate": "interior_exposed",
+          "value": "NO"
+        }
+      ]
     },
     {
       "id": "HB06:frame:122",
@@ -2965,7 +3723,8 @@
       "data": {
         "requested_seconds": 122,
         "actual_pts_seconds": 121.995487
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HB06:frame:123",
@@ -2973,7 +3732,8 @@
       "data": {
         "requested_seconds": 123,
         "actual_pts_seconds": 122.988217
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HB06:frame:124",
@@ -2981,7 +3741,8 @@
       "data": {
         "requested_seconds": 124,
         "actual_pts_seconds": 123.980947
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HB06-R1:C1",
@@ -3065,6 +3826,1741 @@
       "id": "HB06-R1:reveal",
       "type": "later_exposure_observation",
       "source_seconds": 15.993983
+    },
+    {
+      "id": "HB06:event:chassis_position:transition",
+      "type": "physical_state_transition",
+      "data": {
+        "id": "HB06:event:chassis_position:transition",
+        "event_id": "HB06:event:chassis_position",
+        "object_ids": [
+          "HB06:chassis",
+          "HB06:panel",
+          "HB06:cradle"
+        ],
+        "before": {
+          "observation_id": "HB06:frame:10",
+          "states": [],
+          "status": "unobservable_from_existing_state_annotations",
+          "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+          "visual_context": "floor visible",
+          "view": "limited"
+        },
+        "after": {
+          "observation_id": "HB06:frame:14",
+          "states": [],
+          "status": "unobservable_from_existing_state_annotations",
+          "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+          "visual_context": "chassis in cradle",
+          "view": "scene_visible"
+        },
+        "event_sample_bounds": [
+          11,
+          13
+        ],
+        "review_status": "sampled_visual_review",
+        "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+        "observed_changes": []
+      }
+    },
+    {
+      "id": "HB06:event:panel_open:transition",
+      "type": "physical_state_transition",
+      "data": {
+        "id": "HB06:event:panel_open:transition",
+        "event_id": "HB06:event:panel_open",
+        "object_ids": [
+          "HB06:panel",
+          "HB06:board"
+        ],
+        "before": {
+          "observation_id": "HB06:frame:13",
+          "states": [],
+          "status": "unobservable_from_existing_state_annotations",
+          "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+          "visual_context": "panel on",
+          "view": "scene_visible"
+        },
+        "after": {
+          "observation_id": "HB06:frame:17",
+          "states": [],
+          "status": "unobservable_from_existing_state_annotations",
+          "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+          "visual_context": "interior exposed",
+          "view": "scene_visible"
+        },
+        "event_sample_bounds": [
+          14,
+          16
+        ],
+        "review_status": "sampled_visual_review",
+        "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+        "pair_exclusion": "Target absent from at least one adjacent object track",
+        "observed_changes": []
+      }
+    },
+    {
+      "id": "HB06:event:retainer_work_a:transition",
+      "type": "physical_state_transition",
+      "data": {
+        "id": "HB06:event:retainer_work_a:transition",
+        "event_id": "HB06:event:retainer_work_a",
+        "object_ids": [
+          "HB06:card_retainer",
+          "HB06:board"
+        ],
+        "before": {
+          "observation_id": "HB06:frame:16",
+          "states": [],
+          "status": "unobservable_from_existing_state_annotations",
+          "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+          "visual_context": "interior exposed",
+          "view": "scene_visible"
+        },
+        "after": {
+          "observation_id": "HB06:frame:43",
+          "states": [],
+          "status": "unobservable_from_existing_state_annotations",
+          "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+          "visual_context": "hand at retainer",
+          "view": "limited"
+        },
+        "event_sample_bounds": [
+          17,
+          42
+        ],
+        "review_status": "sampled_visual_review",
+        "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+        "observed_changes": []
+      }
+    },
+    {
+      "id": "HB06:event:reposition:transition",
+      "type": "physical_state_transition",
+      "data": {
+        "id": "HB06:event:reposition:transition",
+        "event_id": "HB06:event:reposition",
+        "object_ids": [
+          "HB06:chassis"
+        ],
+        "before": {
+          "observation_id": "HB06:frame:42",
+          "states": [
+            {
+              "object_id": "HB06:chassis",
+              "predicate": "interior_exposed",
+              "value": "YES"
+            }
+          ],
+          "status": "direct_state_annotations_available",
+          "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+          "visual_context": "hand at board",
+          "view": "scene_visible"
+        },
+        "after": {
+          "observation_id": "HB06:frame:51",
+          "states": [
+            {
+              "object_id": "HB06:chassis",
+              "predicate": "interior_exposed",
+              "value": "YES"
+            }
+          ],
+          "status": "direct_state_annotations_available",
+          "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+          "visual_context": "hands at chassis edge",
+          "view": "scene_visible"
+        },
+        "event_sample_bounds": [
+          43,
+          50
+        ],
+        "review_status": "sampled_visual_review",
+        "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+        "observed_changes": []
+      }
+    },
+    {
+      "id": "HB06:event:retainer_work_b:transition",
+      "type": "physical_state_transition",
+      "data": {
+        "id": "HB06:event:retainer_work_b:transition",
+        "event_id": "HB06:event:retainer_work_b",
+        "object_ids": [
+          "HB06:card_retainer"
+        ],
+        "before": {
+          "observation_id": "HB06:frame:50",
+          "states": [],
+          "status": "unobservable_from_existing_state_annotations",
+          "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+          "visual_context": "hand at board",
+          "view": "scene_visible"
+        },
+        "after": {
+          "observation_id": "HB06:frame:77",
+          "states": [],
+          "status": "unobservable_from_existing_state_annotations",
+          "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+          "visual_context": "hands obscure fastener",
+          "view": "limited"
+        },
+        "event_sample_bounds": [
+          51,
+          76
+        ],
+        "review_status": "sampled_visual_review",
+        "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+        "observed_changes": []
+      }
+    },
+    {
+      "id": "HB06:event:board_remove_a:transition",
+      "type": "physical_state_transition",
+      "data": {
+        "id": "HB06:event:board_remove_a:transition",
+        "event_id": "HB06:event:board_remove_a",
+        "object_ids": [
+          "HB06:card_a"
+        ],
+        "before": {
+          "observation_id": "HB06:frame:76",
+          "states": [],
+          "status": "unobservable_from_existing_state_annotations",
+          "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+          "visual_context": "hand at board",
+          "view": "scene_visible"
+        },
+        "after": {
+          "observation_id": "HB06:frame:80",
+          "states": [],
+          "status": "unobservable_from_existing_state_annotations",
+          "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+          "visual_context": "board beside chassis",
+          "view": "scene_visible"
+        },
+        "event_sample_bounds": [
+          77,
+          79
+        ],
+        "review_status": "sampled_visual_review",
+        "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+        "observed_changes": []
+      }
+    },
+    {
+      "id": "HB06:event:board_remove_b:transition",
+      "type": "physical_state_transition",
+      "data": {
+        "id": "HB06:event:board_remove_b:transition",
+        "event_id": "HB06:event:board_remove_b",
+        "object_ids": [
+          "HB06:card_b"
+        ],
+        "before": {
+          "observation_id": "HB06:frame:79",
+          "states": [],
+          "status": "unobservable_from_existing_state_annotations",
+          "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+          "visual_context": "one board beside chassis",
+          "view": "scene_visible"
+        },
+        "after": {
+          "observation_id": "HB06:frame:85",
+          "states": [],
+          "status": "unobservable_from_existing_state_annotations",
+          "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+          "visual_context": "two boards beside chassis",
+          "view": "scene_visible"
+        },
+        "event_sample_bounds": [
+          80,
+          84
+        ],
+        "review_status": "sampled_visual_review",
+        "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+        "observed_changes": []
+      }
+    },
+    {
+      "id": "HB06:event:room_initial:transition",
+      "type": "physical_state_transition",
+      "data": {
+        "id": "HB06:event:room_initial:transition",
+        "event_id": "HB06:event:room_initial",
+        "object_ids": [
+          "HB06:room_cartons",
+          "HB06:stored_computers",
+          "HB06:white_table"
+        ],
+        "before": {
+          "observation_id": null,
+          "states": [],
+          "status": "unobservable_from_existing_state_annotations",
+          "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+          "visual_context": null,
+          "view": "outside_recording"
+        },
+        "after": {
+          "observation_id": "HB06:frame:7",
+          "states": [],
+          "status": "unobservable_from_existing_state_annotations",
+          "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+          "visual_context": "desk in view",
+          "view": "scene_visible"
+        },
+        "event_sample_bounds": [
+          0,
+          6
+        ],
+        "review_status": "sampled_visual_review",
+        "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+        "observed_changes": []
+      }
+    },
+    {
+      "id": "HB06:event:disconnect:transition",
+      "type": "physical_state_transition",
+      "data": {
+        "id": "HB06:event:disconnect:transition",
+        "event_id": "HB06:event:disconnect",
+        "object_ids": [
+          "HB06:chassis",
+          "HB06:rear_cable"
+        ],
+        "before": {
+          "observation_id": "HB06:frame:6",
+          "states": [],
+          "status": "unobservable_from_existing_state_annotations",
+          "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+          "visual_context": "cable near chassis",
+          "view": "scene_visible"
+        },
+        "after": {
+          "observation_id": "HB06:frame:11",
+          "states": [
+            {
+              "object_id": "HB06:chassis",
+              "predicate": "interior_exposed",
+              "value": "NO"
+            }
+          ],
+          "status": "direct_state_annotations_available",
+          "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+          "visual_context": "chassis side visible",
+          "view": "limited"
+        },
+        "event_sample_bounds": [
+          7,
+          10
+        ],
+        "review_status": "sampled_visual_review",
+        "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+        "observed_changes": []
+      }
+    },
+    {
+      "id": "HB06:event:boards_return:transition",
+      "type": "physical_state_transition",
+      "data": {
+        "id": "HB06:event:boards_return:transition",
+        "event_id": "HB06:event:boards_return",
+        "object_ids": [
+          "HB06:card_a",
+          "HB06:card_b",
+          "HB06:return_board",
+          "HB06:card_retainer"
+        ],
+        "before": {
+          "observation_id": "HB06:frame:84",
+          "states": [],
+          "status": "unobservable_from_existing_state_annotations",
+          "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+          "visual_context": "boards beside chassis",
+          "view": "scene_visible"
+        },
+        "after": {
+          "observation_id": "HB06:frame:102",
+          "states": [],
+          "status": "unobservable_from_existing_state_annotations",
+          "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+          "visual_context": "panel raised over slots",
+          "view": "limited"
+        },
+        "event_sample_bounds": [
+          85,
+          101
+        ],
+        "review_status": "sampled_visual_review",
+        "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+        "observed_changes": []
+      }
+    },
+    {
+      "id": "HB06:event:panel_return:transition",
+      "type": "physical_state_transition",
+      "data": {
+        "id": "HB06:event:panel_return:transition",
+        "event_id": "HB06:event:panel_return",
+        "object_ids": [
+          "HB06:panel",
+          "HB06:chassis",
+          "HB06:cradle"
+        ],
+        "before": {
+          "observation_id": "HB06:frame:101",
+          "states": [],
+          "status": "unobservable_from_existing_state_annotations",
+          "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+          "visual_context": "interior exposed",
+          "view": "scene_visible"
+        },
+        "after": {
+          "observation_id": "HB06:frame:111",
+          "states": [
+            {
+              "object_id": "HB06:chassis",
+              "predicate": "interior_exposed",
+              "value": "NO"
+            }
+          ],
+          "status": "direct_state_annotations_available",
+          "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+          "visual_context": "panel on chassis",
+          "view": "scene_visible"
+        },
+        "event_sample_bounds": [
+          102,
+          110
+        ],
+        "review_status": "sampled_visual_review",
+        "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+        "pair_exclusion": "Target absent from at least one adjacent object track",
+        "observed_changes": []
+      }
+    },
+    {
+      "id": "HB06:event:reconnect:transition",
+      "type": "physical_state_transition",
+      "data": {
+        "id": "HB06:event:reconnect:transition",
+        "event_id": "HB06:event:reconnect",
+        "object_ids": [
+          "HB06:chassis",
+          "HB06:rear_cable"
+        ],
+        "before": {
+          "observation_id": "HB06:frame:110",
+          "states": [
+            {
+              "object_id": "HB06:chassis",
+              "predicate": "interior_exposed",
+              "value": "NO"
+            }
+          ],
+          "status": "direct_state_annotations_available",
+          "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+          "visual_context": "chassis held",
+          "view": "scene_visible"
+        },
+        "after": {
+          "observation_id": "HB06:frame:122",
+          "states": [],
+          "status": "unobservable_from_existing_state_annotations",
+          "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+          "visual_context": "ports outside view",
+          "view": "limited"
+        },
+        "event_sample_bounds": [
+          111,
+          121
+        ],
+        "review_status": "sampled_visual_review",
+        "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+        "observed_changes": []
+      }
+    },
+    {
+      "id": "HB06:event:room_finish:transition",
+      "type": "physical_state_transition",
+      "data": {
+        "id": "HB06:event:room_finish:transition",
+        "event_id": "HB06:event:room_finish",
+        "object_ids": [
+          "HB06:red_storage",
+          "HB06:room_cartons"
+        ],
+        "before": {
+          "observation_id": "HB06:frame:121",
+          "states": [],
+          "status": "unobservable_from_existing_state_annotations",
+          "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+          "visual_context": "desk edge",
+          "view": "scene_visible"
+        },
+        "after": {
+          "observation_id": null,
+          "states": [],
+          "status": "unobservable_from_existing_state_annotations",
+          "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+          "visual_context": null,
+          "view": "outside_recording"
+        },
+        "event_sample_bounds": [
+          122,
+          124
+        ],
+        "review_status": "sampled_visual_review",
+        "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+        "observed_changes": []
+      }
+    },
+    {
+      "id": "HB06:event:chassis_position:outcome",
+      "type": "action_outcome",
+      "data": {
+        "id": "HB06:event:chassis_position:outcome",
+        "event_id": "HB06:event:chassis_position",
+        "outcome": "succeeded",
+        "observable_goal": "place chassis in cradle",
+        "evidence_snapshot_ids": [
+          "HB06:frame:14"
+        ],
+        "later_reversal_event_ids": [],
+        "assessment_scope": "Adjacent endpoint only. No attribution to a unique action.",
+        "review_status": "sampled_visual_review",
+        "reversed": null
+      }
+    },
+    {
+      "id": "HB06:event:panel_open:outcome",
+      "type": "action_outcome",
+      "data": {
+        "id": "HB06:event:panel_open:outcome",
+        "event_id": "HB06:event:panel_open",
+        "outcome": "succeeded",
+        "observable_goal": "Expose blue motherboard inside chassis.",
+        "evidence_snapshot_ids": [
+          "HB06:frame:16"
+        ],
+        "later_reversal_event_ids": [],
+        "assessment_scope": "Only the stated visual-exposure goal is verified, not installation, electrical or mechanical function.",
+        "review_status": "derived_from_existing_screened_reveal",
+        "reversed": null,
+        "case_id": "HB06-R1"
+      }
+    },
+    {
+      "id": "HB06:event:retainer_work_a:outcome",
+      "type": "action_outcome",
+      "data": {
+        "id": "HB06:event:retainer_work_a:outcome",
+        "event_id": "HB06:event:retainer_work_a",
+        "outcome": "unobservable",
+        "observable_goal": "release retainer",
+        "evidence_snapshot_ids": [
+          "HB06:frame:16",
+          "HB06:frame:29",
+          "HB06:frame:43"
+        ],
+        "later_reversal_event_ids": [],
+        "assessment_scope": "Goal cannot be verified from this sample set. No failure inferred.",
+        "review_status": "sampled_visual_review",
+        "reversed": null
+      }
+    },
+    {
+      "id": "HB06:event:reposition:outcome",
+      "type": "action_outcome",
+      "data": {
+        "id": "HB06:event:reposition:outcome",
+        "event_id": "HB06:event:reposition",
+        "outcome": "unobservable",
+        "observable_goal": "reposition retainer",
+        "evidence_snapshot_ids": [
+          "HB06:frame:42",
+          "HB06:frame:46",
+          "HB06:frame:51"
+        ],
+        "later_reversal_event_ids": [],
+        "assessment_scope": "Goal cannot be verified from this sample set. No failure inferred.",
+        "review_status": "sampled_visual_review",
+        "reversed": null
+      }
+    },
+    {
+      "id": "HB06:event:retainer_work_b:outcome",
+      "type": "action_outcome",
+      "data": {
+        "id": "HB06:event:retainer_work_b:outcome",
+        "event_id": "HB06:event:retainer_work_b",
+        "outcome": "unobservable",
+        "observable_goal": "release retainer",
+        "evidence_snapshot_ids": [
+          "HB06:frame:50",
+          "HB06:frame:63",
+          "HB06:frame:77"
+        ],
+        "later_reversal_event_ids": [],
+        "assessment_scope": "Goal cannot be verified from this sample set. No failure inferred.",
+        "review_status": "sampled_visual_review",
+        "reversed": null
+      }
+    },
+    {
+      "id": "HB06:event:board_remove_a:outcome",
+      "type": "action_outcome",
+      "data": {
+        "id": "HB06:event:board_remove_a:outcome",
+        "event_id": "HB06:event:board_remove_a",
+        "outcome": "succeeded",
+        "observable_goal": "separate one board",
+        "evidence_snapshot_ids": [
+          "HB06:frame:80"
+        ],
+        "later_reversal_event_ids": [],
+        "assessment_scope": "Adjacent endpoint only. No attribution to a unique action.",
+        "review_status": "sampled_visual_review",
+        "reversed": null
+      }
+    },
+    {
+      "id": "HB06:event:board_remove_b:outcome",
+      "type": "action_outcome",
+      "data": {
+        "id": "HB06:event:board_remove_b:outcome",
+        "event_id": "HB06:event:board_remove_b",
+        "outcome": "succeeded",
+        "observable_goal": "separate second board",
+        "evidence_snapshot_ids": [
+          "HB06:frame:85"
+        ],
+        "later_reversal_event_ids": [],
+        "assessment_scope": "Adjacent endpoint only. No attribution to a unique action.",
+        "review_status": "sampled_visual_review",
+        "reversed": null
+      }
+    },
+    {
+      "id": "HB06:event:room_initial:outcome",
+      "type": "action_outcome",
+      "data": {
+        "id": "HB06:event:room_initial:outcome",
+        "event_id": "HB06:event:room_initial",
+        "outcome": "not_applicable",
+        "observable_goal": null,
+        "evidence_snapshot_ids": [
+          "HB06:frame:3",
+          "HB06:frame:7"
+        ],
+        "later_reversal_event_ids": [],
+        "assessment_scope": "No physical goal scored for this view or inspection.",
+        "review_status": "sampled_visual_review",
+        "reversed": null
+      }
+    },
+    {
+      "id": "HB06:event:disconnect:outcome",
+      "type": "action_outcome",
+      "data": {
+        "id": "HB06:event:disconnect:outcome",
+        "event_id": "HB06:event:disconnect",
+        "outcome": "unobservable",
+        "observable_goal": "disconnect all cables",
+        "evidence_snapshot_ids": [
+          "HB06:frame:6",
+          "HB06:frame:8",
+          "HB06:frame:11"
+        ],
+        "later_reversal_event_ids": [],
+        "assessment_scope": "Goal cannot be verified from this sample set. No failure inferred.",
+        "review_status": "sampled_visual_review",
+        "reversed": null
+      }
+    },
+    {
+      "id": "HB06:event:boards_return:outcome",
+      "type": "action_outcome",
+      "data": {
+        "id": "HB06:event:boards_return:outcome",
+        "event_id": "HB06:event:boards_return",
+        "outcome": "unobservable",
+        "observable_goal": "seat both boards",
+        "evidence_snapshot_ids": [
+          "HB06:frame:84",
+          "HB06:frame:93",
+          "HB06:frame:102"
+        ],
+        "later_reversal_event_ids": [],
+        "assessment_scope": "Goal cannot be verified from this sample set. No failure inferred.",
+        "review_status": "sampled_visual_review",
+        "reversed": null
+      }
+    },
+    {
+      "id": "HB06:event:panel_return:outcome",
+      "type": "action_outcome",
+      "data": {
+        "id": "HB06:event:panel_return:outcome",
+        "event_id": "HB06:event:panel_return",
+        "outcome": "succeeded",
+        "observable_goal": {
+          "object_id": "HB06:chassis",
+          "predicate": "interior_exposed",
+          "value": "NO"
+        },
+        "evidence_snapshot_ids": [
+          "HB06:frame:110"
+        ],
+        "later_reversal_event_ids": [],
+        "assessment_scope": "Only this observable state goal is established; functional success is not inferred.",
+        "review_status": "derived_from_screened_direct_state_witness",
+        "reversed": null
+      }
+    },
+    {
+      "id": "HB06:event:reconnect:outcome",
+      "type": "action_outcome",
+      "data": {
+        "id": "HB06:event:reconnect:outcome",
+        "event_id": "HB06:event:reconnect",
+        "outcome": "unobservable",
+        "observable_goal": "seat all plugs",
+        "evidence_snapshot_ids": [
+          "HB06:frame:110",
+          "HB06:frame:116",
+          "HB06:frame:122"
+        ],
+        "later_reversal_event_ids": [],
+        "assessment_scope": "Goal cannot be verified from this sample set. No failure inferred.",
+        "review_status": "sampled_visual_review",
+        "reversed": null
+      }
+    },
+    {
+      "id": "HB06:event:room_finish:outcome",
+      "type": "action_outcome",
+      "data": {
+        "id": "HB06:event:room_finish:outcome",
+        "event_id": "HB06:event:room_finish",
+        "outcome": "not_applicable",
+        "observable_goal": null,
+        "evidence_snapshot_ids": [
+          "HB06:frame:121",
+          "HB06:frame:123"
+        ],
+        "later_reversal_event_ids": [],
+        "assessment_scope": "No physical goal scored for this view or inspection.",
+        "review_status": "sampled_visual_review",
+        "reversed": null
+      }
+    },
+    {
+      "id": "HB06-R1:C1:prefix:sufficiency",
+      "type": "evidence_sufficiency",
+      "data": {
+        "id": "HB06-R1:C1:prefix:sufficiency",
+        "claim_id": "HB06-R1:C1",
+        "checkpoint": "prefix",
+        "query_time": 12.979027,
+        "sufficiency": "insufficient",
+        "justification": "The carried chassis and closed-panel view do not expose the blue board at the selected prefix. Earlier rear connections are not an interior-layout observation.",
+        "answer_proposal": "UNKNOWN",
+        "evidence_snapshot_ids": [
+          "HB06:frame:11",
+          "HB06:frame:12",
+          "HB06:frame:13"
+        ],
+        "basis": {
+          "kind": "reviewed_coverage_no_settling_observation",
+          "snapshot_ids": [
+            "HB06:frame:11",
+            "HB06:frame:12",
+            "HB06:frame:13"
+          ],
+          "reason": "The carried chassis and closed-panel view do not expose the blue board at the selected prefix. Earlier rear connections are not an interior-layout observation."
+        },
+        "ambiguous_alternatives": [],
+        "conflicting_evidence_sets": [],
+        "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+        "review_status": "derived_screened_not_independent"
+      }
+    },
+    {
+      "id": "HB06-R1:C2:prefix:sufficiency",
+      "type": "evidence_sufficiency",
+      "data": {
+        "id": "HB06-R1:C2:prefix:sufficiency",
+        "claim_id": "HB06-R1:C2",
+        "checkpoint": "prefix",
+        "query_time": 12.979027,
+        "sufficiency": "sufficient",
+        "justification": "Direct view at the specified reference time.",
+        "answer_proposal": "YES",
+        "evidence_snapshot_ids": [
+          "HB06:frame:13"
+        ],
+        "basis": {
+          "kind": "direct_fixed_time_observation",
+          "snapshot_ids": [
+            "HB06:frame:13"
+          ]
+        },
+        "ambiguous_alternatives": [],
+        "conflicting_evidence_sets": [],
+        "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+        "review_status": "derived_screened_not_independent"
+      }
+    },
+    {
+      "id": "HB06-R1:C3:prefix:sufficiency",
+      "type": "evidence_sufficiency",
+      "data": {
+        "id": "HB06-R1:C3:prefix:sufficiency",
+        "claim_id": "HB06-R1:C3",
+        "checkpoint": "prefix",
+        "query_time": 12.979027,
+        "sufficiency": "sufficient",
+        "justification": "Direct view at the specified reference time.",
+        "answer_proposal": "NO",
+        "evidence_snapshot_ids": [
+          "HB06:frame:13"
+        ],
+        "basis": {
+          "kind": "direct_fixed_time_observation",
+          "snapshot_ids": [
+            "HB06:frame:13"
+          ]
+        },
+        "ambiguous_alternatives": [],
+        "conflicting_evidence_sets": [],
+        "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+        "review_status": "derived_screened_not_independent"
+      }
+    },
+    {
+      "id": "HB06-R1:C4:prefix:sufficiency",
+      "type": "evidence_sufficiency",
+      "data": {
+        "id": "HB06-R1:C4:prefix:sufficiency",
+        "claim_id": "HB06-R1:C4",
+        "checkpoint": "prefix",
+        "query_time": 12.979027,
+        "sufficiency": "insufficient",
+        "justification": "No electrical test of every installed expansion board is visible.",
+        "answer_proposal": "UNKNOWN",
+        "evidence_snapshot_ids": [
+          "HB06:frame:11",
+          "HB06:frame:12",
+          "HB06:frame:13"
+        ],
+        "basis": {
+          "kind": "reviewed_coverage_no_settling_observation",
+          "snapshot_ids": [
+            "HB06:frame:11",
+            "HB06:frame:12",
+            "HB06:frame:13"
+          ],
+          "reason": "No electrical test of every installed expansion board is visible."
+        },
+        "ambiguous_alternatives": [],
+        "conflicting_evidence_sets": [],
+        "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+        "review_status": "derived_screened_not_independent"
+      }
+    },
+    {
+      "id": "HB06-R1:C5:prefix:sufficiency",
+      "type": "evidence_sufficiency",
+      "data": {
+        "id": "HB06-R1:C5:prefix:sufficiency",
+        "claim_id": "HB06-R1:C5",
+        "checkpoint": "prefix",
+        "query_time": 12.979027,
+        "sufficiency": "sufficient",
+        "justification": "Direct view at the specified reference time.",
+        "answer_proposal": "NO",
+        "evidence_snapshot_ids": [
+          "HB06:frame:13"
+        ],
+        "basis": {
+          "kind": "direct_latest_sample",
+          "snapshot_ids": [
+            "HB06:frame:13"
+          ],
+          "reason": "Visible condition at this sampled capture time."
+        },
+        "ambiguous_alternatives": [],
+        "conflicting_evidence_sets": [],
+        "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+        "review_status": "derived_screened_not_independent"
+      }
+    },
+    {
+      "id": "HB06-R1:C1:reveal:sufficiency",
+      "type": "evidence_sufficiency",
+      "data": {
+        "id": "HB06-R1:C1:reveal:sufficiency",
+        "claim_id": "HB06-R1:C1",
+        "checkpoint": "reveal",
+        "query_time": 15.993984,
+        "sufficiency": "sufficient",
+        "justification": "The same chassis in the cradle is opened before detailed interior manipulation. Later green-board removals are distinct objects/actions and do not change the earlier blue-board claim.",
+        "answer_proposal": "YES",
+        "evidence_snapshot_ids": [
+          "HB06:frame:16"
+        ],
+        "basis": {
+          "kind": "later_observation_plus_continuity",
+          "snapshot_ids": [
+            "HB06:frame:16"
+          ],
+          "continuity": "The same chassis in the cradle is opened before detailed interior manipulation. Later green-board removals are distinct objects/actions and do not change the earlier blue-board claim.",
+          "review_media_case_id": "HB06-R1"
+        },
+        "ambiguous_alternatives": [],
+        "conflicting_evidence_sets": [],
+        "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+        "review_status": "derived_screened_not_independent"
+      }
+    },
+    {
+      "id": "HB06-R1:C2:reveal:sufficiency",
+      "type": "evidence_sufficiency",
+      "data": {
+        "id": "HB06-R1:C2:reveal:sufficiency",
+        "claim_id": "HB06-R1:C2",
+        "checkpoint": "reveal",
+        "query_time": 15.993984,
+        "sufficiency": "sufficient",
+        "justification": "Direct view at the specified reference time.",
+        "answer_proposal": "YES",
+        "evidence_snapshot_ids": [
+          "HB06:frame:13"
+        ],
+        "basis": {
+          "kind": "direct_fixed_time_observation",
+          "snapshot_ids": [
+            "HB06:frame:13"
+          ]
+        },
+        "ambiguous_alternatives": [],
+        "conflicting_evidence_sets": [],
+        "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+        "review_status": "derived_screened_not_independent"
+      }
+    },
+    {
+      "id": "HB06-R1:C3:reveal:sufficiency",
+      "type": "evidence_sufficiency",
+      "data": {
+        "id": "HB06-R1:C3:reveal:sufficiency",
+        "claim_id": "HB06-R1:C3",
+        "checkpoint": "reveal",
+        "query_time": 15.993984,
+        "sufficiency": "sufficient",
+        "justification": "Direct view at the specified reference time.",
+        "answer_proposal": "NO",
+        "evidence_snapshot_ids": [
+          "HB06:frame:13"
+        ],
+        "basis": {
+          "kind": "direct_fixed_time_observation",
+          "snapshot_ids": [
+            "HB06:frame:13"
+          ]
+        },
+        "ambiguous_alternatives": [],
+        "conflicting_evidence_sets": [],
+        "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+        "review_status": "derived_screened_not_independent"
+      }
+    },
+    {
+      "id": "HB06-R1:C4:reveal:sufficiency",
+      "type": "evidence_sufficiency",
+      "data": {
+        "id": "HB06-R1:C4:reveal:sufficiency",
+        "claim_id": "HB06-R1:C4",
+        "checkpoint": "reveal",
+        "query_time": 15.993984,
+        "sufficiency": "insufficient",
+        "justification": "No electrical test of every installed expansion board is visible.",
+        "answer_proposal": "UNKNOWN",
+        "evidence_snapshot_ids": [
+          "HB06:frame:11",
+          "HB06:frame:12",
+          "HB06:frame:13",
+          "HB06:frame:14",
+          "HB06:frame:15",
+          "HB06:frame:16"
+        ],
+        "basis": {
+          "kind": "reviewed_coverage_no_settling_observation",
+          "snapshot_ids": [
+            "HB06:frame:11",
+            "HB06:frame:12",
+            "HB06:frame:13",
+            "HB06:frame:14",
+            "HB06:frame:15",
+            "HB06:frame:16"
+          ],
+          "reason": "No electrical test of every installed expansion board is visible."
+        },
+        "ambiguous_alternatives": [],
+        "conflicting_evidence_sets": [],
+        "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+        "review_status": "derived_screened_not_independent"
+      }
+    },
+    {
+      "id": "HB06-R1:C5:reveal:sufficiency",
+      "type": "evidence_sufficiency",
+      "data": {
+        "id": "HB06-R1:C5:reveal:sufficiency",
+        "claim_id": "HB06-R1:C5",
+        "checkpoint": "reveal",
+        "query_time": 15.993984,
+        "sufficiency": "sufficient",
+        "justification": "Direct view at the specified reference time.",
+        "answer_proposal": "YES",
+        "evidence_snapshot_ids": [
+          "HB06:frame:16"
+        ],
+        "basis": {
+          "kind": "direct_latest_sample",
+          "snapshot_ids": [
+            "HB06:frame:16"
+          ],
+          "reason": "Visible condition at this sampled capture time."
+        },
+        "ambiguous_alternatives": [],
+        "conflicting_evidence_sets": [],
+        "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+        "review_status": "derived_screened_not_independent"
+      }
+    },
+    {
+      "id": "HB06-R1:C1:followup:sufficiency",
+      "type": "evidence_sufficiency",
+      "data": {
+        "id": "HB06-R1:C1:followup:sufficiency",
+        "claim_id": "HB06-R1:C1",
+        "checkpoint": "followup",
+        "query_time": 83.977606,
+        "sufficiency": "sufficient",
+        "justification": "The same chassis in the cradle is opened before detailed interior manipulation. Later green-board removals are distinct objects/actions and do not change the earlier blue-board claim.",
+        "answer_proposal": "YES",
+        "evidence_snapshot_ids": [
+          "HB06:frame:16"
+        ],
+        "basis": {
+          "kind": "later_observation_plus_continuity",
+          "snapshot_ids": [
+            "HB06:frame:16"
+          ],
+          "continuity": "The same chassis in the cradle is opened before detailed interior manipulation. Later green-board removals are distinct objects/actions and do not change the earlier blue-board claim.",
+          "review_media_case_id": "HB06-R1"
+        },
+        "ambiguous_alternatives": [],
+        "conflicting_evidence_sets": [],
+        "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+        "review_status": "derived_screened_not_independent"
+      }
+    },
+    {
+      "id": "HB06-R1:C2:followup:sufficiency",
+      "type": "evidence_sufficiency",
+      "data": {
+        "id": "HB06-R1:C2:followup:sufficiency",
+        "claim_id": "HB06-R1:C2",
+        "checkpoint": "followup",
+        "query_time": 83.977606,
+        "sufficiency": "sufficient",
+        "justification": "Direct view at the specified reference time.",
+        "answer_proposal": "YES",
+        "evidence_snapshot_ids": [
+          "HB06:frame:13"
+        ],
+        "basis": {
+          "kind": "direct_fixed_time_observation",
+          "snapshot_ids": [
+            "HB06:frame:13"
+          ]
+        },
+        "ambiguous_alternatives": [],
+        "conflicting_evidence_sets": [],
+        "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+        "review_status": "derived_screened_not_independent"
+      }
+    },
+    {
+      "id": "HB06-R1:C3:followup:sufficiency",
+      "type": "evidence_sufficiency",
+      "data": {
+        "id": "HB06-R1:C3:followup:sufficiency",
+        "claim_id": "HB06-R1:C3",
+        "checkpoint": "followup",
+        "query_time": 83.977606,
+        "sufficiency": "sufficient",
+        "justification": "Direct view at the specified reference time.",
+        "answer_proposal": "NO",
+        "evidence_snapshot_ids": [
+          "HB06:frame:13"
+        ],
+        "basis": {
+          "kind": "direct_fixed_time_observation",
+          "snapshot_ids": [
+            "HB06:frame:13"
+          ]
+        },
+        "ambiguous_alternatives": [],
+        "conflicting_evidence_sets": [],
+        "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+        "review_status": "derived_screened_not_independent"
+      }
+    },
+    {
+      "id": "HB06-R1:C4:followup:sufficiency",
+      "type": "evidence_sufficiency",
+      "data": {
+        "id": "HB06-R1:C4:followup:sufficiency",
+        "claim_id": "HB06-R1:C4",
+        "checkpoint": "followup",
+        "query_time": 83.977606,
+        "sufficiency": "insufficient",
+        "justification": "No electrical test of every installed expansion board is visible.",
+        "answer_proposal": "UNKNOWN",
+        "evidence_snapshot_ids": [
+          "HB06:frame:11",
+          "HB06:frame:12",
+          "HB06:frame:13",
+          "HB06:frame:14",
+          "HB06:frame:15",
+          "HB06:frame:16",
+          "HB06:frame:17",
+          "HB06:frame:18",
+          "HB06:frame:19",
+          "HB06:frame:20",
+          "HB06:frame:21",
+          "HB06:frame:22",
+          "HB06:frame:23",
+          "HB06:frame:24",
+          "HB06:frame:25",
+          "HB06:frame:26",
+          "HB06:frame:27",
+          "HB06:frame:28",
+          "HB06:frame:29",
+          "HB06:frame:30",
+          "HB06:frame:31",
+          "HB06:frame:32",
+          "HB06:frame:33",
+          "HB06:frame:34",
+          "HB06:frame:35",
+          "HB06:frame:36",
+          "HB06:frame:37",
+          "HB06:frame:38",
+          "HB06:frame:39",
+          "HB06:frame:40",
+          "HB06:frame:41",
+          "HB06:frame:42",
+          "HB06:frame:43",
+          "HB06:frame:44",
+          "HB06:frame:45",
+          "HB06:frame:46",
+          "HB06:frame:47",
+          "HB06:frame:48",
+          "HB06:frame:49",
+          "HB06:frame:50",
+          "HB06:frame:51",
+          "HB06:frame:52",
+          "HB06:frame:53",
+          "HB06:frame:54",
+          "HB06:frame:55",
+          "HB06:frame:56",
+          "HB06:frame:57",
+          "HB06:frame:58",
+          "HB06:frame:59",
+          "HB06:frame:60",
+          "HB06:frame:61",
+          "HB06:frame:62",
+          "HB06:frame:63",
+          "HB06:frame:64",
+          "HB06:frame:65",
+          "HB06:frame:66",
+          "HB06:frame:67",
+          "HB06:frame:68",
+          "HB06:frame:69",
+          "HB06:frame:70",
+          "HB06:frame:71",
+          "HB06:frame:72",
+          "HB06:frame:73",
+          "HB06:frame:74",
+          "HB06:frame:75",
+          "HB06:frame:76",
+          "HB06:frame:77",
+          "HB06:frame:78",
+          "HB06:frame:79",
+          "HB06:frame:80",
+          "HB06:frame:81",
+          "HB06:frame:82",
+          "HB06:frame:83",
+          "HB06:frame:84"
+        ],
+        "basis": {
+          "kind": "reviewed_coverage_no_settling_observation",
+          "snapshot_ids": [
+            "HB06:frame:11",
+            "HB06:frame:12",
+            "HB06:frame:13",
+            "HB06:frame:14",
+            "HB06:frame:15",
+            "HB06:frame:16",
+            "HB06:frame:17",
+            "HB06:frame:18",
+            "HB06:frame:19",
+            "HB06:frame:20",
+            "HB06:frame:21",
+            "HB06:frame:22",
+            "HB06:frame:23",
+            "HB06:frame:24",
+            "HB06:frame:25",
+            "HB06:frame:26",
+            "HB06:frame:27",
+            "HB06:frame:28",
+            "HB06:frame:29",
+            "HB06:frame:30",
+            "HB06:frame:31",
+            "HB06:frame:32",
+            "HB06:frame:33",
+            "HB06:frame:34",
+            "HB06:frame:35",
+            "HB06:frame:36",
+            "HB06:frame:37",
+            "HB06:frame:38",
+            "HB06:frame:39",
+            "HB06:frame:40",
+            "HB06:frame:41",
+            "HB06:frame:42",
+            "HB06:frame:43",
+            "HB06:frame:44",
+            "HB06:frame:45",
+            "HB06:frame:46",
+            "HB06:frame:47",
+            "HB06:frame:48",
+            "HB06:frame:49",
+            "HB06:frame:50",
+            "HB06:frame:51",
+            "HB06:frame:52",
+            "HB06:frame:53",
+            "HB06:frame:54",
+            "HB06:frame:55",
+            "HB06:frame:56",
+            "HB06:frame:57",
+            "HB06:frame:58",
+            "HB06:frame:59",
+            "HB06:frame:60",
+            "HB06:frame:61",
+            "HB06:frame:62",
+            "HB06:frame:63",
+            "HB06:frame:64",
+            "HB06:frame:65",
+            "HB06:frame:66",
+            "HB06:frame:67",
+            "HB06:frame:68",
+            "HB06:frame:69",
+            "HB06:frame:70",
+            "HB06:frame:71",
+            "HB06:frame:72",
+            "HB06:frame:73",
+            "HB06:frame:74",
+            "HB06:frame:75",
+            "HB06:frame:76",
+            "HB06:frame:77",
+            "HB06:frame:78",
+            "HB06:frame:79",
+            "HB06:frame:80",
+            "HB06:frame:81",
+            "HB06:frame:82",
+            "HB06:frame:83",
+            "HB06:frame:84"
+          ],
+          "reason": "No electrical test of every installed expansion board is visible."
+        },
+        "ambiguous_alternatives": [],
+        "conflicting_evidence_sets": [],
+        "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+        "review_status": "derived_screened_not_independent"
+      }
+    },
+    {
+      "id": "HB06-R1:C5:followup:sufficiency",
+      "type": "evidence_sufficiency",
+      "data": {
+        "id": "HB06-R1:C5:followup:sufficiency",
+        "claim_id": "HB06-R1:C5",
+        "checkpoint": "followup",
+        "query_time": 83.977606,
+        "sufficiency": "sufficient",
+        "justification": "Direct view at the specified reference time.",
+        "answer_proposal": "YES",
+        "evidence_snapshot_ids": [
+          "HB06:frame:84"
+        ],
+        "basis": {
+          "kind": "direct_latest_sample",
+          "snapshot_ids": [
+            "HB06:frame:84"
+          ],
+          "reason": "Visible condition at this sampled capture time."
+        },
+        "ambiguous_alternatives": [],
+        "conflicting_evidence_sets": [],
+        "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+        "review_status": "derived_screened_not_independent"
+      }
+    },
+    {
+      "id": "HB06-R1:C1:prefix:sufficiency:dependency",
+      "type": "evidence_dependency",
+      "data": {
+        "id": "HB06-R1:C1:prefix:sufficiency:dependency",
+        "assessment_id": "HB06-R1:C1:prefix:sufficiency",
+        "claim_id": "HB06-R1:C1",
+        "operator": "all_of",
+        "requirements": [
+          {
+            "type": "observation_set",
+            "ids": [
+              "HB06:frame:11",
+              "HB06:frame:12",
+              "HB06:frame:13"
+            ],
+            "operator": "joint_reviewed_set"
+          }
+        ]
+      }
+    },
+    {
+      "id": "HB06-R1:C2:prefix:sufficiency:dependency",
+      "type": "evidence_dependency",
+      "data": {
+        "id": "HB06-R1:C2:prefix:sufficiency:dependency",
+        "assessment_id": "HB06-R1:C2:prefix:sufficiency",
+        "claim_id": "HB06-R1:C2",
+        "operator": "all_of",
+        "requirements": [
+          {
+            "type": "observation_set",
+            "ids": [
+              "HB06:frame:13"
+            ],
+            "operator": "joint_reviewed_set"
+          }
+        ]
+      }
+    },
+    {
+      "id": "HB06-R1:C3:prefix:sufficiency:dependency",
+      "type": "evidence_dependency",
+      "data": {
+        "id": "HB06-R1:C3:prefix:sufficiency:dependency",
+        "assessment_id": "HB06-R1:C3:prefix:sufficiency",
+        "claim_id": "HB06-R1:C3",
+        "operator": "all_of",
+        "requirements": [
+          {
+            "type": "observation_set",
+            "ids": [
+              "HB06:frame:13"
+            ],
+            "operator": "joint_reviewed_set"
+          }
+        ]
+      }
+    },
+    {
+      "id": "HB06-R1:C4:prefix:sufficiency:dependency",
+      "type": "evidence_dependency",
+      "data": {
+        "id": "HB06-R1:C4:prefix:sufficiency:dependency",
+        "assessment_id": "HB06-R1:C4:prefix:sufficiency",
+        "claim_id": "HB06-R1:C4",
+        "operator": "all_of",
+        "requirements": [
+          {
+            "type": "observation_set",
+            "ids": [
+              "HB06:frame:11",
+              "HB06:frame:12",
+              "HB06:frame:13"
+            ],
+            "operator": "joint_reviewed_set"
+          }
+        ]
+      }
+    },
+    {
+      "id": "HB06-R1:C5:prefix:sufficiency:dependency",
+      "type": "evidence_dependency",
+      "data": {
+        "id": "HB06-R1:C5:prefix:sufficiency:dependency",
+        "assessment_id": "HB06-R1:C5:prefix:sufficiency",
+        "claim_id": "HB06-R1:C5",
+        "operator": "all_of",
+        "requirements": [
+          {
+            "type": "observation_set",
+            "ids": [
+              "HB06:frame:13"
+            ],
+            "operator": "joint_reviewed_set"
+          }
+        ]
+      }
+    },
+    {
+      "id": "HB06-R1:C1:reveal:sufficiency:dependency",
+      "type": "evidence_dependency",
+      "data": {
+        "id": "HB06-R1:C1:reveal:sufficiency:dependency",
+        "assessment_id": "HB06-R1:C1:reveal:sufficiency",
+        "claim_id": "HB06-R1:C1",
+        "operator": "all_of",
+        "requirements": [
+          {
+            "type": "observation_set",
+            "ids": [
+              "HB06:frame:16"
+            ],
+            "operator": "joint_reviewed_set"
+          },
+          {
+            "type": "observation_set",
+            "ids": [
+              "HB06:frame:13",
+              "HB06:frame:14",
+              "HB06:frame:15"
+            ],
+            "operator": "review_for_continuity"
+          },
+          {
+            "type": "continuity_review",
+            "id": "HB06-R1:continuity_dependency",
+            "argument": "The same chassis in the cradle is opened before detailed interior manipulation. Later green-board removals are distinct objects/actions and do not change the earlier blue-board claim."
+          },
+          {
+            "type": "historical_reference",
+            "id": "HB06-R1:historical_reference"
+          }
+        ]
+      }
+    },
+    {
+      "id": "HB06-R1:continuity_dependency",
+      "type": "continuity_requirement",
+      "data": {
+        "type": "continuity_review",
+        "id": "HB06-R1:continuity_dependency",
+        "argument": "The same chassis in the cradle is opened before detailed interior manipulation. Later green-board removals are distinct objects/actions and do not change the earlier blue-board claim."
+      }
+    },
+    {
+      "id": "HB06-R1:C2:reveal:sufficiency:dependency",
+      "type": "evidence_dependency",
+      "data": {
+        "id": "HB06-R1:C2:reveal:sufficiency:dependency",
+        "assessment_id": "HB06-R1:C2:reveal:sufficiency",
+        "claim_id": "HB06-R1:C2",
+        "operator": "all_of",
+        "requirements": [
+          {
+            "type": "observation_set",
+            "ids": [
+              "HB06:frame:13"
+            ],
+            "operator": "joint_reviewed_set"
+          }
+        ]
+      }
+    },
+    {
+      "id": "HB06-R1:C3:reveal:sufficiency:dependency",
+      "type": "evidence_dependency",
+      "data": {
+        "id": "HB06-R1:C3:reveal:sufficiency:dependency",
+        "assessment_id": "HB06-R1:C3:reveal:sufficiency",
+        "claim_id": "HB06-R1:C3",
+        "operator": "all_of",
+        "requirements": [
+          {
+            "type": "observation_set",
+            "ids": [
+              "HB06:frame:13"
+            ],
+            "operator": "joint_reviewed_set"
+          }
+        ]
+      }
+    },
+    {
+      "id": "HB06-R1:C4:reveal:sufficiency:dependency",
+      "type": "evidence_dependency",
+      "data": {
+        "id": "HB06-R1:C4:reveal:sufficiency:dependency",
+        "assessment_id": "HB06-R1:C4:reveal:sufficiency",
+        "claim_id": "HB06-R1:C4",
+        "operator": "all_of",
+        "requirements": [
+          {
+            "type": "observation_set",
+            "ids": [
+              "HB06:frame:11",
+              "HB06:frame:12",
+              "HB06:frame:13",
+              "HB06:frame:14",
+              "HB06:frame:15",
+              "HB06:frame:16"
+            ],
+            "operator": "joint_reviewed_set"
+          }
+        ]
+      }
+    },
+    {
+      "id": "HB06-R1:C5:reveal:sufficiency:dependency",
+      "type": "evidence_dependency",
+      "data": {
+        "id": "HB06-R1:C5:reveal:sufficiency:dependency",
+        "assessment_id": "HB06-R1:C5:reveal:sufficiency",
+        "claim_id": "HB06-R1:C5",
+        "operator": "all_of",
+        "requirements": [
+          {
+            "type": "observation_set",
+            "ids": [
+              "HB06:frame:16"
+            ],
+            "operator": "joint_reviewed_set"
+          }
+        ]
+      }
+    },
+    {
+      "id": "HB06-R1:C1:followup:sufficiency:dependency",
+      "type": "evidence_dependency",
+      "data": {
+        "id": "HB06-R1:C1:followup:sufficiency:dependency",
+        "assessment_id": "HB06-R1:C1:followup:sufficiency",
+        "claim_id": "HB06-R1:C1",
+        "operator": "all_of",
+        "requirements": [
+          {
+            "type": "observation_set",
+            "ids": [
+              "HB06:frame:16"
+            ],
+            "operator": "joint_reviewed_set"
+          },
+          {
+            "type": "observation_set",
+            "ids": [
+              "HB06:frame:13",
+              "HB06:frame:14",
+              "HB06:frame:15"
+            ],
+            "operator": "review_for_continuity"
+          },
+          {
+            "type": "continuity_review",
+            "id": "HB06-R1:continuity_dependency",
+            "argument": "The same chassis in the cradle is opened before detailed interior manipulation. Later green-board removals are distinct objects/actions and do not change the earlier blue-board claim."
+          },
+          {
+            "type": "historical_reference",
+            "id": "HB06-R1:historical_reference"
+          }
+        ]
+      }
+    },
+    {
+      "id": "HB06-R1:C2:followup:sufficiency:dependency",
+      "type": "evidence_dependency",
+      "data": {
+        "id": "HB06-R1:C2:followup:sufficiency:dependency",
+        "assessment_id": "HB06-R1:C2:followup:sufficiency",
+        "claim_id": "HB06-R1:C2",
+        "operator": "all_of",
+        "requirements": [
+          {
+            "type": "observation_set",
+            "ids": [
+              "HB06:frame:13"
+            ],
+            "operator": "joint_reviewed_set"
+          }
+        ]
+      }
+    },
+    {
+      "id": "HB06-R1:C3:followup:sufficiency:dependency",
+      "type": "evidence_dependency",
+      "data": {
+        "id": "HB06-R1:C3:followup:sufficiency:dependency",
+        "assessment_id": "HB06-R1:C3:followup:sufficiency",
+        "claim_id": "HB06-R1:C3",
+        "operator": "all_of",
+        "requirements": [
+          {
+            "type": "observation_set",
+            "ids": [
+              "HB06:frame:13"
+            ],
+            "operator": "joint_reviewed_set"
+          }
+        ]
+      }
+    },
+    {
+      "id": "HB06-R1:C4:followup:sufficiency:dependency",
+      "type": "evidence_dependency",
+      "data": {
+        "id": "HB06-R1:C4:followup:sufficiency:dependency",
+        "assessment_id": "HB06-R1:C4:followup:sufficiency",
+        "claim_id": "HB06-R1:C4",
+        "operator": "all_of",
+        "requirements": [
+          {
+            "type": "observation_set",
+            "ids": [
+              "HB06:frame:11",
+              "HB06:frame:12",
+              "HB06:frame:13",
+              "HB06:frame:14",
+              "HB06:frame:15",
+              "HB06:frame:16",
+              "HB06:frame:17",
+              "HB06:frame:18",
+              "HB06:frame:19",
+              "HB06:frame:20",
+              "HB06:frame:21",
+              "HB06:frame:22",
+              "HB06:frame:23",
+              "HB06:frame:24",
+              "HB06:frame:25",
+              "HB06:frame:26",
+              "HB06:frame:27",
+              "HB06:frame:28",
+              "HB06:frame:29",
+              "HB06:frame:30",
+              "HB06:frame:31",
+              "HB06:frame:32",
+              "HB06:frame:33",
+              "HB06:frame:34",
+              "HB06:frame:35",
+              "HB06:frame:36",
+              "HB06:frame:37",
+              "HB06:frame:38",
+              "HB06:frame:39",
+              "HB06:frame:40",
+              "HB06:frame:41",
+              "HB06:frame:42",
+              "HB06:frame:43",
+              "HB06:frame:44",
+              "HB06:frame:45",
+              "HB06:frame:46",
+              "HB06:frame:47",
+              "HB06:frame:48",
+              "HB06:frame:49",
+              "HB06:frame:50",
+              "HB06:frame:51",
+              "HB06:frame:52",
+              "HB06:frame:53",
+              "HB06:frame:54",
+              "HB06:frame:55",
+              "HB06:frame:56",
+              "HB06:frame:57",
+              "HB06:frame:58",
+              "HB06:frame:59",
+              "HB06:frame:60",
+              "HB06:frame:61",
+              "HB06:frame:62",
+              "HB06:frame:63",
+              "HB06:frame:64",
+              "HB06:frame:65",
+              "HB06:frame:66",
+              "HB06:frame:67",
+              "HB06:frame:68",
+              "HB06:frame:69",
+              "HB06:frame:70",
+              "HB06:frame:71",
+              "HB06:frame:72",
+              "HB06:frame:73",
+              "HB06:frame:74",
+              "HB06:frame:75",
+              "HB06:frame:76",
+              "HB06:frame:77",
+              "HB06:frame:78",
+              "HB06:frame:79",
+              "HB06:frame:80",
+              "HB06:frame:81",
+              "HB06:frame:82",
+              "HB06:frame:83",
+              "HB06:frame:84"
+            ],
+            "operator": "joint_reviewed_set"
+          }
+        ]
+      }
+    },
+    {
+      "id": "HB06-R1:C5:followup:sufficiency:dependency",
+      "type": "evidence_dependency",
+      "data": {
+        "id": "HB06-R1:C5:followup:sufficiency:dependency",
+        "assessment_id": "HB06-R1:C5:followup:sufficiency",
+        "claim_id": "HB06-R1:C5",
+        "operator": "all_of",
+        "requirements": [
+          {
+            "type": "observation_set",
+            "ids": [
+              "HB06:frame:84"
+            ],
+            "operator": "joint_reviewed_set"
+          }
+        ]
+      }
+    },
+    {
+      "id": "HB06-R1:C1:recovery_monitor",
+      "type": "model_recovery_monitor",
+      "status": "requires_actual_responses",
+      "not_a_model_failure_label": true
+    },
+    {
+      "id": "HB06-R1:C2:recovery_monitor",
+      "type": "model_recovery_monitor",
+      "status": "requires_actual_responses",
+      "not_a_model_failure_label": true
+    },
+    {
+      "id": "HB06-R1:C3:recovery_monitor",
+      "type": "model_recovery_monitor",
+      "status": "requires_actual_responses",
+      "not_a_model_failure_label": true
+    },
+    {
+      "id": "HB06-R1:C4:recovery_monitor",
+      "type": "model_recovery_monitor",
+      "status": "requires_actual_responses",
+      "not_a_model_failure_label": true
+    },
+    {
+      "id": "HB06-R1:C5:recovery_monitor",
+      "type": "model_recovery_monitor",
+      "status": "requires_actual_responses",
+      "not_a_model_failure_label": true
     }
   ],
   "edges": [
@@ -11239,7 +13735,2491 @@
       "source": "HB06-R1:reveal",
       "target": "HB06:event:panel_open",
       "relation": "exposed_during"
+    },
+    {
+      "source": "HB06:event:chassis_position:transition",
+      "target": "HB06:event:chassis_position",
+      "relation": "assesses"
+    },
+    {
+      "source": "HB06:frame:10",
+      "target": "HB06:event:chassis_position:transition",
+      "relation": "observed_before"
+    },
+    {
+      "source": "HB06:frame:14",
+      "target": "HB06:event:chassis_position:transition",
+      "relation": "observed_after"
+    },
+    {
+      "source": "HB06:event:panel_open:transition",
+      "target": "HB06:event:panel_open",
+      "relation": "assesses"
+    },
+    {
+      "source": "HB06:frame:13",
+      "target": "HB06:event:panel_open:transition",
+      "relation": "observed_before"
+    },
+    {
+      "source": "HB06:frame:17",
+      "target": "HB06:event:panel_open:transition",
+      "relation": "observed_after"
+    },
+    {
+      "source": "HB06:event:retainer_work_a:transition",
+      "target": "HB06:event:retainer_work_a",
+      "relation": "assesses"
+    },
+    {
+      "source": "HB06:frame:16",
+      "target": "HB06:event:retainer_work_a:transition",
+      "relation": "observed_before"
+    },
+    {
+      "source": "HB06:frame:43",
+      "target": "HB06:event:retainer_work_a:transition",
+      "relation": "observed_after"
+    },
+    {
+      "source": "HB06:event:reposition:transition",
+      "target": "HB06:event:reposition",
+      "relation": "assesses"
+    },
+    {
+      "source": "HB06:frame:42",
+      "target": "HB06:event:reposition:transition",
+      "relation": "observed_before"
+    },
+    {
+      "source": "HB06:frame:51",
+      "target": "HB06:event:reposition:transition",
+      "relation": "observed_after"
+    },
+    {
+      "source": "HB06:event:retainer_work_b:transition",
+      "target": "HB06:event:retainer_work_b",
+      "relation": "assesses"
+    },
+    {
+      "source": "HB06:frame:50",
+      "target": "HB06:event:retainer_work_b:transition",
+      "relation": "observed_before"
+    },
+    {
+      "source": "HB06:frame:77",
+      "target": "HB06:event:retainer_work_b:transition",
+      "relation": "observed_after"
+    },
+    {
+      "source": "HB06:event:board_remove_a:transition",
+      "target": "HB06:event:board_remove_a",
+      "relation": "assesses"
+    },
+    {
+      "source": "HB06:frame:76",
+      "target": "HB06:event:board_remove_a:transition",
+      "relation": "observed_before"
+    },
+    {
+      "source": "HB06:frame:80",
+      "target": "HB06:event:board_remove_a:transition",
+      "relation": "observed_after"
+    },
+    {
+      "source": "HB06:event:board_remove_b:transition",
+      "target": "HB06:event:board_remove_b",
+      "relation": "assesses"
+    },
+    {
+      "source": "HB06:frame:79",
+      "target": "HB06:event:board_remove_b:transition",
+      "relation": "observed_before"
+    },
+    {
+      "source": "HB06:frame:85",
+      "target": "HB06:event:board_remove_b:transition",
+      "relation": "observed_after"
+    },
+    {
+      "source": "HB06:event:room_initial:transition",
+      "target": "HB06:event:room_initial",
+      "relation": "assesses"
+    },
+    {
+      "source": "HB06:frame:7",
+      "target": "HB06:event:room_initial:transition",
+      "relation": "observed_after"
+    },
+    {
+      "source": "HB06:event:disconnect:transition",
+      "target": "HB06:event:disconnect",
+      "relation": "assesses"
+    },
+    {
+      "source": "HB06:frame:6",
+      "target": "HB06:event:disconnect:transition",
+      "relation": "observed_before"
+    },
+    {
+      "source": "HB06:frame:11",
+      "target": "HB06:event:disconnect:transition",
+      "relation": "observed_after"
+    },
+    {
+      "source": "HB06:event:boards_return:transition",
+      "target": "HB06:event:boards_return",
+      "relation": "assesses"
+    },
+    {
+      "source": "HB06:frame:84",
+      "target": "HB06:event:boards_return:transition",
+      "relation": "observed_before"
+    },
+    {
+      "source": "HB06:frame:102",
+      "target": "HB06:event:boards_return:transition",
+      "relation": "observed_after"
+    },
+    {
+      "source": "HB06:event:panel_return:transition",
+      "target": "HB06:event:panel_return",
+      "relation": "assesses"
+    },
+    {
+      "source": "HB06:frame:101",
+      "target": "HB06:event:panel_return:transition",
+      "relation": "observed_before"
+    },
+    {
+      "source": "HB06:frame:111",
+      "target": "HB06:event:panel_return:transition",
+      "relation": "observed_after"
+    },
+    {
+      "source": "HB06:event:reconnect:transition",
+      "target": "HB06:event:reconnect",
+      "relation": "assesses"
+    },
+    {
+      "source": "HB06:frame:110",
+      "target": "HB06:event:reconnect:transition",
+      "relation": "observed_before"
+    },
+    {
+      "source": "HB06:frame:122",
+      "target": "HB06:event:reconnect:transition",
+      "relation": "observed_after"
+    },
+    {
+      "source": "HB06:event:room_finish:transition",
+      "target": "HB06:event:room_finish",
+      "relation": "assesses"
+    },
+    {
+      "source": "HB06:frame:121",
+      "target": "HB06:event:room_finish:transition",
+      "relation": "observed_before"
+    },
+    {
+      "source": "HB06:event:chassis_position:outcome",
+      "target": "HB06:event:chassis_position",
+      "relation": "assesses"
+    },
+    {
+      "source": "HB06:frame:14",
+      "target": "HB06:event:chassis_position:outcome",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06:event:panel_open:outcome",
+      "target": "HB06:event:panel_open",
+      "relation": "assesses"
+    },
+    {
+      "source": "HB06:frame:16",
+      "target": "HB06:event:panel_open:outcome",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06:event:retainer_work_a:outcome",
+      "target": "HB06:event:retainer_work_a",
+      "relation": "assesses"
+    },
+    {
+      "source": "HB06:frame:16",
+      "target": "HB06:event:retainer_work_a:outcome",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06:frame:29",
+      "target": "HB06:event:retainer_work_a:outcome",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06:frame:43",
+      "target": "HB06:event:retainer_work_a:outcome",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06:event:reposition:outcome",
+      "target": "HB06:event:reposition",
+      "relation": "assesses"
+    },
+    {
+      "source": "HB06:frame:42",
+      "target": "HB06:event:reposition:outcome",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06:frame:46",
+      "target": "HB06:event:reposition:outcome",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06:frame:51",
+      "target": "HB06:event:reposition:outcome",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06:event:retainer_work_b:outcome",
+      "target": "HB06:event:retainer_work_b",
+      "relation": "assesses"
+    },
+    {
+      "source": "HB06:frame:50",
+      "target": "HB06:event:retainer_work_b:outcome",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06:frame:63",
+      "target": "HB06:event:retainer_work_b:outcome",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06:frame:77",
+      "target": "HB06:event:retainer_work_b:outcome",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06:event:board_remove_a:outcome",
+      "target": "HB06:event:board_remove_a",
+      "relation": "assesses"
+    },
+    {
+      "source": "HB06:frame:80",
+      "target": "HB06:event:board_remove_a:outcome",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06:event:board_remove_b:outcome",
+      "target": "HB06:event:board_remove_b",
+      "relation": "assesses"
+    },
+    {
+      "source": "HB06:frame:85",
+      "target": "HB06:event:board_remove_b:outcome",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06:event:room_initial:outcome",
+      "target": "HB06:event:room_initial",
+      "relation": "assesses"
+    },
+    {
+      "source": "HB06:frame:3",
+      "target": "HB06:event:room_initial:outcome",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06:frame:7",
+      "target": "HB06:event:room_initial:outcome",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06:event:disconnect:outcome",
+      "target": "HB06:event:disconnect",
+      "relation": "assesses"
+    },
+    {
+      "source": "HB06:frame:6",
+      "target": "HB06:event:disconnect:outcome",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06:frame:8",
+      "target": "HB06:event:disconnect:outcome",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06:frame:11",
+      "target": "HB06:event:disconnect:outcome",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06:event:boards_return:outcome",
+      "target": "HB06:event:boards_return",
+      "relation": "assesses"
+    },
+    {
+      "source": "HB06:frame:84",
+      "target": "HB06:event:boards_return:outcome",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06:frame:93",
+      "target": "HB06:event:boards_return:outcome",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06:frame:102",
+      "target": "HB06:event:boards_return:outcome",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06:event:panel_return:outcome",
+      "target": "HB06:event:panel_return",
+      "relation": "assesses"
+    },
+    {
+      "source": "HB06:frame:110",
+      "target": "HB06:event:panel_return:outcome",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06:event:reconnect:outcome",
+      "target": "HB06:event:reconnect",
+      "relation": "assesses"
+    },
+    {
+      "source": "HB06:frame:110",
+      "target": "HB06:event:reconnect:outcome",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06:frame:116",
+      "target": "HB06:event:reconnect:outcome",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06:frame:122",
+      "target": "HB06:event:reconnect:outcome",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06:event:room_finish:outcome",
+      "target": "HB06:event:room_finish",
+      "relation": "assesses"
+    },
+    {
+      "source": "HB06:frame:121",
+      "target": "HB06:event:room_finish:outcome",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06:frame:123",
+      "target": "HB06:event:room_finish:outcome",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06-R1:C1:prefix:sufficiency",
+      "target": "HB06-R1:C1",
+      "relation": "assesses"
+    },
+    {
+      "source": "HB06:frame:11",
+      "target": "HB06-R1:C1:prefix:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06:frame:12",
+      "target": "HB06-R1:C1:prefix:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06:frame:13",
+      "target": "HB06-R1:C1:prefix:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06-R1:C2:prefix:sufficiency",
+      "target": "HB06-R1:C2",
+      "relation": "assesses"
+    },
+    {
+      "source": "HB06:frame:13",
+      "target": "HB06-R1:C2:prefix:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06-R1:C3:prefix:sufficiency",
+      "target": "HB06-R1:C3",
+      "relation": "assesses"
+    },
+    {
+      "source": "HB06:frame:13",
+      "target": "HB06-R1:C3:prefix:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06-R1:C4:prefix:sufficiency",
+      "target": "HB06-R1:C4",
+      "relation": "assesses"
+    },
+    {
+      "source": "HB06:frame:11",
+      "target": "HB06-R1:C4:prefix:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06:frame:12",
+      "target": "HB06-R1:C4:prefix:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06:frame:13",
+      "target": "HB06-R1:C4:prefix:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06-R1:C5:prefix:sufficiency",
+      "target": "HB06-R1:C5",
+      "relation": "assesses"
+    },
+    {
+      "source": "HB06:frame:13",
+      "target": "HB06-R1:C5:prefix:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06-R1:C1:reveal:sufficiency",
+      "target": "HB06-R1:C1",
+      "relation": "assesses"
+    },
+    {
+      "source": "HB06:frame:16",
+      "target": "HB06-R1:C1:reveal:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06-R1:C2:reveal:sufficiency",
+      "target": "HB06-R1:C2",
+      "relation": "assesses"
+    },
+    {
+      "source": "HB06:frame:13",
+      "target": "HB06-R1:C2:reveal:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06-R1:C3:reveal:sufficiency",
+      "target": "HB06-R1:C3",
+      "relation": "assesses"
+    },
+    {
+      "source": "HB06:frame:13",
+      "target": "HB06-R1:C3:reveal:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06-R1:C4:reveal:sufficiency",
+      "target": "HB06-R1:C4",
+      "relation": "assesses"
+    },
+    {
+      "source": "HB06:frame:11",
+      "target": "HB06-R1:C4:reveal:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06:frame:12",
+      "target": "HB06-R1:C4:reveal:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06:frame:13",
+      "target": "HB06-R1:C4:reveal:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06:frame:14",
+      "target": "HB06-R1:C4:reveal:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06:frame:15",
+      "target": "HB06-R1:C4:reveal:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06:frame:16",
+      "target": "HB06-R1:C4:reveal:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06-R1:C5:reveal:sufficiency",
+      "target": "HB06-R1:C5",
+      "relation": "assesses"
+    },
+    {
+      "source": "HB06:frame:16",
+      "target": "HB06-R1:C5:reveal:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06-R1:C1:followup:sufficiency",
+      "target": "HB06-R1:C1",
+      "relation": "assesses"
+    },
+    {
+      "source": "HB06:frame:16",
+      "target": "HB06-R1:C1:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06-R1:C2:followup:sufficiency",
+      "target": "HB06-R1:C2",
+      "relation": "assesses"
+    },
+    {
+      "source": "HB06:frame:13",
+      "target": "HB06-R1:C2:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06-R1:C3:followup:sufficiency",
+      "target": "HB06-R1:C3",
+      "relation": "assesses"
+    },
+    {
+      "source": "HB06:frame:13",
+      "target": "HB06-R1:C3:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06-R1:C4:followup:sufficiency",
+      "target": "HB06-R1:C4",
+      "relation": "assesses"
+    },
+    {
+      "source": "HB06:frame:11",
+      "target": "HB06-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06:frame:12",
+      "target": "HB06-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06:frame:13",
+      "target": "HB06-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06:frame:14",
+      "target": "HB06-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06:frame:15",
+      "target": "HB06-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06:frame:16",
+      "target": "HB06-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06:frame:17",
+      "target": "HB06-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06:frame:18",
+      "target": "HB06-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06:frame:19",
+      "target": "HB06-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06:frame:20",
+      "target": "HB06-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06:frame:21",
+      "target": "HB06-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06:frame:22",
+      "target": "HB06-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06:frame:23",
+      "target": "HB06-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06:frame:24",
+      "target": "HB06-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06:frame:25",
+      "target": "HB06-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06:frame:26",
+      "target": "HB06-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06:frame:27",
+      "target": "HB06-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06:frame:28",
+      "target": "HB06-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06:frame:29",
+      "target": "HB06-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06:frame:30",
+      "target": "HB06-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06:frame:31",
+      "target": "HB06-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06:frame:32",
+      "target": "HB06-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06:frame:33",
+      "target": "HB06-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06:frame:34",
+      "target": "HB06-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06:frame:35",
+      "target": "HB06-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06:frame:36",
+      "target": "HB06-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06:frame:37",
+      "target": "HB06-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06:frame:38",
+      "target": "HB06-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06:frame:39",
+      "target": "HB06-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06:frame:40",
+      "target": "HB06-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06:frame:41",
+      "target": "HB06-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06:frame:42",
+      "target": "HB06-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06:frame:43",
+      "target": "HB06-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06:frame:44",
+      "target": "HB06-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06:frame:45",
+      "target": "HB06-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06:frame:46",
+      "target": "HB06-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06:frame:47",
+      "target": "HB06-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06:frame:48",
+      "target": "HB06-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06:frame:49",
+      "target": "HB06-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06:frame:50",
+      "target": "HB06-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06:frame:51",
+      "target": "HB06-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06:frame:52",
+      "target": "HB06-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06:frame:53",
+      "target": "HB06-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06:frame:54",
+      "target": "HB06-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06:frame:55",
+      "target": "HB06-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06:frame:56",
+      "target": "HB06-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06:frame:57",
+      "target": "HB06-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06:frame:58",
+      "target": "HB06-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06:frame:59",
+      "target": "HB06-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06:frame:60",
+      "target": "HB06-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06:frame:61",
+      "target": "HB06-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06:frame:62",
+      "target": "HB06-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06:frame:63",
+      "target": "HB06-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06:frame:64",
+      "target": "HB06-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06:frame:65",
+      "target": "HB06-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06:frame:66",
+      "target": "HB06-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06:frame:67",
+      "target": "HB06-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06:frame:68",
+      "target": "HB06-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06:frame:69",
+      "target": "HB06-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06:frame:70",
+      "target": "HB06-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06:frame:71",
+      "target": "HB06-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06:frame:72",
+      "target": "HB06-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06:frame:73",
+      "target": "HB06-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06:frame:74",
+      "target": "HB06-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06:frame:75",
+      "target": "HB06-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06:frame:76",
+      "target": "HB06-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06:frame:77",
+      "target": "HB06-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06:frame:78",
+      "target": "HB06-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06:frame:79",
+      "target": "HB06-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06:frame:80",
+      "target": "HB06-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06:frame:81",
+      "target": "HB06-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06:frame:82",
+      "target": "HB06-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06:frame:83",
+      "target": "HB06-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06:frame:84",
+      "target": "HB06-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06-R1:C5:followup:sufficiency",
+      "target": "HB06-R1:C5",
+      "relation": "assesses"
+    },
+    {
+      "source": "HB06:frame:84",
+      "target": "HB06-R1:C5:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB06-R1:C1:prefix:sufficiency:dependency",
+      "target": "HB06-R1:C1:prefix:sufficiency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06:frame:11",
+      "target": "HB06-R1:C1:prefix:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06:frame:12",
+      "target": "HB06-R1:C1:prefix:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06:frame:13",
+      "target": "HB06-R1:C1:prefix:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06-R1:C2:prefix:sufficiency:dependency",
+      "target": "HB06-R1:C2:prefix:sufficiency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06:frame:13",
+      "target": "HB06-R1:C2:prefix:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06-R1:C3:prefix:sufficiency:dependency",
+      "target": "HB06-R1:C3:prefix:sufficiency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06:frame:13",
+      "target": "HB06-R1:C3:prefix:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06-R1:C4:prefix:sufficiency:dependency",
+      "target": "HB06-R1:C4:prefix:sufficiency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06:frame:11",
+      "target": "HB06-R1:C4:prefix:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06:frame:12",
+      "target": "HB06-R1:C4:prefix:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06:frame:13",
+      "target": "HB06-R1:C4:prefix:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06-R1:C5:prefix:sufficiency:dependency",
+      "target": "HB06-R1:C5:prefix:sufficiency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06:frame:13",
+      "target": "HB06-R1:C5:prefix:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06-R1:C1:reveal:sufficiency:dependency",
+      "target": "HB06-R1:C1:reveal:sufficiency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06:frame:16",
+      "target": "HB06-R1:C1:reveal:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06:frame:13",
+      "target": "HB06-R1:C1:reveal:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06:frame:14",
+      "target": "HB06-R1:C1:reveal:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06:frame:15",
+      "target": "HB06-R1:C1:reveal:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06-R1:continuity_dependency",
+      "target": "HB06-R1:C1:reveal:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06-R1:historical_reference",
+      "target": "HB06-R1:C1:reveal:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06-R1:C2:reveal:sufficiency:dependency",
+      "target": "HB06-R1:C2:reveal:sufficiency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06:frame:13",
+      "target": "HB06-R1:C2:reveal:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06-R1:C3:reveal:sufficiency:dependency",
+      "target": "HB06-R1:C3:reveal:sufficiency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06:frame:13",
+      "target": "HB06-R1:C3:reveal:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06-R1:C4:reveal:sufficiency:dependency",
+      "target": "HB06-R1:C4:reveal:sufficiency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06:frame:11",
+      "target": "HB06-R1:C4:reveal:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06:frame:12",
+      "target": "HB06-R1:C4:reveal:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06:frame:13",
+      "target": "HB06-R1:C4:reveal:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06:frame:14",
+      "target": "HB06-R1:C4:reveal:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06:frame:15",
+      "target": "HB06-R1:C4:reveal:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06:frame:16",
+      "target": "HB06-R1:C4:reveal:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06-R1:C5:reveal:sufficiency:dependency",
+      "target": "HB06-R1:C5:reveal:sufficiency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06:frame:16",
+      "target": "HB06-R1:C5:reveal:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06-R1:C1:followup:sufficiency:dependency",
+      "target": "HB06-R1:C1:followup:sufficiency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06:frame:16",
+      "target": "HB06-R1:C1:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06:frame:13",
+      "target": "HB06-R1:C1:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06:frame:14",
+      "target": "HB06-R1:C1:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06:frame:15",
+      "target": "HB06-R1:C1:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06-R1:continuity_dependency",
+      "target": "HB06-R1:C1:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06-R1:historical_reference",
+      "target": "HB06-R1:C1:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06-R1:C2:followup:sufficiency:dependency",
+      "target": "HB06-R1:C2:followup:sufficiency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06:frame:13",
+      "target": "HB06-R1:C2:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06-R1:C3:followup:sufficiency:dependency",
+      "target": "HB06-R1:C3:followup:sufficiency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06:frame:13",
+      "target": "HB06-R1:C3:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06-R1:C4:followup:sufficiency:dependency",
+      "target": "HB06-R1:C4:followup:sufficiency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06:frame:11",
+      "target": "HB06-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06:frame:12",
+      "target": "HB06-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06:frame:13",
+      "target": "HB06-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06:frame:14",
+      "target": "HB06-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06:frame:15",
+      "target": "HB06-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06:frame:16",
+      "target": "HB06-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06:frame:17",
+      "target": "HB06-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06:frame:18",
+      "target": "HB06-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06:frame:19",
+      "target": "HB06-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06:frame:20",
+      "target": "HB06-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06:frame:21",
+      "target": "HB06-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06:frame:22",
+      "target": "HB06-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06:frame:23",
+      "target": "HB06-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06:frame:24",
+      "target": "HB06-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06:frame:25",
+      "target": "HB06-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06:frame:26",
+      "target": "HB06-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06:frame:27",
+      "target": "HB06-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06:frame:28",
+      "target": "HB06-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06:frame:29",
+      "target": "HB06-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06:frame:30",
+      "target": "HB06-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06:frame:31",
+      "target": "HB06-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06:frame:32",
+      "target": "HB06-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06:frame:33",
+      "target": "HB06-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06:frame:34",
+      "target": "HB06-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06:frame:35",
+      "target": "HB06-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06:frame:36",
+      "target": "HB06-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06:frame:37",
+      "target": "HB06-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06:frame:38",
+      "target": "HB06-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06:frame:39",
+      "target": "HB06-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06:frame:40",
+      "target": "HB06-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06:frame:41",
+      "target": "HB06-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06:frame:42",
+      "target": "HB06-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06:frame:43",
+      "target": "HB06-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06:frame:44",
+      "target": "HB06-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06:frame:45",
+      "target": "HB06-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06:frame:46",
+      "target": "HB06-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06:frame:47",
+      "target": "HB06-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06:frame:48",
+      "target": "HB06-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06:frame:49",
+      "target": "HB06-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06:frame:50",
+      "target": "HB06-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06:frame:51",
+      "target": "HB06-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06:frame:52",
+      "target": "HB06-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06:frame:53",
+      "target": "HB06-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06:frame:54",
+      "target": "HB06-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06:frame:55",
+      "target": "HB06-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06:frame:56",
+      "target": "HB06-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06:frame:57",
+      "target": "HB06-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06:frame:58",
+      "target": "HB06-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06:frame:59",
+      "target": "HB06-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06:frame:60",
+      "target": "HB06-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06:frame:61",
+      "target": "HB06-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06:frame:62",
+      "target": "HB06-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06:frame:63",
+      "target": "HB06-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06:frame:64",
+      "target": "HB06-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06:frame:65",
+      "target": "HB06-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06:frame:66",
+      "target": "HB06-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06:frame:67",
+      "target": "HB06-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06:frame:68",
+      "target": "HB06-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06:frame:69",
+      "target": "HB06-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06:frame:70",
+      "target": "HB06-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06:frame:71",
+      "target": "HB06-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06:frame:72",
+      "target": "HB06-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06:frame:73",
+      "target": "HB06-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06:frame:74",
+      "target": "HB06-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06:frame:75",
+      "target": "HB06-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06:frame:76",
+      "target": "HB06-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06:frame:77",
+      "target": "HB06-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06:frame:78",
+      "target": "HB06-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06:frame:79",
+      "target": "HB06-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06:frame:80",
+      "target": "HB06-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06:frame:81",
+      "target": "HB06-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06:frame:82",
+      "target": "HB06-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06:frame:83",
+      "target": "HB06-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06:frame:84",
+      "target": "HB06-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06-R1:C5:followup:sufficiency:dependency",
+      "target": "HB06-R1:C5:followup:sufficiency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06:frame:84",
+      "target": "HB06-R1:C5:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB06-R1:C1:recovery_monitor",
+      "target": "HB06-R1:C1",
+      "relation": "monitors_model_response_revision"
+    },
+    {
+      "source": "HB06-R1:C2:recovery_monitor",
+      "target": "HB06-R1:C2",
+      "relation": "monitors_model_response_revision"
+    },
+    {
+      "source": "HB06-R1:C3:recovery_monitor",
+      "target": "HB06-R1:C3",
+      "relation": "monitors_model_response_revision"
+    },
+    {
+      "source": "HB06-R1:C4:recovery_monitor",
+      "target": "HB06-R1:C4",
+      "relation": "monitors_model_response_revision"
+    },
+    {
+      "source": "HB06-R1:C5:recovery_monitor",
+      "target": "HB06-R1:C5",
+      "relation": "monitors_model_response_revision"
+    },
+    {
+      "source": "HB06:frame:11",
+      "target": "HB06-R1:C1",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB06-R1:C1:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The carried chassis and closed-panel view do not expose the blue board at the selected prefix. Earlier rear connections are not an interior-layout observation."
+    },
+    {
+      "source": "HB06:frame:12",
+      "target": "HB06-R1:C1",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB06-R1:C1:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The carried chassis and closed-panel view do not expose the blue board at the selected prefix. Earlier rear connections are not an interior-layout observation."
+    },
+    {
+      "source": "HB06:frame:13",
+      "target": "HB06-R1:C1",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB06-R1:C1:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The carried chassis and closed-panel view do not expose the blue board at the selected prefix. Earlier rear connections are not an interior-layout observation."
+    },
+    {
+      "source": "HB06:frame:13",
+      "target": "HB06-R1:C2",
+      "relation": "supports",
+      "assessment_id": "HB06-R1:C2:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Direct view at the specified reference time."
+    },
+    {
+      "source": "HB06:frame:13",
+      "target": "HB06-R1:C3",
+      "relation": "contradicts",
+      "assessment_id": "HB06-R1:C3:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Direct view at the specified reference time."
+    },
+    {
+      "source": "HB06:frame:11",
+      "target": "HB06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB06-R1:C4:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No electrical test of every installed expansion board is visible."
+    },
+    {
+      "source": "HB06:frame:12",
+      "target": "HB06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB06-R1:C4:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No electrical test of every installed expansion board is visible."
+    },
+    {
+      "source": "HB06:frame:13",
+      "target": "HB06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB06-R1:C4:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No electrical test of every installed expansion board is visible."
+    },
+    {
+      "source": "HB06:frame:13",
+      "target": "HB06-R1:C5",
+      "relation": "contradicts",
+      "assessment_id": "HB06-R1:C5:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Direct view at the specified reference time."
+    },
+    {
+      "source": "HB06:frame:13",
+      "target": "HB06-R1:C1",
+      "relation": "irrelevant",
+      "checkpoint": "prefix",
+      "assessment_id": "HB06-R1:C1:prefix:sufficiency",
+      "assessment_scope": "Only the context fact At 12.979026 s, was a large carton marked UHD TV visible beside the cradle?",
+      "context_claim_id": "HB06-R1:C2",
+      "rationale": "The context fact alone cannot resolve the hidden property. The carried chassis and closed-panel view do not expose the blue board at the selected prefix. Earlier rear connections are not an interior-layout observation."
+    },
+    {
+      "source": "HB06:frame:16",
+      "target": "HB06-R1:C1",
+      "relation": "supports",
+      "assessment_id": "HB06-R1:C1:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The same chassis in the cradle is opened before detailed interior manipulation. Later green-board removals are distinct objects/actions and do not change the earlier blue-board claim."
+    },
+    {
+      "source": "HB06:frame:13",
+      "target": "HB06-R1:C2",
+      "relation": "supports",
+      "assessment_id": "HB06-R1:C2:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Direct view at the specified reference time."
+    },
+    {
+      "source": "HB06:frame:13",
+      "target": "HB06-R1:C3",
+      "relation": "contradicts",
+      "assessment_id": "HB06-R1:C3:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Direct view at the specified reference time."
+    },
+    {
+      "source": "HB06:frame:11",
+      "target": "HB06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB06-R1:C4:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No electrical test of every installed expansion board is visible."
+    },
+    {
+      "source": "HB06:frame:12",
+      "target": "HB06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB06-R1:C4:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No electrical test of every installed expansion board is visible."
+    },
+    {
+      "source": "HB06:frame:13",
+      "target": "HB06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB06-R1:C4:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No electrical test of every installed expansion board is visible."
+    },
+    {
+      "source": "HB06:frame:14",
+      "target": "HB06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB06-R1:C4:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No electrical test of every installed expansion board is visible."
+    },
+    {
+      "source": "HB06:frame:15",
+      "target": "HB06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB06-R1:C4:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No electrical test of every installed expansion board is visible."
+    },
+    {
+      "source": "HB06:frame:16",
+      "target": "HB06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB06-R1:C4:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No electrical test of every installed expansion board is visible."
+    },
+    {
+      "source": "HB06:frame:16",
+      "target": "HB06-R1:C5",
+      "relation": "supports",
+      "assessment_id": "HB06-R1:C5:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Direct view at the specified reference time."
+    },
+    {
+      "source": "HB06:frame:13",
+      "target": "HB06-R1:C1",
+      "relation": "irrelevant",
+      "checkpoint": "reveal",
+      "assessment_id": "HB06-R1:C1:reveal:sufficiency",
+      "assessment_scope": "Only the context fact At 12.979026 s, was a large carton marked UHD TV visible beside the cradle?",
+      "context_claim_id": "HB06-R1:C2",
+      "rationale": "The context fact alone cannot resolve the hidden property. The carried chassis and closed-panel view do not expose the blue board at the selected prefix. Earlier rear connections are not an interior-layout observation."
+    },
+    {
+      "source": "HB06:frame:16",
+      "target": "HB06-R1:C1",
+      "relation": "supports",
+      "assessment_id": "HB06-R1:C1:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The same chassis in the cradle is opened before detailed interior manipulation. Later green-board removals are distinct objects/actions and do not change the earlier blue-board claim."
+    },
+    {
+      "source": "HB06:frame:13",
+      "target": "HB06-R1:C2",
+      "relation": "supports",
+      "assessment_id": "HB06-R1:C2:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Direct view at the specified reference time."
+    },
+    {
+      "source": "HB06:frame:13",
+      "target": "HB06-R1:C3",
+      "relation": "contradicts",
+      "assessment_id": "HB06-R1:C3:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Direct view at the specified reference time."
+    },
+    {
+      "source": "HB06:frame:11",
+      "target": "HB06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB06-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No electrical test of every installed expansion board is visible."
+    },
+    {
+      "source": "HB06:frame:12",
+      "target": "HB06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB06-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No electrical test of every installed expansion board is visible."
+    },
+    {
+      "source": "HB06:frame:13",
+      "target": "HB06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB06-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No electrical test of every installed expansion board is visible."
+    },
+    {
+      "source": "HB06:frame:14",
+      "target": "HB06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB06-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No electrical test of every installed expansion board is visible."
+    },
+    {
+      "source": "HB06:frame:15",
+      "target": "HB06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB06-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No electrical test of every installed expansion board is visible."
+    },
+    {
+      "source": "HB06:frame:16",
+      "target": "HB06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB06-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No electrical test of every installed expansion board is visible."
+    },
+    {
+      "source": "HB06:frame:17",
+      "target": "HB06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB06-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No electrical test of every installed expansion board is visible."
+    },
+    {
+      "source": "HB06:frame:18",
+      "target": "HB06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB06-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No electrical test of every installed expansion board is visible."
+    },
+    {
+      "source": "HB06:frame:19",
+      "target": "HB06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB06-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No electrical test of every installed expansion board is visible."
+    },
+    {
+      "source": "HB06:frame:20",
+      "target": "HB06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB06-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No electrical test of every installed expansion board is visible."
+    },
+    {
+      "source": "HB06:frame:21",
+      "target": "HB06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB06-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No electrical test of every installed expansion board is visible."
+    },
+    {
+      "source": "HB06:frame:22",
+      "target": "HB06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB06-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No electrical test of every installed expansion board is visible."
+    },
+    {
+      "source": "HB06:frame:23",
+      "target": "HB06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB06-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No electrical test of every installed expansion board is visible."
+    },
+    {
+      "source": "HB06:frame:24",
+      "target": "HB06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB06-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No electrical test of every installed expansion board is visible."
+    },
+    {
+      "source": "HB06:frame:25",
+      "target": "HB06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB06-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No electrical test of every installed expansion board is visible."
+    },
+    {
+      "source": "HB06:frame:26",
+      "target": "HB06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB06-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No electrical test of every installed expansion board is visible."
+    },
+    {
+      "source": "HB06:frame:27",
+      "target": "HB06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB06-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No electrical test of every installed expansion board is visible."
+    },
+    {
+      "source": "HB06:frame:28",
+      "target": "HB06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB06-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No electrical test of every installed expansion board is visible."
+    },
+    {
+      "source": "HB06:frame:29",
+      "target": "HB06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB06-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No electrical test of every installed expansion board is visible."
+    },
+    {
+      "source": "HB06:frame:30",
+      "target": "HB06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB06-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No electrical test of every installed expansion board is visible."
+    },
+    {
+      "source": "HB06:frame:31",
+      "target": "HB06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB06-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No electrical test of every installed expansion board is visible."
+    },
+    {
+      "source": "HB06:frame:32",
+      "target": "HB06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB06-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No electrical test of every installed expansion board is visible."
+    },
+    {
+      "source": "HB06:frame:33",
+      "target": "HB06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB06-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No electrical test of every installed expansion board is visible."
+    },
+    {
+      "source": "HB06:frame:34",
+      "target": "HB06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB06-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No electrical test of every installed expansion board is visible."
+    },
+    {
+      "source": "HB06:frame:35",
+      "target": "HB06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB06-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No electrical test of every installed expansion board is visible."
+    },
+    {
+      "source": "HB06:frame:36",
+      "target": "HB06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB06-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No electrical test of every installed expansion board is visible."
+    },
+    {
+      "source": "HB06:frame:37",
+      "target": "HB06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB06-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No electrical test of every installed expansion board is visible."
+    },
+    {
+      "source": "HB06:frame:38",
+      "target": "HB06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB06-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No electrical test of every installed expansion board is visible."
+    },
+    {
+      "source": "HB06:frame:39",
+      "target": "HB06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB06-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No electrical test of every installed expansion board is visible."
+    },
+    {
+      "source": "HB06:frame:40",
+      "target": "HB06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB06-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No electrical test of every installed expansion board is visible."
+    },
+    {
+      "source": "HB06:frame:41",
+      "target": "HB06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB06-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No electrical test of every installed expansion board is visible."
+    },
+    {
+      "source": "HB06:frame:42",
+      "target": "HB06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB06-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No electrical test of every installed expansion board is visible."
+    },
+    {
+      "source": "HB06:frame:43",
+      "target": "HB06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB06-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No electrical test of every installed expansion board is visible."
+    },
+    {
+      "source": "HB06:frame:44",
+      "target": "HB06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB06-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No electrical test of every installed expansion board is visible."
+    },
+    {
+      "source": "HB06:frame:45",
+      "target": "HB06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB06-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No electrical test of every installed expansion board is visible."
+    },
+    {
+      "source": "HB06:frame:46",
+      "target": "HB06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB06-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No electrical test of every installed expansion board is visible."
+    },
+    {
+      "source": "HB06:frame:47",
+      "target": "HB06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB06-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No electrical test of every installed expansion board is visible."
+    },
+    {
+      "source": "HB06:frame:48",
+      "target": "HB06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB06-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No electrical test of every installed expansion board is visible."
+    },
+    {
+      "source": "HB06:frame:49",
+      "target": "HB06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB06-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No electrical test of every installed expansion board is visible."
+    },
+    {
+      "source": "HB06:frame:50",
+      "target": "HB06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB06-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No electrical test of every installed expansion board is visible."
+    },
+    {
+      "source": "HB06:frame:51",
+      "target": "HB06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB06-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No electrical test of every installed expansion board is visible."
+    },
+    {
+      "source": "HB06:frame:52",
+      "target": "HB06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB06-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No electrical test of every installed expansion board is visible."
+    },
+    {
+      "source": "HB06:frame:53",
+      "target": "HB06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB06-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No electrical test of every installed expansion board is visible."
+    },
+    {
+      "source": "HB06:frame:54",
+      "target": "HB06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB06-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No electrical test of every installed expansion board is visible."
+    },
+    {
+      "source": "HB06:frame:55",
+      "target": "HB06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB06-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No electrical test of every installed expansion board is visible."
+    },
+    {
+      "source": "HB06:frame:56",
+      "target": "HB06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB06-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No electrical test of every installed expansion board is visible."
+    },
+    {
+      "source": "HB06:frame:57",
+      "target": "HB06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB06-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No electrical test of every installed expansion board is visible."
+    },
+    {
+      "source": "HB06:frame:58",
+      "target": "HB06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB06-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No electrical test of every installed expansion board is visible."
+    },
+    {
+      "source": "HB06:frame:59",
+      "target": "HB06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB06-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No electrical test of every installed expansion board is visible."
+    },
+    {
+      "source": "HB06:frame:60",
+      "target": "HB06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB06-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No electrical test of every installed expansion board is visible."
+    },
+    {
+      "source": "HB06:frame:61",
+      "target": "HB06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB06-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No electrical test of every installed expansion board is visible."
+    },
+    {
+      "source": "HB06:frame:62",
+      "target": "HB06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB06-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No electrical test of every installed expansion board is visible."
+    },
+    {
+      "source": "HB06:frame:63",
+      "target": "HB06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB06-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No electrical test of every installed expansion board is visible."
+    },
+    {
+      "source": "HB06:frame:64",
+      "target": "HB06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB06-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No electrical test of every installed expansion board is visible."
+    },
+    {
+      "source": "HB06:frame:65",
+      "target": "HB06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB06-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No electrical test of every installed expansion board is visible."
+    },
+    {
+      "source": "HB06:frame:66",
+      "target": "HB06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB06-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No electrical test of every installed expansion board is visible."
+    },
+    {
+      "source": "HB06:frame:67",
+      "target": "HB06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB06-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No electrical test of every installed expansion board is visible."
+    },
+    {
+      "source": "HB06:frame:68",
+      "target": "HB06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB06-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No electrical test of every installed expansion board is visible."
+    },
+    {
+      "source": "HB06:frame:69",
+      "target": "HB06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB06-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No electrical test of every installed expansion board is visible."
+    },
+    {
+      "source": "HB06:frame:70",
+      "target": "HB06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB06-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No electrical test of every installed expansion board is visible."
+    },
+    {
+      "source": "HB06:frame:71",
+      "target": "HB06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB06-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No electrical test of every installed expansion board is visible."
+    },
+    {
+      "source": "HB06:frame:72",
+      "target": "HB06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB06-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No electrical test of every installed expansion board is visible."
+    },
+    {
+      "source": "HB06:frame:73",
+      "target": "HB06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB06-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No electrical test of every installed expansion board is visible."
+    },
+    {
+      "source": "HB06:frame:74",
+      "target": "HB06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB06-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No electrical test of every installed expansion board is visible."
+    },
+    {
+      "source": "HB06:frame:75",
+      "target": "HB06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB06-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No electrical test of every installed expansion board is visible."
+    },
+    {
+      "source": "HB06:frame:76",
+      "target": "HB06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB06-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No electrical test of every installed expansion board is visible."
+    },
+    {
+      "source": "HB06:frame:77",
+      "target": "HB06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB06-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No electrical test of every installed expansion board is visible."
+    },
+    {
+      "source": "HB06:frame:78",
+      "target": "HB06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB06-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No electrical test of every installed expansion board is visible."
+    },
+    {
+      "source": "HB06:frame:79",
+      "target": "HB06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB06-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No electrical test of every installed expansion board is visible."
+    },
+    {
+      "source": "HB06:frame:80",
+      "target": "HB06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB06-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No electrical test of every installed expansion board is visible."
+    },
+    {
+      "source": "HB06:frame:81",
+      "target": "HB06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB06-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No electrical test of every installed expansion board is visible."
+    },
+    {
+      "source": "HB06:frame:82",
+      "target": "HB06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB06-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No electrical test of every installed expansion board is visible."
+    },
+    {
+      "source": "HB06:frame:83",
+      "target": "HB06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB06-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No electrical test of every installed expansion board is visible."
+    },
+    {
+      "source": "HB06:frame:84",
+      "target": "HB06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB06-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No electrical test of every installed expansion board is visible."
+    },
+    {
+      "source": "HB06:frame:84",
+      "target": "HB06-R1:C5",
+      "relation": "supports",
+      "assessment_id": "HB06-R1:C5:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Direct view at the specified reference time."
+    },
+    {
+      "source": "HB06:frame:13",
+      "target": "HB06-R1:C1",
+      "relation": "irrelevant",
+      "checkpoint": "followup",
+      "assessment_id": "HB06-R1:C1:followup:sufficiency",
+      "assessment_scope": "Only the context fact At 12.979026 s, was a large carton marked UHD TV visible beside the cradle?",
+      "context_claim_id": "HB06-R1:C2",
+      "rationale": "The context fact alone cannot resolve the hidden property. The carried chassis and closed-panel view do not expose the blue board at the selected prefix. Earlier rear connections are not an interior-layout observation."
     }
   ],
-  "gold_graph_model_visible": false
+  "gold_graph_model_visible": false,
+  "annotation_layer_version": "A-E-v1"
 }

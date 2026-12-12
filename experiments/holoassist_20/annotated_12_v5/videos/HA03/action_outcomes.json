@@ -1,0 +1,176 @@
+{
+  "outcomes": [
+    {
+      "id": "HA03:event:frame_fastening:outcome",
+      "event_id": "HA03:event:frame_fastening",
+      "outcome": "unobservable",
+      "observable_goal": "secure joint",
+      "evidence_snapshot_ids": [
+        "HA03:frame:73",
+        "HA03:frame:74",
+        "HA03:frame:76"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "Goal cannot be verified from this sample set. No failure inferred.",
+      "review_status": "sampled_visual_review",
+      "reversed": null
+    },
+    {
+      "id": "HA03:event:panel_turn:outcome",
+      "event_id": "HA03:event:panel_turn",
+      "outcome": "succeeded",
+      "observable_goal": "Expose opposite marked tabletop face.",
+      "evidence_snapshot_ids": [
+        "HA03:frame:79"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "Only the stated visual-exposure goal is verified, not installation, electrical or mechanical function.",
+      "review_status": "derived_from_existing_screened_reveal",
+      "reversed": null,
+      "case_id": "HA03-R1"
+    },
+    {
+      "id": "HA03:event:frame_handling:outcome",
+      "event_id": "HA03:event:frame_handling",
+      "outcome": "unobservable",
+      "observable_goal": "stabilize support",
+      "evidence_snapshot_ids": [
+        "HA03:frame:81",
+        "HA03:frame:83",
+        "HA03:frame:86"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "Goal cannot be verified from this sample set. No failure inferred.",
+      "review_status": "sampled_visual_review",
+      "reversed": null
+    },
+    {
+      "id": "HA03:event:initial_parts:outcome",
+      "event_id": "HA03:event:initial_parts",
+      "outcome": "not_applicable",
+      "observable_goal": null,
+      "evidence_snapshot_ids": [
+        "HA03:frame:1",
+        "HA03:frame:5",
+        "HA03:frame:10"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "No physical goal scored for this view or inspection.",
+      "review_status": "sampled_visual_review",
+      "reversed": null
+    },
+    {
+      "id": "HA03:event:top_lift_first:outcome",
+      "event_id": "HA03:event:top_lift_first",
+      "outcome": "succeeded",
+      "observable_goal": "move top aside",
+      "evidence_snapshot_ids": [
+        "HA03:frame:16"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "Adjacent endpoint only. No attribution to a unique action.",
+      "review_status": "sampled_visual_review",
+      "reversed": null
+    },
+    {
+      "id": "HA03:event:support_lift:outcome",
+      "event_id": "HA03:event:support_lift",
+      "outcome": "succeeded",
+      "observable_goal": "raise support",
+      "evidence_snapshot_ids": [
+        "HA03:frame:29"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "Adjacent endpoint only. No attribution to a unique action.",
+      "review_status": "sampled_visual_review",
+      "reversed": null
+    },
+    {
+      "id": "HA03:event:fasten_joint_a:outcome",
+      "event_id": "HA03:event:fasten_joint_a",
+      "outcome": "unobservable",
+      "observable_goal": "secure joint A",
+      "evidence_snapshot_ids": [
+        "HA03:frame:28",
+        "HA03:frame:35",
+        "HA03:frame:42"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "Goal cannot be verified from this sample set. No failure inferred.",
+      "review_status": "sampled_visual_review",
+      "reversed": null
+    },
+    {
+      "id": "HA03:event:fasten_joint_b:outcome",
+      "event_id": "HA03:event:fasten_joint_b",
+      "outcome": "unobservable",
+      "observable_goal": "secure joint B",
+      "evidence_snapshot_ids": [
+        "HA03:frame:42",
+        "HA03:frame:47",
+        "HA03:frame:53"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "Goal cannot be verified from this sample set. No failure inferred.",
+      "review_status": "sampled_visual_review",
+      "reversed": null
+    },
+    {
+      "id": "HA03:event:fasten_joint_c:outcome",
+      "event_id": "HA03:event:fasten_joint_c",
+      "outcome": "unobservable",
+      "observable_goal": "secure joint C",
+      "evidence_snapshot_ids": [
+        "HA03:frame:52",
+        "HA03:frame:63",
+        "HA03:frame:74"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "Goal cannot be verified from this sample set. No failure inferred.",
+      "review_status": "sampled_visual_review",
+      "reversed": null
+    },
+    {
+      "id": "HA03:event:fasten_after_turn:outcome",
+      "event_id": "HA03:event:fasten_after_turn",
+      "outcome": "unobservable",
+      "observable_goal": "secure remaining joint",
+      "evidence_snapshot_ids": [
+        "HA03:frame:85",
+        "HA03:frame:98",
+        "HA03:frame:112"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "Goal cannot be verified from this sample set. No failure inferred.",
+      "review_status": "sampled_visual_review",
+      "reversed": null
+    },
+    {
+      "id": "HA03:event:seat_top:outcome",
+      "event_id": "HA03:event:seat_top",
+      "outcome": "succeeded",
+      "observable_goal": "rest top on support",
+      "evidence_snapshot_ids": [
+        "HA03:frame:118"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "Adjacent endpoint only. No attribution to a unique action.",
+      "review_status": "sampled_visual_review",
+      "reversed": null
+    },
+    {
+      "id": "HA03:event:finished_table:outcome",
+      "event_id": "HA03:event:finished_table",
+      "outcome": "not_applicable",
+      "observable_goal": null,
+      "evidence_snapshot_ids": [
+        "HA03:frame:117",
+        "HA03:frame:119"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "No physical goal scored for this view or inspection.",
+      "review_status": "sampled_visual_review",
+      "reversed": null
+    }
+  ]
+}

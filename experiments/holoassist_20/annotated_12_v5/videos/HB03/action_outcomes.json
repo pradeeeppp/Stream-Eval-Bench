@@ -1,0 +1,175 @@
+{
+  "outcomes": [
+    {
+      "id": "HB03:event:camera_controls:outcome",
+      "event_id": "HB03:event:camera_controls",
+      "outcome": "succeeded",
+      "observable_goal": "turn underside into view",
+      "evidence_snapshot_ids": [
+        "HB03:frame:36"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "Adjacent endpoint only. No attribution to a unique action.",
+      "review_status": "sampled_visual_review",
+      "reversed": null
+    },
+    {
+      "id": "HB03:event:battery_extract:outcome",
+      "event_id": "HB03:event:battery_extract",
+      "outcome": "succeeded",
+      "observable_goal": "Show battery separate from camera.",
+      "evidence_snapshot_ids": [
+        "HB03:frame:39"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "Only the stated visual-exposure goal is verified, not installation, electrical or mechanical function.",
+      "review_status": "derived_from_existing_screened_reveal",
+      "reversed": null,
+      "case_id": "HB03-R1"
+    },
+    {
+      "id": "HB03:event:battery_return:outcome",
+      "event_id": "HB03:event:battery_return",
+      "outcome": "unobservable",
+      "observable_goal": "seat battery",
+      "evidence_snapshot_ids": [
+        "HB03:frame:39",
+        "HB03:frame:41",
+        "HB03:frame:43"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "Goal cannot be verified from this sample set. No failure inferred.",
+      "review_status": "sampled_visual_review",
+      "reversed": null
+    },
+    {
+      "id": "HB03:event:other_handling:outcome",
+      "event_id": "HB03:event:other_handling",
+      "outcome": "unobservable",
+      "observable_goal": "open side cover",
+      "evidence_snapshot_ids": [
+        "HB03:frame:42",
+        "HB03:frame:44",
+        "HB03:frame:47"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "Goal cannot be verified from this sample set. No failure inferred.",
+      "review_status": "sampled_visual_review",
+      "reversed": null
+    },
+    {
+      "id": "HB03:event:camera_initial:outcome",
+      "event_id": "HB03:event:camera_initial",
+      "outcome": "not_applicable",
+      "observable_goal": null,
+      "evidence_snapshot_ids": [
+        "HB03:frame:3",
+        "HB03:frame:7"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "No physical goal scored for this view or inspection.",
+      "review_status": "sampled_visual_review",
+      "reversed": null
+    },
+    {
+      "id": "HB03:event:lens_separate_return:outcome",
+      "event_id": "HB03:event:lens_separate_return",
+      "outcome": "succeeded",
+      "observable_goal": "finish with lens on body",
+      "evidence_snapshot_ids": [
+        "HB03:frame:12"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "Adjacent endpoint only. No attribution to a unique action.",
+      "review_status": "sampled_visual_review",
+      "reversed": null
+    },
+    {
+      "id": "HB03:event:lens_controls:outcome",
+      "event_id": "HB03:event:lens_controls",
+      "outcome": "unobservable",
+      "observable_goal": "change lens setting",
+      "evidence_snapshot_ids": [
+        "HB03:frame:11",
+        "HB03:frame:14",
+        "HB03:frame:18"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "Goal cannot be verified from this sample set. No failure inferred.",
+      "review_status": "sampled_visual_review",
+      "reversed": null
+    },
+    {
+      "id": "HB03:event:cap_separate_return:outcome",
+      "event_id": "HB03:event:cap_separate_return",
+      "outcome": "unobservable",
+      "observable_goal": "replace cap",
+      "evidence_snapshot_ids": [
+        "HB03:frame:17",
+        "HB03:frame:20",
+        "HB03:frame:24"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "Goal cannot be verified from this sample set. No failure inferred.",
+      "review_status": "sampled_visual_review",
+      "reversed": null
+    },
+    {
+      "id": "HB03:event:top_controls:outcome",
+      "event_id": "HB03:event:top_controls",
+      "outcome": "unobservable",
+      "observable_goal": "change setting",
+      "evidence_snapshot_ids": [
+        "HB03:frame:23",
+        "HB03:frame:26",
+        "HB03:frame:30"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "Goal cannot be verified from this sample set. No failure inferred.",
+      "review_status": "sampled_visual_review",
+      "reversed": null
+    },
+    {
+      "id": "HB03:event:card_separate_return:outcome",
+      "event_id": "HB03:event:card_separate_return",
+      "outcome": "unobservable",
+      "observable_goal": "seat card",
+      "evidence_snapshot_ids": [
+        "HB03:frame:46",
+        "HB03:frame:49",
+        "HB03:frame:53"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "Goal cannot be verified from this sample set. No failure inferred.",
+      "review_status": "sampled_visual_review",
+      "reversed": null
+    },
+    {
+      "id": "HB03:event:rear_display_finish:outcome",
+      "event_id": "HB03:event:rear_display_finish",
+      "outcome": "succeeded",
+      "observable_goal": "illuminate rear display",
+      "evidence_snapshot_ids": [
+        "HB03:frame:53"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "Intermediate visible milestone only.",
+      "review_status": "sampled_visual_review",
+      "reversed": null
+    },
+    {
+      "id": "HB03:event:wall_finish:outcome",
+      "event_id": "HB03:event:wall_finish",
+      "outcome": "not_applicable",
+      "observable_goal": null,
+      "evidence_snapshot_ids": [
+        "HB03:frame:54",
+        "HB03:frame:55"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "No physical goal scored for this view or inspection.",
+      "review_status": "sampled_visual_review",
+      "reversed": null
+    }
+  ]
+}

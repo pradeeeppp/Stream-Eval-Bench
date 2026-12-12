@@ -1,0 +1,218 @@
+{
+  "outcomes": [
+    {
+      "id": "HA06:event:bottom_release:outcome",
+      "event_id": "HA06:event:bottom_release",
+      "outcome": "unobservable",
+      "observable_goal": "expose battery",
+      "evidence_snapshot_ids": [
+        "HA06:frame:72",
+        "HA06:frame:74",
+        "HA06:frame:77"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "Goal cannot be verified from this sample set. No failure inferred.",
+      "review_status": "sampled_visual_review",
+      "reversed": null
+    },
+    {
+      "id": "HA06:event:partial_return:outcome",
+      "event_id": "HA06:event:partial_return",
+      "outcome": "unobservable",
+      "observable_goal": "seat battery",
+      "evidence_snapshot_ids": [
+        "HA06:frame:76",
+        "HA06:frame:77",
+        "HA06:frame:79"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "Goal cannot be verified from this sample set. No failure inferred.",
+      "review_status": "sampled_visual_review",
+      "reversed": null
+    },
+    {
+      "id": "HA06:event:battery_extract:outcome",
+      "event_id": "HA06:event:battery_extract",
+      "outcome": "succeeded",
+      "observable_goal": "Expose extracted white battery.",
+      "evidence_snapshot_ids": [
+        "HA06:frame:81"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "Only the stated visual-exposure goal is verified, not installation, electrical or mechanical function.",
+      "review_status": "derived_from_existing_screened_reveal",
+      "reversed": null,
+      "case_id": "HA06-R1"
+    },
+    {
+      "id": "HA06:event:battery_return:outcome",
+      "event_id": "HA06:event:battery_return",
+      "outcome": "unobservable",
+      "observable_goal": "seat battery",
+      "evidence_snapshot_ids": [
+        "HA06:frame:83",
+        "HA06:frame:86",
+        "HA06:frame:90"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "Goal cannot be verified from this sample set. No failure inferred.",
+      "review_status": "sampled_visual_review",
+      "reversed": null
+    },
+    {
+      "id": "HA06:event:rear_controls:outcome",
+      "event_id": "HA06:event:rear_controls",
+      "outcome": "unobservable",
+      "observable_goal": "change display setting",
+      "evidence_snapshot_ids": [
+        "HA06:frame:89",
+        "HA06:frame:92",
+        "HA06:frame:96"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "Goal cannot be verified from this sample set. No failure inferred.",
+      "review_status": "sampled_visual_review",
+      "reversed": null
+    },
+    {
+      "id": "HA06:event:desk_initial:outcome",
+      "event_id": "HA06:event:desk_initial",
+      "outcome": "not_applicable",
+      "observable_goal": null,
+      "evidence_snapshot_ids": [
+        "HA06:frame:9",
+        "HA06:frame:19"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "No physical goal scored for this view or inspection.",
+      "review_status": "sampled_visual_review",
+      "reversed": null
+    },
+    {
+      "id": "HA06:event:pickup_controls:outcome",
+      "event_id": "HA06:event:pickup_controls",
+      "outcome": "succeeded",
+      "observable_goal": "lift camera",
+      "evidence_snapshot_ids": [
+        "HA06:frame:35"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "Adjacent endpoint only. No attribution to a unique action.",
+      "review_status": "sampled_visual_review",
+      "reversed": null
+    },
+    {
+      "id": "HA06:event:lens_remove_return:outcome",
+      "event_id": "HA06:event:lens_remove_return",
+      "outcome": "succeeded",
+      "observable_goal": "finish with lens on body",
+      "evidence_snapshot_ids": [
+        "HA06:frame:41"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "Adjacent endpoint only. No attribution to a unique action.",
+      "review_status": "sampled_visual_review",
+      "reversed": null
+    },
+    {
+      "id": "HA06:event:cap_remove_return:outcome",
+      "event_id": "HA06:event:cap_remove_return",
+      "outcome": "unobservable",
+      "observable_goal": "replace cap",
+      "evidence_snapshot_ids": [
+        "HA06:frame:40",
+        "HA06:frame:48",
+        "HA06:frame:57"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "Goal cannot be verified from this sample set. No failure inferred.",
+      "review_status": "sampled_visual_review",
+      "reversed": null
+    },
+    {
+      "id": "HA06:event:rear_controls_early:outcome",
+      "event_id": "HA06:event:rear_controls_early",
+      "outcome": "unobservable",
+      "observable_goal": "change display setting",
+      "evidence_snapshot_ids": [
+        "HA06:frame:56",
+        "HA06:frame:62",
+        "HA06:frame:69"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "Goal cannot be verified from this sample set. No failure inferred.",
+      "review_status": "sampled_visual_review",
+      "reversed": null
+    },
+    {
+      "id": "HA06:event:rear_controls_late:outcome",
+      "event_id": "HA06:event:rear_controls_late",
+      "outcome": "unobservable",
+      "observable_goal": "change display setting",
+      "evidence_snapshot_ids": [
+        "HA06:frame:95",
+        "HA06:frame:97",
+        "HA06:frame:99"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "Goal cannot be verified from this sample set. No failure inferred.",
+      "review_status": "sampled_visual_review",
+      "reversed": null
+    },
+    {
+      "id": "HA06:event:card_access:outcome",
+      "event_id": "HA06:event:card_access",
+      "outcome": "succeeded",
+      "observable_goal": "expose card",
+      "evidence_snapshot_ids": [
+        "HA06:frame:105"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "Adjacent endpoint only. No attribution to a unique action.",
+      "review_status": "sampled_visual_review",
+      "reversed": null
+    },
+    {
+      "id": "HA06:event:card_extract_return:outcome",
+      "event_id": "HA06:event:card_extract_return",
+      "outcome": "succeeded",
+      "observable_goal": "close card cover",
+      "evidence_snapshot_ids": [
+        "HA06:frame:112"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "Adjacent endpoint only. No attribution to a unique action.",
+      "review_status": "sampled_visual_review",
+      "reversed": null
+    },
+    {
+      "id": "HA06:event:camera_return:outcome",
+      "event_id": "HA06:event:camera_return",
+      "outcome": "unobservable",
+      "observable_goal": "rest camera on desk",
+      "evidence_snapshot_ids": [
+        "HA06:frame:111",
+        "HA06:frame:113",
+        "HA06:frame:115"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "Goal cannot be verified from this sample set. No failure inferred.",
+      "review_status": "sampled_visual_review",
+      "reversed": null
+    },
+    {
+      "id": "HA06:event:wall_finish:outcome",
+      "event_id": "HA06:event:wall_finish",
+      "outcome": "not_applicable",
+      "observable_goal": null,
+      "evidence_snapshot_ids": [
+        "HA06:frame:114",
+        "HA06:frame:115"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "No physical goal scored for this view or inspection.",
+      "review_status": "sampled_visual_review",
+      "reversed": null
+    }
+  ]
+}

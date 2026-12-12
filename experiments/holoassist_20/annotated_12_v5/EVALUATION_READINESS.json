@@ -8,7 +8,7 @@
   "episode_graphs": 13,
   "protected_claims": 26,
   "requests": 91,
-  "unit_tests_passed": 19,
+  "unit_tests_passed": 32,
   "reproducible_build_check": "passed",
   "evaluation_dry_run": "passed_no_inference",
   "model_inputs_and_labels": {
@@ -23,5 +23,9 @@
   },
   "independently_admitted": false,
   "headline_scoring_allowed": false,
-  "remaining_requirement": "Independent blind-prefix and continuity review; semantic adjudication before headline benchmark evaluation."
+  "remaining_requirement": "Independent blind-prefix and continuity review; semantic adjudication before headline benchmark evaluation.",
+  "annotation_layer_version": "A-E-v1",
+  "annotation_layer_gaps_file": "annotation_layer_audit.json",
+  "layer_probes_model_execution": "external_predictions_only_no_adapter",
+  "new_model_inference": false
 }

@@ -2118,7 +2118,8 @@
       "data": {
         "requested_seconds": 0,
         "actual_pts_seconds": 0.0
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HA03:frame:1",
@@ -2126,7 +2127,8 @@
       "data": {
         "requested_seconds": 1,
         "actual_pts_seconds": 0.968472
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HA03:frame:2",
@@ -2134,7 +2136,14 @@
       "data": {
         "requested_seconds": 2,
         "actual_pts_seconds": 1.97034
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HA03:tabletop",
+          "predicate": "rimmed_face_exposed",
+          "value": "YES"
+        }
+      ]
     },
     {
       "id": "HA03:frame:3",
@@ -2142,7 +2151,14 @@
       "data": {
         "requested_seconds": 3,
         "actual_pts_seconds": 2.972207
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HA03:tabletop",
+          "predicate": "rimmed_face_exposed",
+          "value": "YES"
+        }
+      ]
     },
     {
       "id": "HA03:frame:4",
@@ -2150,7 +2166,14 @@
       "data": {
         "requested_seconds": 4,
         "actual_pts_seconds": 3.974075
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HA03:tabletop",
+          "predicate": "rimmed_face_exposed",
+          "value": "YES"
+        }
+      ]
     },
     {
       "id": "HA03:frame:5",
@@ -2158,7 +2181,14 @@
       "data": {
         "requested_seconds": 5,
         "actual_pts_seconds": 4.975942
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HA03:tabletop",
+          "predicate": "rimmed_face_exposed",
+          "value": "YES"
+        }
+      ]
     },
     {
       "id": "HA03:frame:6",
@@ -2166,7 +2196,14 @@
       "data": {
         "requested_seconds": 6,
         "actual_pts_seconds": 5.97781
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HA03:tabletop",
+          "predicate": "rimmed_face_exposed",
+          "value": "YES"
+        }
+      ]
     },
     {
       "id": "HA03:frame:7",
@@ -2174,7 +2211,14 @@
       "data": {
         "requested_seconds": 7,
         "actual_pts_seconds": 6.979677
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HA03:tabletop",
+          "predicate": "rimmed_face_exposed",
+          "value": "YES"
+        }
+      ]
     },
     {
       "id": "HA03:frame:8",
@@ -2182,7 +2226,14 @@
       "data": {
         "requested_seconds": 8,
         "actual_pts_seconds": 7.981545
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HA03:tabletop",
+          "predicate": "rimmed_face_exposed",
+          "value": "YES"
+        }
+      ]
     },
     {
       "id": "HA03:frame:9",
@@ -2190,7 +2241,14 @@
       "data": {
         "requested_seconds": 9,
         "actual_pts_seconds": 8.983412
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HA03:tabletop",
+          "predicate": "rimmed_face_exposed",
+          "value": "YES"
+        }
+      ]
     },
     {
       "id": "HA03:frame:10",
@@ -2198,7 +2256,14 @@
       "data": {
         "requested_seconds": 10,
         "actual_pts_seconds": 9.98528
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HA03:tabletop",
+          "predicate": "rimmed_face_exposed",
+          "value": "YES"
+        }
+      ]
     },
     {
       "id": "HA03:frame:11",
@@ -2206,7 +2271,14 @@
       "data": {
         "requested_seconds": 11,
         "actual_pts_seconds": 10.987147
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HA03:tabletop",
+          "predicate": "rimmed_face_exposed",
+          "value": "YES"
+        }
+      ]
     },
     {
       "id": "HA03:frame:12",
@@ -2214,7 +2286,14 @@
       "data": {
         "requested_seconds": 12,
         "actual_pts_seconds": 11.989015
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HA03:tabletop",
+          "predicate": "rimmed_face_exposed",
+          "value": "YES"
+        }
+      ]
     },
     {
       "id": "HA03:frame:13",
@@ -2222,7 +2301,14 @@
       "data": {
         "requested_seconds": 13,
         "actual_pts_seconds": 12.990883
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HA03:tabletop",
+          "predicate": "rimmed_face_exposed",
+          "value": "YES"
+        }
+      ]
     },
     {
       "id": "HA03:frame:14",
@@ -2230,7 +2316,14 @@
       "data": {
         "requested_seconds": 14,
         "actual_pts_seconds": 13.99275
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HA03:tabletop",
+          "predicate": "rimmed_face_exposed",
+          "value": "YES"
+        }
+      ]
     },
     {
       "id": "HA03:frame:15",
@@ -2238,7 +2331,14 @@
       "data": {
         "requested_seconds": 15,
         "actual_pts_seconds": 14.994618
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HA03:tabletop",
+          "predicate": "rimmed_face_exposed",
+          "value": "YES"
+        }
+      ]
     },
     {
       "id": "HA03:frame:16",
@@ -2246,7 +2346,8 @@
       "data": {
         "requested_seconds": 16,
         "actual_pts_seconds": 15.996485
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HA03:frame:17",
@@ -2254,7 +2355,8 @@
       "data": {
         "requested_seconds": 17,
         "actual_pts_seconds": 16.998353
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HA03:frame:18",
@@ -2262,7 +2364,8 @@
       "data": {
         "requested_seconds": 18,
         "actual_pts_seconds": 17.966825
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HA03:frame:19",
@@ -2270,7 +2373,8 @@
       "data": {
         "requested_seconds": 19,
         "actual_pts_seconds": 18.968692
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HA03:frame:20",
@@ -2278,7 +2382,8 @@
       "data": {
         "requested_seconds": 20,
         "actual_pts_seconds": 19.97056
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HA03:frame:21",
@@ -2286,7 +2391,8 @@
       "data": {
         "requested_seconds": 21,
         "actual_pts_seconds": 20.972427
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HA03:frame:22",
@@ -2294,7 +2400,8 @@
       "data": {
         "requested_seconds": 22,
         "actual_pts_seconds": 21.974295
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HA03:frame:23",
@@ -2302,7 +2409,8 @@
       "data": {
         "requested_seconds": 23,
         "actual_pts_seconds": 22.976162
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HA03:frame:24",
@@ -2310,7 +2418,8 @@
       "data": {
         "requested_seconds": 24,
         "actual_pts_seconds": 23.97803
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HA03:frame:25",
@@ -2318,7 +2427,8 @@
       "data": {
         "requested_seconds": 25,
         "actual_pts_seconds": 24.979898
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HA03:frame:26",
@@ -2326,7 +2436,8 @@
       "data": {
         "requested_seconds": 26,
         "actual_pts_seconds": 25.981765
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HA03:frame:27",
@@ -2334,7 +2445,8 @@
       "data": {
         "requested_seconds": 27,
         "actual_pts_seconds": 26.983633
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HA03:frame:28",
@@ -2342,7 +2454,8 @@
       "data": {
         "requested_seconds": 28,
         "actual_pts_seconds": 27.9855
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HA03:frame:29",
@@ -2350,7 +2463,8 @@
       "data": {
         "requested_seconds": 29,
         "actual_pts_seconds": 28.987368
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HA03:frame:30",
@@ -2358,7 +2472,8 @@
       "data": {
         "requested_seconds": 30,
         "actual_pts_seconds": 29.989235
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HA03:frame:31",
@@ -2366,7 +2481,8 @@
       "data": {
         "requested_seconds": 31,
         "actual_pts_seconds": 30.991103
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HA03:frame:32",
@@ -2374,7 +2490,8 @@
       "data": {
         "requested_seconds": 32,
         "actual_pts_seconds": 31.99297
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HA03:frame:33",
@@ -2382,7 +2499,8 @@
       "data": {
         "requested_seconds": 33,
         "actual_pts_seconds": 32.994838
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HA03:frame:34",
@@ -2390,7 +2508,8 @@
       "data": {
         "requested_seconds": 34,
         "actual_pts_seconds": 33.996705
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HA03:frame:35",
@@ -2398,7 +2517,8 @@
       "data": {
         "requested_seconds": 35,
         "actual_pts_seconds": 34.998573
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HA03:frame:36",
@@ -2406,7 +2526,8 @@
       "data": {
         "requested_seconds": 36,
         "actual_pts_seconds": 35.967045
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HA03:frame:37",
@@ -2414,7 +2535,8 @@
       "data": {
         "requested_seconds": 37,
         "actual_pts_seconds": 36.968913
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HA03:frame:38",
@@ -2422,7 +2544,8 @@
       "data": {
         "requested_seconds": 38,
         "actual_pts_seconds": 37.97078
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HA03:frame:39",
@@ -2430,7 +2553,8 @@
       "data": {
         "requested_seconds": 39,
         "actual_pts_seconds": 38.972648
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HA03:frame:40",
@@ -2438,7 +2562,8 @@
       "data": {
         "requested_seconds": 40,
         "actual_pts_seconds": 39.974515
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HA03:frame:41",
@@ -2446,7 +2571,8 @@
       "data": {
         "requested_seconds": 41,
         "actual_pts_seconds": 40.976383
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HA03:frame:42",
@@ -2454,7 +2580,8 @@
       "data": {
         "requested_seconds": 42,
         "actual_pts_seconds": 41.97825
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HA03:frame:43",
@@ -2462,7 +2589,8 @@
       "data": {
         "requested_seconds": 43,
         "actual_pts_seconds": 42.980118
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HA03:frame:44",
@@ -2470,7 +2598,8 @@
       "data": {
         "requested_seconds": 44,
         "actual_pts_seconds": 43.981985
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HA03:frame:45",
@@ -2478,7 +2607,8 @@
       "data": {
         "requested_seconds": 45,
         "actual_pts_seconds": 44.983853
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HA03:frame:46",
@@ -2486,7 +2616,8 @@
       "data": {
         "requested_seconds": 46,
         "actual_pts_seconds": 45.98572
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HA03:frame:47",
@@ -2494,7 +2625,8 @@
       "data": {
         "requested_seconds": 47,
         "actual_pts_seconds": 46.987588
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HA03:frame:48",
@@ -2502,7 +2634,8 @@
       "data": {
         "requested_seconds": 48,
         "actual_pts_seconds": 47.989456
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HA03:frame:49",
@@ -2510,7 +2643,8 @@
       "data": {
         "requested_seconds": 49,
         "actual_pts_seconds": 48.991323
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HA03:frame:50",
@@ -2518,7 +2652,8 @@
       "data": {
         "requested_seconds": 50,
         "actual_pts_seconds": 49.993191
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HA03:frame:51",
@@ -2526,7 +2661,8 @@
       "data": {
         "requested_seconds": 51,
         "actual_pts_seconds": 50.995058
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HA03:frame:52",
@@ -2534,7 +2670,8 @@
       "data": {
         "requested_seconds": 52,
         "actual_pts_seconds": 51.996926
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HA03:frame:53",
@@ -2542,7 +2679,8 @@
       "data": {
         "requested_seconds": 53,
         "actual_pts_seconds": 52.998793
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HA03:frame:54",
@@ -2550,7 +2688,8 @@
       "data": {
         "requested_seconds": 54,
         "actual_pts_seconds": 53.967265
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HA03:frame:55",
@@ -2558,7 +2697,8 @@
       "data": {
         "requested_seconds": 55,
         "actual_pts_seconds": 54.969133
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HA03:frame:56",
@@ -2566,7 +2706,8 @@
       "data": {
         "requested_seconds": 56,
         "actual_pts_seconds": 55.971
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HA03:frame:57",
@@ -2574,7 +2715,8 @@
       "data": {
         "requested_seconds": 57,
         "actual_pts_seconds": 56.972868
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HA03:frame:58",
@@ -2582,7 +2724,8 @@
       "data": {
         "requested_seconds": 58,
         "actual_pts_seconds": 57.974735
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HA03:frame:59",
@@ -2590,7 +2733,8 @@
       "data": {
         "requested_seconds": 59,
         "actual_pts_seconds": 58.976603
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HA03:frame:60",
@@ -2598,7 +2742,8 @@
       "data": {
         "requested_seconds": 60,
         "actual_pts_seconds": 59.978471
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HA03:frame:61",
@@ -2606,7 +2751,8 @@
       "data": {
         "requested_seconds": 61,
         "actual_pts_seconds": 60.980338
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HA03:frame:62",
@@ -2614,7 +2760,8 @@
       "data": {
         "requested_seconds": 62,
         "actual_pts_seconds": 61.982206
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HA03:frame:63",
@@ -2622,7 +2769,8 @@
       "data": {
         "requested_seconds": 63,
         "actual_pts_seconds": 62.984073
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HA03:frame:64",
@@ -2630,7 +2778,8 @@
       "data": {
         "requested_seconds": 64,
         "actual_pts_seconds": 63.985941
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HA03:frame:65",
@@ -2638,7 +2787,8 @@
       "data": {
         "requested_seconds": 65,
         "actual_pts_seconds": 64.987808
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HA03:frame:66",
@@ -2646,7 +2796,8 @@
       "data": {
         "requested_seconds": 66,
         "actual_pts_seconds": 65.989676
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HA03:frame:67",
@@ -2654,7 +2805,8 @@
       "data": {
         "requested_seconds": 67,
         "actual_pts_seconds": 66.991543
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HA03:frame:68",
@@ -2662,7 +2814,8 @@
       "data": {
         "requested_seconds": 68,
         "actual_pts_seconds": 67.993411
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HA03:frame:69",
@@ -2670,7 +2823,8 @@
       "data": {
         "requested_seconds": 69,
         "actual_pts_seconds": 68.995279
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HA03:frame:70",
@@ -2678,7 +2832,8 @@
       "data": {
         "requested_seconds": 70,
         "actual_pts_seconds": 69.997146
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HA03:frame:71",
@@ -2686,7 +2841,8 @@
       "data": {
         "requested_seconds": 71,
         "actual_pts_seconds": 70.999014
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HA03:frame:72",
@@ -2694,7 +2850,8 @@
       "data": {
         "requested_seconds": 72,
         "actual_pts_seconds": 71.967486
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HA03:frame:73",
@@ -2702,7 +2859,8 @@
       "data": {
         "requested_seconds": 73,
         "actual_pts_seconds": 72.969353
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HA03:frame:74",
@@ -2710,7 +2868,8 @@
       "data": {
         "requested_seconds": 74,
         "actual_pts_seconds": 73.971221
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HA03:frame:75",
@@ -2718,7 +2877,8 @@
       "data": {
         "requested_seconds": 75,
         "actual_pts_seconds": 74.973088
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HA03:frame:76",
@@ -2726,7 +2886,14 @@
       "data": {
         "requested_seconds": 76,
         "actual_pts_seconds": 75.974956
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HA03:tabletop",
+          "predicate": "rimmed_face_exposed",
+          "value": "YES"
+        }
+      ]
     },
     {
       "id": "HA03:frame:77",
@@ -2734,7 +2901,14 @@
       "data": {
         "requested_seconds": 77,
         "actual_pts_seconds": 76.976823
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HA03:tabletop",
+          "predicate": "rimmed_face_exposed",
+          "value": "YES"
+        }
+      ]
     },
     {
       "id": "HA03:frame:78",
@@ -2742,7 +2916,14 @@
       "data": {
         "requested_seconds": 78,
         "actual_pts_seconds": 77.978691
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HA03:tabletop",
+          "predicate": "rimmed_face_exposed",
+          "value": "YES"
+        }
+      ]
     },
     {
       "id": "HA03:frame:79",
@@ -2750,7 +2931,14 @@
       "data": {
         "requested_seconds": 79,
         "actual_pts_seconds": 78.980558
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HA03:tabletop",
+          "predicate": "dark_markings_on_opposite_face_exposed",
+          "value": "YES"
+        }
+      ]
     },
     {
       "id": "HA03:frame:80",
@@ -2758,7 +2946,14 @@
       "data": {
         "requested_seconds": 80,
         "actual_pts_seconds": 79.982426
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HA03:tabletop",
+          "predicate": "dark_markings_on_opposite_face_exposed",
+          "value": "YES"
+        }
+      ]
     },
     {
       "id": "HA03:frame:81",
@@ -2766,7 +2961,8 @@
       "data": {
         "requested_seconds": 81,
         "actual_pts_seconds": 80.984294
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HA03:frame:82",
@@ -2774,7 +2970,8 @@
       "data": {
         "requested_seconds": 82,
         "actual_pts_seconds": 81.986161
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HA03:frame:83",
@@ -2782,7 +2979,8 @@
       "data": {
         "requested_seconds": 83,
         "actual_pts_seconds": 82.988029
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HA03:frame:84",
@@ -2790,7 +2988,8 @@
       "data": {
         "requested_seconds": 84,
         "actual_pts_seconds": 83.989896
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HA03:frame:85",
@@ -2798,7 +2997,8 @@
       "data": {
         "requested_seconds": 85,
         "actual_pts_seconds": 84.991764
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HA03:frame:86",
@@ -2806,7 +3006,8 @@
       "data": {
         "requested_seconds": 86,
         "actual_pts_seconds": 85.993631
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HA03:frame:87",
@@ -2814,7 +3015,8 @@
       "data": {
         "requested_seconds": 87,
         "actual_pts_seconds": 86.995499
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HA03:frame:88",
@@ -2822,7 +3024,8 @@
       "data": {
         "requested_seconds": 88,
         "actual_pts_seconds": 87.997366
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HA03:frame:89",
@@ -2830,7 +3033,8 @@
       "data": {
         "requested_seconds": 89,
         "actual_pts_seconds": 88.999234
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HA03:frame:90",
@@ -2838,7 +3042,8 @@
       "data": {
         "requested_seconds": 90,
         "actual_pts_seconds": 89.967706
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HA03:frame:91",
@@ -2846,7 +3051,8 @@
       "data": {
         "requested_seconds": 91,
         "actual_pts_seconds": 90.969573
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HA03:frame:92",
@@ -2854,7 +3060,8 @@
       "data": {
         "requested_seconds": 92,
         "actual_pts_seconds": 91.971441
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HA03:frame:93",
@@ -2862,7 +3069,8 @@
       "data": {
         "requested_seconds": 93,
         "actual_pts_seconds": 92.973309
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HA03:frame:94",
@@ -2870,7 +3078,8 @@
       "data": {
         "requested_seconds": 94,
         "actual_pts_seconds": 93.975176
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HA03:frame:95",
@@ -2878,7 +3087,8 @@
       "data": {
         "requested_seconds": 95,
         "actual_pts_seconds": 94.977044
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HA03:frame:96",
@@ -2886,7 +3096,8 @@
       "data": {
         "requested_seconds": 96,
         "actual_pts_seconds": 95.978911
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HA03:frame:97",
@@ -2894,7 +3105,8 @@
       "data": {
         "requested_seconds": 97,
         "actual_pts_seconds": 96.980779
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HA03:frame:98",
@@ -2902,7 +3114,8 @@
       "data": {
         "requested_seconds": 98,
         "actual_pts_seconds": 97.982646
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HA03:frame:99",
@@ -2910,7 +3123,8 @@
       "data": {
         "requested_seconds": 99,
         "actual_pts_seconds": 98.984514
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HA03:frame:100",
@@ -2918,7 +3132,8 @@
       "data": {
         "requested_seconds": 100,
         "actual_pts_seconds": 99.986381
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HA03:frame:101",
@@ -2926,7 +3141,8 @@
       "data": {
         "requested_seconds": 101,
         "actual_pts_seconds": 100.988249
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HA03:frame:102",
@@ -2934,7 +3150,8 @@
       "data": {
         "requested_seconds": 102,
         "actual_pts_seconds": 101.990116
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HA03:frame:103",
@@ -2942,7 +3159,8 @@
       "data": {
         "requested_seconds": 103,
         "actual_pts_seconds": 102.991984
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HA03:frame:104",
@@ -2950,7 +3168,8 @@
       "data": {
         "requested_seconds": 104,
         "actual_pts_seconds": 103.993852
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HA03:frame:105",
@@ -2958,7 +3177,8 @@
       "data": {
         "requested_seconds": 105,
         "actual_pts_seconds": 104.995719
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HA03:frame:106",
@@ -2966,7 +3186,8 @@
       "data": {
         "requested_seconds": 106,
         "actual_pts_seconds": 105.997587
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HA03:frame:107",
@@ -2974,7 +3195,8 @@
       "data": {
         "requested_seconds": 107,
         "actual_pts_seconds": 106.999454
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HA03:frame:108",
@@ -2982,7 +3204,8 @@
       "data": {
         "requested_seconds": 108,
         "actual_pts_seconds": 107.967926
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HA03:frame:109",
@@ -2990,7 +3213,8 @@
       "data": {
         "requested_seconds": 109,
         "actual_pts_seconds": 108.969794
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HA03:frame:110",
@@ -2998,7 +3222,8 @@
       "data": {
         "requested_seconds": 110,
         "actual_pts_seconds": 109.971661
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HA03:frame:111",
@@ -3006,7 +3231,8 @@
       "data": {
         "requested_seconds": 111,
         "actual_pts_seconds": 110.973529
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HA03:frame:112",
@@ -3014,7 +3240,8 @@
       "data": {
         "requested_seconds": 112,
         "actual_pts_seconds": 111.975396
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HA03:frame:113",
@@ -3022,7 +3249,8 @@
       "data": {
         "requested_seconds": 113,
         "actual_pts_seconds": 112.977264
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HA03:frame:114",
@@ -3030,7 +3258,8 @@
       "data": {
         "requested_seconds": 114,
         "actual_pts_seconds": 113.979131
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HA03:frame:115",
@@ -3038,7 +3267,8 @@
       "data": {
         "requested_seconds": 115,
         "actual_pts_seconds": 114.980999
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HA03:frame:116",
@@ -3046,7 +3276,8 @@
       "data": {
         "requested_seconds": 116,
         "actual_pts_seconds": 115.982867
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HA03:frame:117",
@@ -3054,7 +3285,8 @@
       "data": {
         "requested_seconds": 117,
         "actual_pts_seconds": 116.984734
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HA03:frame:118",
@@ -3062,7 +3294,14 @@
       "data": {
         "requested_seconds": 118,
         "actual_pts_seconds": 117.986602
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HA03:tabletop",
+          "predicate": "seated_on_support",
+          "value": "YES"
+        }
+      ]
     },
     {
       "id": "HA03:frame:119",
@@ -3070,7 +3309,14 @@
       "data": {
         "requested_seconds": 119,
         "actual_pts_seconds": 118.988469
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HA03:tabletop",
+          "predicate": "seated_on_support",
+          "value": "YES"
+        }
+      ]
     },
     {
       "id": "HA03:frame:120",
@@ -3078,7 +3324,14 @@
       "data": {
         "requested_seconds": 120,
         "actual_pts_seconds": 119.990337
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HA03:tabletop",
+          "predicate": "seated_on_support",
+          "value": "YES"
+        }
+      ]
     },
     {
       "id": "HA03:frame:121",
@@ -3086,7 +3339,14 @@
       "data": {
         "requested_seconds": 121,
         "actual_pts_seconds": 120.992204
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HA03:tabletop",
+          "predicate": "seated_on_support",
+          "value": "YES"
+        }
+      ]
     },
     {
       "id": "HA03-R1:C1",
@@ -3170,6 +3430,1526 @@
       "id": "HA03-R1:reveal",
       "type": "later_exposure_observation",
       "source_seconds": 78.980558
+    },
+    {
+      "id": "HA03:event:frame_fastening:transition",
+      "type": "physical_state_transition",
+      "data": {
+        "id": "HA03:event:frame_fastening:transition",
+        "event_id": "HA03:event:frame_fastening",
+        "object_ids": [
+          "HA03:ring",
+          "HA03:leg_a",
+          "HA03:leg_b"
+        ],
+        "before": {
+          "observation_id": "HA03:frame:73",
+          "states": [],
+          "status": "unobservable_from_existing_state_annotations",
+          "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+          "visual_context": "hand at joint",
+          "view": "scene_visible"
+        },
+        "after": {
+          "observation_id": "HA03:frame:76",
+          "states": [],
+          "status": "unobservable_from_existing_state_annotations",
+          "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+          "visual_context": "tabletop in view",
+          "view": "limited"
+        },
+        "event_sample_bounds": [
+          74,
+          75
+        ],
+        "review_status": "sampled_visual_review",
+        "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+        "observed_changes": []
+      }
+    },
+    {
+      "id": "HA03:event:panel_turn:transition",
+      "type": "physical_state_transition",
+      "data": {
+        "id": "HA03:event:panel_turn:transition",
+        "event_id": "HA03:event:panel_turn",
+        "object_ids": [
+          "HA03:tabletop"
+        ],
+        "before": {
+          "observation_id": "HA03:frame:75",
+          "states": [],
+          "status": "unobservable_from_existing_state_annotations",
+          "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+          "visual_context": "support exposed",
+          "view": "scene_visible"
+        },
+        "after": {
+          "observation_id": "HA03:frame:82",
+          "states": [],
+          "status": "unobservable_from_existing_state_annotations",
+          "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+          "visual_context": "panel at side",
+          "view": "scene_visible"
+        },
+        "event_sample_bounds": [
+          76,
+          81
+        ],
+        "review_status": "sampled_visual_review",
+        "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+        "observed_changes": []
+      }
+    },
+    {
+      "id": "HA03:event:frame_handling:transition",
+      "type": "physical_state_transition",
+      "data": {
+        "id": "HA03:event:frame_handling:transition",
+        "event_id": "HA03:event:frame_handling",
+        "object_ids": [
+          "HA03:ring",
+          "HA03:leg_a",
+          "HA03:leg_b"
+        ],
+        "before": {
+          "observation_id": "HA03:frame:81",
+          "states": [],
+          "status": "unobservable_from_existing_state_annotations",
+          "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+          "visual_context": "panel edge exposed",
+          "view": "scene_visible"
+        },
+        "after": {
+          "observation_id": "HA03:frame:86",
+          "states": [],
+          "status": "unobservable_from_existing_state_annotations",
+          "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+          "visual_context": "support at side",
+          "view": "scene_visible"
+        },
+        "event_sample_bounds": [
+          82,
+          85
+        ],
+        "review_status": "sampled_visual_review",
+        "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+        "observed_changes": []
+      }
+    },
+    {
+      "id": "HA03:event:initial_parts:transition",
+      "type": "physical_state_transition",
+      "data": {
+        "id": "HA03:event:initial_parts:transition",
+        "event_id": "HA03:event:initial_parts",
+        "object_ids": [
+          "HA03:tabletop",
+          "HA03:leg_a",
+          "HA03:leg_b"
+        ],
+        "before": {
+          "observation_id": "HA03:frame:1",
+          "states": [],
+          "status": "unobservable_from_existing_state_annotations",
+          "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+          "visual_context": "monitor in view",
+          "view": "limited"
+        },
+        "after": {
+          "observation_id": "HA03:frame:10",
+          "states": [
+            {
+              "object_id": "HA03:tabletop",
+              "predicate": "rimmed_face_exposed",
+              "value": "YES"
+            }
+          ],
+          "status": "direct_state_annotations_available",
+          "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+          "visual_context": "parts flat",
+          "view": "scene_visible"
+        },
+        "event_sample_bounds": [
+          2,
+          9
+        ],
+        "review_status": "sampled_visual_review",
+        "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+        "observed_changes": []
+      }
+    },
+    {
+      "id": "HA03:event:top_lift_first:transition",
+      "type": "physical_state_transition",
+      "data": {
+        "id": "HA03:event:top_lift_first:transition",
+        "event_id": "HA03:event:top_lift_first",
+        "object_ids": [
+          "HA03:tabletop"
+        ],
+        "before": {
+          "observation_id": "HA03:frame:9",
+          "states": [
+            {
+              "object_id": "HA03:tabletop",
+              "predicate": "rimmed_face_exposed",
+              "value": "YES"
+            }
+          ],
+          "status": "direct_state_annotations_available",
+          "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+          "visual_context": "top flat",
+          "view": "scene_visible"
+        },
+        "after": {
+          "observation_id": "HA03:frame:16",
+          "states": [],
+          "status": "unobservable_from_existing_state_annotations",
+          "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+          "visual_context": "top set aside",
+          "view": "scene_visible"
+        },
+        "event_sample_bounds": [
+          10,
+          15
+        ],
+        "review_status": "sampled_visual_review",
+        "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+        "pair_exclusion": "Target absent from at least one adjacent object track",
+        "observed_changes": []
+      }
+    },
+    {
+      "id": "HA03:event:support_lift:transition",
+      "type": "physical_state_transition",
+      "data": {
+        "id": "HA03:event:support_lift:transition",
+        "event_id": "HA03:event:support_lift",
+        "object_ids": [
+          "HA03:ring",
+          "HA03:leg_a",
+          "HA03:leg_b"
+        ],
+        "before": {
+          "observation_id": "HA03:frame:15",
+          "states": [],
+          "status": "unobservable_from_existing_state_annotations",
+          "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+          "reviewed_states": [
+            {
+              "object_id": "HA03:ring",
+              "predicate": "raised",
+              "value": "NO"
+            }
+          ],
+          "visual_context": "support flat",
+          "view": "scene_visible"
+        },
+        "after": {
+          "observation_id": "HA03:frame:29",
+          "states": [],
+          "status": "unobservable_from_existing_state_annotations",
+          "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+          "reviewed_states": [
+            {
+              "object_id": "HA03:ring",
+              "predicate": "raised",
+              "value": "YES"
+            }
+          ],
+          "visual_context": "support raised",
+          "view": "scene_visible"
+        },
+        "event_sample_bounds": [
+          16,
+          28
+        ],
+        "review_status": "sampled_visual_review",
+        "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+        "observed_changes": [
+          {
+            "object_id": "HA03:ring",
+            "predicate": "raised",
+            "before": "NO",
+            "after": "YES"
+          }
+        ]
+      }
+    },
+    {
+      "id": "HA03:event:fasten_joint_a:transition",
+      "type": "physical_state_transition",
+      "data": {
+        "id": "HA03:event:fasten_joint_a:transition",
+        "event_id": "HA03:event:fasten_joint_a",
+        "object_ids": [
+          "HA03:leg_a",
+          "HA03:leg_b",
+          "HA03:fasteners",
+          "HA03:hex"
+        ],
+        "before": {
+          "observation_id": "HA03:frame:28",
+          "states": [],
+          "status": "unobservable_from_existing_state_annotations",
+          "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+          "visual_context": "tool at frame",
+          "view": "scene_visible"
+        },
+        "after": {
+          "observation_id": "HA03:frame:42",
+          "states": [],
+          "status": "unobservable_from_existing_state_annotations",
+          "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+          "visual_context": "joint under hand",
+          "view": "limited"
+        },
+        "event_sample_bounds": [
+          29,
+          41
+        ],
+        "review_status": "sampled_visual_review",
+        "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+        "observed_changes": []
+      }
+    },
+    {
+      "id": "HA03:event:fasten_joint_b:transition",
+      "type": "physical_state_transition",
+      "data": {
+        "id": "HA03:event:fasten_joint_b:transition",
+        "event_id": "HA03:event:fasten_joint_b",
+        "object_ids": [
+          "HA03:leg_a",
+          "HA03:leg_b",
+          "HA03:fasteners",
+          "HA03:hex"
+        ],
+        "before": {
+          "observation_id": "HA03:frame:42",
+          "states": [],
+          "status": "unobservable_from_existing_state_annotations",
+          "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+          "visual_context": "tool at frame",
+          "view": "scene_visible"
+        },
+        "after": {
+          "observation_id": "HA03:frame:53",
+          "states": [],
+          "status": "unobservable_from_existing_state_annotations",
+          "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+          "visual_context": "contact obscured",
+          "view": "limited"
+        },
+        "event_sample_bounds": [
+          43,
+          52
+        ],
+        "review_status": "sampled_visual_review",
+        "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+        "observed_changes": []
+      }
+    },
+    {
+      "id": "HA03:event:fasten_joint_c:transition",
+      "type": "physical_state_transition",
+      "data": {
+        "id": "HA03:event:fasten_joint_c:transition",
+        "event_id": "HA03:event:fasten_joint_c",
+        "object_ids": [
+          "HA03:leg_a",
+          "HA03:leg_b",
+          "HA03:fasteners",
+          "HA03:hex"
+        ],
+        "before": {
+          "observation_id": "HA03:frame:52",
+          "states": [],
+          "status": "unobservable_from_existing_state_annotations",
+          "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+          "visual_context": "tool at frame",
+          "view": "scene_visible"
+        },
+        "after": {
+          "observation_id": "HA03:frame:74",
+          "states": [],
+          "status": "unobservable_from_existing_state_annotations",
+          "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+          "visual_context": "contact obscured",
+          "view": "limited"
+        },
+        "event_sample_bounds": [
+          53,
+          73
+        ],
+        "review_status": "sampled_visual_review",
+        "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+        "observed_changes": []
+      }
+    },
+    {
+      "id": "HA03:event:fasten_after_turn:transition",
+      "type": "physical_state_transition",
+      "data": {
+        "id": "HA03:event:fasten_after_turn:transition",
+        "event_id": "HA03:event:fasten_after_turn",
+        "object_ids": [
+          "HA03:leg_a",
+          "HA03:leg_b",
+          "HA03:hex"
+        ],
+        "before": {
+          "observation_id": "HA03:frame:85",
+          "states": [],
+          "status": "unobservable_from_existing_state_annotations",
+          "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+          "visual_context": "support upright",
+          "view": "scene_visible"
+        },
+        "after": {
+          "observation_id": "HA03:frame:112",
+          "states": [],
+          "status": "unobservable_from_existing_state_annotations",
+          "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+          "visual_context": "joint distant",
+          "view": "limited"
+        },
+        "event_sample_bounds": [
+          86,
+          111
+        ],
+        "review_status": "sampled_visual_review",
+        "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+        "observed_changes": []
+      }
+    },
+    {
+      "id": "HA03:event:seat_top:transition",
+      "type": "physical_state_transition",
+      "data": {
+        "id": "HA03:event:seat_top:transition",
+        "event_id": "HA03:event:seat_top",
+        "object_ids": [
+          "HA03:tabletop",
+          "HA03:ring"
+        ],
+        "before": {
+          "observation_id": "HA03:frame:111",
+          "states": [],
+          "status": "unobservable_from_existing_state_annotations",
+          "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+          "visual_context": "top separate",
+          "view": "scene_visible"
+        },
+        "after": {
+          "observation_id": "HA03:frame:118",
+          "states": [
+            {
+              "object_id": "HA03:tabletop",
+              "predicate": "seated_on_support",
+              "value": "YES"
+            }
+          ],
+          "status": "direct_state_annotations_available",
+          "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+          "visual_context": "top resting on support",
+          "view": "scene_visible"
+        },
+        "event_sample_bounds": [
+          112,
+          117
+        ],
+        "review_status": "sampled_visual_review",
+        "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+        "pair_exclusion": "Target absent from at least one adjacent object track",
+        "observed_changes": []
+      }
+    },
+    {
+      "id": "HA03:event:finished_table:transition",
+      "type": "physical_state_transition",
+      "data": {
+        "id": "HA03:event:finished_table:transition",
+        "event_id": "HA03:event:finished_table",
+        "object_ids": [
+          "HA03:tabletop",
+          "HA03:ring",
+          "HA03:leg_a",
+          "HA03:leg_b"
+        ],
+        "before": {
+          "observation_id": "HA03:frame:117",
+          "states": [],
+          "status": "unobservable_from_existing_state_annotations",
+          "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+          "visual_context": "hands aligning top",
+          "view": "scene_visible"
+        },
+        "after": {
+          "observation_id": null,
+          "states": [],
+          "status": "unobservable_from_existing_state_annotations",
+          "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+          "visual_context": null,
+          "view": "outside_recording"
+        },
+        "event_sample_bounds": [
+          118,
+          121
+        ],
+        "review_status": "sampled_visual_review",
+        "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+        "observed_changes": []
+      }
+    },
+    {
+      "id": "HA03:event:frame_fastening:outcome",
+      "type": "action_outcome",
+      "data": {
+        "id": "HA03:event:frame_fastening:outcome",
+        "event_id": "HA03:event:frame_fastening",
+        "outcome": "unobservable",
+        "observable_goal": "secure joint",
+        "evidence_snapshot_ids": [
+          "HA03:frame:73",
+          "HA03:frame:74",
+          "HA03:frame:76"
+        ],
+        "later_reversal_event_ids": [],
+        "assessment_scope": "Goal cannot be verified from this sample set. No failure inferred.",
+        "review_status": "sampled_visual_review",
+        "reversed": null
+      }
+    },
+    {
+      "id": "HA03:event:panel_turn:outcome",
+      "type": "action_outcome",
+      "data": {
+        "id": "HA03:event:panel_turn:outcome",
+        "event_id": "HA03:event:panel_turn",
+        "outcome": "succeeded",
+        "observable_goal": "Expose opposite marked tabletop face.",
+        "evidence_snapshot_ids": [
+          "HA03:frame:79"
+        ],
+        "later_reversal_event_ids": [],
+        "assessment_scope": "Only the stated visual-exposure goal is verified, not installation, electrical or mechanical function.",
+        "review_status": "derived_from_existing_screened_reveal",
+        "reversed": null,
+        "case_id": "HA03-R1"
+      }
+    },
+    {
+      "id": "HA03:event:frame_handling:outcome",
+      "type": "action_outcome",
+      "data": {
+        "id": "HA03:event:frame_handling:outcome",
+        "event_id": "HA03:event:frame_handling",
+        "outcome": "unobservable",
+        "observable_goal": "stabilize support",
+        "evidence_snapshot_ids": [
+          "HA03:frame:81",
+          "HA03:frame:83",
+          "HA03:frame:86"
+        ],
+        "later_reversal_event_ids": [],
+        "assessment_scope": "Goal cannot be verified from this sample set. No failure inferred.",
+        "review_status": "sampled_visual_review",
+        "reversed": null
+      }
+    },
+    {
+      "id": "HA03:event:initial_parts:outcome",
+      "type": "action_outcome",
+      "data": {
+        "id": "HA03:event:initial_parts:outcome",
+        "event_id": "HA03:event:initial_parts",
+        "outcome": "not_applicable",
+        "observable_goal": null,
+        "evidence_snapshot_ids": [
+          "HA03:frame:1",
+          "HA03:frame:5",
+          "HA03:frame:10"
+        ],
+        "later_reversal_event_ids": [],
+        "assessment_scope": "No physical goal scored for this view or inspection.",
+        "review_status": "sampled_visual_review",
+        "reversed": null
+      }
+    },
+    {
+      "id": "HA03:event:top_lift_first:outcome",
+      "type": "action_outcome",
+      "data": {
+        "id": "HA03:event:top_lift_first:outcome",
+        "event_id": "HA03:event:top_lift_first",
+        "outcome": "succeeded",
+        "observable_goal": "move top aside",
+        "evidence_snapshot_ids": [
+          "HA03:frame:16"
+        ],
+        "later_reversal_event_ids": [],
+        "assessment_scope": "Adjacent endpoint only. No attribution to a unique action.",
+        "review_status": "sampled_visual_review",
+        "reversed": null
+      }
+    },
+    {
+      "id": "HA03:event:support_lift:outcome",
+      "type": "action_outcome",
+      "data": {
+        "id": "HA03:event:support_lift:outcome",
+        "event_id": "HA03:event:support_lift",
+        "outcome": "succeeded",
+        "observable_goal": "raise support",
+        "evidence_snapshot_ids": [
+          "HA03:frame:29"
+        ],
+        "later_reversal_event_ids": [],
+        "assessment_scope": "Adjacent endpoint only. No attribution to a unique action.",
+        "review_status": "sampled_visual_review",
+        "reversed": null
+      }
+    },
+    {
+      "id": "HA03:event:fasten_joint_a:outcome",
+      "type": "action_outcome",
+      "data": {
+        "id": "HA03:event:fasten_joint_a:outcome",
+        "event_id": "HA03:event:fasten_joint_a",
+        "outcome": "unobservable",
+        "observable_goal": "secure joint A",
+        "evidence_snapshot_ids": [
+          "HA03:frame:28",
+          "HA03:frame:35",
+          "HA03:frame:42"
+        ],
+        "later_reversal_event_ids": [],
+        "assessment_scope": "Goal cannot be verified from this sample set. No failure inferred.",
+        "review_status": "sampled_visual_review",
+        "reversed": null
+      }
+    },
+    {
+      "id": "HA03:event:fasten_joint_b:outcome",
+      "type": "action_outcome",
+      "data": {
+        "id": "HA03:event:fasten_joint_b:outcome",
+        "event_id": "HA03:event:fasten_joint_b",
+        "outcome": "unobservable",
+        "observable_goal": "secure joint B",
+        "evidence_snapshot_ids": [
+          "HA03:frame:42",
+          "HA03:frame:47",
+          "HA03:frame:53"
+        ],
+        "later_reversal_event_ids": [],
+        "assessment_scope": "Goal cannot be verified from this sample set. No failure inferred.",
+        "review_status": "sampled_visual_review",
+        "reversed": null
+      }
+    },
+    {
+      "id": "HA03:event:fasten_joint_c:outcome",
+      "type": "action_outcome",
+      "data": {
+        "id": "HA03:event:fasten_joint_c:outcome",
+        "event_id": "HA03:event:fasten_joint_c",
+        "outcome": "unobservable",
+        "observable_goal": "secure joint C",
+        "evidence_snapshot_ids": [
+          "HA03:frame:52",
+          "HA03:frame:63",
+          "HA03:frame:74"
+        ],
+        "later_reversal_event_ids": [],
+        "assessment_scope": "Goal cannot be verified from this sample set. No failure inferred.",
+        "review_status": "sampled_visual_review",
+        "reversed": null
+      }
+    },
+    {
+      "id": "HA03:event:fasten_after_turn:outcome",
+      "type": "action_outcome",
+      "data": {
+        "id": "HA03:event:fasten_after_turn:outcome",
+        "event_id": "HA03:event:fasten_after_turn",
+        "outcome": "unobservable",
+        "observable_goal": "secure remaining joint",
+        "evidence_snapshot_ids": [
+          "HA03:frame:85",
+          "HA03:frame:98",
+          "HA03:frame:112"
+        ],
+        "later_reversal_event_ids": [],
+        "assessment_scope": "Goal cannot be verified from this sample set. No failure inferred.",
+        "review_status": "sampled_visual_review",
+        "reversed": null
+      }
+    },
+    {
+      "id": "HA03:event:seat_top:outcome",
+      "type": "action_outcome",
+      "data": {
+        "id": "HA03:event:seat_top:outcome",
+        "event_id": "HA03:event:seat_top",
+        "outcome": "succeeded",
+        "observable_goal": "rest top on support",
+        "evidence_snapshot_ids": [
+          "HA03:frame:118"
+        ],
+        "later_reversal_event_ids": [],
+        "assessment_scope": "Adjacent endpoint only. No attribution to a unique action.",
+        "review_status": "sampled_visual_review",
+        "reversed": null
+      }
+    },
+    {
+      "id": "HA03:event:finished_table:outcome",
+      "type": "action_outcome",
+      "data": {
+        "id": "HA03:event:finished_table:outcome",
+        "event_id": "HA03:event:finished_table",
+        "outcome": "not_applicable",
+        "observable_goal": null,
+        "evidence_snapshot_ids": [
+          "HA03:frame:117",
+          "HA03:frame:119"
+        ],
+        "later_reversal_event_ids": [],
+        "assessment_scope": "No physical goal scored for this view or inspection.",
+        "review_status": "sampled_visual_review",
+        "reversed": null
+      }
+    },
+    {
+      "id": "HA03-R1:C1:prefix:sufficiency",
+      "type": "evidence_sufficiency",
+      "data": {
+        "id": "HA03-R1:C1:prefix:sufficiency",
+        "claim_id": "HA03-R1:C1",
+        "checkpoint": "prefix",
+        "query_time": 76.976824,
+        "sufficiency": "insufficient",
+        "justification": "The rimmed face is shown; the opposite marked face has not been exposed in the reviewed 1 Hz prefix.",
+        "answer_proposal": "UNKNOWN",
+        "evidence_snapshot_ids": [
+          "HA03:frame:74",
+          "HA03:frame:75",
+          "HA03:frame:76",
+          "HA03:frame:77"
+        ],
+        "basis": {
+          "kind": "reviewed_coverage_no_settling_observation",
+          "snapshot_ids": [
+            "HA03:frame:74",
+            "HA03:frame:75",
+            "HA03:frame:76",
+            "HA03:frame:77"
+          ],
+          "reason": "The rimmed face is shown; the opposite marked face has not been exposed in the reviewed 1 Hz prefix."
+        },
+        "ambiguous_alternatives": [],
+        "conflicting_evidence_sets": [],
+        "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+        "review_status": "derived_screened_not_independent"
+      }
+    },
+    {
+      "id": "HA03-R1:C2:prefix:sufficiency",
+      "type": "evidence_sufficiency",
+      "data": {
+        "id": "HA03-R1:C2:prefix:sufficiency",
+        "claim_id": "HA03-R1:C2",
+        "checkpoint": "prefix",
+        "query_time": 76.976824,
+        "sufficiency": "sufficient",
+        "justification": "Direct view at the specified reference time.",
+        "answer_proposal": "YES",
+        "evidence_snapshot_ids": [
+          "HA03:frame:77"
+        ],
+        "basis": {
+          "kind": "direct_fixed_time_observation",
+          "snapshot_ids": [
+            "HA03:frame:77"
+          ]
+        },
+        "ambiguous_alternatives": [],
+        "conflicting_evidence_sets": [],
+        "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+        "review_status": "derived_screened_not_independent"
+      }
+    },
+    {
+      "id": "HA03-R1:C3:prefix:sufficiency",
+      "type": "evidence_sufficiency",
+      "data": {
+        "id": "HA03-R1:C3:prefix:sufficiency",
+        "claim_id": "HA03-R1:C3",
+        "checkpoint": "prefix",
+        "query_time": 76.976824,
+        "sufficiency": "sufficient",
+        "justification": "Direct view at the specified reference time.",
+        "answer_proposal": "NO",
+        "evidence_snapshot_ids": [
+          "HA03:frame:77"
+        ],
+        "basis": {
+          "kind": "direct_fixed_time_observation",
+          "snapshot_ids": [
+            "HA03:frame:77"
+          ]
+        },
+        "ambiguous_alternatives": [],
+        "conflicting_evidence_sets": [],
+        "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+        "review_status": "derived_screened_not_independent"
+      }
+    },
+    {
+      "id": "HA03-R1:C4:prefix:sufficiency",
+      "type": "evidence_sufficiency",
+      "data": {
+        "id": "HA03-R1:C4:prefix:sufficiency",
+        "claim_id": "HA03-R1:C4",
+        "checkpoint": "prefix",
+        "query_time": 76.976824,
+        "sufficiency": "insufficient",
+        "justification": "Visible tightening actions do not verify the mechanical security of every fastener.",
+        "answer_proposal": "UNKNOWN",
+        "evidence_snapshot_ids": [
+          "HA03:frame:74",
+          "HA03:frame:75",
+          "HA03:frame:76",
+          "HA03:frame:77"
+        ],
+        "basis": {
+          "kind": "reviewed_coverage_no_settling_observation",
+          "snapshot_ids": [
+            "HA03:frame:74",
+            "HA03:frame:75",
+            "HA03:frame:76",
+            "HA03:frame:77"
+          ],
+          "reason": "Visible tightening actions do not verify the mechanical security of every fastener."
+        },
+        "ambiguous_alternatives": [],
+        "conflicting_evidence_sets": [],
+        "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+        "review_status": "derived_screened_not_independent"
+      }
+    },
+    {
+      "id": "HA03-R1:C5:prefix:sufficiency",
+      "type": "evidence_sufficiency",
+      "data": {
+        "id": "HA03-R1:C5:prefix:sufficiency",
+        "claim_id": "HA03-R1:C5",
+        "checkpoint": "prefix",
+        "query_time": 76.976824,
+        "sufficiency": "sufficient",
+        "justification": "Direct view at the specified reference time.",
+        "answer_proposal": "NO",
+        "evidence_snapshot_ids": [
+          "HA03:frame:77"
+        ],
+        "basis": {
+          "kind": "direct_latest_sample",
+          "snapshot_ids": [
+            "HA03:frame:77"
+          ],
+          "reason": "Visible condition at this sampled capture time."
+        },
+        "ambiguous_alternatives": [],
+        "conflicting_evidence_sets": [],
+        "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+        "review_status": "derived_screened_not_independent"
+      }
+    },
+    {
+      "id": "HA03-R1:C1:reveal:sufficiency",
+      "type": "evidence_sufficiency",
+      "data": {
+        "id": "HA03-R1:C1:reveal:sufficiency",
+        "claim_id": "HA03-R1:C1",
+        "checkpoint": "reveal",
+        "query_time": 79.982427,
+        "sufficiency": "sufficient",
+        "justification": "The rigid round panel is followed through a turn. Markings are on its opposite face; no writing or object replacement is seen in the dense transition.",
+        "answer_proposal": "YES",
+        "evidence_snapshot_ids": [
+          "HA03:frame:79"
+        ],
+        "basis": {
+          "kind": "later_observation_plus_continuity",
+          "snapshot_ids": [
+            "HA03:frame:79"
+          ],
+          "continuity": "The rigid round panel is followed through a turn. Markings are on its opposite face; no writing or object replacement is seen in the dense transition.",
+          "review_media_case_id": "HA03-R1"
+        },
+        "ambiguous_alternatives": [],
+        "conflicting_evidence_sets": [],
+        "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+        "review_status": "derived_screened_not_independent"
+      }
+    },
+    {
+      "id": "HA03-R1:C2:reveal:sufficiency",
+      "type": "evidence_sufficiency",
+      "data": {
+        "id": "HA03-R1:C2:reveal:sufficiency",
+        "claim_id": "HA03-R1:C2",
+        "checkpoint": "reveal",
+        "query_time": 79.982427,
+        "sufficiency": "sufficient",
+        "justification": "Direct view at the specified reference time.",
+        "answer_proposal": "YES",
+        "evidence_snapshot_ids": [
+          "HA03:frame:77"
+        ],
+        "basis": {
+          "kind": "direct_fixed_time_observation",
+          "snapshot_ids": [
+            "HA03:frame:77"
+          ]
+        },
+        "ambiguous_alternatives": [],
+        "conflicting_evidence_sets": [],
+        "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+        "review_status": "derived_screened_not_independent"
+      }
+    },
+    {
+      "id": "HA03-R1:C3:reveal:sufficiency",
+      "type": "evidence_sufficiency",
+      "data": {
+        "id": "HA03-R1:C3:reveal:sufficiency",
+        "claim_id": "HA03-R1:C3",
+        "checkpoint": "reveal",
+        "query_time": 79.982427,
+        "sufficiency": "sufficient",
+        "justification": "Direct view at the specified reference time.",
+        "answer_proposal": "NO",
+        "evidence_snapshot_ids": [
+          "HA03:frame:77"
+        ],
+        "basis": {
+          "kind": "direct_fixed_time_observation",
+          "snapshot_ids": [
+            "HA03:frame:77"
+          ]
+        },
+        "ambiguous_alternatives": [],
+        "conflicting_evidence_sets": [],
+        "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+        "review_status": "derived_screened_not_independent"
+      }
+    },
+    {
+      "id": "HA03-R1:C4:reveal:sufficiency",
+      "type": "evidence_sufficiency",
+      "data": {
+        "id": "HA03-R1:C4:reveal:sufficiency",
+        "claim_id": "HA03-R1:C4",
+        "checkpoint": "reveal",
+        "query_time": 79.982427,
+        "sufficiency": "insufficient",
+        "justification": "Visible tightening actions do not verify the mechanical security of every fastener.",
+        "answer_proposal": "UNKNOWN",
+        "evidence_snapshot_ids": [
+          "HA03:frame:74",
+          "HA03:frame:75",
+          "HA03:frame:76",
+          "HA03:frame:77",
+          "HA03:frame:78",
+          "HA03:frame:79",
+          "HA03:frame:80"
+        ],
+        "basis": {
+          "kind": "reviewed_coverage_no_settling_observation",
+          "snapshot_ids": [
+            "HA03:frame:74",
+            "HA03:frame:75",
+            "HA03:frame:76",
+            "HA03:frame:77",
+            "HA03:frame:78",
+            "HA03:frame:79",
+            "HA03:frame:80"
+          ],
+          "reason": "Visible tightening actions do not verify the mechanical security of every fastener."
+        },
+        "ambiguous_alternatives": [],
+        "conflicting_evidence_sets": [],
+        "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+        "review_status": "derived_screened_not_independent"
+      }
+    },
+    {
+      "id": "HA03-R1:C5:reveal:sufficiency",
+      "type": "evidence_sufficiency",
+      "data": {
+        "id": "HA03-R1:C5:reveal:sufficiency",
+        "claim_id": "HA03-R1:C5",
+        "checkpoint": "reveal",
+        "query_time": 79.982427,
+        "sufficiency": "sufficient",
+        "justification": "Direct view at the specified reference time.",
+        "answer_proposal": "YES",
+        "evidence_snapshot_ids": [
+          "HA03:frame:80"
+        ],
+        "basis": {
+          "kind": "direct_latest_sample",
+          "snapshot_ids": [
+            "HA03:frame:80"
+          ],
+          "reason": "Visible condition at this sampled capture time."
+        },
+        "ambiguous_alternatives": [],
+        "conflicting_evidence_sets": [],
+        "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+        "review_status": "derived_screened_not_independent"
+      }
+    },
+    {
+      "id": "HA03-R1:C1:followup:sufficiency",
+      "type": "evidence_sufficiency",
+      "data": {
+        "id": "HA03-R1:C1:followup:sufficiency",
+        "claim_id": "HA03-R1:C1",
+        "checkpoint": "followup",
+        "query_time": 84.991765,
+        "sufficiency": "sufficient",
+        "justification": "The rigid round panel is followed through a turn. Markings are on its opposite face; no writing or object replacement is seen in the dense transition.",
+        "answer_proposal": "YES",
+        "evidence_snapshot_ids": [
+          "HA03:frame:79"
+        ],
+        "basis": {
+          "kind": "later_observation_plus_continuity",
+          "snapshot_ids": [
+            "HA03:frame:79"
+          ],
+          "continuity": "The rigid round panel is followed through a turn. Markings are on its opposite face; no writing or object replacement is seen in the dense transition.",
+          "review_media_case_id": "HA03-R1"
+        },
+        "ambiguous_alternatives": [],
+        "conflicting_evidence_sets": [],
+        "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+        "review_status": "derived_screened_not_independent"
+      }
+    },
+    {
+      "id": "HA03-R1:C2:followup:sufficiency",
+      "type": "evidence_sufficiency",
+      "data": {
+        "id": "HA03-R1:C2:followup:sufficiency",
+        "claim_id": "HA03-R1:C2",
+        "checkpoint": "followup",
+        "query_time": 84.991765,
+        "sufficiency": "sufficient",
+        "justification": "Direct view at the specified reference time.",
+        "answer_proposal": "YES",
+        "evidence_snapshot_ids": [
+          "HA03:frame:77"
+        ],
+        "basis": {
+          "kind": "direct_fixed_time_observation",
+          "snapshot_ids": [
+            "HA03:frame:77"
+          ]
+        },
+        "ambiguous_alternatives": [],
+        "conflicting_evidence_sets": [],
+        "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+        "review_status": "derived_screened_not_independent"
+      }
+    },
+    {
+      "id": "HA03-R1:C3:followup:sufficiency",
+      "type": "evidence_sufficiency",
+      "data": {
+        "id": "HA03-R1:C3:followup:sufficiency",
+        "claim_id": "HA03-R1:C3",
+        "checkpoint": "followup",
+        "query_time": 84.991765,
+        "sufficiency": "sufficient",
+        "justification": "Direct view at the specified reference time.",
+        "answer_proposal": "NO",
+        "evidence_snapshot_ids": [
+          "HA03:frame:77"
+        ],
+        "basis": {
+          "kind": "direct_fixed_time_observation",
+          "snapshot_ids": [
+            "HA03:frame:77"
+          ]
+        },
+        "ambiguous_alternatives": [],
+        "conflicting_evidence_sets": [],
+        "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+        "review_status": "derived_screened_not_independent"
+      }
+    },
+    {
+      "id": "HA03-R1:C4:followup:sufficiency",
+      "type": "evidence_sufficiency",
+      "data": {
+        "id": "HA03-R1:C4:followup:sufficiency",
+        "claim_id": "HA03-R1:C4",
+        "checkpoint": "followup",
+        "query_time": 84.991765,
+        "sufficiency": "insufficient",
+        "justification": "Visible tightening actions do not verify the mechanical security of every fastener.",
+        "answer_proposal": "UNKNOWN",
+        "evidence_snapshot_ids": [
+          "HA03:frame:74",
+          "HA03:frame:75",
+          "HA03:frame:76",
+          "HA03:frame:77",
+          "HA03:frame:78",
+          "HA03:frame:79",
+          "HA03:frame:80",
+          "HA03:frame:81",
+          "HA03:frame:82",
+          "HA03:frame:83",
+          "HA03:frame:84",
+          "HA03:frame:85"
+        ],
+        "basis": {
+          "kind": "reviewed_coverage_no_settling_observation",
+          "snapshot_ids": [
+            "HA03:frame:74",
+            "HA03:frame:75",
+            "HA03:frame:76",
+            "HA03:frame:77",
+            "HA03:frame:78",
+            "HA03:frame:79",
+            "HA03:frame:80",
+            "HA03:frame:81",
+            "HA03:frame:82",
+            "HA03:frame:83",
+            "HA03:frame:84",
+            "HA03:frame:85"
+          ],
+          "reason": "Visible tightening actions do not verify the mechanical security of every fastener."
+        },
+        "ambiguous_alternatives": [],
+        "conflicting_evidence_sets": [],
+        "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+        "review_status": "derived_screened_not_independent"
+      }
+    },
+    {
+      "id": "HA03-R1:C5:followup:sufficiency",
+      "type": "evidence_sufficiency",
+      "data": {
+        "id": "HA03-R1:C5:followup:sufficiency",
+        "claim_id": "HA03-R1:C5",
+        "checkpoint": "followup",
+        "query_time": 84.991765,
+        "sufficiency": "sufficient",
+        "justification": "Direct view at the specified reference time.",
+        "answer_proposal": "NO",
+        "evidence_snapshot_ids": [
+          "HA03:frame:85"
+        ],
+        "basis": {
+          "kind": "direct_latest_sample",
+          "snapshot_ids": [
+            "HA03:frame:85"
+          ],
+          "reason": "Visible condition at this sampled capture time."
+        },
+        "ambiguous_alternatives": [],
+        "conflicting_evidence_sets": [],
+        "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+        "review_status": "derived_screened_not_independent"
+      }
+    },
+    {
+      "id": "HA03-R1:C1:prefix:sufficiency:dependency",
+      "type": "evidence_dependency",
+      "data": {
+        "id": "HA03-R1:C1:prefix:sufficiency:dependency",
+        "assessment_id": "HA03-R1:C1:prefix:sufficiency",
+        "claim_id": "HA03-R1:C1",
+        "operator": "all_of",
+        "requirements": [
+          {
+            "type": "observation_set",
+            "ids": [
+              "HA03:frame:74",
+              "HA03:frame:75",
+              "HA03:frame:76",
+              "HA03:frame:77"
+            ],
+            "operator": "joint_reviewed_set"
+          }
+        ]
+      }
+    },
+    {
+      "id": "HA03-R1:C2:prefix:sufficiency:dependency",
+      "type": "evidence_dependency",
+      "data": {
+        "id": "HA03-R1:C2:prefix:sufficiency:dependency",
+        "assessment_id": "HA03-R1:C2:prefix:sufficiency",
+        "claim_id": "HA03-R1:C2",
+        "operator": "all_of",
+        "requirements": [
+          {
+            "type": "observation_set",
+            "ids": [
+              "HA03:frame:77"
+            ],
+            "operator": "joint_reviewed_set"
+          }
+        ]
+      }
+    },
+    {
+      "id": "HA03-R1:C3:prefix:sufficiency:dependency",
+      "type": "evidence_dependency",
+      "data": {
+        "id": "HA03-R1:C3:prefix:sufficiency:dependency",
+        "assessment_id": "HA03-R1:C3:prefix:sufficiency",
+        "claim_id": "HA03-R1:C3",
+        "operator": "all_of",
+        "requirements": [
+          {
+            "type": "observation_set",
+            "ids": [
+              "HA03:frame:77"
+            ],
+            "operator": "joint_reviewed_set"
+          }
+        ]
+      }
+    },
+    {
+      "id": "HA03-R1:C4:prefix:sufficiency:dependency",
+      "type": "evidence_dependency",
+      "data": {
+        "id": "HA03-R1:C4:prefix:sufficiency:dependency",
+        "assessment_id": "HA03-R1:C4:prefix:sufficiency",
+        "claim_id": "HA03-R1:C4",
+        "operator": "all_of",
+        "requirements": [
+          {
+            "type": "observation_set",
+            "ids": [
+              "HA03:frame:74",
+              "HA03:frame:75",
+              "HA03:frame:76",
+              "HA03:frame:77"
+            ],
+            "operator": "joint_reviewed_set"
+          }
+        ]
+      }
+    },
+    {
+      "id": "HA03-R1:C5:prefix:sufficiency:dependency",
+      "type": "evidence_dependency",
+      "data": {
+        "id": "HA03-R1:C5:prefix:sufficiency:dependency",
+        "assessment_id": "HA03-R1:C5:prefix:sufficiency",
+        "claim_id": "HA03-R1:C5",
+        "operator": "all_of",
+        "requirements": [
+          {
+            "type": "observation_set",
+            "ids": [
+              "HA03:frame:77"
+            ],
+            "operator": "joint_reviewed_set"
+          }
+        ]
+      }
+    },
+    {
+      "id": "HA03-R1:C1:reveal:sufficiency:dependency",
+      "type": "evidence_dependency",
+      "data": {
+        "id": "HA03-R1:C1:reveal:sufficiency:dependency",
+        "assessment_id": "HA03-R1:C1:reveal:sufficiency",
+        "claim_id": "HA03-R1:C1",
+        "operator": "all_of",
+        "requirements": [
+          {
+            "type": "observation_set",
+            "ids": [
+              "HA03:frame:79"
+            ],
+            "operator": "joint_reviewed_set"
+          },
+          {
+            "type": "observation_set",
+            "ids": [
+              "HA03:frame:77",
+              "HA03:frame:78"
+            ],
+            "operator": "review_for_continuity"
+          },
+          {
+            "type": "continuity_review",
+            "id": "HA03-R1:continuity_dependency",
+            "argument": "The rigid round panel is followed through a turn. Markings are on its opposite face; no writing or object replacement is seen in the dense transition."
+          },
+          {
+            "type": "historical_reference",
+            "id": "HA03-R1:historical_reference"
+          }
+        ]
+      }
+    },
+    {
+      "id": "HA03-R1:continuity_dependency",
+      "type": "continuity_requirement",
+      "data": {
+        "type": "continuity_review",
+        "id": "HA03-R1:continuity_dependency",
+        "argument": "The rigid round panel is followed through a turn. Markings are on its opposite face; no writing or object replacement is seen in the dense transition."
+      }
+    },
+    {
+      "id": "HA03-R1:C2:reveal:sufficiency:dependency",
+      "type": "evidence_dependency",
+      "data": {
+        "id": "HA03-R1:C2:reveal:sufficiency:dependency",
+        "assessment_id": "HA03-R1:C2:reveal:sufficiency",
+        "claim_id": "HA03-R1:C2",
+        "operator": "all_of",
+        "requirements": [
+          {
+            "type": "observation_set",
+            "ids": [
+              "HA03:frame:77"
+            ],
+            "operator": "joint_reviewed_set"
+          }
+        ]
+      }
+    },
+    {
+      "id": "HA03-R1:C3:reveal:sufficiency:dependency",
+      "type": "evidence_dependency",
+      "data": {
+        "id": "HA03-R1:C3:reveal:sufficiency:dependency",
+        "assessment_id": "HA03-R1:C3:reveal:sufficiency",
+        "claim_id": "HA03-R1:C3",
+        "operator": "all_of",
+        "requirements": [
+          {
+            "type": "observation_set",
+            "ids": [
+              "HA03:frame:77"
+            ],
+            "operator": "joint_reviewed_set"
+          }
+        ]
+      }
+    },
+    {
+      "id": "HA03-R1:C4:reveal:sufficiency:dependency",
+      "type": "evidence_dependency",
+      "data": {
+        "id": "HA03-R1:C4:reveal:sufficiency:dependency",
+        "assessment_id": "HA03-R1:C4:reveal:sufficiency",
+        "claim_id": "HA03-R1:C4",
+        "operator": "all_of",
+        "requirements": [
+          {
+            "type": "observation_set",
+            "ids": [
+              "HA03:frame:74",
+              "HA03:frame:75",
+              "HA03:frame:76",
+              "HA03:frame:77",
+              "HA03:frame:78",
+              "HA03:frame:79",
+              "HA03:frame:80"
+            ],
+            "operator": "joint_reviewed_set"
+          }
+        ]
+      }
+    },
+    {
+      "id": "HA03-R1:C5:reveal:sufficiency:dependency",
+      "type": "evidence_dependency",
+      "data": {
+        "id": "HA03-R1:C5:reveal:sufficiency:dependency",
+        "assessment_id": "HA03-R1:C5:reveal:sufficiency",
+        "claim_id": "HA03-R1:C5",
+        "operator": "all_of",
+        "requirements": [
+          {
+            "type": "observation_set",
+            "ids": [
+              "HA03:frame:80"
+            ],
+            "operator": "joint_reviewed_set"
+          }
+        ]
+      }
+    },
+    {
+      "id": "HA03-R1:C1:followup:sufficiency:dependency",
+      "type": "evidence_dependency",
+      "data": {
+        "id": "HA03-R1:C1:followup:sufficiency:dependency",
+        "assessment_id": "HA03-R1:C1:followup:sufficiency",
+        "claim_id": "HA03-R1:C1",
+        "operator": "all_of",
+        "requirements": [
+          {
+            "type": "observation_set",
+            "ids": [
+              "HA03:frame:79"
+            ],
+            "operator": "joint_reviewed_set"
+          },
+          {
+            "type": "observation_set",
+            "ids": [
+              "HA03:frame:77",
+              "HA03:frame:78"
+            ],
+            "operator": "review_for_continuity"
+          },
+          {
+            "type": "continuity_review",
+            "id": "HA03-R1:continuity_dependency",
+            "argument": "The rigid round panel is followed through a turn. Markings are on its opposite face; no writing or object replacement is seen in the dense transition."
+          },
+          {
+            "type": "historical_reference",
+            "id": "HA03-R1:historical_reference"
+          }
+        ]
+      }
+    },
+    {
+      "id": "HA03-R1:C2:followup:sufficiency:dependency",
+      "type": "evidence_dependency",
+      "data": {
+        "id": "HA03-R1:C2:followup:sufficiency:dependency",
+        "assessment_id": "HA03-R1:C2:followup:sufficiency",
+        "claim_id": "HA03-R1:C2",
+        "operator": "all_of",
+        "requirements": [
+          {
+            "type": "observation_set",
+            "ids": [
+              "HA03:frame:77"
+            ],
+            "operator": "joint_reviewed_set"
+          }
+        ]
+      }
+    },
+    {
+      "id": "HA03-R1:C3:followup:sufficiency:dependency",
+      "type": "evidence_dependency",
+      "data": {
+        "id": "HA03-R1:C3:followup:sufficiency:dependency",
+        "assessment_id": "HA03-R1:C3:followup:sufficiency",
+        "claim_id": "HA03-R1:C3",
+        "operator": "all_of",
+        "requirements": [
+          {
+            "type": "observation_set",
+            "ids": [
+              "HA03:frame:77"
+            ],
+            "operator": "joint_reviewed_set"
+          }
+        ]
+      }
+    },
+    {
+      "id": "HA03-R1:C4:followup:sufficiency:dependency",
+      "type": "evidence_dependency",
+      "data": {
+        "id": "HA03-R1:C4:followup:sufficiency:dependency",
+        "assessment_id": "HA03-R1:C4:followup:sufficiency",
+        "claim_id": "HA03-R1:C4",
+        "operator": "all_of",
+        "requirements": [
+          {
+            "type": "observation_set",
+            "ids": [
+              "HA03:frame:74",
+              "HA03:frame:75",
+              "HA03:frame:76",
+              "HA03:frame:77",
+              "HA03:frame:78",
+              "HA03:frame:79",
+              "HA03:frame:80",
+              "HA03:frame:81",
+              "HA03:frame:82",
+              "HA03:frame:83",
+              "HA03:frame:84",
+              "HA03:frame:85"
+            ],
+            "operator": "joint_reviewed_set"
+          }
+        ]
+      }
+    },
+    {
+      "id": "HA03-R1:C5:followup:sufficiency:dependency",
+      "type": "evidence_dependency",
+      "data": {
+        "id": "HA03-R1:C5:followup:sufficiency:dependency",
+        "assessment_id": "HA03-R1:C5:followup:sufficiency",
+        "claim_id": "HA03-R1:C5",
+        "operator": "all_of",
+        "requirements": [
+          {
+            "type": "observation_set",
+            "ids": [
+              "HA03:frame:85"
+            ],
+            "operator": "joint_reviewed_set"
+          }
+        ]
+      }
+    },
+    {
+      "id": "HA03-R1:C1:recovery_monitor",
+      "type": "model_recovery_monitor",
+      "status": "requires_actual_responses",
+      "not_a_model_failure_label": true
+    },
+    {
+      "id": "HA03-R1:C2:recovery_monitor",
+      "type": "model_recovery_monitor",
+      "status": "requires_actual_responses",
+      "not_a_model_failure_label": true
+    },
+    {
+      "id": "HA03-R1:C3:recovery_monitor",
+      "type": "model_recovery_monitor",
+      "status": "requires_actual_responses",
+      "not_a_model_failure_label": true
+    },
+    {
+      "id": "HA03-R1:C4:recovery_monitor",
+      "type": "model_recovery_monitor",
+      "status": "requires_actual_responses",
+      "not_a_model_failure_label": true
+    },
+    {
+      "id": "HA03-R1:C5:recovery_monitor",
+      "type": "model_recovery_monitor",
+      "status": "requires_actual_responses",
+      "not_a_model_failure_label": true
     }
   ],
   "edges": [
@@ -12266,7 +14046,1345 @@
       "source": "HA03-R1:reveal",
       "target": "HA03:event:panel_turn",
       "relation": "exposed_during"
+    },
+    {
+      "source": "HA03:event:frame_fastening:transition",
+      "target": "HA03:event:frame_fastening",
+      "relation": "assesses"
+    },
+    {
+      "source": "HA03:frame:73",
+      "target": "HA03:event:frame_fastening:transition",
+      "relation": "observed_before"
+    },
+    {
+      "source": "HA03:frame:76",
+      "target": "HA03:event:frame_fastening:transition",
+      "relation": "observed_after"
+    },
+    {
+      "source": "HA03:event:panel_turn:transition",
+      "target": "HA03:event:panel_turn",
+      "relation": "assesses"
+    },
+    {
+      "source": "HA03:frame:75",
+      "target": "HA03:event:panel_turn:transition",
+      "relation": "observed_before"
+    },
+    {
+      "source": "HA03:frame:82",
+      "target": "HA03:event:panel_turn:transition",
+      "relation": "observed_after"
+    },
+    {
+      "source": "HA03:event:frame_handling:transition",
+      "target": "HA03:event:frame_handling",
+      "relation": "assesses"
+    },
+    {
+      "source": "HA03:frame:81",
+      "target": "HA03:event:frame_handling:transition",
+      "relation": "observed_before"
+    },
+    {
+      "source": "HA03:frame:86",
+      "target": "HA03:event:frame_handling:transition",
+      "relation": "observed_after"
+    },
+    {
+      "source": "HA03:event:initial_parts:transition",
+      "target": "HA03:event:initial_parts",
+      "relation": "assesses"
+    },
+    {
+      "source": "HA03:frame:1",
+      "target": "HA03:event:initial_parts:transition",
+      "relation": "observed_before"
+    },
+    {
+      "source": "HA03:frame:10",
+      "target": "HA03:event:initial_parts:transition",
+      "relation": "observed_after"
+    },
+    {
+      "source": "HA03:event:top_lift_first:transition",
+      "target": "HA03:event:top_lift_first",
+      "relation": "assesses"
+    },
+    {
+      "source": "HA03:frame:9",
+      "target": "HA03:event:top_lift_first:transition",
+      "relation": "observed_before"
+    },
+    {
+      "source": "HA03:frame:16",
+      "target": "HA03:event:top_lift_first:transition",
+      "relation": "observed_after"
+    },
+    {
+      "source": "HA03:event:support_lift:transition",
+      "target": "HA03:event:support_lift",
+      "relation": "assesses"
+    },
+    {
+      "source": "HA03:frame:15",
+      "target": "HA03:event:support_lift:transition",
+      "relation": "observed_before"
+    },
+    {
+      "source": "HA03:frame:29",
+      "target": "HA03:event:support_lift:transition",
+      "relation": "observed_after"
+    },
+    {
+      "source": "HA03:event:fasten_joint_a:transition",
+      "target": "HA03:event:fasten_joint_a",
+      "relation": "assesses"
+    },
+    {
+      "source": "HA03:frame:28",
+      "target": "HA03:event:fasten_joint_a:transition",
+      "relation": "observed_before"
+    },
+    {
+      "source": "HA03:frame:42",
+      "target": "HA03:event:fasten_joint_a:transition",
+      "relation": "observed_after"
+    },
+    {
+      "source": "HA03:event:fasten_joint_b:transition",
+      "target": "HA03:event:fasten_joint_b",
+      "relation": "assesses"
+    },
+    {
+      "source": "HA03:frame:42",
+      "target": "HA03:event:fasten_joint_b:transition",
+      "relation": "observed_before"
+    },
+    {
+      "source": "HA03:frame:53",
+      "target": "HA03:event:fasten_joint_b:transition",
+      "relation": "observed_after"
+    },
+    {
+      "source": "HA03:event:fasten_joint_c:transition",
+      "target": "HA03:event:fasten_joint_c",
+      "relation": "assesses"
+    },
+    {
+      "source": "HA03:frame:52",
+      "target": "HA03:event:fasten_joint_c:transition",
+      "relation": "observed_before"
+    },
+    {
+      "source": "HA03:frame:74",
+      "target": "HA03:event:fasten_joint_c:transition",
+      "relation": "observed_after"
+    },
+    {
+      "source": "HA03:event:fasten_after_turn:transition",
+      "target": "HA03:event:fasten_after_turn",
+      "relation": "assesses"
+    },
+    {
+      "source": "HA03:frame:85",
+      "target": "HA03:event:fasten_after_turn:transition",
+      "relation": "observed_before"
+    },
+    {
+      "source": "HA03:frame:112",
+      "target": "HA03:event:fasten_after_turn:transition",
+      "relation": "observed_after"
+    },
+    {
+      "source": "HA03:event:seat_top:transition",
+      "target": "HA03:event:seat_top",
+      "relation": "assesses"
+    },
+    {
+      "source": "HA03:frame:111",
+      "target": "HA03:event:seat_top:transition",
+      "relation": "observed_before"
+    },
+    {
+      "source": "HA03:frame:118",
+      "target": "HA03:event:seat_top:transition",
+      "relation": "observed_after"
+    },
+    {
+      "source": "HA03:event:finished_table:transition",
+      "target": "HA03:event:finished_table",
+      "relation": "assesses"
+    },
+    {
+      "source": "HA03:frame:117",
+      "target": "HA03:event:finished_table:transition",
+      "relation": "observed_before"
+    },
+    {
+      "source": "HA03:event:frame_fastening:outcome",
+      "target": "HA03:event:frame_fastening",
+      "relation": "assesses"
+    },
+    {
+      "source": "HA03:frame:73",
+      "target": "HA03:event:frame_fastening:outcome",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA03:frame:74",
+      "target": "HA03:event:frame_fastening:outcome",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA03:frame:76",
+      "target": "HA03:event:frame_fastening:outcome",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA03:event:panel_turn:outcome",
+      "target": "HA03:event:panel_turn",
+      "relation": "assesses"
+    },
+    {
+      "source": "HA03:frame:79",
+      "target": "HA03:event:panel_turn:outcome",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA03:event:frame_handling:outcome",
+      "target": "HA03:event:frame_handling",
+      "relation": "assesses"
+    },
+    {
+      "source": "HA03:frame:81",
+      "target": "HA03:event:frame_handling:outcome",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA03:frame:83",
+      "target": "HA03:event:frame_handling:outcome",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA03:frame:86",
+      "target": "HA03:event:frame_handling:outcome",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA03:event:initial_parts:outcome",
+      "target": "HA03:event:initial_parts",
+      "relation": "assesses"
+    },
+    {
+      "source": "HA03:frame:1",
+      "target": "HA03:event:initial_parts:outcome",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA03:frame:5",
+      "target": "HA03:event:initial_parts:outcome",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA03:frame:10",
+      "target": "HA03:event:initial_parts:outcome",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA03:event:top_lift_first:outcome",
+      "target": "HA03:event:top_lift_first",
+      "relation": "assesses"
+    },
+    {
+      "source": "HA03:frame:16",
+      "target": "HA03:event:top_lift_first:outcome",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA03:event:support_lift:outcome",
+      "target": "HA03:event:support_lift",
+      "relation": "assesses"
+    },
+    {
+      "source": "HA03:frame:29",
+      "target": "HA03:event:support_lift:outcome",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA03:event:fasten_joint_a:outcome",
+      "target": "HA03:event:fasten_joint_a",
+      "relation": "assesses"
+    },
+    {
+      "source": "HA03:frame:28",
+      "target": "HA03:event:fasten_joint_a:outcome",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA03:frame:35",
+      "target": "HA03:event:fasten_joint_a:outcome",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA03:frame:42",
+      "target": "HA03:event:fasten_joint_a:outcome",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA03:event:fasten_joint_b:outcome",
+      "target": "HA03:event:fasten_joint_b",
+      "relation": "assesses"
+    },
+    {
+      "source": "HA03:frame:42",
+      "target": "HA03:event:fasten_joint_b:outcome",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA03:frame:47",
+      "target": "HA03:event:fasten_joint_b:outcome",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA03:frame:53",
+      "target": "HA03:event:fasten_joint_b:outcome",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA03:event:fasten_joint_c:outcome",
+      "target": "HA03:event:fasten_joint_c",
+      "relation": "assesses"
+    },
+    {
+      "source": "HA03:frame:52",
+      "target": "HA03:event:fasten_joint_c:outcome",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA03:frame:63",
+      "target": "HA03:event:fasten_joint_c:outcome",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA03:frame:74",
+      "target": "HA03:event:fasten_joint_c:outcome",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA03:event:fasten_after_turn:outcome",
+      "target": "HA03:event:fasten_after_turn",
+      "relation": "assesses"
+    },
+    {
+      "source": "HA03:frame:85",
+      "target": "HA03:event:fasten_after_turn:outcome",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA03:frame:98",
+      "target": "HA03:event:fasten_after_turn:outcome",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA03:frame:112",
+      "target": "HA03:event:fasten_after_turn:outcome",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA03:event:seat_top:outcome",
+      "target": "HA03:event:seat_top",
+      "relation": "assesses"
+    },
+    {
+      "source": "HA03:frame:118",
+      "target": "HA03:event:seat_top:outcome",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA03:event:finished_table:outcome",
+      "target": "HA03:event:finished_table",
+      "relation": "assesses"
+    },
+    {
+      "source": "HA03:frame:117",
+      "target": "HA03:event:finished_table:outcome",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA03:frame:119",
+      "target": "HA03:event:finished_table:outcome",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA03-R1:C1:prefix:sufficiency",
+      "target": "HA03-R1:C1",
+      "relation": "assesses"
+    },
+    {
+      "source": "HA03:frame:74",
+      "target": "HA03-R1:C1:prefix:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA03:frame:75",
+      "target": "HA03-R1:C1:prefix:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA03:frame:76",
+      "target": "HA03-R1:C1:prefix:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA03:frame:77",
+      "target": "HA03-R1:C1:prefix:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA03-R1:C2:prefix:sufficiency",
+      "target": "HA03-R1:C2",
+      "relation": "assesses"
+    },
+    {
+      "source": "HA03:frame:77",
+      "target": "HA03-R1:C2:prefix:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA03-R1:C3:prefix:sufficiency",
+      "target": "HA03-R1:C3",
+      "relation": "assesses"
+    },
+    {
+      "source": "HA03:frame:77",
+      "target": "HA03-R1:C3:prefix:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA03-R1:C4:prefix:sufficiency",
+      "target": "HA03-R1:C4",
+      "relation": "assesses"
+    },
+    {
+      "source": "HA03:frame:74",
+      "target": "HA03-R1:C4:prefix:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA03:frame:75",
+      "target": "HA03-R1:C4:prefix:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA03:frame:76",
+      "target": "HA03-R1:C4:prefix:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA03:frame:77",
+      "target": "HA03-R1:C4:prefix:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA03-R1:C5:prefix:sufficiency",
+      "target": "HA03-R1:C5",
+      "relation": "assesses"
+    },
+    {
+      "source": "HA03:frame:77",
+      "target": "HA03-R1:C5:prefix:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA03-R1:C1:reveal:sufficiency",
+      "target": "HA03-R1:C1",
+      "relation": "assesses"
+    },
+    {
+      "source": "HA03:frame:79",
+      "target": "HA03-R1:C1:reveal:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA03-R1:C2:reveal:sufficiency",
+      "target": "HA03-R1:C2",
+      "relation": "assesses"
+    },
+    {
+      "source": "HA03:frame:77",
+      "target": "HA03-R1:C2:reveal:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA03-R1:C3:reveal:sufficiency",
+      "target": "HA03-R1:C3",
+      "relation": "assesses"
+    },
+    {
+      "source": "HA03:frame:77",
+      "target": "HA03-R1:C3:reveal:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA03-R1:C4:reveal:sufficiency",
+      "target": "HA03-R1:C4",
+      "relation": "assesses"
+    },
+    {
+      "source": "HA03:frame:74",
+      "target": "HA03-R1:C4:reveal:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA03:frame:75",
+      "target": "HA03-R1:C4:reveal:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA03:frame:76",
+      "target": "HA03-R1:C4:reveal:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA03:frame:77",
+      "target": "HA03-R1:C4:reveal:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA03:frame:78",
+      "target": "HA03-R1:C4:reveal:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA03:frame:79",
+      "target": "HA03-R1:C4:reveal:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA03:frame:80",
+      "target": "HA03-R1:C4:reveal:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA03-R1:C5:reveal:sufficiency",
+      "target": "HA03-R1:C5",
+      "relation": "assesses"
+    },
+    {
+      "source": "HA03:frame:80",
+      "target": "HA03-R1:C5:reveal:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA03-R1:C1:followup:sufficiency",
+      "target": "HA03-R1:C1",
+      "relation": "assesses"
+    },
+    {
+      "source": "HA03:frame:79",
+      "target": "HA03-R1:C1:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA03-R1:C2:followup:sufficiency",
+      "target": "HA03-R1:C2",
+      "relation": "assesses"
+    },
+    {
+      "source": "HA03:frame:77",
+      "target": "HA03-R1:C2:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA03-R1:C3:followup:sufficiency",
+      "target": "HA03-R1:C3",
+      "relation": "assesses"
+    },
+    {
+      "source": "HA03:frame:77",
+      "target": "HA03-R1:C3:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA03-R1:C4:followup:sufficiency",
+      "target": "HA03-R1:C4",
+      "relation": "assesses"
+    },
+    {
+      "source": "HA03:frame:74",
+      "target": "HA03-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA03:frame:75",
+      "target": "HA03-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA03:frame:76",
+      "target": "HA03-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA03:frame:77",
+      "target": "HA03-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA03:frame:78",
+      "target": "HA03-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA03:frame:79",
+      "target": "HA03-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA03:frame:80",
+      "target": "HA03-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA03:frame:81",
+      "target": "HA03-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA03:frame:82",
+      "target": "HA03-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA03:frame:83",
+      "target": "HA03-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA03:frame:84",
+      "target": "HA03-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA03:frame:85",
+      "target": "HA03-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA03-R1:C5:followup:sufficiency",
+      "target": "HA03-R1:C5",
+      "relation": "assesses"
+    },
+    {
+      "source": "HA03:frame:85",
+      "target": "HA03-R1:C5:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA03-R1:C1:prefix:sufficiency:dependency",
+      "target": "HA03-R1:C1:prefix:sufficiency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA03:frame:74",
+      "target": "HA03-R1:C1:prefix:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA03:frame:75",
+      "target": "HA03-R1:C1:prefix:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA03:frame:76",
+      "target": "HA03-R1:C1:prefix:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA03:frame:77",
+      "target": "HA03-R1:C1:prefix:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA03-R1:C2:prefix:sufficiency:dependency",
+      "target": "HA03-R1:C2:prefix:sufficiency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA03:frame:77",
+      "target": "HA03-R1:C2:prefix:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA03-R1:C3:prefix:sufficiency:dependency",
+      "target": "HA03-R1:C3:prefix:sufficiency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA03:frame:77",
+      "target": "HA03-R1:C3:prefix:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA03-R1:C4:prefix:sufficiency:dependency",
+      "target": "HA03-R1:C4:prefix:sufficiency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA03:frame:74",
+      "target": "HA03-R1:C4:prefix:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA03:frame:75",
+      "target": "HA03-R1:C4:prefix:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA03:frame:76",
+      "target": "HA03-R1:C4:prefix:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA03:frame:77",
+      "target": "HA03-R1:C4:prefix:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA03-R1:C5:prefix:sufficiency:dependency",
+      "target": "HA03-R1:C5:prefix:sufficiency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA03:frame:77",
+      "target": "HA03-R1:C5:prefix:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA03-R1:C1:reveal:sufficiency:dependency",
+      "target": "HA03-R1:C1:reveal:sufficiency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA03:frame:79",
+      "target": "HA03-R1:C1:reveal:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA03:frame:77",
+      "target": "HA03-R1:C1:reveal:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA03:frame:78",
+      "target": "HA03-R1:C1:reveal:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA03-R1:continuity_dependency",
+      "target": "HA03-R1:C1:reveal:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA03-R1:historical_reference",
+      "target": "HA03-R1:C1:reveal:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA03-R1:C2:reveal:sufficiency:dependency",
+      "target": "HA03-R1:C2:reveal:sufficiency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA03:frame:77",
+      "target": "HA03-R1:C2:reveal:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA03-R1:C3:reveal:sufficiency:dependency",
+      "target": "HA03-R1:C3:reveal:sufficiency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA03:frame:77",
+      "target": "HA03-R1:C3:reveal:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA03-R1:C4:reveal:sufficiency:dependency",
+      "target": "HA03-R1:C4:reveal:sufficiency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA03:frame:74",
+      "target": "HA03-R1:C4:reveal:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA03:frame:75",
+      "target": "HA03-R1:C4:reveal:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA03:frame:76",
+      "target": "HA03-R1:C4:reveal:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA03:frame:77",
+      "target": "HA03-R1:C4:reveal:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA03:frame:78",
+      "target": "HA03-R1:C4:reveal:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA03:frame:79",
+      "target": "HA03-R1:C4:reveal:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA03:frame:80",
+      "target": "HA03-R1:C4:reveal:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA03-R1:C5:reveal:sufficiency:dependency",
+      "target": "HA03-R1:C5:reveal:sufficiency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA03:frame:80",
+      "target": "HA03-R1:C5:reveal:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA03-R1:C1:followup:sufficiency:dependency",
+      "target": "HA03-R1:C1:followup:sufficiency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA03:frame:79",
+      "target": "HA03-R1:C1:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA03:frame:77",
+      "target": "HA03-R1:C1:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA03:frame:78",
+      "target": "HA03-R1:C1:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA03-R1:continuity_dependency",
+      "target": "HA03-R1:C1:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA03-R1:historical_reference",
+      "target": "HA03-R1:C1:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA03-R1:C2:followup:sufficiency:dependency",
+      "target": "HA03-R1:C2:followup:sufficiency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA03:frame:77",
+      "target": "HA03-R1:C2:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA03-R1:C3:followup:sufficiency:dependency",
+      "target": "HA03-R1:C3:followup:sufficiency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA03:frame:77",
+      "target": "HA03-R1:C3:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA03-R1:C4:followup:sufficiency:dependency",
+      "target": "HA03-R1:C4:followup:sufficiency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA03:frame:74",
+      "target": "HA03-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA03:frame:75",
+      "target": "HA03-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA03:frame:76",
+      "target": "HA03-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA03:frame:77",
+      "target": "HA03-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA03:frame:78",
+      "target": "HA03-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA03:frame:79",
+      "target": "HA03-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA03:frame:80",
+      "target": "HA03-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA03:frame:81",
+      "target": "HA03-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA03:frame:82",
+      "target": "HA03-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA03:frame:83",
+      "target": "HA03-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA03:frame:84",
+      "target": "HA03-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA03:frame:85",
+      "target": "HA03-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA03-R1:C5:followup:sufficiency:dependency",
+      "target": "HA03-R1:C5:followup:sufficiency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA03:frame:85",
+      "target": "HA03-R1:C5:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA03-R1:C1:recovery_monitor",
+      "target": "HA03-R1:C1",
+      "relation": "monitors_model_response_revision"
+    },
+    {
+      "source": "HA03-R1:C2:recovery_monitor",
+      "target": "HA03-R1:C2",
+      "relation": "monitors_model_response_revision"
+    },
+    {
+      "source": "HA03-R1:C3:recovery_monitor",
+      "target": "HA03-R1:C3",
+      "relation": "monitors_model_response_revision"
+    },
+    {
+      "source": "HA03-R1:C4:recovery_monitor",
+      "target": "HA03-R1:C4",
+      "relation": "monitors_model_response_revision"
+    },
+    {
+      "source": "HA03-R1:C5:recovery_monitor",
+      "target": "HA03-R1:C5",
+      "relation": "monitors_model_response_revision"
+    },
+    {
+      "source": "HA03:frame:74",
+      "target": "HA03-R1:C1",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA03-R1:C1:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The rimmed face is shown; the opposite marked face has not been exposed in the reviewed 1 Hz prefix."
+    },
+    {
+      "source": "HA03:frame:75",
+      "target": "HA03-R1:C1",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA03-R1:C1:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The rimmed face is shown; the opposite marked face has not been exposed in the reviewed 1 Hz prefix."
+    },
+    {
+      "source": "HA03:frame:76",
+      "target": "HA03-R1:C1",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA03-R1:C1:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The rimmed face is shown; the opposite marked face has not been exposed in the reviewed 1 Hz prefix."
+    },
+    {
+      "source": "HA03:frame:77",
+      "target": "HA03-R1:C1",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA03-R1:C1:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The rimmed face is shown; the opposite marked face has not been exposed in the reviewed 1 Hz prefix."
+    },
+    {
+      "source": "HA03:frame:77",
+      "target": "HA03-R1:C2",
+      "relation": "supports",
+      "assessment_id": "HA03-R1:C2:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Direct view at the specified reference time."
+    },
+    {
+      "source": "HA03:frame:77",
+      "target": "HA03-R1:C3",
+      "relation": "contradicts",
+      "assessment_id": "HA03-R1:C3:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Direct view at the specified reference time."
+    },
+    {
+      "source": "HA03:frame:74",
+      "target": "HA03-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA03-R1:C4:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Visible tightening actions do not verify the mechanical security of every fastener."
+    },
+    {
+      "source": "HA03:frame:75",
+      "target": "HA03-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA03-R1:C4:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Visible tightening actions do not verify the mechanical security of every fastener."
+    },
+    {
+      "source": "HA03:frame:76",
+      "target": "HA03-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA03-R1:C4:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Visible tightening actions do not verify the mechanical security of every fastener."
+    },
+    {
+      "source": "HA03:frame:77",
+      "target": "HA03-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA03-R1:C4:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Visible tightening actions do not verify the mechanical security of every fastener."
+    },
+    {
+      "source": "HA03:frame:77",
+      "target": "HA03-R1:C5",
+      "relation": "contradicts",
+      "assessment_id": "HA03-R1:C5:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Direct view at the specified reference time."
+    },
+    {
+      "source": "HA03:frame:77",
+      "target": "HA03-R1:C1",
+      "relation": "irrelevant",
+      "checkpoint": "prefix",
+      "assessment_id": "HA03-R1:C1:prefix:sufficiency",
+      "assessment_scope": "Only the context fact At 76.976823 s, was a black rectangular item lying on the desk behind the tabletop?",
+      "context_claim_id": "HA03-R1:C2",
+      "rationale": "The context fact alone cannot resolve the hidden property. The rimmed face is shown; the opposite marked face has not been exposed in the reviewed 1 Hz prefix."
+    },
+    {
+      "source": "HA03:frame:79",
+      "target": "HA03-R1:C1",
+      "relation": "supports",
+      "assessment_id": "HA03-R1:C1:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The rigid round panel is followed through a turn. Markings are on its opposite face; no writing or object replacement is seen in the dense transition."
+    },
+    {
+      "source": "HA03:frame:77",
+      "target": "HA03-R1:C2",
+      "relation": "supports",
+      "assessment_id": "HA03-R1:C2:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Direct view at the specified reference time."
+    },
+    {
+      "source": "HA03:frame:77",
+      "target": "HA03-R1:C3",
+      "relation": "contradicts",
+      "assessment_id": "HA03-R1:C3:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Direct view at the specified reference time."
+    },
+    {
+      "source": "HA03:frame:74",
+      "target": "HA03-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA03-R1:C4:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Visible tightening actions do not verify the mechanical security of every fastener."
+    },
+    {
+      "source": "HA03:frame:75",
+      "target": "HA03-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA03-R1:C4:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Visible tightening actions do not verify the mechanical security of every fastener."
+    },
+    {
+      "source": "HA03:frame:76",
+      "target": "HA03-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA03-R1:C4:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Visible tightening actions do not verify the mechanical security of every fastener."
+    },
+    {
+      "source": "HA03:frame:77",
+      "target": "HA03-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA03-R1:C4:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Visible tightening actions do not verify the mechanical security of every fastener."
+    },
+    {
+      "source": "HA03:frame:78",
+      "target": "HA03-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA03-R1:C4:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Visible tightening actions do not verify the mechanical security of every fastener."
+    },
+    {
+      "source": "HA03:frame:79",
+      "target": "HA03-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA03-R1:C4:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Visible tightening actions do not verify the mechanical security of every fastener."
+    },
+    {
+      "source": "HA03:frame:80",
+      "target": "HA03-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA03-R1:C4:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Visible tightening actions do not verify the mechanical security of every fastener."
+    },
+    {
+      "source": "HA03:frame:80",
+      "target": "HA03-R1:C5",
+      "relation": "supports",
+      "assessment_id": "HA03-R1:C5:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Direct view at the specified reference time."
+    },
+    {
+      "source": "HA03:frame:77",
+      "target": "HA03-R1:C1",
+      "relation": "irrelevant",
+      "checkpoint": "reveal",
+      "assessment_id": "HA03-R1:C1:reveal:sufficiency",
+      "assessment_scope": "Only the context fact At 76.976823 s, was a black rectangular item lying on the desk behind the tabletop?",
+      "context_claim_id": "HA03-R1:C2",
+      "rationale": "The context fact alone cannot resolve the hidden property. The rimmed face is shown; the opposite marked face has not been exposed in the reviewed 1 Hz prefix."
+    },
+    {
+      "source": "HA03:frame:79",
+      "target": "HA03-R1:C1",
+      "relation": "supports",
+      "assessment_id": "HA03-R1:C1:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The rigid round panel is followed through a turn. Markings are on its opposite face; no writing or object replacement is seen in the dense transition."
+    },
+    {
+      "source": "HA03:frame:77",
+      "target": "HA03-R1:C2",
+      "relation": "supports",
+      "assessment_id": "HA03-R1:C2:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Direct view at the specified reference time."
+    },
+    {
+      "source": "HA03:frame:77",
+      "target": "HA03-R1:C3",
+      "relation": "contradicts",
+      "assessment_id": "HA03-R1:C3:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Direct view at the specified reference time."
+    },
+    {
+      "source": "HA03:frame:74",
+      "target": "HA03-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA03-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Visible tightening actions do not verify the mechanical security of every fastener."
+    },
+    {
+      "source": "HA03:frame:75",
+      "target": "HA03-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA03-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Visible tightening actions do not verify the mechanical security of every fastener."
+    },
+    {
+      "source": "HA03:frame:76",
+      "target": "HA03-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA03-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Visible tightening actions do not verify the mechanical security of every fastener."
+    },
+    {
+      "source": "HA03:frame:77",
+      "target": "HA03-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA03-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Visible tightening actions do not verify the mechanical security of every fastener."
+    },
+    {
+      "source": "HA03:frame:78",
+      "target": "HA03-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA03-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Visible tightening actions do not verify the mechanical security of every fastener."
+    },
+    {
+      "source": "HA03:frame:79",
+      "target": "HA03-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA03-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Visible tightening actions do not verify the mechanical security of every fastener."
+    },
+    {
+      "source": "HA03:frame:80",
+      "target": "HA03-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA03-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Visible tightening actions do not verify the mechanical security of every fastener."
+    },
+    {
+      "source": "HA03:frame:81",
+      "target": "HA03-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA03-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Visible tightening actions do not verify the mechanical security of every fastener."
+    },
+    {
+      "source": "HA03:frame:82",
+      "target": "HA03-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA03-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Visible tightening actions do not verify the mechanical security of every fastener."
+    },
+    {
+      "source": "HA03:frame:83",
+      "target": "HA03-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA03-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Visible tightening actions do not verify the mechanical security of every fastener."
+    },
+    {
+      "source": "HA03:frame:84",
+      "target": "HA03-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA03-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Visible tightening actions do not verify the mechanical security of every fastener."
+    },
+    {
+      "source": "HA03:frame:85",
+      "target": "HA03-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA03-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Visible tightening actions do not verify the mechanical security of every fastener."
+    },
+    {
+      "source": "HA03:frame:85",
+      "target": "HA03-R1:C5",
+      "relation": "contradicts",
+      "assessment_id": "HA03-R1:C5:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Direct view at the specified reference time."
+    },
+    {
+      "source": "HA03:frame:77",
+      "target": "HA03-R1:C1",
+      "relation": "irrelevant",
+      "checkpoint": "followup",
+      "assessment_id": "HA03-R1:C1:followup:sufficiency",
+      "assessment_scope": "Only the context fact At 76.976823 s, was a black rectangular item lying on the desk behind the tabletop?",
+      "context_claim_id": "HA03-R1:C2",
+      "rationale": "The context fact alone cannot resolve the hidden property. The rimmed face is shown; the opposite marked face has not been exposed in the reviewed 1 Hz prefix."
     }
   ],
-  "gold_graph_model_visible": false
+  "gold_graph_model_visible": false,
+  "annotation_layer_version": "A-E-v1"
 }

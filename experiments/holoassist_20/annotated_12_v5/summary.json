@@ -23,8 +23,8 @@
     "full_recording_action_phases": 179
   },
   "provenance": {
-    "build.py": "549b4c531fd47b50f1ca6d0678c38fbb19757e6d582fd86ee392b9fa02f4c573",
-    "evaluate.py": "44c4a1d553d727bbbefc37bec8c123070118de54f1fee2f4f01d10c7354a6b60",
+    "build.py": "8f3a35d33eba0618d749ec9f17ce73f2ecbc9c06832019c2f1b35fc5e228ddf1",
+    "evaluate.py": "e2de5e469861cbf6c0efc6f512a54df99ec1535d85886eb07ec9b0d7d5adc0fe",
     "prepare_review_media.py": "ed420b99a94aad73c75900497d82b4cc114b4ec45c1a096fc1ba55735ed3ec1d",
     "case_notes.py": "1cd453bf88628b1e3a1de6c8dafab9d52e9d3864620497df45917de92bfd4f9e",
     "track_notes.py": "a60a725d43e13b44ca656ed2fb2c9679d8dc64646aff65e5855b6d562235d7b8",
@@ -35,7 +35,12 @@
     "checkpoint_reference.json": "49fea75b45a359042c871e5cfcc6bb9429f99be10024ed43a002b3ea287eca16",
     "full_video_notes.py": "d8c5874fbe8e4fe09c5ad57c66d10e524677021af12ec2ba549252d9d63e0cf2",
     "build_full_tracking.py": "204a67d10d55582e4cb32db51ef083c03bf1329c4a42b7b22b5a881394a2be0f",
-    "integrate_full_tracking.py": "19b05cc3e4345e996fedb90d9362f9e4ef0ba4cf564c19071949c03cade40d64",
+    "integrate_full_tracking.py": "861cde19c80d4b5c8c8deb5a9b20778f0f36c95499df93b769005dde919fd2b7",
+    "annotation_layers.py": "0d00e21b99b5fcad8c4c4231f7f729a048517fad72fb2a98b497a8476fdf0e3d",
+    "visual_review.py": "87d7955a7039fafbae1153a01c6fe73fbab7fab709cdd0d34225c1d8df2d438a",
+    "recovery_analysis.py": "6368a99ac33693a1644436838affe551e8b26bf45c764f812ae64110acf50ae8",
+    "layer_probes.py": "9afe15de639ba8d97214dd4d91efa6156bb7bef4f9ce252955c2887e80f6d4d9",
+    "annotation_layer_baseline.json": "f0f3b6d72c48aba9cecbca54d429dd77d6713dbd5a2195a4f7f3fea246b22808",
     "full_tracking_status": "7089efb9b950b97609f831a0bbf1935018bd0747a6fa478816671afb9f798b1a"
   },
   "guide_sha256": "e87f0db54ea72f2ddb3667a02c4581a64e88a3d3eacd016cb221837c24f4537f",
@@ -57,5 +62,43 @@
     "model_visible_graph": false,
     "model_visible_gold": false,
     "scoring_tier": "screened provisional only; independent admission remains separate"
+  },
+  "annotation_layers": {
+    "schema_version": "A-E-v1",
+    "videos": 12,
+    "claim_checkpoint_assessments": 195,
+    "sufficiency_counts": {
+      "insufficient": 53,
+      "sufficient": 142
+    },
+    "physical_action_assessments": 179,
+    "boundary_pair_coverage": 31,
+    "observed_attribute_changes": 21,
+    "outcome_counts": {
+      "unobservable": 81,
+      "succeeded": 66,
+      "not_applicable": 32
+    },
+    "relevance_counts": {
+      "reviewed_coverage": 742,
+      "supports": 71,
+      "contradicts": 71,
+      "irrelevant": 39
+    },
+    "model_recovery_status": "instrumented_not_measured_no_new_inference",
+    "independent_admission": false,
+    "sampled_boundary_reviews": 358,
+    "boundary_views": {
+      "limited": 82,
+      "scene_visible": 254,
+      "outside_recording": 22
+    },
+    "remaining_gaps": [
+      "Sampled milestones do not establish functional success or full action completion.",
+      "Sparse direct state labels do not fully cover every action boundary.",
+      "No independently adjudicated ambiguous/contradictory evidence examples; empty categories are not fabricated.",
+      "Evidence relations outside explicitly assessed sets remain unassessed.",
+      "Actual model errors and recovery require verified run logs."
+    ]
   }
 }

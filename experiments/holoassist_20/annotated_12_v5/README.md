@@ -18,6 +18,38 @@ contains the machine-readable counts and status.
 No new Qwen inference was run while preparing this package. The image processor
 was checked without loading model weights.
 
+## Evidence sufficiency, transitions, dependencies and outcomes
+
+See [the A–E coverage audit](ANNOTATION_LAYER_AUDIT.md) for existing fields,
+new graph layers and remaining annotation gaps. Explicit sufficiency records
+cover all 195 claim/checkpoint pairs. All 179 event phases have boundary and
+sampled outcome reviews. Of 42 candidate structured pairs, 31 pass the
+two-sided object track check, including 19 original pairs. The remaining
+11 candidates are excluded from scoring. Outcome judgments are scoped
+to the cited images. See the audit for counts and limitations.
+
+`evaluate.py --score` now writes `error_recovery.json` and
+`model_trace_graph.json`, and stratifies answer behavior by sufficiency. It
+requires verified actual prompt/response chains before claiming unhinted
+recovery. Model mistakes are never inferred solely from oracle video labels.
+
+Optional A/B/C/E tasks and private labels are saved in
+`annotation_layer_inputs.json` and `annotation_layer_expected.json`. These are
+atomic diagnostic probes, separate from the 91-request baseline. The scorer
+accepts external predictions; no model execution adapter is supplied for these
+new probes. A uses frozen 448×252 baseline frames; B/C/E use the referenced
+640×360 source samples. Layer C receives causal continuity context. No failed,
+partial, ambiguous or conflicting examples were fabricated to balance labels.
+
+To score an external prediction file with `inputs_sha256` and a `predictions`
+map from task ID to answer string:
+
+```sh
+python3 experiments/holoassist_20/annotated_12_v5/layer_probes.py \
+  --predictions /absolute/path/predictions.json \
+  --output /absolute/path/layer_scores.json
+```
+
 ## Annotation scope and completed work
 
 Object tracking covers **12 entire recordings and 1,616 snapshots**, with **343

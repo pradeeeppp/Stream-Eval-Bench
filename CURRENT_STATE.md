@@ -252,3 +252,5 @@ for a new measured run. New results must use a new output directory, explicit
 model/backend metadata, exact inputs and their own execution manifest.
 
 Annotation, evidence-graph, task and evaluation JSON exports are included in Git with source notes, provenance and reports. Videos, extracted images and model weights remain outside this commit. See [annotation rebuild instructions](docs/ANNOTATION_REBUILD.md). The Hugging Face upload is not complete.
+
+The 12-video package now includes an [A–E annotation-layer audit](experiments/holoassist_20/annotated_12_v5/ANNOTATION_LAYER_AUDIT.md), explicit sufficiency/dependency records, action-boundary and outcome assessments, optional diagnostic probes and actual-response recovery tracing. Sampled review covers 179 phases. Only 31 have structured pairs with matching object tracks. Outcome probes assess visible milestones and unresolved goals. No new inference was run.

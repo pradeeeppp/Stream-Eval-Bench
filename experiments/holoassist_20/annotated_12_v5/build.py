@@ -394,6 +394,8 @@ def validate(outputs,verify_files=True):
                 assert sha(ROOT/frame['source_frame']['path'])==frame['source_frame']['sha256']
     from integrate_full_tracking import validate_full
     validate_full(outputs,verify_files)
+    from annotation_layers import validate_layers
+    validate_layers(outputs,eps)
     return dict(status='passed',semantic_label_tier='screened_single_reviewer',independent_admission=False,
                 checks=['source/image/review hashes','every-native-frame continuity coverage','object/event/claim references',
                     'two prefix-supported invariant protected claims','fixed historical question wording',

@@ -21,3 +21,5 @@ python3 experiments/holoassist_20/annotated_12_v5/evaluate.py --dry-run
 Coverage validation checks all source captures and hashes, graph references and event/claim connectivity, states supported by observed objects, and causal claim support. Structural checks cannot certify semantic exhaustiveness. Small or overlapping background objects retain unresolved groups; no bounding boxes, segmentation or native-rate full-recording trajectories are claimed. The original 2,155-frame native continuity inspection is limited to the selected reveal transitions.
 
 The **91 requests across seven evaluation conditions** are ready for a screened pilot. Independent blind-prefix and continuity review remain required for benchmark admission. No new model inference or evaluation scores are claimed.
+
+The graph files in this directory are the tracking-only seed graphs used by the builder. The integrated A–E claim/evidence layers are in the main `videos/` and `cases/` graph exports. See [the layer audit](../ANNOTATION_LAYER_AUDIT.md) for remaining state/outcome review gaps.

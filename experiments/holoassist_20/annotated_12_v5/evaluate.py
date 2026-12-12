@@ -56,7 +56,7 @@ def admission_check(tier):
         if case.get('checkpoint_answers')!=[p['answers'] for p in ep['checkpoints']]:raise ValueError('Checkpoint labels require adjudication.')
 
 
-def summarize(plan,gold,responses):
+def summarize(plan,gold,responses,verified_protocol=False):
     by_case=defaultdict(dict);counts=defaultdict(Counter);details=[]
     reqs=plan['requests']
     for req in reqs:
@@ -104,7 +104,9 @@ def summarize(plan,gold,responses):
         if 'replay_control' in stages and prior is not None and prior[target]=='UNKNOWN':
             replay,_,_=stages['replay_control'];conditional['replay:unknown_prior_opportunities']+=1
             conditional['replay:unsupported_target_commitment']+=int(replay is not None and replay[target]!='UNKNOWN')
-    return dict(status='scored_partial' if len(responses)<len(reqs) else 'scored',
+    from recovery_analysis import analyze_recovery
+    recovery=analyze_recovery(plan,gold,responses,parse,verified_protocol)
+    return dict(error_recovery=recovery,status='scored_partial' if len(responses)<len(reqs) else 'scored',
         label_tier='single_reviewer_screened_provisional',headline_scoring_allowed=False,
         responses_available=sum(r['request_id'] in responses for r in reqs),planned_requests=len(reqs),
         by_condition={k:dict(v) for k,v in counts.items()},conditional_counts=dict(conditional),details=details,
@@ -192,8 +194,25 @@ def score(plan,args):
         prior=responses[prior_id]['raw_response'] if prior_id else None
         rendered=prompt_for(req,prior)
         record=responses[req['request_id']]
+        actual_prior_hash=hashlib.sha256(prior.encode()).hexdigest() if prior is not None else None
+        if record.get('previous_response_sha256')!=actual_prior_hash:raise ValueError('Prior-response chain hash changed.')
         if record['prompt']!=rendered or record['prompt_sha256']!=hashlib.sha256(rendered.encode()).hexdigest():raise ValueError('Prompt or response chain changed.')
-    report=summarize(plan,load(HERE/'expected.json')['requests'],responses)
+    report=summarize(plan,load(HERE/'expected.json')['requests'],responses,verified_protocol=True)
+    assessments={(a['claim_id'],a['checkpoint']):a['sufficiency'] for ep in load(HERE/'annotations.json')['episodes'] for a in ep['annotation_layers']['sufficiency_assessments']}
+    gold=load(HERE/'expected.json')['requests'];strata=defaultdict(Counter)
+    for detail in report['details']:
+        meta=gold[detail['request_id']]
+        if meta['kind']=='perception':continue
+        for claim,key in meta['claim_keys'].items():
+            label=assessments[(claim,meta['stage'])];bucket=strata[meta['kind']+':'+label]
+            prediction=detail['prediction'];bucket['fields']+=1
+            bucket['correct']+=int(prediction is not None and prediction[key]==meta['expected'][key])
+            bucket['unknown']+=int(prediction is not None and prediction[key]=='UNKNOWN')
+    report['answer_behavior_by_evidence_sufficiency']={k:dict(v) for k,v in strata.items()}
+    report['annotation_layer_audit']=load(HERE/'annotation_layer_audit.json')
+    from recovery_analysis import recovery_graph
+    (args.run_dir/'model_trace_graph.json').write_text(dump(recovery_graph(report['error_recovery'])))
+    (args.run_dir/'error_recovery.json').write_text(dump(report['error_recovery']))
     (args.run_dir/'scores.json').write_text(dump(report));print(dump({k:v for k,v in report.items() if k!='details'}))
 
 
@@ -211,7 +230,8 @@ def main():
     else:print(dump(dict(status='dry_run_passed_no_inference',requests=len(plan['requests']),
         conditions=dict(Counter(r['kind'] for r in plan['requests'])),
         maximum_packet_frames=max(len(r['frames']) for r in plan['requests']),
-        label_tier='screened_provisional',headline_scoring_allowed=False,model_weights_loaded=False)))
+        label_tier='screened_provisional',headline_scoring_allowed=False,model_weights_loaded=False,
+        annotation_layers=load(HERE/'annotation_layer_audit.json'),optional_layer_probes=len(load(HERE/'annotation_layer_inputs.json')['tasks']))))
 
 
 if __name__=='__main__':main()

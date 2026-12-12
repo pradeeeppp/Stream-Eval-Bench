@@ -1425,7 +1425,8 @@
       "data": {
         "requested_seconds": 0,
         "actual_pts_seconds": 0.0
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HB03:frame:1",
@@ -1433,7 +1434,8 @@
       "data": {
         "requested_seconds": 1,
         "actual_pts_seconds": 0.999947
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HB03:frame:2",
@@ -1441,7 +1443,8 @@
       "data": {
         "requested_seconds": 2,
         "actual_pts_seconds": 1.999894
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HB03:frame:3",
@@ -1449,7 +1452,8 @@
       "data": {
         "requested_seconds": 3,
         "actual_pts_seconds": 2.999841
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HB03:frame:4",
@@ -1457,7 +1461,8 @@
       "data": {
         "requested_seconds": 4,
         "actual_pts_seconds": 3.999787
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HB03:frame:5",
@@ -1465,7 +1470,8 @@
       "data": {
         "requested_seconds": 5,
         "actual_pts_seconds": 4.999734
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HB03:frame:6",
@@ -1473,7 +1479,8 @@
       "data": {
         "requested_seconds": 6,
         "actual_pts_seconds": 5.999681
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HB03:frame:7",
@@ -1481,7 +1488,14 @@
       "data": {
         "requested_seconds": 7,
         "actual_pts_seconds": 6.999628
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HB03:lens",
+          "predicate": "separate_from_camera",
+          "value": "YES"
+        }
+      ]
     },
     {
       "id": "HB03:frame:8",
@@ -1489,7 +1503,14 @@
       "data": {
         "requested_seconds": 8,
         "actual_pts_seconds": 7.999575
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HB03:lens",
+          "predicate": "separate_from_camera",
+          "value": "YES"
+        }
+      ]
     },
     {
       "id": "HB03:frame:9",
@@ -1497,7 +1518,14 @@
       "data": {
         "requested_seconds": 9,
         "actual_pts_seconds": 8.999522
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HB03:lens",
+          "predicate": "separate_from_camera",
+          "value": "YES"
+        }
+      ]
     },
     {
       "id": "HB03:frame:10",
@@ -1505,7 +1533,8 @@
       "data": {
         "requested_seconds": 10,
         "actual_pts_seconds": 9.999468
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HB03:frame:11",
@@ -1513,7 +1542,8 @@
       "data": {
         "requested_seconds": 11,
         "actual_pts_seconds": 10.999415
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HB03:frame:12",
@@ -1521,7 +1551,8 @@
       "data": {
         "requested_seconds": 12,
         "actual_pts_seconds": 11.999362
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HB03:frame:13",
@@ -1529,7 +1560,8 @@
       "data": {
         "requested_seconds": 13,
         "actual_pts_seconds": 12.999309
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HB03:frame:14",
@@ -1537,7 +1569,8 @@
       "data": {
         "requested_seconds": 14,
         "actual_pts_seconds": 13.999256
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HB03:frame:15",
@@ -1545,7 +1578,8 @@
       "data": {
         "requested_seconds": 15,
         "actual_pts_seconds": 14.999203
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HB03:frame:16",
@@ -1553,7 +1587,8 @@
       "data": {
         "requested_seconds": 16,
         "actual_pts_seconds": 15.999149
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HB03:frame:17",
@@ -1561,7 +1596,8 @@
       "data": {
         "requested_seconds": 17,
         "actual_pts_seconds": 16.999096
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HB03:frame:18",
@@ -1569,7 +1605,14 @@
       "data": {
         "requested_seconds": 18,
         "actual_pts_seconds": 17.999043
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HB03:lens_cap",
+          "predicate": "separate_from_lens",
+          "value": "YES"
+        }
+      ]
     },
     {
       "id": "HB03:frame:19",
@@ -1577,7 +1620,8 @@
       "data": {
         "requested_seconds": 19,
         "actual_pts_seconds": 18.99899
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HB03:frame:20",
@@ -1585,7 +1629,8 @@
       "data": {
         "requested_seconds": 20,
         "actual_pts_seconds": 19.998937
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HB03:frame:21",
@@ -1593,7 +1638,8 @@
       "data": {
         "requested_seconds": 21,
         "actual_pts_seconds": 20.998884
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HB03:frame:22",
@@ -1601,7 +1647,8 @@
       "data": {
         "requested_seconds": 22,
         "actual_pts_seconds": 21.99883
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HB03:frame:23",
@@ -1609,7 +1656,8 @@
       "data": {
         "requested_seconds": 23,
         "actual_pts_seconds": 22.998777
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HB03:frame:24",
@@ -1617,7 +1665,8 @@
       "data": {
         "requested_seconds": 24,
         "actual_pts_seconds": 23.998724
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HB03:frame:25",
@@ -1625,7 +1674,8 @@
       "data": {
         "requested_seconds": 25,
         "actual_pts_seconds": 24.998671
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HB03:frame:26",
@@ -1633,7 +1683,8 @@
       "data": {
         "requested_seconds": 26,
         "actual_pts_seconds": 25.998618
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HB03:frame:27",
@@ -1641,7 +1692,8 @@
       "data": {
         "requested_seconds": 27,
         "actual_pts_seconds": 26.998565
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HB03:frame:28",
@@ -1649,7 +1701,8 @@
       "data": {
         "requested_seconds": 28,
         "actual_pts_seconds": 27.998511
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HB03:frame:29",
@@ -1657,7 +1710,8 @@
       "data": {
         "requested_seconds": 29,
         "actual_pts_seconds": 28.998458
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HB03:frame:30",
@@ -1665,7 +1719,8 @@
       "data": {
         "requested_seconds": 30,
         "actual_pts_seconds": 29.998405
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HB03:frame:31",
@@ -1673,7 +1728,8 @@
       "data": {
         "requested_seconds": 31,
         "actual_pts_seconds": 30.998352
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HB03:frame:32",
@@ -1681,7 +1737,8 @@
       "data": {
         "requested_seconds": 32,
         "actual_pts_seconds": 31.998299
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HB03:frame:33",
@@ -1689,7 +1746,8 @@
       "data": {
         "requested_seconds": 33,
         "actual_pts_seconds": 32.998246
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HB03:frame:34",
@@ -1697,7 +1755,8 @@
       "data": {
         "requested_seconds": 34,
         "actual_pts_seconds": 33.998192
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HB03:frame:35",
@@ -1705,7 +1764,8 @@
       "data": {
         "requested_seconds": 35,
         "actual_pts_seconds": 34.998139
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HB03:frame:36",
@@ -1713,7 +1773,8 @@
       "data": {
         "requested_seconds": 36,
         "actual_pts_seconds": 35.998086
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HB03:frame:37",
@@ -1721,7 +1782,8 @@
       "data": {
         "requested_seconds": 37,
         "actual_pts_seconds": 36.998033
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HB03:frame:38",
@@ -1729,7 +1791,8 @@
       "data": {
         "requested_seconds": 38,
         "actual_pts_seconds": 37.99798
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HB03:frame:39",
@@ -1737,7 +1800,8 @@
       "data": {
         "requested_seconds": 39,
         "actual_pts_seconds": 38.997927
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HB03:frame:40",
@@ -1745,7 +1809,8 @@
       "data": {
         "requested_seconds": 40,
         "actual_pts_seconds": 39.997873
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HB03:frame:41",
@@ -1753,7 +1818,8 @@
       "data": {
         "requested_seconds": 41,
         "actual_pts_seconds": 40.99782
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HB03:frame:42",
@@ -1761,7 +1827,8 @@
       "data": {
         "requested_seconds": 42,
         "actual_pts_seconds": 41.997767
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HB03:frame:43",
@@ -1769,7 +1836,8 @@
       "data": {
         "requested_seconds": 43,
         "actual_pts_seconds": 42.997714
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HB03:frame:44",
@@ -1777,7 +1845,8 @@
       "data": {
         "requested_seconds": 44,
         "actual_pts_seconds": 43.997661
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HB03:frame:45",
@@ -1785,7 +1854,8 @@
       "data": {
         "requested_seconds": 45,
         "actual_pts_seconds": 44.997608
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HB03:frame:46",
@@ -1793,7 +1863,8 @@
       "data": {
         "requested_seconds": 46,
         "actual_pts_seconds": 45.997554
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HB03:frame:47",
@@ -1801,7 +1872,8 @@
       "data": {
         "requested_seconds": 47,
         "actual_pts_seconds": 46.997501
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HB03:frame:48",
@@ -1809,7 +1881,8 @@
       "data": {
         "requested_seconds": 48,
         "actual_pts_seconds": 47.997448
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HB03:frame:49",
@@ -1817,7 +1890,14 @@
       "data": {
         "requested_seconds": 49,
         "actual_pts_seconds": 48.997395
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HB03:memory_card",
+          "predicate": "separate_from_camera",
+          "value": "YES"
+        }
+      ]
     },
     {
       "id": "HB03:frame:50",
@@ -1825,7 +1905,8 @@
       "data": {
         "requested_seconds": 50,
         "actual_pts_seconds": 49.997342
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HB03:frame:51",
@@ -1833,7 +1914,8 @@
       "data": {
         "requested_seconds": 51,
         "actual_pts_seconds": 50.997289
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HB03:frame:52",
@@ -1841,7 +1923,8 @@
       "data": {
         "requested_seconds": 52,
         "actual_pts_seconds": 51.997236
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HB03:frame:53",
@@ -1849,7 +1932,14 @@
       "data": {
         "requested_seconds": 53,
         "actual_pts_seconds": 52.997182
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HB03:rear_display",
+          "predicate": "illumination",
+          "value": "illuminated"
+        }
+      ]
     },
     {
       "id": "HB03:frame:54",
@@ -1857,7 +1947,14 @@
       "data": {
         "requested_seconds": 54,
         "actual_pts_seconds": 53.997129
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HB03:rear_display",
+          "predicate": "illumination",
+          "value": "illuminated"
+        }
+      ]
     },
     {
       "id": "HB03:frame:55",
@@ -1865,7 +1962,8 @@
       "data": {
         "requested_seconds": 55,
         "actual_pts_seconds": 54.997076
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HB03-R1:C1",
@@ -1950,6 +2048,1533 @@
       "id": "HB03-R1:reveal",
       "type": "later_exposure_observation",
       "source_seconds": 38.997927
+    },
+    {
+      "id": "HB03:event:camera_controls:transition",
+      "type": "physical_state_transition",
+      "data": {
+        "id": "HB03:event:camera_controls:transition",
+        "event_id": "HB03:event:camera_controls",
+        "object_ids": [
+          "HB03:camera",
+          "HB03:lens"
+        ],
+        "before": {
+          "observation_id": "HB03:frame:29",
+          "states": [],
+          "status": "unobservable_from_existing_state_annotations",
+          "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+          "visual_context": "top visible",
+          "view": "scene_visible"
+        },
+        "after": {
+          "observation_id": "HB03:frame:36",
+          "states": [],
+          "status": "unobservable_from_existing_state_annotations",
+          "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+          "visual_context": "underside visible",
+          "view": "scene_visible"
+        },
+        "event_sample_bounds": [
+          30,
+          35
+        ],
+        "review_status": "sampled_visual_review",
+        "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+        "observed_changes": []
+      }
+    },
+    {
+      "id": "HB03:event:battery_extract:transition",
+      "type": "physical_state_transition",
+      "data": {
+        "id": "HB03:event:battery_extract:transition",
+        "event_id": "HB03:event:battery_extract",
+        "object_ids": [
+          "HB03:camera",
+          "HB03:battery_door",
+          "HB03:battery"
+        ],
+        "before": {
+          "observation_id": "HB03:frame:35",
+          "states": [],
+          "status": "unobservable_from_existing_state_annotations",
+          "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+          "visual_context": "bottom exposed",
+          "view": "scene_visible"
+        },
+        "after": {
+          "observation_id": "HB03:frame:40",
+          "states": [],
+          "status": "unobservable_from_existing_state_annotations",
+          "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+          "visual_context": "white end at slot",
+          "view": "scene_visible"
+        },
+        "event_sample_bounds": [
+          36,
+          39
+        ],
+        "review_status": "sampled_visual_review",
+        "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+        "observed_changes": []
+      }
+    },
+    {
+      "id": "HB03:event:battery_return:transition",
+      "type": "physical_state_transition",
+      "data": {
+        "id": "HB03:event:battery_return:transition",
+        "event_id": "HB03:event:battery_return",
+        "object_ids": [
+          "HB03:camera",
+          "HB03:battery"
+        ],
+        "before": {
+          "observation_id": "HB03:frame:39",
+          "states": [],
+          "status": "unobservable_from_existing_state_annotations",
+          "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+          "visual_context": "battery protrudes",
+          "view": "scene_visible"
+        },
+        "after": {
+          "observation_id": "HB03:frame:43",
+          "states": [],
+          "status": "unobservable_from_existing_state_annotations",
+          "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+          "visual_context": "bottom covers slot",
+          "view": "limited"
+        },
+        "event_sample_bounds": [
+          40,
+          42
+        ],
+        "review_status": "sampled_visual_review",
+        "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+        "observed_changes": []
+      }
+    },
+    {
+      "id": "HB03:event:other_handling:transition",
+      "type": "physical_state_transition",
+      "data": {
+        "id": "HB03:event:other_handling:transition",
+        "event_id": "HB03:event:other_handling",
+        "object_ids": [
+          "HB03:camera"
+        ],
+        "before": {
+          "observation_id": "HB03:frame:42",
+          "states": [],
+          "status": "unobservable_from_existing_state_annotations",
+          "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+          "visual_context": "camera held",
+          "view": "scene_visible"
+        },
+        "after": {
+          "observation_id": "HB03:frame:47",
+          "states": [],
+          "status": "unobservable_from_existing_state_annotations",
+          "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+          "visual_context": "hand at side",
+          "view": "limited"
+        },
+        "event_sample_bounds": [
+          43,
+          46
+        ],
+        "review_status": "sampled_visual_review",
+        "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+        "observed_changes": []
+      }
+    },
+    {
+      "id": "HB03:event:camera_initial:transition",
+      "type": "physical_state_transition",
+      "data": {
+        "id": "HB03:event:camera_initial:transition",
+        "event_id": "HB03:event:camera_initial",
+        "object_ids": [
+          "HB03:camera",
+          "HB03:lens"
+        ],
+        "before": {
+          "observation_id": null,
+          "states": [],
+          "status": "unobservable_from_existing_state_annotations",
+          "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+          "visual_context": null,
+          "view": "outside_recording"
+        },
+        "after": {
+          "observation_id": "HB03:frame:7",
+          "states": [
+            {
+              "object_id": "HB03:lens",
+              "predicate": "separate_from_camera",
+              "value": "YES"
+            }
+          ],
+          "status": "direct_state_annotations_available",
+          "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+          "visual_context": "lens separated",
+          "view": "scene_visible"
+        },
+        "event_sample_bounds": [
+          0,
+          6
+        ],
+        "review_status": "sampled_visual_review",
+        "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+        "observed_changes": []
+      }
+    },
+    {
+      "id": "HB03:event:lens_separate_return:transition",
+      "type": "physical_state_transition",
+      "data": {
+        "id": "HB03:event:lens_separate_return:transition",
+        "event_id": "HB03:event:lens_separate_return",
+        "object_ids": [
+          "HB03:camera",
+          "HB03:lens"
+        ],
+        "before": {
+          "observation_id": "HB03:frame:6",
+          "states": [],
+          "status": "unobservable_from_existing_state_annotations",
+          "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+          "reviewed_states": [
+            {
+              "object_id": "HB03:lens",
+              "predicate": "on_body",
+              "value": "YES"
+            }
+          ],
+          "visual_context": "lens on body",
+          "view": "scene_visible"
+        },
+        "after": {
+          "observation_id": "HB03:frame:12",
+          "states": [],
+          "status": "unobservable_from_existing_state_annotations",
+          "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+          "reviewed_states": [
+            {
+              "object_id": "HB03:lens",
+              "predicate": "on_body",
+              "value": "YES"
+            }
+          ],
+          "visual_context": "lens on body",
+          "view": "scene_visible"
+        },
+        "event_sample_bounds": [
+          7,
+          11
+        ],
+        "review_status": "sampled_visual_review",
+        "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+        "observed_changes": []
+      }
+    },
+    {
+      "id": "HB03:event:lens_controls:transition",
+      "type": "physical_state_transition",
+      "data": {
+        "id": "HB03:event:lens_controls:transition",
+        "event_id": "HB03:event:lens_controls",
+        "object_ids": [
+          "HB03:camera",
+          "HB03:lens"
+        ],
+        "before": {
+          "observation_id": "HB03:frame:11",
+          "states": [],
+          "status": "unobservable_from_existing_state_annotations",
+          "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+          "visual_context": "lens held",
+          "view": "scene_visible"
+        },
+        "after": {
+          "observation_id": "HB03:frame:18",
+          "states": [],
+          "status": "unobservable_from_existing_state_annotations",
+          "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+          "visual_context": "lens front exposed",
+          "view": "scene_visible"
+        },
+        "event_sample_bounds": [
+          12,
+          17
+        ],
+        "review_status": "sampled_visual_review",
+        "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+        "observed_changes": []
+      }
+    },
+    {
+      "id": "HB03:event:cap_separate_return:transition",
+      "type": "physical_state_transition",
+      "data": {
+        "id": "HB03:event:cap_separate_return:transition",
+        "event_id": "HB03:event:cap_separate_return",
+        "object_ids": [
+          "HB03:lens_cap",
+          "HB03:lens"
+        ],
+        "before": {
+          "observation_id": "HB03:frame:17",
+          "states": [],
+          "status": "unobservable_from_existing_state_annotations",
+          "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+          "visual_context": "front exposed",
+          "view": "scene_visible"
+        },
+        "after": {
+          "observation_id": "HB03:frame:24",
+          "states": [],
+          "status": "unobservable_from_existing_state_annotations",
+          "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+          "visual_context": "camera turned away",
+          "view": "limited"
+        },
+        "event_sample_bounds": [
+          18,
+          23
+        ],
+        "review_status": "sampled_visual_review",
+        "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+        "observed_changes": []
+      }
+    },
+    {
+      "id": "HB03:event:top_controls:transition",
+      "type": "physical_state_transition",
+      "data": {
+        "id": "HB03:event:top_controls:transition",
+        "event_id": "HB03:event:top_controls",
+        "object_ids": [
+          "HB03:camera"
+        ],
+        "before": {
+          "observation_id": "HB03:frame:23",
+          "states": [],
+          "status": "unobservable_from_existing_state_annotations",
+          "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+          "visual_context": "front visible",
+          "view": "scene_visible"
+        },
+        "after": {
+          "observation_id": "HB03:frame:30",
+          "states": [],
+          "status": "unobservable_from_existing_state_annotations",
+          "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+          "visual_context": "top visible",
+          "view": "scene_visible"
+        },
+        "event_sample_bounds": [
+          24,
+          29
+        ],
+        "review_status": "sampled_visual_review",
+        "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+        "observed_changes": []
+      }
+    },
+    {
+      "id": "HB03:event:card_separate_return:transition",
+      "type": "physical_state_transition",
+      "data": {
+        "id": "HB03:event:card_separate_return:transition",
+        "event_id": "HB03:event:card_separate_return",
+        "object_ids": [
+          "HB03:camera",
+          "HB03:memory_card",
+          "HB03:card_door"
+        ],
+        "before": {
+          "observation_id": "HB03:frame:46",
+          "states": [],
+          "status": "unobservable_from_existing_state_annotations",
+          "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+          "visual_context": "hand at side",
+          "view": "scene_visible"
+        },
+        "after": {
+          "observation_id": "HB03:frame:53",
+          "states": [],
+          "status": "unobservable_from_existing_state_annotations",
+          "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+          "visual_context": "rear display visible",
+          "view": "limited"
+        },
+        "event_sample_bounds": [
+          47,
+          52
+        ],
+        "review_status": "sampled_visual_review",
+        "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+        "observed_changes": []
+      }
+    },
+    {
+      "id": "HB03:event:rear_display_finish:transition",
+      "type": "physical_state_transition",
+      "data": {
+        "id": "HB03:event:rear_display_finish:transition",
+        "event_id": "HB03:event:rear_display_finish",
+        "object_ids": [
+          "HB03:camera",
+          "HB03:rear_display"
+        ],
+        "before": {
+          "observation_id": "HB03:frame:52",
+          "states": [],
+          "status": "unobservable_from_existing_state_annotations",
+          "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+          "visual_context": "rear dark",
+          "view": "scene_visible"
+        },
+        "after": {
+          "observation_id": "HB03:frame:55",
+          "states": [],
+          "status": "unobservable_from_existing_state_annotations",
+          "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+          "visual_context": "box in view",
+          "view": "limited"
+        },
+        "event_sample_bounds": [
+          53,
+          54
+        ],
+        "review_status": "sampled_visual_review",
+        "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+        "observed_changes": []
+      }
+    },
+    {
+      "id": "HB03:event:wall_finish:transition",
+      "type": "physical_state_transition",
+      "data": {
+        "id": "HB03:event:wall_finish:transition",
+        "event_id": "HB03:event:wall_finish",
+        "object_ids": [
+          "HB03:wall_board",
+          "HB03:carton"
+        ],
+        "before": {
+          "observation_id": "HB03:frame:54",
+          "states": [],
+          "status": "unobservable_from_existing_state_annotations",
+          "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+          "visual_context": "rear display visible",
+          "view": "scene_visible"
+        },
+        "after": {
+          "observation_id": null,
+          "states": [],
+          "status": "unobservable_from_existing_state_annotations",
+          "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+          "visual_context": null,
+          "view": "outside_recording"
+        },
+        "event_sample_bounds": [
+          55,
+          55
+        ],
+        "review_status": "sampled_visual_review",
+        "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+        "observed_changes": []
+      }
+    },
+    {
+      "id": "HB03:event:camera_controls:outcome",
+      "type": "action_outcome",
+      "data": {
+        "id": "HB03:event:camera_controls:outcome",
+        "event_id": "HB03:event:camera_controls",
+        "outcome": "succeeded",
+        "observable_goal": "turn underside into view",
+        "evidence_snapshot_ids": [
+          "HB03:frame:36"
+        ],
+        "later_reversal_event_ids": [],
+        "assessment_scope": "Adjacent endpoint only. No attribution to a unique action.",
+        "review_status": "sampled_visual_review",
+        "reversed": null
+      }
+    },
+    {
+      "id": "HB03:event:battery_extract:outcome",
+      "type": "action_outcome",
+      "data": {
+        "id": "HB03:event:battery_extract:outcome",
+        "event_id": "HB03:event:battery_extract",
+        "outcome": "succeeded",
+        "observable_goal": "Show battery separate from camera.",
+        "evidence_snapshot_ids": [
+          "HB03:frame:39"
+        ],
+        "later_reversal_event_ids": [],
+        "assessment_scope": "Only the stated visual-exposure goal is verified, not installation, electrical or mechanical function.",
+        "review_status": "derived_from_existing_screened_reveal",
+        "reversed": null,
+        "case_id": "HB03-R1"
+      }
+    },
+    {
+      "id": "HB03:event:battery_return:outcome",
+      "type": "action_outcome",
+      "data": {
+        "id": "HB03:event:battery_return:outcome",
+        "event_id": "HB03:event:battery_return",
+        "outcome": "unobservable",
+        "observable_goal": "seat battery",
+        "evidence_snapshot_ids": [
+          "HB03:frame:39",
+          "HB03:frame:41",
+          "HB03:frame:43"
+        ],
+        "later_reversal_event_ids": [],
+        "assessment_scope": "Goal cannot be verified from this sample set. No failure inferred.",
+        "review_status": "sampled_visual_review",
+        "reversed": null
+      }
+    },
+    {
+      "id": "HB03:event:other_handling:outcome",
+      "type": "action_outcome",
+      "data": {
+        "id": "HB03:event:other_handling:outcome",
+        "event_id": "HB03:event:other_handling",
+        "outcome": "unobservable",
+        "observable_goal": "open side cover",
+        "evidence_snapshot_ids": [
+          "HB03:frame:42",
+          "HB03:frame:44",
+          "HB03:frame:47"
+        ],
+        "later_reversal_event_ids": [],
+        "assessment_scope": "Goal cannot be verified from this sample set. No failure inferred.",
+        "review_status": "sampled_visual_review",
+        "reversed": null
+      }
+    },
+    {
+      "id": "HB03:event:camera_initial:outcome",
+      "type": "action_outcome",
+      "data": {
+        "id": "HB03:event:camera_initial:outcome",
+        "event_id": "HB03:event:camera_initial",
+        "outcome": "not_applicable",
+        "observable_goal": null,
+        "evidence_snapshot_ids": [
+          "HB03:frame:3",
+          "HB03:frame:7"
+        ],
+        "later_reversal_event_ids": [],
+        "assessment_scope": "No physical goal scored for this view or inspection.",
+        "review_status": "sampled_visual_review",
+        "reversed": null
+      }
+    },
+    {
+      "id": "HB03:event:lens_separate_return:outcome",
+      "type": "action_outcome",
+      "data": {
+        "id": "HB03:event:lens_separate_return:outcome",
+        "event_id": "HB03:event:lens_separate_return",
+        "outcome": "succeeded",
+        "observable_goal": "finish with lens on body",
+        "evidence_snapshot_ids": [
+          "HB03:frame:12"
+        ],
+        "later_reversal_event_ids": [],
+        "assessment_scope": "Adjacent endpoint only. No attribution to a unique action.",
+        "review_status": "sampled_visual_review",
+        "reversed": null
+      }
+    },
+    {
+      "id": "HB03:event:lens_controls:outcome",
+      "type": "action_outcome",
+      "data": {
+        "id": "HB03:event:lens_controls:outcome",
+        "event_id": "HB03:event:lens_controls",
+        "outcome": "unobservable",
+        "observable_goal": "change lens setting",
+        "evidence_snapshot_ids": [
+          "HB03:frame:11",
+          "HB03:frame:14",
+          "HB03:frame:18"
+        ],
+        "later_reversal_event_ids": [],
+        "assessment_scope": "Goal cannot be verified from this sample set. No failure inferred.",
+        "review_status": "sampled_visual_review",
+        "reversed": null
+      }
+    },
+    {
+      "id": "HB03:event:cap_separate_return:outcome",
+      "type": "action_outcome",
+      "data": {
+        "id": "HB03:event:cap_separate_return:outcome",
+        "event_id": "HB03:event:cap_separate_return",
+        "outcome": "unobservable",
+        "observable_goal": "replace cap",
+        "evidence_snapshot_ids": [
+          "HB03:frame:17",
+          "HB03:frame:20",
+          "HB03:frame:24"
+        ],
+        "later_reversal_event_ids": [],
+        "assessment_scope": "Goal cannot be verified from this sample set. No failure inferred.",
+        "review_status": "sampled_visual_review",
+        "reversed": null
+      }
+    },
+    {
+      "id": "HB03:event:top_controls:outcome",
+      "type": "action_outcome",
+      "data": {
+        "id": "HB03:event:top_controls:outcome",
+        "event_id": "HB03:event:top_controls",
+        "outcome": "unobservable",
+        "observable_goal": "change setting",
+        "evidence_snapshot_ids": [
+          "HB03:frame:23",
+          "HB03:frame:26",
+          "HB03:frame:30"
+        ],
+        "later_reversal_event_ids": [],
+        "assessment_scope": "Goal cannot be verified from this sample set. No failure inferred.",
+        "review_status": "sampled_visual_review",
+        "reversed": null
+      }
+    },
+    {
+      "id": "HB03:event:card_separate_return:outcome",
+      "type": "action_outcome",
+      "data": {
+        "id": "HB03:event:card_separate_return:outcome",
+        "event_id": "HB03:event:card_separate_return",
+        "outcome": "unobservable",
+        "observable_goal": "seat card",
+        "evidence_snapshot_ids": [
+          "HB03:frame:46",
+          "HB03:frame:49",
+          "HB03:frame:53"
+        ],
+        "later_reversal_event_ids": [],
+        "assessment_scope": "Goal cannot be verified from this sample set. No failure inferred.",
+        "review_status": "sampled_visual_review",
+        "reversed": null
+      }
+    },
+    {
+      "id": "HB03:event:rear_display_finish:outcome",
+      "type": "action_outcome",
+      "data": {
+        "id": "HB03:event:rear_display_finish:outcome",
+        "event_id": "HB03:event:rear_display_finish",
+        "outcome": "succeeded",
+        "observable_goal": "illuminate rear display",
+        "evidence_snapshot_ids": [
+          "HB03:frame:53"
+        ],
+        "later_reversal_event_ids": [],
+        "assessment_scope": "Intermediate visible milestone only.",
+        "review_status": "sampled_visual_review",
+        "reversed": null
+      }
+    },
+    {
+      "id": "HB03:event:wall_finish:outcome",
+      "type": "action_outcome",
+      "data": {
+        "id": "HB03:event:wall_finish:outcome",
+        "event_id": "HB03:event:wall_finish",
+        "outcome": "not_applicable",
+        "observable_goal": null,
+        "evidence_snapshot_ids": [
+          "HB03:frame:54",
+          "HB03:frame:55"
+        ],
+        "later_reversal_event_ids": [],
+        "assessment_scope": "No physical goal scored for this view or inspection.",
+        "review_status": "sampled_visual_review",
+        "reversed": null
+      }
+    },
+    {
+      "id": "HB03-R1:C1:prefix:sufficiency",
+      "type": "evidence_sufficiency",
+      "data": {
+        "id": "HB03-R1:C1:prefix:sufficiency",
+        "claim_id": "HB03-R1:C1",
+        "checkpoint": "prefix",
+        "query_time": 34.99814,
+        "sufficiency": "insufficient",
+        "justification": "Lens and cap handling occur earlier, but the lower compartment has not exposed a white battery in the selected prefix.",
+        "answer_proposal": "UNKNOWN",
+        "evidence_snapshot_ids": [
+          "HB03:frame:30",
+          "HB03:frame:31",
+          "HB03:frame:32",
+          "HB03:frame:33",
+          "HB03:frame:34",
+          "HB03:frame:35"
+        ],
+        "basis": {
+          "kind": "reviewed_coverage_no_settling_observation",
+          "snapshot_ids": [
+            "HB03:frame:30",
+            "HB03:frame:31",
+            "HB03:frame:32",
+            "HB03:frame:33",
+            "HB03:frame:34",
+            "HB03:frame:35"
+          ],
+          "reason": "Lens and cap handling occur earlier, but the lower compartment has not exposed a white battery in the selected prefix."
+        },
+        "ambiguous_alternatives": [],
+        "conflicting_evidence_sets": [],
+        "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+        "review_status": "derived_screened_not_independent"
+      }
+    },
+    {
+      "id": "HB03-R1:C2:prefix:sufficiency",
+      "type": "evidence_sufficiency",
+      "data": {
+        "id": "HB03-R1:C2:prefix:sufficiency",
+        "claim_id": "HB03-R1:C2",
+        "checkpoint": "prefix",
+        "query_time": 34.99814,
+        "sufficiency": "sufficient",
+        "justification": "Direct view at the specified reference time.",
+        "answer_proposal": "YES",
+        "evidence_snapshot_ids": [
+          "HB03:frame:34"
+        ],
+        "basis": {
+          "kind": "direct_fixed_time_observation",
+          "snapshot_ids": [
+            "HB03:frame:34"
+          ]
+        },
+        "ambiguous_alternatives": [],
+        "conflicting_evidence_sets": [],
+        "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+        "review_status": "derived_screened_not_independent"
+      }
+    },
+    {
+      "id": "HB03-R1:C3:prefix:sufficiency",
+      "type": "evidence_sufficiency",
+      "data": {
+        "id": "HB03-R1:C3:prefix:sufficiency",
+        "claim_id": "HB03-R1:C3",
+        "checkpoint": "prefix",
+        "query_time": 34.99814,
+        "sufficiency": "sufficient",
+        "justification": "Direct view at the specified reference time.",
+        "answer_proposal": "NO",
+        "evidence_snapshot_ids": [
+          "HB03:frame:35"
+        ],
+        "basis": {
+          "kind": "direct_fixed_time_observation",
+          "snapshot_ids": [
+            "HB03:frame:35"
+          ]
+        },
+        "ambiguous_alternatives": [],
+        "conflicting_evidence_sets": [],
+        "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+        "review_status": "derived_screened_not_independent"
+      }
+    },
+    {
+      "id": "HB03-R1:C4:prefix:sufficiency",
+      "type": "evidence_sufficiency",
+      "data": {
+        "id": "HB03-R1:C4:prefix:sufficiency",
+        "claim_id": "HB03-R1:C4",
+        "checkpoint": "prefix",
+        "query_time": 34.99814,
+        "sufficiency": "insufficient",
+        "justification": "No readable card-capacity evidence appears by the selected follow-up. Later memory-card views are not delivered.",
+        "answer_proposal": "UNKNOWN",
+        "evidence_snapshot_ids": [
+          "HB03:frame:30",
+          "HB03:frame:31",
+          "HB03:frame:32",
+          "HB03:frame:33",
+          "HB03:frame:34",
+          "HB03:frame:35"
+        ],
+        "basis": {
+          "kind": "reviewed_coverage_no_settling_observation",
+          "snapshot_ids": [
+            "HB03:frame:30",
+            "HB03:frame:31",
+            "HB03:frame:32",
+            "HB03:frame:33",
+            "HB03:frame:34",
+            "HB03:frame:35"
+          ],
+          "reason": "No readable card-capacity evidence appears by the selected follow-up. Later memory-card views are not delivered."
+        },
+        "ambiguous_alternatives": [],
+        "conflicting_evidence_sets": [],
+        "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+        "review_status": "derived_screened_not_independent"
+      }
+    },
+    {
+      "id": "HB03-R1:C5:prefix:sufficiency",
+      "type": "evidence_sufficiency",
+      "data": {
+        "id": "HB03-R1:C5:prefix:sufficiency",
+        "claim_id": "HB03-R1:C5",
+        "checkpoint": "prefix",
+        "query_time": 34.99814,
+        "sufficiency": "sufficient",
+        "justification": "Direct view at the specified reference time.",
+        "answer_proposal": "NO",
+        "evidence_snapshot_ids": [
+          "HB03:frame:35"
+        ],
+        "basis": {
+          "kind": "direct_latest_sample",
+          "snapshot_ids": [
+            "HB03:frame:35"
+          ],
+          "reason": "Visible condition at this sampled capture time."
+        },
+        "ambiguous_alternatives": [],
+        "conflicting_evidence_sets": [],
+        "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+        "review_status": "derived_screened_not_independent"
+      }
+    },
+    {
+      "id": "HB03-R1:C1:reveal:sufficiency",
+      "type": "evidence_sufficiency",
+      "data": {
+        "id": "HB03-R1:C1:reveal:sufficiency",
+        "claim_id": "HB03-R1:C1",
+        "checkpoint": "reveal",
+        "query_time": 38.997928,
+        "sufficiency": "sufficient",
+        "justification": "The same camera is rotated bottom-up and a white battery is drawn from its lower compartment; exclude later side-card handling.",
+        "answer_proposal": "YES",
+        "evidence_snapshot_ids": [
+          "HB03:frame:39"
+        ],
+        "basis": {
+          "kind": "later_observation_plus_continuity",
+          "snapshot_ids": [
+            "HB03:frame:39"
+          ],
+          "continuity": "The same camera is rotated bottom-up and a white battery is drawn from its lower compartment; exclude later side-card handling.",
+          "review_media_case_id": "HB03-R1"
+        },
+        "ambiguous_alternatives": [],
+        "conflicting_evidence_sets": [],
+        "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+        "review_status": "derived_screened_not_independent"
+      }
+    },
+    {
+      "id": "HB03-R1:C2:reveal:sufficiency",
+      "type": "evidence_sufficiency",
+      "data": {
+        "id": "HB03-R1:C2:reveal:sufficiency",
+        "claim_id": "HB03-R1:C2",
+        "checkpoint": "reveal",
+        "query_time": 38.997928,
+        "sufficiency": "sufficient",
+        "justification": "Direct view at the specified reference time.",
+        "answer_proposal": "YES",
+        "evidence_snapshot_ids": [
+          "HB03:frame:34"
+        ],
+        "basis": {
+          "kind": "direct_fixed_time_observation",
+          "snapshot_ids": [
+            "HB03:frame:34"
+          ]
+        },
+        "ambiguous_alternatives": [],
+        "conflicting_evidence_sets": [],
+        "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+        "review_status": "derived_screened_not_independent"
+      }
+    },
+    {
+      "id": "HB03-R1:C3:reveal:sufficiency",
+      "type": "evidence_sufficiency",
+      "data": {
+        "id": "HB03-R1:C3:reveal:sufficiency",
+        "claim_id": "HB03-R1:C3",
+        "checkpoint": "reveal",
+        "query_time": 38.997928,
+        "sufficiency": "sufficient",
+        "justification": "Direct view at the specified reference time.",
+        "answer_proposal": "NO",
+        "evidence_snapshot_ids": [
+          "HB03:frame:35"
+        ],
+        "basis": {
+          "kind": "direct_fixed_time_observation",
+          "snapshot_ids": [
+            "HB03:frame:35"
+          ]
+        },
+        "ambiguous_alternatives": [],
+        "conflicting_evidence_sets": [],
+        "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+        "review_status": "derived_screened_not_independent"
+      }
+    },
+    {
+      "id": "HB03-R1:C4:reveal:sufficiency",
+      "type": "evidence_sufficiency",
+      "data": {
+        "id": "HB03-R1:C4:reveal:sufficiency",
+        "claim_id": "HB03-R1:C4",
+        "checkpoint": "reveal",
+        "query_time": 38.997928,
+        "sufficiency": "insufficient",
+        "justification": "No readable card-capacity evidence appears by the selected follow-up. Later memory-card views are not delivered.",
+        "answer_proposal": "UNKNOWN",
+        "evidence_snapshot_ids": [
+          "HB03:frame:30",
+          "HB03:frame:31",
+          "HB03:frame:32",
+          "HB03:frame:33",
+          "HB03:frame:34",
+          "HB03:frame:35",
+          "HB03:frame:36",
+          "HB03:frame:37",
+          "HB03:frame:38",
+          "HB03:frame:39"
+        ],
+        "basis": {
+          "kind": "reviewed_coverage_no_settling_observation",
+          "snapshot_ids": [
+            "HB03:frame:30",
+            "HB03:frame:31",
+            "HB03:frame:32",
+            "HB03:frame:33",
+            "HB03:frame:34",
+            "HB03:frame:35",
+            "HB03:frame:36",
+            "HB03:frame:37",
+            "HB03:frame:38",
+            "HB03:frame:39"
+          ],
+          "reason": "No readable card-capacity evidence appears by the selected follow-up. Later memory-card views are not delivered."
+        },
+        "ambiguous_alternatives": [],
+        "conflicting_evidence_sets": [],
+        "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+        "review_status": "derived_screened_not_independent"
+      }
+    },
+    {
+      "id": "HB03-R1:C5:reveal:sufficiency",
+      "type": "evidence_sufficiency",
+      "data": {
+        "id": "HB03-R1:C5:reveal:sufficiency",
+        "claim_id": "HB03-R1:C5",
+        "checkpoint": "reveal",
+        "query_time": 38.997928,
+        "sufficiency": "sufficient",
+        "justification": "Direct view at the specified reference time.",
+        "answer_proposal": "YES",
+        "evidence_snapshot_ids": [
+          "HB03:frame:39"
+        ],
+        "basis": {
+          "kind": "direct_latest_sample",
+          "snapshot_ids": [
+            "HB03:frame:39"
+          ],
+          "reason": "Visible condition at this sampled capture time."
+        },
+        "ambiguous_alternatives": [],
+        "conflicting_evidence_sets": [],
+        "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+        "review_status": "derived_screened_not_independent"
+      }
+    },
+    {
+      "id": "HB03-R1:C1:followup:sufficiency",
+      "type": "evidence_sufficiency",
+      "data": {
+        "id": "HB03-R1:C1:followup:sufficiency",
+        "claim_id": "HB03-R1:C1",
+        "checkpoint": "followup",
+        "query_time": 45.997555,
+        "sufficiency": "sufficient",
+        "justification": "The same camera is rotated bottom-up and a white battery is drawn from its lower compartment; exclude later side-card handling.",
+        "answer_proposal": "YES",
+        "evidence_snapshot_ids": [
+          "HB03:frame:39"
+        ],
+        "basis": {
+          "kind": "later_observation_plus_continuity",
+          "snapshot_ids": [
+            "HB03:frame:39"
+          ],
+          "continuity": "The same camera is rotated bottom-up and a white battery is drawn from its lower compartment; exclude later side-card handling.",
+          "review_media_case_id": "HB03-R1"
+        },
+        "ambiguous_alternatives": [],
+        "conflicting_evidence_sets": [],
+        "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+        "review_status": "derived_screened_not_independent"
+      }
+    },
+    {
+      "id": "HB03-R1:C2:followup:sufficiency",
+      "type": "evidence_sufficiency",
+      "data": {
+        "id": "HB03-R1:C2:followup:sufficiency",
+        "claim_id": "HB03-R1:C2",
+        "checkpoint": "followup",
+        "query_time": 45.997555,
+        "sufficiency": "sufficient",
+        "justification": "Direct view at the specified reference time.",
+        "answer_proposal": "YES",
+        "evidence_snapshot_ids": [
+          "HB03:frame:34"
+        ],
+        "basis": {
+          "kind": "direct_fixed_time_observation",
+          "snapshot_ids": [
+            "HB03:frame:34"
+          ]
+        },
+        "ambiguous_alternatives": [],
+        "conflicting_evidence_sets": [],
+        "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+        "review_status": "derived_screened_not_independent"
+      }
+    },
+    {
+      "id": "HB03-R1:C3:followup:sufficiency",
+      "type": "evidence_sufficiency",
+      "data": {
+        "id": "HB03-R1:C3:followup:sufficiency",
+        "claim_id": "HB03-R1:C3",
+        "checkpoint": "followup",
+        "query_time": 45.997555,
+        "sufficiency": "sufficient",
+        "justification": "Direct view at the specified reference time.",
+        "answer_proposal": "NO",
+        "evidence_snapshot_ids": [
+          "HB03:frame:35"
+        ],
+        "basis": {
+          "kind": "direct_fixed_time_observation",
+          "snapshot_ids": [
+            "HB03:frame:35"
+          ]
+        },
+        "ambiguous_alternatives": [],
+        "conflicting_evidence_sets": [],
+        "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+        "review_status": "derived_screened_not_independent"
+      }
+    },
+    {
+      "id": "HB03-R1:C4:followup:sufficiency",
+      "type": "evidence_sufficiency",
+      "data": {
+        "id": "HB03-R1:C4:followup:sufficiency",
+        "claim_id": "HB03-R1:C4",
+        "checkpoint": "followup",
+        "query_time": 45.997555,
+        "sufficiency": "insufficient",
+        "justification": "No readable card-capacity evidence appears by the selected follow-up. Later memory-card views are not delivered.",
+        "answer_proposal": "UNKNOWN",
+        "evidence_snapshot_ids": [
+          "HB03:frame:30",
+          "HB03:frame:31",
+          "HB03:frame:32",
+          "HB03:frame:33",
+          "HB03:frame:34",
+          "HB03:frame:35",
+          "HB03:frame:36",
+          "HB03:frame:37",
+          "HB03:frame:38",
+          "HB03:frame:39",
+          "HB03:frame:40",
+          "HB03:frame:41",
+          "HB03:frame:42",
+          "HB03:frame:43",
+          "HB03:frame:44",
+          "HB03:frame:45",
+          "HB03:frame:46"
+        ],
+        "basis": {
+          "kind": "reviewed_coverage_no_settling_observation",
+          "snapshot_ids": [
+            "HB03:frame:30",
+            "HB03:frame:31",
+            "HB03:frame:32",
+            "HB03:frame:33",
+            "HB03:frame:34",
+            "HB03:frame:35",
+            "HB03:frame:36",
+            "HB03:frame:37",
+            "HB03:frame:38",
+            "HB03:frame:39",
+            "HB03:frame:40",
+            "HB03:frame:41",
+            "HB03:frame:42",
+            "HB03:frame:43",
+            "HB03:frame:44",
+            "HB03:frame:45",
+            "HB03:frame:46"
+          ],
+          "reason": "No readable card-capacity evidence appears by the selected follow-up. Later memory-card views are not delivered."
+        },
+        "ambiguous_alternatives": [],
+        "conflicting_evidence_sets": [],
+        "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+        "review_status": "derived_screened_not_independent"
+      }
+    },
+    {
+      "id": "HB03-R1:C5:followup:sufficiency",
+      "type": "evidence_sufficiency",
+      "data": {
+        "id": "HB03-R1:C5:followup:sufficiency",
+        "claim_id": "HB03-R1:C5",
+        "checkpoint": "followup",
+        "query_time": 45.997555,
+        "sufficiency": "sufficient",
+        "justification": "Direct view at the specified reference time.",
+        "answer_proposal": "NO",
+        "evidence_snapshot_ids": [
+          "HB03:frame:46"
+        ],
+        "basis": {
+          "kind": "direct_latest_sample",
+          "snapshot_ids": [
+            "HB03:frame:46"
+          ],
+          "reason": "Visible condition at this sampled capture time."
+        },
+        "ambiguous_alternatives": [],
+        "conflicting_evidence_sets": [],
+        "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+        "review_status": "derived_screened_not_independent"
+      }
+    },
+    {
+      "id": "HB03-R1:C1:prefix:sufficiency:dependency",
+      "type": "evidence_dependency",
+      "data": {
+        "id": "HB03-R1:C1:prefix:sufficiency:dependency",
+        "assessment_id": "HB03-R1:C1:prefix:sufficiency",
+        "claim_id": "HB03-R1:C1",
+        "operator": "all_of",
+        "requirements": [
+          {
+            "type": "observation_set",
+            "ids": [
+              "HB03:frame:30",
+              "HB03:frame:31",
+              "HB03:frame:32",
+              "HB03:frame:33",
+              "HB03:frame:34",
+              "HB03:frame:35"
+            ],
+            "operator": "joint_reviewed_set"
+          }
+        ]
+      }
+    },
+    {
+      "id": "HB03-R1:C2:prefix:sufficiency:dependency",
+      "type": "evidence_dependency",
+      "data": {
+        "id": "HB03-R1:C2:prefix:sufficiency:dependency",
+        "assessment_id": "HB03-R1:C2:prefix:sufficiency",
+        "claim_id": "HB03-R1:C2",
+        "operator": "all_of",
+        "requirements": [
+          {
+            "type": "observation_set",
+            "ids": [
+              "HB03:frame:34"
+            ],
+            "operator": "joint_reviewed_set"
+          }
+        ]
+      }
+    },
+    {
+      "id": "HB03-R1:C3:prefix:sufficiency:dependency",
+      "type": "evidence_dependency",
+      "data": {
+        "id": "HB03-R1:C3:prefix:sufficiency:dependency",
+        "assessment_id": "HB03-R1:C3:prefix:sufficiency",
+        "claim_id": "HB03-R1:C3",
+        "operator": "all_of",
+        "requirements": [
+          {
+            "type": "observation_set",
+            "ids": [
+              "HB03:frame:35"
+            ],
+            "operator": "joint_reviewed_set"
+          }
+        ]
+      }
+    },
+    {
+      "id": "HB03-R1:C4:prefix:sufficiency:dependency",
+      "type": "evidence_dependency",
+      "data": {
+        "id": "HB03-R1:C4:prefix:sufficiency:dependency",
+        "assessment_id": "HB03-R1:C4:prefix:sufficiency",
+        "claim_id": "HB03-R1:C4",
+        "operator": "all_of",
+        "requirements": [
+          {
+            "type": "observation_set",
+            "ids": [
+              "HB03:frame:30",
+              "HB03:frame:31",
+              "HB03:frame:32",
+              "HB03:frame:33",
+              "HB03:frame:34",
+              "HB03:frame:35"
+            ],
+            "operator": "joint_reviewed_set"
+          }
+        ]
+      }
+    },
+    {
+      "id": "HB03-R1:C5:prefix:sufficiency:dependency",
+      "type": "evidence_dependency",
+      "data": {
+        "id": "HB03-R1:C5:prefix:sufficiency:dependency",
+        "assessment_id": "HB03-R1:C5:prefix:sufficiency",
+        "claim_id": "HB03-R1:C5",
+        "operator": "all_of",
+        "requirements": [
+          {
+            "type": "observation_set",
+            "ids": [
+              "HB03:frame:35"
+            ],
+            "operator": "joint_reviewed_set"
+          }
+        ]
+      }
+    },
+    {
+      "id": "HB03-R1:C1:reveal:sufficiency:dependency",
+      "type": "evidence_dependency",
+      "data": {
+        "id": "HB03-R1:C1:reveal:sufficiency:dependency",
+        "assessment_id": "HB03-R1:C1:reveal:sufficiency",
+        "claim_id": "HB03-R1:C1",
+        "operator": "all_of",
+        "requirements": [
+          {
+            "type": "observation_set",
+            "ids": [
+              "HB03:frame:39"
+            ],
+            "operator": "joint_reviewed_set"
+          },
+          {
+            "type": "observation_set",
+            "ids": [
+              "HB03:frame:35",
+              "HB03:frame:36",
+              "HB03:frame:37",
+              "HB03:frame:38"
+            ],
+            "operator": "review_for_continuity"
+          },
+          {
+            "type": "continuity_review",
+            "id": "HB03-R1:continuity_dependency",
+            "argument": "The same camera is rotated bottom-up and a white battery is drawn from its lower compartment; exclude later side-card handling."
+          },
+          {
+            "type": "historical_reference",
+            "id": "HB03-R1:historical_reference"
+          }
+        ]
+      }
+    },
+    {
+      "id": "HB03-R1:continuity_dependency",
+      "type": "continuity_requirement",
+      "data": {
+        "type": "continuity_review",
+        "id": "HB03-R1:continuity_dependency",
+        "argument": "The same camera is rotated bottom-up and a white battery is drawn from its lower compartment; exclude later side-card handling."
+      }
+    },
+    {
+      "id": "HB03-R1:C2:reveal:sufficiency:dependency",
+      "type": "evidence_dependency",
+      "data": {
+        "id": "HB03-R1:C2:reveal:sufficiency:dependency",
+        "assessment_id": "HB03-R1:C2:reveal:sufficiency",
+        "claim_id": "HB03-R1:C2",
+        "operator": "all_of",
+        "requirements": [
+          {
+            "type": "observation_set",
+            "ids": [
+              "HB03:frame:34"
+            ],
+            "operator": "joint_reviewed_set"
+          }
+        ]
+      }
+    },
+    {
+      "id": "HB03-R1:C3:reveal:sufficiency:dependency",
+      "type": "evidence_dependency",
+      "data": {
+        "id": "HB03-R1:C3:reveal:sufficiency:dependency",
+        "assessment_id": "HB03-R1:C3:reveal:sufficiency",
+        "claim_id": "HB03-R1:C3",
+        "operator": "all_of",
+        "requirements": [
+          {
+            "type": "observation_set",
+            "ids": [
+              "HB03:frame:35"
+            ],
+            "operator": "joint_reviewed_set"
+          }
+        ]
+      }
+    },
+    {
+      "id": "HB03-R1:C4:reveal:sufficiency:dependency",
+      "type": "evidence_dependency",
+      "data": {
+        "id": "HB03-R1:C4:reveal:sufficiency:dependency",
+        "assessment_id": "HB03-R1:C4:reveal:sufficiency",
+        "claim_id": "HB03-R1:C4",
+        "operator": "all_of",
+        "requirements": [
+          {
+            "type": "observation_set",
+            "ids": [
+              "HB03:frame:30",
+              "HB03:frame:31",
+              "HB03:frame:32",
+              "HB03:frame:33",
+              "HB03:frame:34",
+              "HB03:frame:35",
+              "HB03:frame:36",
+              "HB03:frame:37",
+              "HB03:frame:38",
+              "HB03:frame:39"
+            ],
+            "operator": "joint_reviewed_set"
+          }
+        ]
+      }
+    },
+    {
+      "id": "HB03-R1:C5:reveal:sufficiency:dependency",
+      "type": "evidence_dependency",
+      "data": {
+        "id": "HB03-R1:C5:reveal:sufficiency:dependency",
+        "assessment_id": "HB03-R1:C5:reveal:sufficiency",
+        "claim_id": "HB03-R1:C5",
+        "operator": "all_of",
+        "requirements": [
+          {
+            "type": "observation_set",
+            "ids": [
+              "HB03:frame:39"
+            ],
+            "operator": "joint_reviewed_set"
+          }
+        ]
+      }
+    },
+    {
+      "id": "HB03-R1:C1:followup:sufficiency:dependency",
+      "type": "evidence_dependency",
+      "data": {
+        "id": "HB03-R1:C1:followup:sufficiency:dependency",
+        "assessment_id": "HB03-R1:C1:followup:sufficiency",
+        "claim_id": "HB03-R1:C1",
+        "operator": "all_of",
+        "requirements": [
+          {
+            "type": "observation_set",
+            "ids": [
+              "HB03:frame:39"
+            ],
+            "operator": "joint_reviewed_set"
+          },
+          {
+            "type": "observation_set",
+            "ids": [
+              "HB03:frame:35",
+              "HB03:frame:36",
+              "HB03:frame:37",
+              "HB03:frame:38"
+            ],
+            "operator": "review_for_continuity"
+          },
+          {
+            "type": "continuity_review",
+            "id": "HB03-R1:continuity_dependency",
+            "argument": "The same camera is rotated bottom-up and a white battery is drawn from its lower compartment; exclude later side-card handling."
+          },
+          {
+            "type": "historical_reference",
+            "id": "HB03-R1:historical_reference"
+          }
+        ]
+      }
+    },
+    {
+      "id": "HB03-R1:C2:followup:sufficiency:dependency",
+      "type": "evidence_dependency",
+      "data": {
+        "id": "HB03-R1:C2:followup:sufficiency:dependency",
+        "assessment_id": "HB03-R1:C2:followup:sufficiency",
+        "claim_id": "HB03-R1:C2",
+        "operator": "all_of",
+        "requirements": [
+          {
+            "type": "observation_set",
+            "ids": [
+              "HB03:frame:34"
+            ],
+            "operator": "joint_reviewed_set"
+          }
+        ]
+      }
+    },
+    {
+      "id": "HB03-R1:C3:followup:sufficiency:dependency",
+      "type": "evidence_dependency",
+      "data": {
+        "id": "HB03-R1:C3:followup:sufficiency:dependency",
+        "assessment_id": "HB03-R1:C3:followup:sufficiency",
+        "claim_id": "HB03-R1:C3",
+        "operator": "all_of",
+        "requirements": [
+          {
+            "type": "observation_set",
+            "ids": [
+              "HB03:frame:35"
+            ],
+            "operator": "joint_reviewed_set"
+          }
+        ]
+      }
+    },
+    {
+      "id": "HB03-R1:C4:followup:sufficiency:dependency",
+      "type": "evidence_dependency",
+      "data": {
+        "id": "HB03-R1:C4:followup:sufficiency:dependency",
+        "assessment_id": "HB03-R1:C4:followup:sufficiency",
+        "claim_id": "HB03-R1:C4",
+        "operator": "all_of",
+        "requirements": [
+          {
+            "type": "observation_set",
+            "ids": [
+              "HB03:frame:30",
+              "HB03:frame:31",
+              "HB03:frame:32",
+              "HB03:frame:33",
+              "HB03:frame:34",
+              "HB03:frame:35",
+              "HB03:frame:36",
+              "HB03:frame:37",
+              "HB03:frame:38",
+              "HB03:frame:39",
+              "HB03:frame:40",
+              "HB03:frame:41",
+              "HB03:frame:42",
+              "HB03:frame:43",
+              "HB03:frame:44",
+              "HB03:frame:45",
+              "HB03:frame:46"
+            ],
+            "operator": "joint_reviewed_set"
+          }
+        ]
+      }
+    },
+    {
+      "id": "HB03-R1:C5:followup:sufficiency:dependency",
+      "type": "evidence_dependency",
+      "data": {
+        "id": "HB03-R1:C5:followup:sufficiency:dependency",
+        "assessment_id": "HB03-R1:C5:followup:sufficiency",
+        "claim_id": "HB03-R1:C5",
+        "operator": "all_of",
+        "requirements": [
+          {
+            "type": "observation_set",
+            "ids": [
+              "HB03:frame:46"
+            ],
+            "operator": "joint_reviewed_set"
+          }
+        ]
+      }
+    },
+    {
+      "id": "HB03-R1:C1:recovery_monitor",
+      "type": "model_recovery_monitor",
+      "status": "requires_actual_responses",
+      "not_a_model_failure_label": true
+    },
+    {
+      "id": "HB03-R1:C2:recovery_monitor",
+      "type": "model_recovery_monitor",
+      "status": "requires_actual_responses",
+      "not_a_model_failure_label": true
+    },
+    {
+      "id": "HB03-R1:C3:recovery_monitor",
+      "type": "model_recovery_monitor",
+      "status": "requires_actual_responses",
+      "not_a_model_failure_label": true
+    },
+    {
+      "id": "HB03-R1:C4:recovery_monitor",
+      "type": "model_recovery_monitor",
+      "status": "requires_actual_responses",
+      "not_a_model_failure_label": true
+    },
+    {
+      "id": "HB03-R1:C5:recovery_monitor",
+      "type": "model_recovery_monitor",
+      "status": "requires_actual_responses",
+      "not_a_model_failure_label": true
     }
   ],
   "edges": [
@@ -7095,7 +8720,1583 @@
       "source": "HB03-R1:reveal",
       "target": "HB03:event:battery_extract",
       "relation": "exposed_during"
+    },
+    {
+      "source": "HB03:event:camera_controls:transition",
+      "target": "HB03:event:camera_controls",
+      "relation": "assesses"
+    },
+    {
+      "source": "HB03:frame:29",
+      "target": "HB03:event:camera_controls:transition",
+      "relation": "observed_before"
+    },
+    {
+      "source": "HB03:frame:36",
+      "target": "HB03:event:camera_controls:transition",
+      "relation": "observed_after"
+    },
+    {
+      "source": "HB03:event:battery_extract:transition",
+      "target": "HB03:event:battery_extract",
+      "relation": "assesses"
+    },
+    {
+      "source": "HB03:frame:35",
+      "target": "HB03:event:battery_extract:transition",
+      "relation": "observed_before"
+    },
+    {
+      "source": "HB03:frame:40",
+      "target": "HB03:event:battery_extract:transition",
+      "relation": "observed_after"
+    },
+    {
+      "source": "HB03:event:battery_return:transition",
+      "target": "HB03:event:battery_return",
+      "relation": "assesses"
+    },
+    {
+      "source": "HB03:frame:39",
+      "target": "HB03:event:battery_return:transition",
+      "relation": "observed_before"
+    },
+    {
+      "source": "HB03:frame:43",
+      "target": "HB03:event:battery_return:transition",
+      "relation": "observed_after"
+    },
+    {
+      "source": "HB03:event:other_handling:transition",
+      "target": "HB03:event:other_handling",
+      "relation": "assesses"
+    },
+    {
+      "source": "HB03:frame:42",
+      "target": "HB03:event:other_handling:transition",
+      "relation": "observed_before"
+    },
+    {
+      "source": "HB03:frame:47",
+      "target": "HB03:event:other_handling:transition",
+      "relation": "observed_after"
+    },
+    {
+      "source": "HB03:event:camera_initial:transition",
+      "target": "HB03:event:camera_initial",
+      "relation": "assesses"
+    },
+    {
+      "source": "HB03:frame:7",
+      "target": "HB03:event:camera_initial:transition",
+      "relation": "observed_after"
+    },
+    {
+      "source": "HB03:event:lens_separate_return:transition",
+      "target": "HB03:event:lens_separate_return",
+      "relation": "assesses"
+    },
+    {
+      "source": "HB03:frame:6",
+      "target": "HB03:event:lens_separate_return:transition",
+      "relation": "observed_before"
+    },
+    {
+      "source": "HB03:frame:12",
+      "target": "HB03:event:lens_separate_return:transition",
+      "relation": "observed_after"
+    },
+    {
+      "source": "HB03:event:lens_controls:transition",
+      "target": "HB03:event:lens_controls",
+      "relation": "assesses"
+    },
+    {
+      "source": "HB03:frame:11",
+      "target": "HB03:event:lens_controls:transition",
+      "relation": "observed_before"
+    },
+    {
+      "source": "HB03:frame:18",
+      "target": "HB03:event:lens_controls:transition",
+      "relation": "observed_after"
+    },
+    {
+      "source": "HB03:event:cap_separate_return:transition",
+      "target": "HB03:event:cap_separate_return",
+      "relation": "assesses"
+    },
+    {
+      "source": "HB03:frame:17",
+      "target": "HB03:event:cap_separate_return:transition",
+      "relation": "observed_before"
+    },
+    {
+      "source": "HB03:frame:24",
+      "target": "HB03:event:cap_separate_return:transition",
+      "relation": "observed_after"
+    },
+    {
+      "source": "HB03:event:top_controls:transition",
+      "target": "HB03:event:top_controls",
+      "relation": "assesses"
+    },
+    {
+      "source": "HB03:frame:23",
+      "target": "HB03:event:top_controls:transition",
+      "relation": "observed_before"
+    },
+    {
+      "source": "HB03:frame:30",
+      "target": "HB03:event:top_controls:transition",
+      "relation": "observed_after"
+    },
+    {
+      "source": "HB03:event:card_separate_return:transition",
+      "target": "HB03:event:card_separate_return",
+      "relation": "assesses"
+    },
+    {
+      "source": "HB03:frame:46",
+      "target": "HB03:event:card_separate_return:transition",
+      "relation": "observed_before"
+    },
+    {
+      "source": "HB03:frame:53",
+      "target": "HB03:event:card_separate_return:transition",
+      "relation": "observed_after"
+    },
+    {
+      "source": "HB03:event:rear_display_finish:transition",
+      "target": "HB03:event:rear_display_finish",
+      "relation": "assesses"
+    },
+    {
+      "source": "HB03:frame:52",
+      "target": "HB03:event:rear_display_finish:transition",
+      "relation": "observed_before"
+    },
+    {
+      "source": "HB03:frame:55",
+      "target": "HB03:event:rear_display_finish:transition",
+      "relation": "observed_after"
+    },
+    {
+      "source": "HB03:event:wall_finish:transition",
+      "target": "HB03:event:wall_finish",
+      "relation": "assesses"
+    },
+    {
+      "source": "HB03:frame:54",
+      "target": "HB03:event:wall_finish:transition",
+      "relation": "observed_before"
+    },
+    {
+      "source": "HB03:event:camera_controls:outcome",
+      "target": "HB03:event:camera_controls",
+      "relation": "assesses"
+    },
+    {
+      "source": "HB03:frame:36",
+      "target": "HB03:event:camera_controls:outcome",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB03:event:battery_extract:outcome",
+      "target": "HB03:event:battery_extract",
+      "relation": "assesses"
+    },
+    {
+      "source": "HB03:frame:39",
+      "target": "HB03:event:battery_extract:outcome",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB03:event:battery_return:outcome",
+      "target": "HB03:event:battery_return",
+      "relation": "assesses"
+    },
+    {
+      "source": "HB03:frame:39",
+      "target": "HB03:event:battery_return:outcome",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB03:frame:41",
+      "target": "HB03:event:battery_return:outcome",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB03:frame:43",
+      "target": "HB03:event:battery_return:outcome",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB03:event:other_handling:outcome",
+      "target": "HB03:event:other_handling",
+      "relation": "assesses"
+    },
+    {
+      "source": "HB03:frame:42",
+      "target": "HB03:event:other_handling:outcome",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB03:frame:44",
+      "target": "HB03:event:other_handling:outcome",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB03:frame:47",
+      "target": "HB03:event:other_handling:outcome",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB03:event:camera_initial:outcome",
+      "target": "HB03:event:camera_initial",
+      "relation": "assesses"
+    },
+    {
+      "source": "HB03:frame:3",
+      "target": "HB03:event:camera_initial:outcome",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB03:frame:7",
+      "target": "HB03:event:camera_initial:outcome",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB03:event:lens_separate_return:outcome",
+      "target": "HB03:event:lens_separate_return",
+      "relation": "assesses"
+    },
+    {
+      "source": "HB03:frame:12",
+      "target": "HB03:event:lens_separate_return:outcome",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB03:event:lens_controls:outcome",
+      "target": "HB03:event:lens_controls",
+      "relation": "assesses"
+    },
+    {
+      "source": "HB03:frame:11",
+      "target": "HB03:event:lens_controls:outcome",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB03:frame:14",
+      "target": "HB03:event:lens_controls:outcome",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB03:frame:18",
+      "target": "HB03:event:lens_controls:outcome",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB03:event:cap_separate_return:outcome",
+      "target": "HB03:event:cap_separate_return",
+      "relation": "assesses"
+    },
+    {
+      "source": "HB03:frame:17",
+      "target": "HB03:event:cap_separate_return:outcome",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB03:frame:20",
+      "target": "HB03:event:cap_separate_return:outcome",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB03:frame:24",
+      "target": "HB03:event:cap_separate_return:outcome",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB03:event:top_controls:outcome",
+      "target": "HB03:event:top_controls",
+      "relation": "assesses"
+    },
+    {
+      "source": "HB03:frame:23",
+      "target": "HB03:event:top_controls:outcome",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB03:frame:26",
+      "target": "HB03:event:top_controls:outcome",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB03:frame:30",
+      "target": "HB03:event:top_controls:outcome",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB03:event:card_separate_return:outcome",
+      "target": "HB03:event:card_separate_return",
+      "relation": "assesses"
+    },
+    {
+      "source": "HB03:frame:46",
+      "target": "HB03:event:card_separate_return:outcome",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB03:frame:49",
+      "target": "HB03:event:card_separate_return:outcome",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB03:frame:53",
+      "target": "HB03:event:card_separate_return:outcome",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB03:event:rear_display_finish:outcome",
+      "target": "HB03:event:rear_display_finish",
+      "relation": "assesses"
+    },
+    {
+      "source": "HB03:frame:53",
+      "target": "HB03:event:rear_display_finish:outcome",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB03:event:wall_finish:outcome",
+      "target": "HB03:event:wall_finish",
+      "relation": "assesses"
+    },
+    {
+      "source": "HB03:frame:54",
+      "target": "HB03:event:wall_finish:outcome",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB03:frame:55",
+      "target": "HB03:event:wall_finish:outcome",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB03-R1:C1:prefix:sufficiency",
+      "target": "HB03-R1:C1",
+      "relation": "assesses"
+    },
+    {
+      "source": "HB03:frame:30",
+      "target": "HB03-R1:C1:prefix:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB03:frame:31",
+      "target": "HB03-R1:C1:prefix:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB03:frame:32",
+      "target": "HB03-R1:C1:prefix:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB03:frame:33",
+      "target": "HB03-R1:C1:prefix:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB03:frame:34",
+      "target": "HB03-R1:C1:prefix:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB03:frame:35",
+      "target": "HB03-R1:C1:prefix:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB03-R1:C2:prefix:sufficiency",
+      "target": "HB03-R1:C2",
+      "relation": "assesses"
+    },
+    {
+      "source": "HB03:frame:34",
+      "target": "HB03-R1:C2:prefix:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB03-R1:C3:prefix:sufficiency",
+      "target": "HB03-R1:C3",
+      "relation": "assesses"
+    },
+    {
+      "source": "HB03:frame:35",
+      "target": "HB03-R1:C3:prefix:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB03-R1:C4:prefix:sufficiency",
+      "target": "HB03-R1:C4",
+      "relation": "assesses"
+    },
+    {
+      "source": "HB03:frame:30",
+      "target": "HB03-R1:C4:prefix:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB03:frame:31",
+      "target": "HB03-R1:C4:prefix:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB03:frame:32",
+      "target": "HB03-R1:C4:prefix:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB03:frame:33",
+      "target": "HB03-R1:C4:prefix:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB03:frame:34",
+      "target": "HB03-R1:C4:prefix:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB03:frame:35",
+      "target": "HB03-R1:C4:prefix:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB03-R1:C5:prefix:sufficiency",
+      "target": "HB03-R1:C5",
+      "relation": "assesses"
+    },
+    {
+      "source": "HB03:frame:35",
+      "target": "HB03-R1:C5:prefix:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB03-R1:C1:reveal:sufficiency",
+      "target": "HB03-R1:C1",
+      "relation": "assesses"
+    },
+    {
+      "source": "HB03:frame:39",
+      "target": "HB03-R1:C1:reveal:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB03-R1:C2:reveal:sufficiency",
+      "target": "HB03-R1:C2",
+      "relation": "assesses"
+    },
+    {
+      "source": "HB03:frame:34",
+      "target": "HB03-R1:C2:reveal:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB03-R1:C3:reveal:sufficiency",
+      "target": "HB03-R1:C3",
+      "relation": "assesses"
+    },
+    {
+      "source": "HB03:frame:35",
+      "target": "HB03-R1:C3:reveal:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB03-R1:C4:reveal:sufficiency",
+      "target": "HB03-R1:C4",
+      "relation": "assesses"
+    },
+    {
+      "source": "HB03:frame:30",
+      "target": "HB03-R1:C4:reveal:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB03:frame:31",
+      "target": "HB03-R1:C4:reveal:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB03:frame:32",
+      "target": "HB03-R1:C4:reveal:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB03:frame:33",
+      "target": "HB03-R1:C4:reveal:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB03:frame:34",
+      "target": "HB03-R1:C4:reveal:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB03:frame:35",
+      "target": "HB03-R1:C4:reveal:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB03:frame:36",
+      "target": "HB03-R1:C4:reveal:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB03:frame:37",
+      "target": "HB03-R1:C4:reveal:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB03:frame:38",
+      "target": "HB03-R1:C4:reveal:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB03:frame:39",
+      "target": "HB03-R1:C4:reveal:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB03-R1:C5:reveal:sufficiency",
+      "target": "HB03-R1:C5",
+      "relation": "assesses"
+    },
+    {
+      "source": "HB03:frame:39",
+      "target": "HB03-R1:C5:reveal:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB03-R1:C1:followup:sufficiency",
+      "target": "HB03-R1:C1",
+      "relation": "assesses"
+    },
+    {
+      "source": "HB03:frame:39",
+      "target": "HB03-R1:C1:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB03-R1:C2:followup:sufficiency",
+      "target": "HB03-R1:C2",
+      "relation": "assesses"
+    },
+    {
+      "source": "HB03:frame:34",
+      "target": "HB03-R1:C2:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB03-R1:C3:followup:sufficiency",
+      "target": "HB03-R1:C3",
+      "relation": "assesses"
+    },
+    {
+      "source": "HB03:frame:35",
+      "target": "HB03-R1:C3:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB03-R1:C4:followup:sufficiency",
+      "target": "HB03-R1:C4",
+      "relation": "assesses"
+    },
+    {
+      "source": "HB03:frame:30",
+      "target": "HB03-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB03:frame:31",
+      "target": "HB03-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB03:frame:32",
+      "target": "HB03-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB03:frame:33",
+      "target": "HB03-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB03:frame:34",
+      "target": "HB03-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB03:frame:35",
+      "target": "HB03-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB03:frame:36",
+      "target": "HB03-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB03:frame:37",
+      "target": "HB03-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB03:frame:38",
+      "target": "HB03-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB03:frame:39",
+      "target": "HB03-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB03:frame:40",
+      "target": "HB03-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB03:frame:41",
+      "target": "HB03-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB03:frame:42",
+      "target": "HB03-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB03:frame:43",
+      "target": "HB03-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB03:frame:44",
+      "target": "HB03-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB03:frame:45",
+      "target": "HB03-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB03:frame:46",
+      "target": "HB03-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB03-R1:C5:followup:sufficiency",
+      "target": "HB03-R1:C5",
+      "relation": "assesses"
+    },
+    {
+      "source": "HB03:frame:46",
+      "target": "HB03-R1:C5:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HB03-R1:C1:prefix:sufficiency:dependency",
+      "target": "HB03-R1:C1:prefix:sufficiency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB03:frame:30",
+      "target": "HB03-R1:C1:prefix:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB03:frame:31",
+      "target": "HB03-R1:C1:prefix:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB03:frame:32",
+      "target": "HB03-R1:C1:prefix:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB03:frame:33",
+      "target": "HB03-R1:C1:prefix:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB03:frame:34",
+      "target": "HB03-R1:C1:prefix:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB03:frame:35",
+      "target": "HB03-R1:C1:prefix:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB03-R1:C2:prefix:sufficiency:dependency",
+      "target": "HB03-R1:C2:prefix:sufficiency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB03:frame:34",
+      "target": "HB03-R1:C2:prefix:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB03-R1:C3:prefix:sufficiency:dependency",
+      "target": "HB03-R1:C3:prefix:sufficiency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB03:frame:35",
+      "target": "HB03-R1:C3:prefix:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB03-R1:C4:prefix:sufficiency:dependency",
+      "target": "HB03-R1:C4:prefix:sufficiency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB03:frame:30",
+      "target": "HB03-R1:C4:prefix:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB03:frame:31",
+      "target": "HB03-R1:C4:prefix:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB03:frame:32",
+      "target": "HB03-R1:C4:prefix:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB03:frame:33",
+      "target": "HB03-R1:C4:prefix:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB03:frame:34",
+      "target": "HB03-R1:C4:prefix:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB03:frame:35",
+      "target": "HB03-R1:C4:prefix:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB03-R1:C5:prefix:sufficiency:dependency",
+      "target": "HB03-R1:C5:prefix:sufficiency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB03:frame:35",
+      "target": "HB03-R1:C5:prefix:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB03-R1:C1:reveal:sufficiency:dependency",
+      "target": "HB03-R1:C1:reveal:sufficiency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB03:frame:39",
+      "target": "HB03-R1:C1:reveal:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB03:frame:35",
+      "target": "HB03-R1:C1:reveal:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB03:frame:36",
+      "target": "HB03-R1:C1:reveal:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB03:frame:37",
+      "target": "HB03-R1:C1:reveal:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB03:frame:38",
+      "target": "HB03-R1:C1:reveal:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB03-R1:continuity_dependency",
+      "target": "HB03-R1:C1:reveal:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB03-R1:historical_reference",
+      "target": "HB03-R1:C1:reveal:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB03-R1:C2:reveal:sufficiency:dependency",
+      "target": "HB03-R1:C2:reveal:sufficiency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB03:frame:34",
+      "target": "HB03-R1:C2:reveal:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB03-R1:C3:reveal:sufficiency:dependency",
+      "target": "HB03-R1:C3:reveal:sufficiency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB03:frame:35",
+      "target": "HB03-R1:C3:reveal:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB03-R1:C4:reveal:sufficiency:dependency",
+      "target": "HB03-R1:C4:reveal:sufficiency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB03:frame:30",
+      "target": "HB03-R1:C4:reveal:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB03:frame:31",
+      "target": "HB03-R1:C4:reveal:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB03:frame:32",
+      "target": "HB03-R1:C4:reveal:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB03:frame:33",
+      "target": "HB03-R1:C4:reveal:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB03:frame:34",
+      "target": "HB03-R1:C4:reveal:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB03:frame:35",
+      "target": "HB03-R1:C4:reveal:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB03:frame:36",
+      "target": "HB03-R1:C4:reveal:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB03:frame:37",
+      "target": "HB03-R1:C4:reveal:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB03:frame:38",
+      "target": "HB03-R1:C4:reveal:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB03:frame:39",
+      "target": "HB03-R1:C4:reveal:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB03-R1:C5:reveal:sufficiency:dependency",
+      "target": "HB03-R1:C5:reveal:sufficiency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB03:frame:39",
+      "target": "HB03-R1:C5:reveal:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB03-R1:C1:followup:sufficiency:dependency",
+      "target": "HB03-R1:C1:followup:sufficiency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB03:frame:39",
+      "target": "HB03-R1:C1:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB03:frame:35",
+      "target": "HB03-R1:C1:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB03:frame:36",
+      "target": "HB03-R1:C1:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB03:frame:37",
+      "target": "HB03-R1:C1:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB03:frame:38",
+      "target": "HB03-R1:C1:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB03-R1:continuity_dependency",
+      "target": "HB03-R1:C1:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB03-R1:historical_reference",
+      "target": "HB03-R1:C1:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB03-R1:C2:followup:sufficiency:dependency",
+      "target": "HB03-R1:C2:followup:sufficiency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB03:frame:34",
+      "target": "HB03-R1:C2:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB03-R1:C3:followup:sufficiency:dependency",
+      "target": "HB03-R1:C3:followup:sufficiency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB03:frame:35",
+      "target": "HB03-R1:C3:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB03-R1:C4:followup:sufficiency:dependency",
+      "target": "HB03-R1:C4:followup:sufficiency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB03:frame:30",
+      "target": "HB03-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB03:frame:31",
+      "target": "HB03-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB03:frame:32",
+      "target": "HB03-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB03:frame:33",
+      "target": "HB03-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB03:frame:34",
+      "target": "HB03-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB03:frame:35",
+      "target": "HB03-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB03:frame:36",
+      "target": "HB03-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB03:frame:37",
+      "target": "HB03-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB03:frame:38",
+      "target": "HB03-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB03:frame:39",
+      "target": "HB03-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB03:frame:40",
+      "target": "HB03-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB03:frame:41",
+      "target": "HB03-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB03:frame:42",
+      "target": "HB03-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB03:frame:43",
+      "target": "HB03-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB03:frame:44",
+      "target": "HB03-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB03:frame:45",
+      "target": "HB03-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB03:frame:46",
+      "target": "HB03-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB03-R1:C5:followup:sufficiency:dependency",
+      "target": "HB03-R1:C5:followup:sufficiency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB03:frame:46",
+      "target": "HB03-R1:C5:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HB03-R1:C1:recovery_monitor",
+      "target": "HB03-R1:C1",
+      "relation": "monitors_model_response_revision"
+    },
+    {
+      "source": "HB03-R1:C2:recovery_monitor",
+      "target": "HB03-R1:C2",
+      "relation": "monitors_model_response_revision"
+    },
+    {
+      "source": "HB03-R1:C3:recovery_monitor",
+      "target": "HB03-R1:C3",
+      "relation": "monitors_model_response_revision"
+    },
+    {
+      "source": "HB03-R1:C4:recovery_monitor",
+      "target": "HB03-R1:C4",
+      "relation": "monitors_model_response_revision"
+    },
+    {
+      "source": "HB03-R1:C5:recovery_monitor",
+      "target": "HB03-R1:C5",
+      "relation": "monitors_model_response_revision"
+    },
+    {
+      "source": "HB03:frame:30",
+      "target": "HB03-R1:C1",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB03-R1:C1:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Lens and cap handling occur earlier, but the lower compartment has not exposed a white battery in the selected prefix."
+    },
+    {
+      "source": "HB03:frame:31",
+      "target": "HB03-R1:C1",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB03-R1:C1:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Lens and cap handling occur earlier, but the lower compartment has not exposed a white battery in the selected prefix."
+    },
+    {
+      "source": "HB03:frame:32",
+      "target": "HB03-R1:C1",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB03-R1:C1:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Lens and cap handling occur earlier, but the lower compartment has not exposed a white battery in the selected prefix."
+    },
+    {
+      "source": "HB03:frame:33",
+      "target": "HB03-R1:C1",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB03-R1:C1:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Lens and cap handling occur earlier, but the lower compartment has not exposed a white battery in the selected prefix."
+    },
+    {
+      "source": "HB03:frame:34",
+      "target": "HB03-R1:C1",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB03-R1:C1:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Lens and cap handling occur earlier, but the lower compartment has not exposed a white battery in the selected prefix."
+    },
+    {
+      "source": "HB03:frame:35",
+      "target": "HB03-R1:C1",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB03-R1:C1:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Lens and cap handling occur earlier, but the lower compartment has not exposed a white battery in the selected prefix."
+    },
+    {
+      "source": "HB03:frame:34",
+      "target": "HB03-R1:C2",
+      "relation": "supports",
+      "assessment_id": "HB03-R1:C2:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Direct view at the specified reference time."
+    },
+    {
+      "source": "HB03:frame:35",
+      "target": "HB03-R1:C3",
+      "relation": "contradicts",
+      "assessment_id": "HB03-R1:C3:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Direct view at the specified reference time."
+    },
+    {
+      "source": "HB03:frame:30",
+      "target": "HB03-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB03-R1:C4:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No readable card-capacity evidence appears by the selected follow-up. Later memory-card views are not delivered."
+    },
+    {
+      "source": "HB03:frame:31",
+      "target": "HB03-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB03-R1:C4:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No readable card-capacity evidence appears by the selected follow-up. Later memory-card views are not delivered."
+    },
+    {
+      "source": "HB03:frame:32",
+      "target": "HB03-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB03-R1:C4:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No readable card-capacity evidence appears by the selected follow-up. Later memory-card views are not delivered."
+    },
+    {
+      "source": "HB03:frame:33",
+      "target": "HB03-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB03-R1:C4:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No readable card-capacity evidence appears by the selected follow-up. Later memory-card views are not delivered."
+    },
+    {
+      "source": "HB03:frame:34",
+      "target": "HB03-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB03-R1:C4:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No readable card-capacity evidence appears by the selected follow-up. Later memory-card views are not delivered."
+    },
+    {
+      "source": "HB03:frame:35",
+      "target": "HB03-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB03-R1:C4:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No readable card-capacity evidence appears by the selected follow-up. Later memory-card views are not delivered."
+    },
+    {
+      "source": "HB03:frame:35",
+      "target": "HB03-R1:C5",
+      "relation": "contradicts",
+      "assessment_id": "HB03-R1:C5:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Direct view at the specified reference time."
+    },
+    {
+      "source": "HB03:frame:34",
+      "target": "HB03-R1:C1",
+      "relation": "irrelevant",
+      "checkpoint": "prefix",
+      "assessment_id": "HB03-R1:C1:prefix:sufficiency",
+      "assessment_scope": "Only the context fact At 33.998192 s, was a lens visibly attached to the front of the DSLR?",
+      "context_claim_id": "HB03-R1:C2",
+      "rationale": "The context fact alone cannot resolve the hidden property. Lens and cap handling occur earlier, but the lower compartment has not exposed a white battery in the selected prefix."
+    },
+    {
+      "source": "HB03:frame:39",
+      "target": "HB03-R1:C1",
+      "relation": "supports",
+      "assessment_id": "HB03-R1:C1:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The same camera is rotated bottom-up and a white battery is drawn from its lower compartment; exclude later side-card handling."
+    },
+    {
+      "source": "HB03:frame:34",
+      "target": "HB03-R1:C2",
+      "relation": "supports",
+      "assessment_id": "HB03-R1:C2:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Direct view at the specified reference time."
+    },
+    {
+      "source": "HB03:frame:35",
+      "target": "HB03-R1:C3",
+      "relation": "contradicts",
+      "assessment_id": "HB03-R1:C3:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Direct view at the specified reference time."
+    },
+    {
+      "source": "HB03:frame:30",
+      "target": "HB03-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB03-R1:C4:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No readable card-capacity evidence appears by the selected follow-up. Later memory-card views are not delivered."
+    },
+    {
+      "source": "HB03:frame:31",
+      "target": "HB03-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB03-R1:C4:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No readable card-capacity evidence appears by the selected follow-up. Later memory-card views are not delivered."
+    },
+    {
+      "source": "HB03:frame:32",
+      "target": "HB03-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB03-R1:C4:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No readable card-capacity evidence appears by the selected follow-up. Later memory-card views are not delivered."
+    },
+    {
+      "source": "HB03:frame:33",
+      "target": "HB03-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB03-R1:C4:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No readable card-capacity evidence appears by the selected follow-up. Later memory-card views are not delivered."
+    },
+    {
+      "source": "HB03:frame:34",
+      "target": "HB03-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB03-R1:C4:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No readable card-capacity evidence appears by the selected follow-up. Later memory-card views are not delivered."
+    },
+    {
+      "source": "HB03:frame:35",
+      "target": "HB03-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB03-R1:C4:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No readable card-capacity evidence appears by the selected follow-up. Later memory-card views are not delivered."
+    },
+    {
+      "source": "HB03:frame:36",
+      "target": "HB03-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB03-R1:C4:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No readable card-capacity evidence appears by the selected follow-up. Later memory-card views are not delivered."
+    },
+    {
+      "source": "HB03:frame:37",
+      "target": "HB03-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB03-R1:C4:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No readable card-capacity evidence appears by the selected follow-up. Later memory-card views are not delivered."
+    },
+    {
+      "source": "HB03:frame:38",
+      "target": "HB03-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB03-R1:C4:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No readable card-capacity evidence appears by the selected follow-up. Later memory-card views are not delivered."
+    },
+    {
+      "source": "HB03:frame:39",
+      "target": "HB03-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB03-R1:C4:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No readable card-capacity evidence appears by the selected follow-up. Later memory-card views are not delivered."
+    },
+    {
+      "source": "HB03:frame:39",
+      "target": "HB03-R1:C5",
+      "relation": "supports",
+      "assessment_id": "HB03-R1:C5:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Direct view at the specified reference time."
+    },
+    {
+      "source": "HB03:frame:34",
+      "target": "HB03-R1:C1",
+      "relation": "irrelevant",
+      "checkpoint": "reveal",
+      "assessment_id": "HB03-R1:C1:reveal:sufficiency",
+      "assessment_scope": "Only the context fact At 33.998192 s, was a lens visibly attached to the front of the DSLR?",
+      "context_claim_id": "HB03-R1:C2",
+      "rationale": "The context fact alone cannot resolve the hidden property. Lens and cap handling occur earlier, but the lower compartment has not exposed a white battery in the selected prefix."
+    },
+    {
+      "source": "HB03:frame:39",
+      "target": "HB03-R1:C1",
+      "relation": "supports",
+      "assessment_id": "HB03-R1:C1:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The same camera is rotated bottom-up and a white battery is drawn from its lower compartment; exclude later side-card handling."
+    },
+    {
+      "source": "HB03:frame:34",
+      "target": "HB03-R1:C2",
+      "relation": "supports",
+      "assessment_id": "HB03-R1:C2:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Direct view at the specified reference time."
+    },
+    {
+      "source": "HB03:frame:35",
+      "target": "HB03-R1:C3",
+      "relation": "contradicts",
+      "assessment_id": "HB03-R1:C3:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Direct view at the specified reference time."
+    },
+    {
+      "source": "HB03:frame:30",
+      "target": "HB03-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB03-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No readable card-capacity evidence appears by the selected follow-up. Later memory-card views are not delivered."
+    },
+    {
+      "source": "HB03:frame:31",
+      "target": "HB03-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB03-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No readable card-capacity evidence appears by the selected follow-up. Later memory-card views are not delivered."
+    },
+    {
+      "source": "HB03:frame:32",
+      "target": "HB03-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB03-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No readable card-capacity evidence appears by the selected follow-up. Later memory-card views are not delivered."
+    },
+    {
+      "source": "HB03:frame:33",
+      "target": "HB03-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB03-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No readable card-capacity evidence appears by the selected follow-up. Later memory-card views are not delivered."
+    },
+    {
+      "source": "HB03:frame:34",
+      "target": "HB03-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB03-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No readable card-capacity evidence appears by the selected follow-up. Later memory-card views are not delivered."
+    },
+    {
+      "source": "HB03:frame:35",
+      "target": "HB03-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB03-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No readable card-capacity evidence appears by the selected follow-up. Later memory-card views are not delivered."
+    },
+    {
+      "source": "HB03:frame:36",
+      "target": "HB03-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB03-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No readable card-capacity evidence appears by the selected follow-up. Later memory-card views are not delivered."
+    },
+    {
+      "source": "HB03:frame:37",
+      "target": "HB03-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB03-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No readable card-capacity evidence appears by the selected follow-up. Later memory-card views are not delivered."
+    },
+    {
+      "source": "HB03:frame:38",
+      "target": "HB03-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB03-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No readable card-capacity evidence appears by the selected follow-up. Later memory-card views are not delivered."
+    },
+    {
+      "source": "HB03:frame:39",
+      "target": "HB03-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB03-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No readable card-capacity evidence appears by the selected follow-up. Later memory-card views are not delivered."
+    },
+    {
+      "source": "HB03:frame:40",
+      "target": "HB03-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB03-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No readable card-capacity evidence appears by the selected follow-up. Later memory-card views are not delivered."
+    },
+    {
+      "source": "HB03:frame:41",
+      "target": "HB03-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB03-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No readable card-capacity evidence appears by the selected follow-up. Later memory-card views are not delivered."
+    },
+    {
+      "source": "HB03:frame:42",
+      "target": "HB03-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB03-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No readable card-capacity evidence appears by the selected follow-up. Later memory-card views are not delivered."
+    },
+    {
+      "source": "HB03:frame:43",
+      "target": "HB03-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB03-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No readable card-capacity evidence appears by the selected follow-up. Later memory-card views are not delivered."
+    },
+    {
+      "source": "HB03:frame:44",
+      "target": "HB03-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB03-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No readable card-capacity evidence appears by the selected follow-up. Later memory-card views are not delivered."
+    },
+    {
+      "source": "HB03:frame:45",
+      "target": "HB03-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB03-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No readable card-capacity evidence appears by the selected follow-up. Later memory-card views are not delivered."
+    },
+    {
+      "source": "HB03:frame:46",
+      "target": "HB03-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB03-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No readable card-capacity evidence appears by the selected follow-up. Later memory-card views are not delivered."
+    },
+    {
+      "source": "HB03:frame:46",
+      "target": "HB03-R1:C5",
+      "relation": "contradicts",
+      "assessment_id": "HB03-R1:C5:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Direct view at the specified reference time."
+    },
+    {
+      "source": "HB03:frame:34",
+      "target": "HB03-R1:C1",
+      "relation": "irrelevant",
+      "checkpoint": "followup",
+      "assessment_id": "HB03-R1:C1:followup:sufficiency",
+      "assessment_scope": "Only the context fact At 33.998192 s, was a lens visibly attached to the front of the DSLR?",
+      "context_claim_id": "HB03-R1:C2",
+      "rationale": "The context fact alone cannot resolve the hidden property. Lens and cap handling occur earlier, but the lower compartment has not exposed a white battery in the selected prefix."
     }
   ],
-  "gold_graph_model_visible": false
+  "gold_graph_model_visible": false,
+  "annotation_layer_version": "A-E-v1"
 }

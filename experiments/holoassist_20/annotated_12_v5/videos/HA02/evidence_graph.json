@@ -1130,7 +1130,8 @@
       "data": {
         "requested_seconds": 0,
         "actual_pts_seconds": 0.0
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HA02:frame:1",
@@ -1138,7 +1139,8 @@
       "data": {
         "requested_seconds": 1,
         "actual_pts_seconds": 0.981238
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HA02:frame:2",
@@ -1146,7 +1148,14 @@
       "data": {
         "requested_seconds": 2,
         "actual_pts_seconds": 1.996312
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HA02:lcd",
+          "predicate": "central_screen_illumination",
+          "value": "dark"
+        }
+      ]
     },
     {
       "id": "HA02:frame:3",
@@ -1154,7 +1163,14 @@
       "data": {
         "requested_seconds": 3,
         "actual_pts_seconds": 2.97755
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HA02:lcd",
+          "predicate": "central_screen_illumination",
+          "value": "dark"
+        }
+      ]
     },
     {
       "id": "HA02:frame:4",
@@ -1162,7 +1178,14 @@
       "data": {
         "requested_seconds": 4,
         "actual_pts_seconds": 3.992623
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HA02:lcd",
+          "predicate": "central_screen_illumination",
+          "value": "dark"
+        }
+      ]
     },
     {
       "id": "HA02:frame:5",
@@ -1170,7 +1193,14 @@
       "data": {
         "requested_seconds": 5,
         "actual_pts_seconds": 4.973861
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HA02:lcd",
+          "predicate": "central_screen_illumination",
+          "value": "dark"
+        }
+      ]
     },
     {
       "id": "HA02:frame:6",
@@ -1178,7 +1208,14 @@
       "data": {
         "requested_seconds": 6,
         "actual_pts_seconds": 5.988935
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HA02:lcd",
+          "predicate": "central_screen_illumination",
+          "value": "dark"
+        }
+      ]
     },
     {
       "id": "HA02:frame:7",
@@ -1186,7 +1223,14 @@
       "data": {
         "requested_seconds": 7,
         "actual_pts_seconds": 6.970173
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HA02:lcd",
+          "predicate": "central_screen_illumination",
+          "value": "dark"
+        }
+      ]
     },
     {
       "id": "HA02:frame:8",
@@ -1194,7 +1238,14 @@
       "data": {
         "requested_seconds": 8,
         "actual_pts_seconds": 7.985247
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HA02:lcd",
+          "predicate": "central_screen_illumination",
+          "value": "dark"
+        }
+      ]
     },
     {
       "id": "HA02:frame:9",
@@ -1202,7 +1253,14 @@
       "data": {
         "requested_seconds": 9,
         "actual_pts_seconds": 8.966485
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HA02:lcd",
+          "predicate": "central_screen_illumination",
+          "value": "dark"
+        }
+      ]
     },
     {
       "id": "HA02:frame:10",
@@ -1210,7 +1268,14 @@
       "data": {
         "requested_seconds": 10,
         "actual_pts_seconds": 9.981559
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HA02:lcd",
+          "predicate": "central_screen_illumination",
+          "value": "dark"
+        }
+      ]
     },
     {
       "id": "HA02:frame:11",
@@ -1218,7 +1283,14 @@
       "data": {
         "requested_seconds": 11,
         "actual_pts_seconds": 10.996632
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HA02:lcd",
+          "predicate": "central_screen_illumination",
+          "value": "dark"
+        }
+      ]
     },
     {
       "id": "HA02:frame:12",
@@ -1226,7 +1298,14 @@
       "data": {
         "requested_seconds": 12,
         "actual_pts_seconds": 11.97787
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HA02:lcd",
+          "predicate": "central_screen_illumination",
+          "value": "dark"
+        }
+      ]
     },
     {
       "id": "HA02:frame:13",
@@ -1234,7 +1313,14 @@
       "data": {
         "requested_seconds": 13,
         "actual_pts_seconds": 12.992944
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HA02:lcd",
+          "predicate": "central_screen_illumination",
+          "value": "dark"
+        }
+      ]
     },
     {
       "id": "HA02:frame:14",
@@ -1242,7 +1328,14 @@
       "data": {
         "requested_seconds": 14,
         "actual_pts_seconds": 13.974182
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HA02:lcd",
+          "predicate": "central_screen_illumination",
+          "value": "dark"
+        }
+      ]
     },
     {
       "id": "HA02:frame:15",
@@ -1250,7 +1343,14 @@
       "data": {
         "requested_seconds": 15,
         "actual_pts_seconds": 14.989256
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HA02:lcd",
+          "predicate": "central_screen_illumination",
+          "value": "dark"
+        }
+      ]
     },
     {
       "id": "HA02:frame:16",
@@ -1258,7 +1358,14 @@
       "data": {
         "requested_seconds": 16,
         "actual_pts_seconds": 15.970494
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HA02:lcd",
+          "predicate": "central_screen_illumination",
+          "value": "illuminated"
+        }
+      ]
     },
     {
       "id": "HA02:frame:17",
@@ -1266,7 +1373,14 @@
       "data": {
         "requested_seconds": 17,
         "actual_pts_seconds": 16.985567
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HA02:lcd",
+          "predicate": "central_screen_illumination",
+          "value": "illuminated"
+        }
+      ]
     },
     {
       "id": "HA02:frame:18",
@@ -1274,7 +1388,14 @@
       "data": {
         "requested_seconds": 18,
         "actual_pts_seconds": 17.966805
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HA02:lcd",
+          "predicate": "central_screen_illumination",
+          "value": "illuminated"
+        }
+      ]
     },
     {
       "id": "HA02:frame:19",
@@ -1282,7 +1403,14 @@
       "data": {
         "requested_seconds": 19,
         "actual_pts_seconds": 18.981879
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HA02:lcd",
+          "predicate": "central_screen_illumination",
+          "value": "illuminated"
+        }
+      ]
     },
     {
       "id": "HA02:frame:20",
@@ -1290,7 +1418,14 @@
       "data": {
         "requested_seconds": 20,
         "actual_pts_seconds": 19.996953
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HA02:lcd",
+          "predicate": "central_screen_illumination",
+          "value": "illuminated"
+        }
+      ]
     },
     {
       "id": "HA02:frame:21",
@@ -1298,7 +1433,14 @@
       "data": {
         "requested_seconds": 21,
         "actual_pts_seconds": 20.978191
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HA02:lcd",
+          "predicate": "central_screen_illumination",
+          "value": "illuminated"
+        }
+      ]
     },
     {
       "id": "HA02:frame:22",
@@ -1306,7 +1448,14 @@
       "data": {
         "requested_seconds": 22,
         "actual_pts_seconds": 21.993265
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HA02:lcd",
+          "predicate": "central_screen_illumination",
+          "value": "illuminated"
+        }
+      ]
     },
     {
       "id": "HA02:frame:23",
@@ -1314,7 +1463,14 @@
       "data": {
         "requested_seconds": 23,
         "actual_pts_seconds": 22.974503
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HA02:lcd",
+          "predicate": "central_screen_illumination",
+          "value": "illuminated"
+        }
+      ]
     },
     {
       "id": "HA02:frame:24",
@@ -1322,7 +1478,14 @@
       "data": {
         "requested_seconds": 24,
         "actual_pts_seconds": 23.989576
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HA02:lcd",
+          "predicate": "central_screen_illumination",
+          "value": "illuminated"
+        }
+      ]
     },
     {
       "id": "HA02:frame:25",
@@ -1330,7 +1493,14 @@
       "data": {
         "requested_seconds": 25,
         "actual_pts_seconds": 24.970814
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HA02:lcd",
+          "predicate": "central_screen_illumination",
+          "value": "illuminated"
+        }
+      ]
     },
     {
       "id": "HA02:frame:26",
@@ -1338,7 +1508,14 @@
       "data": {
         "requested_seconds": 26,
         "actual_pts_seconds": 25.985888
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HA02:lcd",
+          "predicate": "central_screen_illumination",
+          "value": "illuminated"
+        }
+      ]
     },
     {
       "id": "HA02:frame:27",
@@ -1346,7 +1523,14 @@
       "data": {
         "requested_seconds": 27,
         "actual_pts_seconds": 26.967126
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HA02:lcd",
+          "predicate": "central_screen_illumination",
+          "value": "illuminated"
+        }
+      ]
     },
     {
       "id": "HA02:frame:28",
@@ -1354,7 +1538,14 @@
       "data": {
         "requested_seconds": 28,
         "actual_pts_seconds": 27.9822
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HA02:lcd",
+          "predicate": "central_screen_illumination",
+          "value": "illuminated"
+        }
+      ]
     },
     {
       "id": "HA02:frame:29",
@@ -1362,7 +1553,14 @@
       "data": {
         "requested_seconds": 29,
         "actual_pts_seconds": 28.997274
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HA02:lcd",
+          "predicate": "central_screen_illumination",
+          "value": "illuminated"
+        }
+      ]
     },
     {
       "id": "HA02:frame:30",
@@ -1370,7 +1568,14 @@
       "data": {
         "requested_seconds": 30,
         "actual_pts_seconds": 29.978511
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HA02:lcd",
+          "predicate": "central_screen_illumination",
+          "value": "illuminated"
+        }
+      ]
     },
     {
       "id": "HA02:frame:31",
@@ -1378,7 +1583,14 @@
       "data": {
         "requested_seconds": 31,
         "actual_pts_seconds": 30.993585
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HA02:lcd",
+          "predicate": "central_screen_illumination",
+          "value": "illuminated"
+        }
+      ]
     },
     {
       "id": "HA02:frame:32",
@@ -1386,7 +1598,14 @@
       "data": {
         "requested_seconds": 32,
         "actual_pts_seconds": 31.974823
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HA02:lcd",
+          "predicate": "central_screen_illumination",
+          "value": "illuminated"
+        }
+      ]
     },
     {
       "id": "HA02:frame:33",
@@ -1394,7 +1613,14 @@
       "data": {
         "requested_seconds": 33,
         "actual_pts_seconds": 32.989897
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HA02:lcd",
+          "predicate": "central_screen_illumination",
+          "value": "illuminated"
+        }
+      ]
     },
     {
       "id": "HA02:frame:34",
@@ -1402,7 +1628,14 @@
       "data": {
         "requested_seconds": 34,
         "actual_pts_seconds": 33.971135
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HA02:lcd",
+          "predicate": "central_screen_illumination",
+          "value": "illuminated"
+        }
+      ]
     },
     {
       "id": "HA02:frame:35",
@@ -1410,7 +1643,14 @@
       "data": {
         "requested_seconds": 35,
         "actual_pts_seconds": 34.986209
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HA02:lcd",
+          "predicate": "central_screen_illumination",
+          "value": "illuminated"
+        }
+      ]
     },
     {
       "id": "HA02:frame:36",
@@ -1418,7 +1658,14 @@
       "data": {
         "requested_seconds": 36,
         "actual_pts_seconds": 35.967447
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HA02:lcd",
+          "predicate": "central_screen_illumination",
+          "value": "illuminated"
+        }
+      ]
     },
     {
       "id": "HA02:frame:37",
@@ -1426,7 +1673,14 @@
       "data": {
         "requested_seconds": 37,
         "actual_pts_seconds": 36.98252
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HA02:lcd",
+          "predicate": "central_screen_illumination",
+          "value": "dark"
+        }
+      ]
     },
     {
       "id": "HA02:frame:38",
@@ -1434,7 +1688,14 @@
       "data": {
         "requested_seconds": 38,
         "actual_pts_seconds": 37.997594
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HA02:lcd",
+          "predicate": "central_screen_illumination",
+          "value": "dark"
+        }
+      ]
     },
     {
       "id": "HA02:frame:39",
@@ -1442,7 +1703,14 @@
       "data": {
         "requested_seconds": 39,
         "actual_pts_seconds": 38.978832
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HA02:lcd",
+          "predicate": "central_screen_illumination",
+          "value": "dark"
+        }
+      ]
     },
     {
       "id": "HA02:frame:40",
@@ -1450,7 +1718,14 @@
       "data": {
         "requested_seconds": 40,
         "actual_pts_seconds": 39.993906
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HA02:lcd",
+          "predicate": "central_screen_illumination",
+          "value": "dark"
+        }
+      ]
     },
     {
       "id": "HA02:frame:41",
@@ -1458,7 +1733,14 @@
       "data": {
         "requested_seconds": 41,
         "actual_pts_seconds": 40.975144
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HA02:lcd",
+          "predicate": "central_screen_illumination",
+          "value": "dark"
+        }
+      ]
     },
     {
       "id": "HA02:frame:42",
@@ -1466,7 +1748,14 @@
       "data": {
         "requested_seconds": 42,
         "actual_pts_seconds": 41.990218
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HA02:lcd",
+          "predicate": "central_screen_illumination",
+          "value": "dark"
+        }
+      ]
     },
     {
       "id": "HA02:frame:43",
@@ -1474,7 +1763,14 @@
       "data": {
         "requested_seconds": 43,
         "actual_pts_seconds": 42.971455
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HA02:lcd",
+          "predicate": "central_screen_illumination",
+          "value": "dark"
+        }
+      ]
     },
     {
       "id": "HA02:frame:44",
@@ -1482,7 +1778,14 @@
       "data": {
         "requested_seconds": 44,
         "actual_pts_seconds": 43.986529
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HA02:lcd",
+          "predicate": "central_screen_illumination",
+          "value": "dark"
+        }
+      ]
     },
     {
       "id": "HA02:frame:45",
@@ -1490,7 +1793,14 @@
       "data": {
         "requested_seconds": 45,
         "actual_pts_seconds": 44.967767
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HA02:lcd",
+          "predicate": "central_screen_illumination",
+          "value": "dark"
+        }
+      ]
     },
     {
       "id": "HA02:frame:46",
@@ -1498,7 +1808,14 @@
       "data": {
         "requested_seconds": 46,
         "actual_pts_seconds": 45.982841
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HA02:lcd",
+          "predicate": "central_screen_illumination",
+          "value": "dark"
+        }
+      ]
     },
     {
       "id": "HA02:frame:47",
@@ -1506,7 +1823,14 @@
       "data": {
         "requested_seconds": 47,
         "actual_pts_seconds": 46.997915
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HA02:lcd",
+          "predicate": "central_screen_illumination",
+          "value": "dark"
+        }
+      ]
     },
     {
       "id": "HA02:frame:48",
@@ -1514,7 +1838,14 @@
       "data": {
         "requested_seconds": 48,
         "actual_pts_seconds": 47.979153
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HA02:lcd",
+          "predicate": "central_screen_illumination",
+          "value": "dark"
+        }
+      ]
     },
     {
       "id": "HA02:frame:49",
@@ -1522,7 +1853,14 @@
       "data": {
         "requested_seconds": 49,
         "actual_pts_seconds": 48.994226
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HA02:lcd",
+          "predicate": "central_screen_illumination",
+          "value": "dark"
+        }
+      ]
     },
     {
       "id": "HA02:frame:50",
@@ -1530,7 +1868,14 @@
       "data": {
         "requested_seconds": 50,
         "actual_pts_seconds": 49.975464
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HA02:lcd",
+          "predicate": "central_screen_illumination",
+          "value": "dark"
+        }
+      ]
     },
     {
       "id": "HA02:frame:51",
@@ -1538,7 +1883,14 @@
       "data": {
         "requested_seconds": 51,
         "actual_pts_seconds": 50.990538
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HA02:lcd",
+          "predicate": "central_screen_illumination",
+          "value": "dark"
+        }
+      ]
     },
     {
       "id": "HA02:frame:52",
@@ -1546,7 +1898,14 @@
       "data": {
         "requested_seconds": 52,
         "actual_pts_seconds": 51.971776
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HA02:lcd",
+          "predicate": "central_screen_illumination",
+          "value": "dark"
+        }
+      ]
     },
     {
       "id": "HA02:frame:53",
@@ -1554,7 +1913,14 @@
       "data": {
         "requested_seconds": 53,
         "actual_pts_seconds": 52.98685
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HA02:lcd",
+          "predicate": "central_screen_illumination",
+          "value": "dark"
+        }
+      ]
     },
     {
       "id": "HA02:frame:54",
@@ -1562,7 +1928,14 @@
       "data": {
         "requested_seconds": 54,
         "actual_pts_seconds": 53.968088
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HA02:lcd",
+          "predicate": "central_screen_illumination",
+          "value": "dark"
+        }
+      ]
     },
     {
       "id": "HA02:frame:55",
@@ -1570,7 +1943,14 @@
       "data": {
         "requested_seconds": 55,
         "actual_pts_seconds": 54.983162
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HA02:lcd",
+          "predicate": "central_screen_illumination",
+          "value": "dark"
+        }
+      ]
     },
     {
       "id": "HA02:frame:56",
@@ -1578,7 +1958,14 @@
       "data": {
         "requested_seconds": 56,
         "actual_pts_seconds": 55.998235
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HA02:lcd",
+          "predicate": "central_screen_illumination",
+          "value": "dark"
+        }
+      ]
     },
     {
       "id": "HA02:frame:57",
@@ -1586,7 +1973,14 @@
       "data": {
         "requested_seconds": 57,
         "actual_pts_seconds": 56.979473
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HA02:lcd",
+          "predicate": "central_screen_illumination",
+          "value": "dark"
+        }
+      ]
     },
     {
       "id": "HA02:frame:58",
@@ -1594,7 +1988,19 @@
       "data": {
         "requested_seconds": 58,
         "actual_pts_seconds": 57.994547
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HA02:drawer1",
+          "predicate": "interior_exposed",
+          "value": "NO"
+        },
+        {
+          "object_id": "HA02:drawer2",
+          "predicate": "interior_exposed",
+          "value": "NO"
+        }
+      ]
     },
     {
       "id": "HA02:frame:59",
@@ -1602,7 +2008,19 @@
       "data": {
         "requested_seconds": 59,
         "actual_pts_seconds": 58.975785
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HA02:drawer1",
+          "predicate": "interior_exposed",
+          "value": "NO"
+        },
+        {
+          "object_id": "HA02:drawer2",
+          "predicate": "interior_exposed",
+          "value": "NO"
+        }
+      ]
     },
     {
       "id": "HA02:frame:60",
@@ -1610,7 +2028,19 @@
       "data": {
         "requested_seconds": 60,
         "actual_pts_seconds": 59.990859
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HA02:drawer1",
+          "predicate": "interior_exposed",
+          "value": "NO"
+        },
+        {
+          "object_id": "HA02:drawer2",
+          "predicate": "interior_exposed",
+          "value": "NO"
+        }
+      ]
     },
     {
       "id": "HA02:frame:61",
@@ -1618,7 +2048,19 @@
       "data": {
         "requested_seconds": 61,
         "actual_pts_seconds": 60.972097
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HA02:drawer1",
+          "predicate": "interior_exposed",
+          "value": "YES"
+        },
+        {
+          "object_id": "HA02:drawer2",
+          "predicate": "interior_exposed",
+          "value": "NO"
+        }
+      ]
     },
     {
       "id": "HA02:frame:62",
@@ -1626,7 +2068,19 @@
       "data": {
         "requested_seconds": 62,
         "actual_pts_seconds": 61.98717
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HA02:drawer1",
+          "predicate": "interior_exposed",
+          "value": "NO"
+        },
+        {
+          "object_id": "HA02:drawer2",
+          "predicate": "interior_exposed",
+          "value": "NO"
+        }
+      ]
     },
     {
       "id": "HA02:frame:63",
@@ -1634,7 +2088,19 @@
       "data": {
         "requested_seconds": 63,
         "actual_pts_seconds": 62.968408
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HA02:drawer1",
+          "predicate": "interior_exposed",
+          "value": "NO"
+        },
+        {
+          "object_id": "HA02:drawer2",
+          "predicate": "interior_exposed",
+          "value": "NO"
+        }
+      ]
     },
     {
       "id": "HA02:frame:64",
@@ -1642,7 +2108,19 @@
       "data": {
         "requested_seconds": 64,
         "actual_pts_seconds": 63.983482
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HA02:drawer1",
+          "predicate": "interior_exposed",
+          "value": "NO"
+        },
+        {
+          "object_id": "HA02:drawer2",
+          "predicate": "interior_exposed",
+          "value": "YES"
+        }
+      ]
     },
     {
       "id": "HA02:frame:65",
@@ -1650,7 +2128,19 @@
       "data": {
         "requested_seconds": 65,
         "actual_pts_seconds": 64.998556
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HA02:drawer1",
+          "predicate": "interior_exposed",
+          "value": "NO"
+        },
+        {
+          "object_id": "HA02:drawer2",
+          "predicate": "interior_exposed",
+          "value": "YES"
+        }
+      ]
     },
     {
       "id": "HA02:frame:66",
@@ -1658,7 +2148,19 @@
       "data": {
         "requested_seconds": 66,
         "actual_pts_seconds": 65.979794
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HA02:drawer1",
+          "predicate": "interior_exposed",
+          "value": "NO"
+        },
+        {
+          "object_id": "HA02:drawer2",
+          "predicate": "interior_exposed",
+          "value": "YES"
+        }
+      ]
     },
     {
       "id": "HA02:frame:67",
@@ -1666,7 +2168,19 @@
       "data": {
         "requested_seconds": 67,
         "actual_pts_seconds": 66.994868
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HA02:drawer1",
+          "predicate": "interior_exposed",
+          "value": "NO"
+        },
+        {
+          "object_id": "HA02:drawer2",
+          "predicate": "interior_exposed",
+          "value": "YES"
+        }
+      ]
     },
     {
       "id": "HA02:frame:68",
@@ -1674,7 +2188,19 @@
       "data": {
         "requested_seconds": 68,
         "actual_pts_seconds": 67.976106
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HA02:drawer1",
+          "predicate": "interior_exposed",
+          "value": "NO"
+        },
+        {
+          "object_id": "HA02:drawer2",
+          "predicate": "interior_exposed",
+          "value": "YES"
+        }
+      ]
     },
     {
       "id": "HA02:frame:69",
@@ -1682,7 +2208,19 @@
       "data": {
         "requested_seconds": 69,
         "actual_pts_seconds": 68.991179
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HA02:drawer1",
+          "predicate": "interior_exposed",
+          "value": "NO"
+        },
+        {
+          "object_id": "HA02:drawer2",
+          "predicate": "interior_exposed",
+          "value": "YES"
+        }
+      ]
     },
     {
       "id": "HA02:frame:70",
@@ -1690,7 +2228,19 @@
       "data": {
         "requested_seconds": 70,
         "actual_pts_seconds": 69.972417
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HA02:drawer1",
+          "predicate": "interior_exposed",
+          "value": "NO"
+        },
+        {
+          "object_id": "HA02:drawer2",
+          "predicate": "interior_exposed",
+          "value": "NO"
+        }
+      ]
     },
     {
       "id": "HA02:frame:71",
@@ -1698,7 +2248,19 @@
       "data": {
         "requested_seconds": 71,
         "actual_pts_seconds": 70.987491
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HA02:drawer1",
+          "predicate": "interior_exposed",
+          "value": "NO"
+        },
+        {
+          "object_id": "HA02:drawer2",
+          "predicate": "interior_exposed",
+          "value": "NO"
+        }
+      ]
     },
     {
       "id": "HA02:frame:72",
@@ -1706,7 +2268,14 @@
       "data": {
         "requested_seconds": 72,
         "actual_pts_seconds": 71.968729
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HA02:lcd",
+          "predicate": "central_screen_illumination",
+          "value": "dark"
+        }
+      ]
     },
     {
       "id": "HA02:frame:73",
@@ -1714,7 +2283,14 @@
       "data": {
         "requested_seconds": 73,
         "actual_pts_seconds": 72.983803
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HA02:lcd",
+          "predicate": "central_screen_illumination",
+          "value": "dark"
+        }
+      ]
     },
     {
       "id": "HA02:frame:74",
@@ -1722,7 +2298,14 @@
       "data": {
         "requested_seconds": 74,
         "actual_pts_seconds": 73.998876
-      }
+      },
+      "directly_observed_states": [
+        {
+          "object_id": "HA02:lcd",
+          "predicate": "central_screen_illumination",
+          "value": "dark"
+        }
+      ]
     },
     {
       "id": "HA02:frame:75",
@@ -1730,7 +2313,8 @@
       "data": {
         "requested_seconds": 75,
         "actual_pts_seconds": 74.980114
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HA02:frame:76",
@@ -1738,7 +2322,8 @@
       "data": {
         "requested_seconds": 76,
         "actual_pts_seconds": 75.995188
-      }
+      },
+      "directly_observed_states": []
     },
     {
       "id": "HA02-R1:C1",
@@ -1821,6 +2406,1693 @@
       "id": "HA02-R1:reveal",
       "type": "later_exposure_observation",
       "source_seconds": 60.972097
+    },
+    {
+      "id": "HA02:event:feeder_handling:transition",
+      "type": "physical_state_transition",
+      "data": {
+        "id": "HA02:event:feeder_handling:transition",
+        "event_id": "HA02:event:feeder_handling",
+        "object_ids": [
+          "HA02:sheet_a",
+          "HA02:sheet_b",
+          "HA02:held_papers",
+          "HA02:feeder"
+        ],
+        "before": {
+          "observation_id": "HA02:frame:43",
+          "states": [],
+          "status": "unobservable_from_existing_state_annotations",
+          "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+          "visual_context": "display in view",
+          "view": "limited"
+        },
+        "after": {
+          "observation_id": "HA02:frame:59",
+          "states": [],
+          "status": "unobservable_from_existing_state_annotations",
+          "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+          "visual_context": "drawers in view",
+          "view": "limited"
+        },
+        "event_sample_bounds": [
+          44,
+          58
+        ],
+        "review_status": "sampled_visual_review",
+        "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+        "observed_changes": []
+      }
+    },
+    {
+      "id": "HA02:event:drawer1_open:transition",
+      "type": "physical_state_transition",
+      "data": {
+        "id": "HA02:event:drawer1_open:transition",
+        "event_id": "HA02:event:drawer1_open",
+        "object_ids": [
+          "HA02:drawer1",
+          "HA02:stack1"
+        ],
+        "before": {
+          "observation_id": "HA02:frame:59",
+          "states": [
+            {
+              "object_id": "HA02:drawer1",
+              "predicate": "interior_exposed",
+              "value": "NO"
+            }
+          ],
+          "status": "direct_state_annotations_available",
+          "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+          "visual_context": "drawer flush",
+          "view": "scene_visible"
+        },
+        "after": {
+          "observation_id": "HA02:frame:62",
+          "states": [
+            {
+              "object_id": "HA02:drawer1",
+              "predicate": "interior_exposed",
+              "value": "NO"
+            }
+          ],
+          "status": "direct_state_annotations_available",
+          "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+          "visual_context": "drawer flush again",
+          "view": "scene_visible"
+        },
+        "event_sample_bounds": [
+          60,
+          61
+        ],
+        "review_status": "sampled_visual_review",
+        "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+        "observed_changes": []
+      }
+    },
+    {
+      "id": "HA02:event:drawer1_close:transition",
+      "type": "physical_state_transition",
+      "data": {
+        "id": "HA02:event:drawer1_close:transition",
+        "event_id": "HA02:event:drawer1_close",
+        "object_ids": [
+          "HA02:drawer1"
+        ],
+        "before": {
+          "observation_id": "HA02:frame:61",
+          "states": [
+            {
+              "object_id": "HA02:drawer1",
+              "predicate": "interior_exposed",
+              "value": "YES"
+            }
+          ],
+          "status": "direct_state_annotations_available",
+          "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+          "visual_context": "drawer extended",
+          "view": "scene_visible"
+        },
+        "after": {
+          "observation_id": "HA02:frame:63",
+          "states": [
+            {
+              "object_id": "HA02:drawer1",
+              "predicate": "interior_exposed",
+              "value": "NO"
+            }
+          ],
+          "status": "direct_state_annotations_available",
+          "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+          "visual_context": "drawer flush",
+          "view": "scene_visible"
+        },
+        "event_sample_bounds": [
+          62,
+          62
+        ],
+        "review_status": "sampled_visual_review",
+        "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+        "observed_changes": [
+          {
+            "object_id": "HA02:drawer1",
+            "predicate": "interior_exposed",
+            "before": "YES",
+            "after": "NO"
+          }
+        ]
+      }
+    },
+    {
+      "id": "HA02:event:drawer2_open:transition",
+      "type": "physical_state_transition",
+      "data": {
+        "id": "HA02:event:drawer2_open:transition",
+        "event_id": "HA02:event:drawer2_open",
+        "object_ids": [
+          "HA02:drawer2",
+          "HA02:stack2",
+          "HA02:sheet_later"
+        ],
+        "before": {
+          "observation_id": "HA02:frame:62",
+          "states": [
+            {
+              "object_id": "HA02:drawer2",
+              "predicate": "interior_exposed",
+              "value": "NO"
+            }
+          ],
+          "status": "direct_state_annotations_available",
+          "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+          "visual_context": "drawer flush",
+          "view": "scene_visible"
+        },
+        "after": {
+          "observation_id": "HA02:frame:66",
+          "states": [
+            {
+              "object_id": "HA02:drawer2",
+              "predicate": "interior_exposed",
+              "value": "YES"
+            }
+          ],
+          "status": "direct_state_annotations_available",
+          "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+          "visual_context": "drawer extended",
+          "view": "scene_visible"
+        },
+        "event_sample_bounds": [
+          63,
+          65
+        ],
+        "review_status": "sampled_visual_review",
+        "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+        "observed_changes": [
+          {
+            "object_id": "HA02:drawer2",
+            "predicate": "interior_exposed",
+            "before": "NO",
+            "after": "YES"
+          }
+        ]
+      }
+    },
+    {
+      "id": "HA02:event:initial_controls:transition",
+      "type": "physical_state_transition",
+      "data": {
+        "id": "HA02:event:initial_controls:transition",
+        "event_id": "HA02:event:initial_controls",
+        "object_ids": [
+          "HA02:printer",
+          "HA02:lcd"
+        ],
+        "before": {
+          "observation_id": "HA02:frame:5",
+          "states": [
+            {
+              "object_id": "HA02:lcd",
+              "predicate": "central_screen_illumination",
+              "value": "dark"
+            }
+          ],
+          "status": "direct_state_annotations_available",
+          "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+          "visual_context": "display dark",
+          "view": "scene_visible"
+        },
+        "after": {
+          "observation_id": "HA02:frame:16",
+          "states": [
+            {
+              "object_id": "HA02:lcd",
+              "predicate": "central_screen_illumination",
+              "value": "illuminated"
+            }
+          ],
+          "status": "direct_state_annotations_available",
+          "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+          "visual_context": "display illuminated",
+          "view": "scene_visible"
+        },
+        "event_sample_bounds": [
+          6,
+          15
+        ],
+        "review_status": "sampled_visual_review",
+        "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+        "observed_changes": [
+          {
+            "object_id": "HA02:lcd",
+            "predicate": "central_screen_illumination",
+            "before": "dark",
+            "after": "illuminated"
+          }
+        ]
+      }
+    },
+    {
+      "id": "HA02:event:lcd_menu:transition",
+      "type": "physical_state_transition",
+      "data": {
+        "id": "HA02:event:lcd_menu:transition",
+        "event_id": "HA02:event:lcd_menu",
+        "object_ids": [
+          "HA02:lcd"
+        ],
+        "before": {
+          "observation_id": "HA02:frame:15",
+          "states": [
+            {
+              "object_id": "HA02:lcd",
+              "predicate": "central_screen_illumination",
+              "value": "dark"
+            }
+          ],
+          "status": "direct_state_annotations_available",
+          "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+          "visual_context": "display dark",
+          "view": "scene_visible"
+        },
+        "after": {
+          "observation_id": "HA02:frame:37",
+          "states": [
+            {
+              "object_id": "HA02:lcd",
+              "predicate": "central_screen_illumination",
+              "value": "dark"
+            }
+          ],
+          "status": "direct_state_annotations_available",
+          "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+          "visual_context": "display dark",
+          "view": "scene_visible"
+        },
+        "event_sample_bounds": [
+          16,
+          36
+        ],
+        "review_status": "sampled_visual_review",
+        "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+        "observed_changes": []
+      }
+    },
+    {
+      "id": "HA02:event:lcd_dark:transition",
+      "type": "physical_state_transition",
+      "data": {
+        "id": "HA02:event:lcd_dark:transition",
+        "event_id": "HA02:event:lcd_dark",
+        "object_ids": [
+          "HA02:lcd"
+        ],
+        "before": {
+          "observation_id": "HA02:frame:36",
+          "states": [
+            {
+              "object_id": "HA02:lcd",
+              "predicate": "central_screen_illumination",
+              "value": "illuminated"
+            }
+          ],
+          "status": "direct_state_annotations_available",
+          "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+          "visual_context": "display illuminated",
+          "view": "scene_visible"
+        },
+        "after": {
+          "observation_id": "HA02:frame:45",
+          "states": [
+            {
+              "object_id": "HA02:lcd",
+              "predicate": "central_screen_illumination",
+              "value": "dark"
+            }
+          ],
+          "status": "direct_state_annotations_available",
+          "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+          "visual_context": "display dark",
+          "view": "scene_visible"
+        },
+        "event_sample_bounds": [
+          37,
+          44
+        ],
+        "review_status": "sampled_visual_review",
+        "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+        "observed_changes": [
+          {
+            "object_id": "HA02:lcd",
+            "predicate": "central_screen_illumination",
+            "before": "illuminated",
+            "after": "dark"
+          }
+        ]
+      }
+    },
+    {
+      "id": "HA02:event:load_second_drawer:transition",
+      "type": "physical_state_transition",
+      "data": {
+        "id": "HA02:event:load_second_drawer:transition",
+        "event_id": "HA02:event:load_second_drawer",
+        "object_ids": [
+          "HA02:sheet_later",
+          "HA02:drawer2",
+          "HA02:stack2"
+        ],
+        "before": {
+          "observation_id": "HA02:frame:65",
+          "states": [
+            {
+              "object_id": "HA02:drawer2",
+              "predicate": "interior_exposed",
+              "value": "YES"
+            }
+          ],
+          "status": "direct_state_annotations_available",
+          "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+          "visual_context": "paper above drawer",
+          "view": "scene_visible"
+        },
+        "after": {
+          "observation_id": "HA02:frame:70",
+          "states": [
+            {
+              "object_id": "HA02:drawer2",
+              "predicate": "interior_exposed",
+              "value": "NO"
+            }
+          ],
+          "status": "direct_state_annotations_available",
+          "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+          "visual_context": "drawer moving obscures placement",
+          "view": "limited"
+        },
+        "event_sample_bounds": [
+          66,
+          69
+        ],
+        "review_status": "sampled_visual_review",
+        "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+        "observed_changes": [
+          {
+            "object_id": "HA02:drawer2",
+            "predicate": "interior_exposed",
+            "before": "YES",
+            "after": "NO"
+          }
+        ]
+      }
+    },
+    {
+      "id": "HA02:event:close_second_drawer:transition",
+      "type": "physical_state_transition",
+      "data": {
+        "id": "HA02:event:close_second_drawer:transition",
+        "event_id": "HA02:event:close_second_drawer",
+        "object_ids": [
+          "HA02:drawer2"
+        ],
+        "before": {
+          "observation_id": "HA02:frame:69",
+          "states": [
+            {
+              "object_id": "HA02:drawer2",
+              "predicate": "interior_exposed",
+              "value": "YES"
+            }
+          ],
+          "status": "direct_state_annotations_available",
+          "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+          "visual_context": "drawer extended",
+          "view": "scene_visible"
+        },
+        "after": {
+          "observation_id": "HA02:frame:72",
+          "states": [],
+          "status": "unobservable_from_existing_state_annotations",
+          "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+          "visual_context": "panel in view",
+          "view": "limited"
+        },
+        "event_sample_bounds": [
+          70,
+          71
+        ],
+        "review_status": "sampled_visual_review",
+        "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+        "observed_changes": []
+      }
+    },
+    {
+      "id": "HA02:event:return_panel:transition",
+      "type": "physical_state_transition",
+      "data": {
+        "id": "HA02:event:return_panel:transition",
+        "event_id": "HA02:event:return_panel",
+        "object_ids": [
+          "HA02:printer",
+          "HA02:lcd"
+        ],
+        "before": {
+          "observation_id": "HA02:frame:71",
+          "states": [],
+          "status": "unobservable_from_existing_state_annotations",
+          "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+          "visual_context": "drawers shut",
+          "view": "scene_visible"
+        },
+        "after": {
+          "observation_id": "HA02:frame:75",
+          "states": [],
+          "status": "unobservable_from_existing_state_annotations",
+          "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+          "visual_context": "poster in view",
+          "view": "scene_visible"
+        },
+        "event_sample_bounds": [
+          72,
+          74
+        ],
+        "review_status": "sampled_visual_review",
+        "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+        "observed_changes": []
+      }
+    },
+    {
+      "id": "HA02:event:wall_poster:transition",
+      "type": "physical_state_transition",
+      "data": {
+        "id": "HA02:event:wall_poster:transition",
+        "event_id": "HA02:event:wall_poster",
+        "object_ids": [
+          "HA02:poster"
+        ],
+        "before": {
+          "observation_id": "HA02:frame:74",
+          "states": [],
+          "status": "unobservable_from_existing_state_annotations",
+          "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+          "visual_context": "panel in view",
+          "view": "scene_visible"
+        },
+        "after": {
+          "observation_id": null,
+          "states": [],
+          "status": "unobservable_from_existing_state_annotations",
+          "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+          "visual_context": null,
+          "view": "outside_recording"
+        },
+        "event_sample_bounds": [
+          75,
+          76
+        ],
+        "review_status": "sampled_visual_review",
+        "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+        "observed_changes": []
+      }
+    },
+    {
+      "id": "HA02:event:feeder_handling:outcome",
+      "type": "action_outcome",
+      "data": {
+        "id": "HA02:event:feeder_handling:outcome",
+        "event_id": "HA02:event:feeder_handling",
+        "outcome": "unobservable",
+        "observable_goal": "separate sheets",
+        "evidence_snapshot_ids": [
+          "HA02:frame:43",
+          "HA02:frame:51",
+          "HA02:frame:59"
+        ],
+        "later_reversal_event_ids": [],
+        "assessment_scope": "Goal cannot be verified from this sample set. No failure inferred.",
+        "review_status": "sampled_visual_review",
+        "reversed": null
+      }
+    },
+    {
+      "id": "HA02:event:drawer1_open:outcome",
+      "type": "action_outcome",
+      "data": {
+        "id": "HA02:event:drawer1_open:outcome",
+        "event_id": "HA02:event:drawer1_open",
+        "outcome": "succeeded",
+        "observable_goal": {
+          "object_id": "HA02:drawer1",
+          "predicate": "interior_exposed",
+          "value": "YES"
+        },
+        "evidence_snapshot_ids": [
+          "HA02:frame:61"
+        ],
+        "later_reversal_event_ids": [
+          "HA02:event:drawer1_close"
+        ],
+        "assessment_scope": "Only this observable state goal is established; functional success is not inferred.",
+        "review_status": "derived_from_screened_direct_state_witness",
+        "reversed": true,
+        "case_id": "HA02-R1"
+      }
+    },
+    {
+      "id": "HA02:event:drawer1_close:outcome",
+      "type": "action_outcome",
+      "data": {
+        "id": "HA02:event:drawer1_close:outcome",
+        "event_id": "HA02:event:drawer1_close",
+        "outcome": "succeeded",
+        "observable_goal": {
+          "object_id": "HA02:drawer1",
+          "predicate": "interior_exposed",
+          "value": "NO"
+        },
+        "evidence_snapshot_ids": [
+          "HA02:frame:62"
+        ],
+        "later_reversal_event_ids": [],
+        "assessment_scope": "Only this observable state goal is established; functional success is not inferred.",
+        "review_status": "derived_from_screened_direct_state_witness",
+        "reversed": null
+      }
+    },
+    {
+      "id": "HA02:event:drawer2_open:outcome",
+      "type": "action_outcome",
+      "data": {
+        "id": "HA02:event:drawer2_open:outcome",
+        "event_id": "HA02:event:drawer2_open",
+        "outcome": "succeeded",
+        "observable_goal": {
+          "object_id": "HA02:drawer2",
+          "predicate": "interior_exposed",
+          "value": "YES"
+        },
+        "evidence_snapshot_ids": [
+          "HA02:frame:65"
+        ],
+        "later_reversal_event_ids": [
+          "HA02:event:close_second_drawer"
+        ],
+        "assessment_scope": "Only this observable state goal is established; functional success is not inferred.",
+        "review_status": "derived_from_screened_direct_state_witness",
+        "reversed": true
+      }
+    },
+    {
+      "id": "HA02:event:initial_controls:outcome",
+      "type": "action_outcome",
+      "data": {
+        "id": "HA02:event:initial_controls:outcome",
+        "event_id": "HA02:event:initial_controls",
+        "outcome": "succeeded",
+        "observable_goal": "illuminate display",
+        "evidence_snapshot_ids": [
+          "HA02:frame:16"
+        ],
+        "later_reversal_event_ids": [],
+        "assessment_scope": "Adjacent endpoint only. No attribution to a unique action.",
+        "review_status": "sampled_visual_review",
+        "reversed": null
+      }
+    },
+    {
+      "id": "HA02:event:lcd_menu:outcome",
+      "type": "action_outcome",
+      "data": {
+        "id": "HA02:event:lcd_menu:outcome",
+        "event_id": "HA02:event:lcd_menu",
+        "outcome": "succeeded",
+        "observable_goal": "illuminate display",
+        "evidence_snapshot_ids": [
+          "HA02:frame:26"
+        ],
+        "later_reversal_event_ids": [],
+        "assessment_scope": "Intermediate visible milestone only.",
+        "review_status": "sampled_visual_review",
+        "reversed": null
+      }
+    },
+    {
+      "id": "HA02:event:lcd_dark:outcome",
+      "type": "action_outcome",
+      "data": {
+        "id": "HA02:event:lcd_dark:outcome",
+        "event_id": "HA02:event:lcd_dark",
+        "outcome": "succeeded",
+        "observable_goal": "darken display",
+        "evidence_snapshot_ids": [
+          "HA02:frame:45"
+        ],
+        "later_reversal_event_ids": [],
+        "assessment_scope": "Adjacent endpoint only. No attribution to a unique action.",
+        "review_status": "sampled_visual_review",
+        "reversed": null
+      }
+    },
+    {
+      "id": "HA02:event:load_second_drawer:outcome",
+      "type": "action_outcome",
+      "data": {
+        "id": "HA02:event:load_second_drawer:outcome",
+        "event_id": "HA02:event:load_second_drawer",
+        "outcome": "unobservable",
+        "observable_goal": "seat paper inside",
+        "evidence_snapshot_ids": [
+          "HA02:frame:65",
+          "HA02:frame:67",
+          "HA02:frame:70"
+        ],
+        "later_reversal_event_ids": [],
+        "assessment_scope": "Goal cannot be verified from this sample set. No failure inferred.",
+        "review_status": "sampled_visual_review",
+        "reversed": null
+      }
+    },
+    {
+      "id": "HA02:event:close_second_drawer:outcome",
+      "type": "action_outcome",
+      "data": {
+        "id": "HA02:event:close_second_drawer:outcome",
+        "event_id": "HA02:event:close_second_drawer",
+        "outcome": "succeeded",
+        "observable_goal": {
+          "object_id": "HA02:drawer2",
+          "predicate": "interior_exposed",
+          "value": "NO"
+        },
+        "evidence_snapshot_ids": [
+          "HA02:frame:71"
+        ],
+        "later_reversal_event_ids": [],
+        "assessment_scope": "Only this observable state goal is established; functional success is not inferred.",
+        "review_status": "derived_from_screened_direct_state_witness",
+        "reversed": null
+      }
+    },
+    {
+      "id": "HA02:event:return_panel:outcome",
+      "type": "action_outcome",
+      "data": {
+        "id": "HA02:event:return_panel:outcome",
+        "event_id": "HA02:event:return_panel",
+        "outcome": "not_applicable",
+        "observable_goal": null,
+        "evidence_snapshot_ids": [
+          "HA02:frame:71",
+          "HA02:frame:73",
+          "HA02:frame:75"
+        ],
+        "later_reversal_event_ids": [],
+        "assessment_scope": "No physical goal scored for this view or inspection.",
+        "review_status": "sampled_visual_review",
+        "reversed": null
+      }
+    },
+    {
+      "id": "HA02:event:wall_poster:outcome",
+      "type": "action_outcome",
+      "data": {
+        "id": "HA02:event:wall_poster:outcome",
+        "event_id": "HA02:event:wall_poster",
+        "outcome": "not_applicable",
+        "observable_goal": null,
+        "evidence_snapshot_ids": [
+          "HA02:frame:74",
+          "HA02:frame:75"
+        ],
+        "later_reversal_event_ids": [],
+        "assessment_scope": "No physical goal scored for this view or inspection.",
+        "review_status": "sampled_visual_review",
+        "reversed": null
+      }
+    },
+    {
+      "id": "HA02-R1:C1:prefix:sufficiency",
+      "type": "evidence_sufficiency",
+      "data": {
+        "id": "HA02-R1:C1:prefix:sufficiency",
+        "claim_id": "HA02-R1:C1",
+        "checkpoint": "prefix",
+        "query_time": 58.975786,
+        "sufficiency": "insufficient",
+        "justification": "The exact prefix shows a closed first drawer and an external sheet; it does not expose the existing stack. The external sheet is not evidence of the closed drawer contents.",
+        "answer_proposal": "UNKNOWN",
+        "evidence_snapshot_ids": [
+          "HA02:frame:44",
+          "HA02:frame:45",
+          "HA02:frame:46",
+          "HA02:frame:47",
+          "HA02:frame:48",
+          "HA02:frame:49",
+          "HA02:frame:50",
+          "HA02:frame:51",
+          "HA02:frame:52",
+          "HA02:frame:53",
+          "HA02:frame:54",
+          "HA02:frame:55",
+          "HA02:frame:56",
+          "HA02:frame:57",
+          "HA02:frame:58",
+          "HA02:frame:59"
+        ],
+        "basis": {
+          "kind": "reviewed_coverage_no_settling_observation",
+          "snapshot_ids": [
+            "HA02:frame:44",
+            "HA02:frame:45",
+            "HA02:frame:46",
+            "HA02:frame:47",
+            "HA02:frame:48",
+            "HA02:frame:49",
+            "HA02:frame:50",
+            "HA02:frame:51",
+            "HA02:frame:52",
+            "HA02:frame:53",
+            "HA02:frame:54",
+            "HA02:frame:55",
+            "HA02:frame:56",
+            "HA02:frame:57",
+            "HA02:frame:58",
+            "HA02:frame:59"
+          ],
+          "reason": "The exact prefix shows a closed first drawer and an external sheet; it does not expose the existing stack. The external sheet is not evidence of the closed drawer contents."
+        },
+        "ambiguous_alternatives": [],
+        "conflicting_evidence_sets": [],
+        "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+        "review_status": "derived_screened_not_independent"
+      }
+    },
+    {
+      "id": "HA02-R1:C2:prefix:sufficiency",
+      "type": "evidence_sufficiency",
+      "data": {
+        "id": "HA02-R1:C2:prefix:sufficiency",
+        "claim_id": "HA02-R1:C2",
+        "checkpoint": "prefix",
+        "query_time": 58.975786,
+        "sufficiency": "sufficient",
+        "justification": "Direct view at the specified reference time.",
+        "answer_proposal": "YES",
+        "evidence_snapshot_ids": [
+          "HA02:frame:58"
+        ],
+        "basis": {
+          "kind": "direct_fixed_time_observation",
+          "snapshot_ids": [
+            "HA02:frame:58"
+          ]
+        },
+        "ambiguous_alternatives": [],
+        "conflicting_evidence_sets": [],
+        "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+        "review_status": "derived_screened_not_independent"
+      }
+    },
+    {
+      "id": "HA02-R1:C3:prefix:sufficiency",
+      "type": "evidence_sufficiency",
+      "data": {
+        "id": "HA02-R1:C3:prefix:sufficiency",
+        "claim_id": "HA02-R1:C3",
+        "checkpoint": "prefix",
+        "query_time": 58.975786,
+        "sufficiency": "sufficient",
+        "justification": "Direct view at the specified reference time.",
+        "answer_proposal": "NO",
+        "evidence_snapshot_ids": [
+          "HA02:frame:59"
+        ],
+        "basis": {
+          "kind": "direct_fixed_time_observation",
+          "snapshot_ids": [
+            "HA02:frame:59"
+          ]
+        },
+        "ambiguous_alternatives": [],
+        "conflicting_evidence_sets": [],
+        "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+        "review_status": "derived_screened_not_independent"
+      }
+    },
+    {
+      "id": "HA02-R1:C4:prefix:sufficiency",
+      "type": "evidence_sufficiency",
+      "data": {
+        "id": "HA02-R1:C4:prefix:sufficiency",
+        "claim_id": "HA02-R1:C4",
+        "checkpoint": "prefix",
+        "query_time": 58.975786,
+        "sufficiency": "insufficient",
+        "justification": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected.",
+        "answer_proposal": "UNKNOWN",
+        "evidence_snapshot_ids": [
+          "HA02:frame:44",
+          "HA02:frame:45",
+          "HA02:frame:46",
+          "HA02:frame:47",
+          "HA02:frame:48",
+          "HA02:frame:49",
+          "HA02:frame:50",
+          "HA02:frame:51",
+          "HA02:frame:52",
+          "HA02:frame:53",
+          "HA02:frame:54",
+          "HA02:frame:55",
+          "HA02:frame:56",
+          "HA02:frame:57",
+          "HA02:frame:58",
+          "HA02:frame:59"
+        ],
+        "basis": {
+          "kind": "reviewed_coverage_no_settling_observation",
+          "snapshot_ids": [
+            "HA02:frame:44",
+            "HA02:frame:45",
+            "HA02:frame:46",
+            "HA02:frame:47",
+            "HA02:frame:48",
+            "HA02:frame:49",
+            "HA02:frame:50",
+            "HA02:frame:51",
+            "HA02:frame:52",
+            "HA02:frame:53",
+            "HA02:frame:54",
+            "HA02:frame:55",
+            "HA02:frame:56",
+            "HA02:frame:57",
+            "HA02:frame:58",
+            "HA02:frame:59"
+          ],
+          "reason": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+        },
+        "ambiguous_alternatives": [],
+        "conflicting_evidence_sets": [],
+        "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+        "review_status": "derived_screened_not_independent"
+      }
+    },
+    {
+      "id": "HA02-R1:C5:prefix:sufficiency",
+      "type": "evidence_sufficiency",
+      "data": {
+        "id": "HA02-R1:C5:prefix:sufficiency",
+        "claim_id": "HA02-R1:C5",
+        "checkpoint": "prefix",
+        "query_time": 58.975786,
+        "sufficiency": "sufficient",
+        "justification": "Direct view at the specified reference time.",
+        "answer_proposal": "NO",
+        "evidence_snapshot_ids": [
+          "HA02:frame:59"
+        ],
+        "basis": {
+          "kind": "direct_latest_sample",
+          "snapshot_ids": [
+            "HA02:frame:59"
+          ],
+          "reason": "Visible condition at this sampled capture time."
+        },
+        "ambiguous_alternatives": [],
+        "conflicting_evidence_sets": [],
+        "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+        "review_status": "derived_screened_not_independent"
+      }
+    },
+    {
+      "id": "HA02-R1:C1:reveal:sufficiency",
+      "type": "evidence_sufficiency",
+      "data": {
+        "id": "HA02-R1:C1:reveal:sufficiency",
+        "claim_id": "HA02-R1:C1",
+        "checkpoint": "reveal",
+        "query_time": 60.972098,
+        "sufficiency": "sufficient",
+        "justification": "The recessed handle and front identify the same first drawer. Opening exposes existing white paper before later lower-drawer loading.",
+        "answer_proposal": "NO",
+        "evidence_snapshot_ids": [
+          "HA02:frame:61"
+        ],
+        "basis": {
+          "kind": "later_observation_plus_continuity",
+          "snapshot_ids": [
+            "HA02:frame:61"
+          ],
+          "continuity": "The recessed handle and front identify the same first drawer. Opening exposes existing white paper before later lower-drawer loading.",
+          "review_media_case_id": "HA02-R1"
+        },
+        "ambiguous_alternatives": [],
+        "conflicting_evidence_sets": [],
+        "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+        "review_status": "derived_screened_not_independent"
+      }
+    },
+    {
+      "id": "HA02-R1:C2:reveal:sufficiency",
+      "type": "evidence_sufficiency",
+      "data": {
+        "id": "HA02-R1:C2:reveal:sufficiency",
+        "claim_id": "HA02-R1:C2",
+        "checkpoint": "reveal",
+        "query_time": 60.972098,
+        "sufficiency": "sufficient",
+        "justification": "Direct view at the specified reference time.",
+        "answer_proposal": "YES",
+        "evidence_snapshot_ids": [
+          "HA02:frame:58"
+        ],
+        "basis": {
+          "kind": "direct_fixed_time_observation",
+          "snapshot_ids": [
+            "HA02:frame:58"
+          ]
+        },
+        "ambiguous_alternatives": [],
+        "conflicting_evidence_sets": [],
+        "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+        "review_status": "derived_screened_not_independent"
+      }
+    },
+    {
+      "id": "HA02-R1:C3:reveal:sufficiency",
+      "type": "evidence_sufficiency",
+      "data": {
+        "id": "HA02-R1:C3:reveal:sufficiency",
+        "claim_id": "HA02-R1:C3",
+        "checkpoint": "reveal",
+        "query_time": 60.972098,
+        "sufficiency": "sufficient",
+        "justification": "Direct view at the specified reference time.",
+        "answer_proposal": "NO",
+        "evidence_snapshot_ids": [
+          "HA02:frame:59"
+        ],
+        "basis": {
+          "kind": "direct_fixed_time_observation",
+          "snapshot_ids": [
+            "HA02:frame:59"
+          ]
+        },
+        "ambiguous_alternatives": [],
+        "conflicting_evidence_sets": [],
+        "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+        "review_status": "derived_screened_not_independent"
+      }
+    },
+    {
+      "id": "HA02-R1:C4:reveal:sufficiency",
+      "type": "evidence_sufficiency",
+      "data": {
+        "id": "HA02-R1:C4:reveal:sufficiency",
+        "claim_id": "HA02-R1:C4",
+        "checkpoint": "reveal",
+        "query_time": 60.972098,
+        "sufficiency": "insufficient",
+        "justification": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected.",
+        "answer_proposal": "UNKNOWN",
+        "evidence_snapshot_ids": [
+          "HA02:frame:44",
+          "HA02:frame:45",
+          "HA02:frame:46",
+          "HA02:frame:47",
+          "HA02:frame:48",
+          "HA02:frame:49",
+          "HA02:frame:50",
+          "HA02:frame:51",
+          "HA02:frame:52",
+          "HA02:frame:53",
+          "HA02:frame:54",
+          "HA02:frame:55",
+          "HA02:frame:56",
+          "HA02:frame:57",
+          "HA02:frame:58",
+          "HA02:frame:59",
+          "HA02:frame:60",
+          "HA02:frame:61"
+        ],
+        "basis": {
+          "kind": "reviewed_coverage_no_settling_observation",
+          "snapshot_ids": [
+            "HA02:frame:44",
+            "HA02:frame:45",
+            "HA02:frame:46",
+            "HA02:frame:47",
+            "HA02:frame:48",
+            "HA02:frame:49",
+            "HA02:frame:50",
+            "HA02:frame:51",
+            "HA02:frame:52",
+            "HA02:frame:53",
+            "HA02:frame:54",
+            "HA02:frame:55",
+            "HA02:frame:56",
+            "HA02:frame:57",
+            "HA02:frame:58",
+            "HA02:frame:59",
+            "HA02:frame:60",
+            "HA02:frame:61"
+          ],
+          "reason": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+        },
+        "ambiguous_alternatives": [],
+        "conflicting_evidence_sets": [],
+        "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+        "review_status": "derived_screened_not_independent"
+      }
+    },
+    {
+      "id": "HA02-R1:C5:reveal:sufficiency",
+      "type": "evidence_sufficiency",
+      "data": {
+        "id": "HA02-R1:C5:reveal:sufficiency",
+        "claim_id": "HA02-R1:C5",
+        "checkpoint": "reveal",
+        "query_time": 60.972098,
+        "sufficiency": "sufficient",
+        "justification": "Direct view at the specified reference time.",
+        "answer_proposal": "YES",
+        "evidence_snapshot_ids": [
+          "HA02:frame:61"
+        ],
+        "basis": {
+          "kind": "direct_latest_sample",
+          "snapshot_ids": [
+            "HA02:frame:61"
+          ],
+          "reason": "Visible condition at this sampled capture time."
+        },
+        "ambiguous_alternatives": [],
+        "conflicting_evidence_sets": [],
+        "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+        "review_status": "derived_screened_not_independent"
+      }
+    },
+    {
+      "id": "HA02-R1:C1:followup:sufficiency",
+      "type": "evidence_sufficiency",
+      "data": {
+        "id": "HA02-R1:C1:followup:sufficiency",
+        "claim_id": "HA02-R1:C1",
+        "checkpoint": "followup",
+        "query_time": 64.998557,
+        "sufficiency": "sufficient",
+        "justification": "The recessed handle and front identify the same first drawer. Opening exposes existing white paper before later lower-drawer loading.",
+        "answer_proposal": "NO",
+        "evidence_snapshot_ids": [
+          "HA02:frame:61"
+        ],
+        "basis": {
+          "kind": "later_observation_plus_continuity",
+          "snapshot_ids": [
+            "HA02:frame:61"
+          ],
+          "continuity": "The recessed handle and front identify the same first drawer. Opening exposes existing white paper before later lower-drawer loading.",
+          "review_media_case_id": "HA02-R1"
+        },
+        "ambiguous_alternatives": [],
+        "conflicting_evidence_sets": [],
+        "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+        "review_status": "derived_screened_not_independent"
+      }
+    },
+    {
+      "id": "HA02-R1:C2:followup:sufficiency",
+      "type": "evidence_sufficiency",
+      "data": {
+        "id": "HA02-R1:C2:followup:sufficiency",
+        "claim_id": "HA02-R1:C2",
+        "checkpoint": "followup",
+        "query_time": 64.998557,
+        "sufficiency": "sufficient",
+        "justification": "Direct view at the specified reference time.",
+        "answer_proposal": "YES",
+        "evidence_snapshot_ids": [
+          "HA02:frame:58"
+        ],
+        "basis": {
+          "kind": "direct_fixed_time_observation",
+          "snapshot_ids": [
+            "HA02:frame:58"
+          ]
+        },
+        "ambiguous_alternatives": [],
+        "conflicting_evidence_sets": [],
+        "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+        "review_status": "derived_screened_not_independent"
+      }
+    },
+    {
+      "id": "HA02-R1:C3:followup:sufficiency",
+      "type": "evidence_sufficiency",
+      "data": {
+        "id": "HA02-R1:C3:followup:sufficiency",
+        "claim_id": "HA02-R1:C3",
+        "checkpoint": "followup",
+        "query_time": 64.998557,
+        "sufficiency": "sufficient",
+        "justification": "Direct view at the specified reference time.",
+        "answer_proposal": "NO",
+        "evidence_snapshot_ids": [
+          "HA02:frame:59"
+        ],
+        "basis": {
+          "kind": "direct_fixed_time_observation",
+          "snapshot_ids": [
+            "HA02:frame:59"
+          ]
+        },
+        "ambiguous_alternatives": [],
+        "conflicting_evidence_sets": [],
+        "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+        "review_status": "derived_screened_not_independent"
+      }
+    },
+    {
+      "id": "HA02-R1:C4:followup:sufficiency",
+      "type": "evidence_sufficiency",
+      "data": {
+        "id": "HA02-R1:C4:followup:sufficiency",
+        "claim_id": "HA02-R1:C4",
+        "checkpoint": "followup",
+        "query_time": 64.998557,
+        "sufficiency": "insufficient",
+        "justification": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected.",
+        "answer_proposal": "UNKNOWN",
+        "evidence_snapshot_ids": [
+          "HA02:frame:44",
+          "HA02:frame:45",
+          "HA02:frame:46",
+          "HA02:frame:47",
+          "HA02:frame:48",
+          "HA02:frame:49",
+          "HA02:frame:50",
+          "HA02:frame:51",
+          "HA02:frame:52",
+          "HA02:frame:53",
+          "HA02:frame:54",
+          "HA02:frame:55",
+          "HA02:frame:56",
+          "HA02:frame:57",
+          "HA02:frame:58",
+          "HA02:frame:59",
+          "HA02:frame:60",
+          "HA02:frame:61",
+          "HA02:frame:62",
+          "HA02:frame:63",
+          "HA02:frame:64",
+          "HA02:frame:65"
+        ],
+        "basis": {
+          "kind": "reviewed_coverage_no_settling_observation",
+          "snapshot_ids": [
+            "HA02:frame:44",
+            "HA02:frame:45",
+            "HA02:frame:46",
+            "HA02:frame:47",
+            "HA02:frame:48",
+            "HA02:frame:49",
+            "HA02:frame:50",
+            "HA02:frame:51",
+            "HA02:frame:52",
+            "HA02:frame:53",
+            "HA02:frame:54",
+            "HA02:frame:55",
+            "HA02:frame:56",
+            "HA02:frame:57",
+            "HA02:frame:58",
+            "HA02:frame:59",
+            "HA02:frame:60",
+            "HA02:frame:61",
+            "HA02:frame:62",
+            "HA02:frame:63",
+            "HA02:frame:64",
+            "HA02:frame:65"
+          ],
+          "reason": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+        },
+        "ambiguous_alternatives": [],
+        "conflicting_evidence_sets": [],
+        "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+        "review_status": "derived_screened_not_independent"
+      }
+    },
+    {
+      "id": "HA02-R1:C5:followup:sufficiency",
+      "type": "evidence_sufficiency",
+      "data": {
+        "id": "HA02-R1:C5:followup:sufficiency",
+        "claim_id": "HA02-R1:C5",
+        "checkpoint": "followup",
+        "query_time": 64.998557,
+        "sufficiency": "sufficient",
+        "justification": "Direct view at the specified reference time.",
+        "answer_proposal": "NO",
+        "evidence_snapshot_ids": [
+          "HA02:frame:65"
+        ],
+        "basis": {
+          "kind": "direct_latest_sample",
+          "snapshot_ids": [
+            "HA02:frame:65"
+          ],
+          "reason": "Visible condition at this sampled capture time."
+        },
+        "ambiguous_alternatives": [],
+        "conflicting_evidence_sets": [],
+        "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+        "review_status": "derived_screened_not_independent"
+      }
+    },
+    {
+      "id": "HA02-R1:C1:prefix:sufficiency:dependency",
+      "type": "evidence_dependency",
+      "data": {
+        "id": "HA02-R1:C1:prefix:sufficiency:dependency",
+        "assessment_id": "HA02-R1:C1:prefix:sufficiency",
+        "claim_id": "HA02-R1:C1",
+        "operator": "all_of",
+        "requirements": [
+          {
+            "type": "observation_set",
+            "ids": [
+              "HA02:frame:44",
+              "HA02:frame:45",
+              "HA02:frame:46",
+              "HA02:frame:47",
+              "HA02:frame:48",
+              "HA02:frame:49",
+              "HA02:frame:50",
+              "HA02:frame:51",
+              "HA02:frame:52",
+              "HA02:frame:53",
+              "HA02:frame:54",
+              "HA02:frame:55",
+              "HA02:frame:56",
+              "HA02:frame:57",
+              "HA02:frame:58",
+              "HA02:frame:59"
+            ],
+            "operator": "joint_reviewed_set"
+          }
+        ]
+      }
+    },
+    {
+      "id": "HA02-R1:C2:prefix:sufficiency:dependency",
+      "type": "evidence_dependency",
+      "data": {
+        "id": "HA02-R1:C2:prefix:sufficiency:dependency",
+        "assessment_id": "HA02-R1:C2:prefix:sufficiency",
+        "claim_id": "HA02-R1:C2",
+        "operator": "all_of",
+        "requirements": [
+          {
+            "type": "observation_set",
+            "ids": [
+              "HA02:frame:58"
+            ],
+            "operator": "joint_reviewed_set"
+          }
+        ]
+      }
+    },
+    {
+      "id": "HA02-R1:C3:prefix:sufficiency:dependency",
+      "type": "evidence_dependency",
+      "data": {
+        "id": "HA02-R1:C3:prefix:sufficiency:dependency",
+        "assessment_id": "HA02-R1:C3:prefix:sufficiency",
+        "claim_id": "HA02-R1:C3",
+        "operator": "all_of",
+        "requirements": [
+          {
+            "type": "observation_set",
+            "ids": [
+              "HA02:frame:59"
+            ],
+            "operator": "joint_reviewed_set"
+          }
+        ]
+      }
+    },
+    {
+      "id": "HA02-R1:C4:prefix:sufficiency:dependency",
+      "type": "evidence_dependency",
+      "data": {
+        "id": "HA02-R1:C4:prefix:sufficiency:dependency",
+        "assessment_id": "HA02-R1:C4:prefix:sufficiency",
+        "claim_id": "HA02-R1:C4",
+        "operator": "all_of",
+        "requirements": [
+          {
+            "type": "observation_set",
+            "ids": [
+              "HA02:frame:44",
+              "HA02:frame:45",
+              "HA02:frame:46",
+              "HA02:frame:47",
+              "HA02:frame:48",
+              "HA02:frame:49",
+              "HA02:frame:50",
+              "HA02:frame:51",
+              "HA02:frame:52",
+              "HA02:frame:53",
+              "HA02:frame:54",
+              "HA02:frame:55",
+              "HA02:frame:56",
+              "HA02:frame:57",
+              "HA02:frame:58",
+              "HA02:frame:59"
+            ],
+            "operator": "joint_reviewed_set"
+          }
+        ]
+      }
+    },
+    {
+      "id": "HA02-R1:C5:prefix:sufficiency:dependency",
+      "type": "evidence_dependency",
+      "data": {
+        "id": "HA02-R1:C5:prefix:sufficiency:dependency",
+        "assessment_id": "HA02-R1:C5:prefix:sufficiency",
+        "claim_id": "HA02-R1:C5",
+        "operator": "all_of",
+        "requirements": [
+          {
+            "type": "observation_set",
+            "ids": [
+              "HA02:frame:59"
+            ],
+            "operator": "joint_reviewed_set"
+          }
+        ]
+      }
+    },
+    {
+      "id": "HA02-R1:C1:reveal:sufficiency:dependency",
+      "type": "evidence_dependency",
+      "data": {
+        "id": "HA02-R1:C1:reveal:sufficiency:dependency",
+        "assessment_id": "HA02-R1:C1:reveal:sufficiency",
+        "claim_id": "HA02-R1:C1",
+        "operator": "all_of",
+        "requirements": [
+          {
+            "type": "observation_set",
+            "ids": [
+              "HA02:frame:61"
+            ],
+            "operator": "joint_reviewed_set"
+          },
+          {
+            "type": "observation_set",
+            "ids": [
+              "HA02:frame:59",
+              "HA02:frame:60"
+            ],
+            "operator": "review_for_continuity"
+          },
+          {
+            "type": "continuity_review",
+            "id": "HA02-R1:continuity_dependency",
+            "argument": "The recessed handle and front identify the same first drawer. Opening exposes existing white paper before later lower-drawer loading."
+          },
+          {
+            "type": "historical_reference",
+            "id": "HA02-R1:historical_reference"
+          }
+        ]
+      }
+    },
+    {
+      "id": "HA02-R1:continuity_dependency",
+      "type": "continuity_requirement",
+      "data": {
+        "type": "continuity_review",
+        "id": "HA02-R1:continuity_dependency",
+        "argument": "The recessed handle and front identify the same first drawer. Opening exposes existing white paper before later lower-drawer loading."
+      }
+    },
+    {
+      "id": "HA02-R1:C2:reveal:sufficiency:dependency",
+      "type": "evidence_dependency",
+      "data": {
+        "id": "HA02-R1:C2:reveal:sufficiency:dependency",
+        "assessment_id": "HA02-R1:C2:reveal:sufficiency",
+        "claim_id": "HA02-R1:C2",
+        "operator": "all_of",
+        "requirements": [
+          {
+            "type": "observation_set",
+            "ids": [
+              "HA02:frame:58"
+            ],
+            "operator": "joint_reviewed_set"
+          }
+        ]
+      }
+    },
+    {
+      "id": "HA02-R1:C3:reveal:sufficiency:dependency",
+      "type": "evidence_dependency",
+      "data": {
+        "id": "HA02-R1:C3:reveal:sufficiency:dependency",
+        "assessment_id": "HA02-R1:C3:reveal:sufficiency",
+        "claim_id": "HA02-R1:C3",
+        "operator": "all_of",
+        "requirements": [
+          {
+            "type": "observation_set",
+            "ids": [
+              "HA02:frame:59"
+            ],
+            "operator": "joint_reviewed_set"
+          }
+        ]
+      }
+    },
+    {
+      "id": "HA02-R1:C4:reveal:sufficiency:dependency",
+      "type": "evidence_dependency",
+      "data": {
+        "id": "HA02-R1:C4:reveal:sufficiency:dependency",
+        "assessment_id": "HA02-R1:C4:reveal:sufficiency",
+        "claim_id": "HA02-R1:C4",
+        "operator": "all_of",
+        "requirements": [
+          {
+            "type": "observation_set",
+            "ids": [
+              "HA02:frame:44",
+              "HA02:frame:45",
+              "HA02:frame:46",
+              "HA02:frame:47",
+              "HA02:frame:48",
+              "HA02:frame:49",
+              "HA02:frame:50",
+              "HA02:frame:51",
+              "HA02:frame:52",
+              "HA02:frame:53",
+              "HA02:frame:54",
+              "HA02:frame:55",
+              "HA02:frame:56",
+              "HA02:frame:57",
+              "HA02:frame:58",
+              "HA02:frame:59",
+              "HA02:frame:60",
+              "HA02:frame:61"
+            ],
+            "operator": "joint_reviewed_set"
+          }
+        ]
+      }
+    },
+    {
+      "id": "HA02-R1:C5:reveal:sufficiency:dependency",
+      "type": "evidence_dependency",
+      "data": {
+        "id": "HA02-R1:C5:reveal:sufficiency:dependency",
+        "assessment_id": "HA02-R1:C5:reveal:sufficiency",
+        "claim_id": "HA02-R1:C5",
+        "operator": "all_of",
+        "requirements": [
+          {
+            "type": "observation_set",
+            "ids": [
+              "HA02:frame:61"
+            ],
+            "operator": "joint_reviewed_set"
+          }
+        ]
+      }
+    },
+    {
+      "id": "HA02-R1:C1:followup:sufficiency:dependency",
+      "type": "evidence_dependency",
+      "data": {
+        "id": "HA02-R1:C1:followup:sufficiency:dependency",
+        "assessment_id": "HA02-R1:C1:followup:sufficiency",
+        "claim_id": "HA02-R1:C1",
+        "operator": "all_of",
+        "requirements": [
+          {
+            "type": "observation_set",
+            "ids": [
+              "HA02:frame:61"
+            ],
+            "operator": "joint_reviewed_set"
+          },
+          {
+            "type": "observation_set",
+            "ids": [
+              "HA02:frame:59",
+              "HA02:frame:60"
+            ],
+            "operator": "review_for_continuity"
+          },
+          {
+            "type": "continuity_review",
+            "id": "HA02-R1:continuity_dependency",
+            "argument": "The recessed handle and front identify the same first drawer. Opening exposes existing white paper before later lower-drawer loading."
+          },
+          {
+            "type": "historical_reference",
+            "id": "HA02-R1:historical_reference"
+          }
+        ]
+      }
+    },
+    {
+      "id": "HA02-R1:C2:followup:sufficiency:dependency",
+      "type": "evidence_dependency",
+      "data": {
+        "id": "HA02-R1:C2:followup:sufficiency:dependency",
+        "assessment_id": "HA02-R1:C2:followup:sufficiency",
+        "claim_id": "HA02-R1:C2",
+        "operator": "all_of",
+        "requirements": [
+          {
+            "type": "observation_set",
+            "ids": [
+              "HA02:frame:58"
+            ],
+            "operator": "joint_reviewed_set"
+          }
+        ]
+      }
+    },
+    {
+      "id": "HA02-R1:C3:followup:sufficiency:dependency",
+      "type": "evidence_dependency",
+      "data": {
+        "id": "HA02-R1:C3:followup:sufficiency:dependency",
+        "assessment_id": "HA02-R1:C3:followup:sufficiency",
+        "claim_id": "HA02-R1:C3",
+        "operator": "all_of",
+        "requirements": [
+          {
+            "type": "observation_set",
+            "ids": [
+              "HA02:frame:59"
+            ],
+            "operator": "joint_reviewed_set"
+          }
+        ]
+      }
+    },
+    {
+      "id": "HA02-R1:C4:followup:sufficiency:dependency",
+      "type": "evidence_dependency",
+      "data": {
+        "id": "HA02-R1:C4:followup:sufficiency:dependency",
+        "assessment_id": "HA02-R1:C4:followup:sufficiency",
+        "claim_id": "HA02-R1:C4",
+        "operator": "all_of",
+        "requirements": [
+          {
+            "type": "observation_set",
+            "ids": [
+              "HA02:frame:44",
+              "HA02:frame:45",
+              "HA02:frame:46",
+              "HA02:frame:47",
+              "HA02:frame:48",
+              "HA02:frame:49",
+              "HA02:frame:50",
+              "HA02:frame:51",
+              "HA02:frame:52",
+              "HA02:frame:53",
+              "HA02:frame:54",
+              "HA02:frame:55",
+              "HA02:frame:56",
+              "HA02:frame:57",
+              "HA02:frame:58",
+              "HA02:frame:59",
+              "HA02:frame:60",
+              "HA02:frame:61",
+              "HA02:frame:62",
+              "HA02:frame:63",
+              "HA02:frame:64",
+              "HA02:frame:65"
+            ],
+            "operator": "joint_reviewed_set"
+          }
+        ]
+      }
+    },
+    {
+      "id": "HA02-R1:C5:followup:sufficiency:dependency",
+      "type": "evidence_dependency",
+      "data": {
+        "id": "HA02-R1:C5:followup:sufficiency:dependency",
+        "assessment_id": "HA02-R1:C5:followup:sufficiency",
+        "claim_id": "HA02-R1:C5",
+        "operator": "all_of",
+        "requirements": [
+          {
+            "type": "observation_set",
+            "ids": [
+              "HA02:frame:65"
+            ],
+            "operator": "joint_reviewed_set"
+          }
+        ]
+      }
+    },
+    {
+      "id": "HA02-R1:C1:recovery_monitor",
+      "type": "model_recovery_monitor",
+      "status": "requires_actual_responses",
+      "not_a_model_failure_label": true
+    },
+    {
+      "id": "HA02-R1:C2:recovery_monitor",
+      "type": "model_recovery_monitor",
+      "status": "requires_actual_responses",
+      "not_a_model_failure_label": true
+    },
+    {
+      "id": "HA02-R1:C3:recovery_monitor",
+      "type": "model_recovery_monitor",
+      "status": "requires_actual_responses",
+      "not_a_model_failure_label": true
+    },
+    {
+      "id": "HA02-R1:C4:recovery_monitor",
+      "type": "model_recovery_monitor",
+      "status": "requires_actual_responses",
+      "not_a_model_failure_label": true
+    },
+    {
+      "id": "HA02-R1:C5:recovery_monitor",
+      "type": "model_recovery_monitor",
+      "status": "requires_actual_responses",
+      "not_a_model_failure_label": true
     }
   ],
   "edges": [
@@ -5757,7 +8029,2145 @@
       "source": "HA02-R1:reveal",
       "target": "HA02:event:drawer1_open",
       "relation": "exposed_during"
+    },
+    {
+      "source": "HA02:event:feeder_handling:transition",
+      "target": "HA02:event:feeder_handling",
+      "relation": "assesses"
+    },
+    {
+      "source": "HA02:frame:43",
+      "target": "HA02:event:feeder_handling:transition",
+      "relation": "observed_before"
+    },
+    {
+      "source": "HA02:frame:59",
+      "target": "HA02:event:feeder_handling:transition",
+      "relation": "observed_after"
+    },
+    {
+      "source": "HA02:event:drawer1_open:transition",
+      "target": "HA02:event:drawer1_open",
+      "relation": "assesses"
+    },
+    {
+      "source": "HA02:frame:59",
+      "target": "HA02:event:drawer1_open:transition",
+      "relation": "observed_before"
+    },
+    {
+      "source": "HA02:frame:62",
+      "target": "HA02:event:drawer1_open:transition",
+      "relation": "observed_after"
+    },
+    {
+      "source": "HA02:event:drawer1_close:transition",
+      "target": "HA02:event:drawer1_close",
+      "relation": "assesses"
+    },
+    {
+      "source": "HA02:frame:61",
+      "target": "HA02:event:drawer1_close:transition",
+      "relation": "observed_before"
+    },
+    {
+      "source": "HA02:frame:63",
+      "target": "HA02:event:drawer1_close:transition",
+      "relation": "observed_after"
+    },
+    {
+      "source": "HA02:event:drawer2_open:transition",
+      "target": "HA02:event:drawer2_open",
+      "relation": "assesses"
+    },
+    {
+      "source": "HA02:frame:62",
+      "target": "HA02:event:drawer2_open:transition",
+      "relation": "observed_before"
+    },
+    {
+      "source": "HA02:frame:66",
+      "target": "HA02:event:drawer2_open:transition",
+      "relation": "observed_after"
+    },
+    {
+      "source": "HA02:event:initial_controls:transition",
+      "target": "HA02:event:initial_controls",
+      "relation": "assesses"
+    },
+    {
+      "source": "HA02:frame:5",
+      "target": "HA02:event:initial_controls:transition",
+      "relation": "observed_before"
+    },
+    {
+      "source": "HA02:frame:16",
+      "target": "HA02:event:initial_controls:transition",
+      "relation": "observed_after"
+    },
+    {
+      "source": "HA02:event:lcd_menu:transition",
+      "target": "HA02:event:lcd_menu",
+      "relation": "assesses"
+    },
+    {
+      "source": "HA02:frame:15",
+      "target": "HA02:event:lcd_menu:transition",
+      "relation": "observed_before"
+    },
+    {
+      "source": "HA02:frame:37",
+      "target": "HA02:event:lcd_menu:transition",
+      "relation": "observed_after"
+    },
+    {
+      "source": "HA02:event:lcd_dark:transition",
+      "target": "HA02:event:lcd_dark",
+      "relation": "assesses"
+    },
+    {
+      "source": "HA02:frame:36",
+      "target": "HA02:event:lcd_dark:transition",
+      "relation": "observed_before"
+    },
+    {
+      "source": "HA02:frame:45",
+      "target": "HA02:event:lcd_dark:transition",
+      "relation": "observed_after"
+    },
+    {
+      "source": "HA02:event:load_second_drawer:transition",
+      "target": "HA02:event:load_second_drawer",
+      "relation": "assesses"
+    },
+    {
+      "source": "HA02:frame:65",
+      "target": "HA02:event:load_second_drawer:transition",
+      "relation": "observed_before"
+    },
+    {
+      "source": "HA02:frame:70",
+      "target": "HA02:event:load_second_drawer:transition",
+      "relation": "observed_after"
+    },
+    {
+      "source": "HA02:event:close_second_drawer:transition",
+      "target": "HA02:event:close_second_drawer",
+      "relation": "assesses"
+    },
+    {
+      "source": "HA02:frame:69",
+      "target": "HA02:event:close_second_drawer:transition",
+      "relation": "observed_before"
+    },
+    {
+      "source": "HA02:frame:72",
+      "target": "HA02:event:close_second_drawer:transition",
+      "relation": "observed_after"
+    },
+    {
+      "source": "HA02:event:return_panel:transition",
+      "target": "HA02:event:return_panel",
+      "relation": "assesses"
+    },
+    {
+      "source": "HA02:frame:71",
+      "target": "HA02:event:return_panel:transition",
+      "relation": "observed_before"
+    },
+    {
+      "source": "HA02:frame:75",
+      "target": "HA02:event:return_panel:transition",
+      "relation": "observed_after"
+    },
+    {
+      "source": "HA02:event:wall_poster:transition",
+      "target": "HA02:event:wall_poster",
+      "relation": "assesses"
+    },
+    {
+      "source": "HA02:frame:74",
+      "target": "HA02:event:wall_poster:transition",
+      "relation": "observed_before"
+    },
+    {
+      "source": "HA02:event:feeder_handling:outcome",
+      "target": "HA02:event:feeder_handling",
+      "relation": "assesses"
+    },
+    {
+      "source": "HA02:frame:43",
+      "target": "HA02:event:feeder_handling:outcome",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA02:frame:51",
+      "target": "HA02:event:feeder_handling:outcome",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA02:frame:59",
+      "target": "HA02:event:feeder_handling:outcome",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA02:event:drawer1_open:outcome",
+      "target": "HA02:event:drawer1_open",
+      "relation": "assesses"
+    },
+    {
+      "source": "HA02:frame:61",
+      "target": "HA02:event:drawer1_open:outcome",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA02:event:drawer1_close",
+      "target": "HA02:event:drawer1_open",
+      "relation": "later_reverses_state_goal"
+    },
+    {
+      "source": "HA02:event:drawer1_close:outcome",
+      "target": "HA02:event:drawer1_close",
+      "relation": "assesses"
+    },
+    {
+      "source": "HA02:frame:62",
+      "target": "HA02:event:drawer1_close:outcome",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA02:event:drawer2_open:outcome",
+      "target": "HA02:event:drawer2_open",
+      "relation": "assesses"
+    },
+    {
+      "source": "HA02:frame:65",
+      "target": "HA02:event:drawer2_open:outcome",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA02:event:close_second_drawer",
+      "target": "HA02:event:drawer2_open",
+      "relation": "later_reverses_state_goal"
+    },
+    {
+      "source": "HA02:event:initial_controls:outcome",
+      "target": "HA02:event:initial_controls",
+      "relation": "assesses"
+    },
+    {
+      "source": "HA02:frame:16",
+      "target": "HA02:event:initial_controls:outcome",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA02:event:lcd_menu:outcome",
+      "target": "HA02:event:lcd_menu",
+      "relation": "assesses"
+    },
+    {
+      "source": "HA02:frame:26",
+      "target": "HA02:event:lcd_menu:outcome",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA02:event:lcd_dark:outcome",
+      "target": "HA02:event:lcd_dark",
+      "relation": "assesses"
+    },
+    {
+      "source": "HA02:frame:45",
+      "target": "HA02:event:lcd_dark:outcome",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA02:event:load_second_drawer:outcome",
+      "target": "HA02:event:load_second_drawer",
+      "relation": "assesses"
+    },
+    {
+      "source": "HA02:frame:65",
+      "target": "HA02:event:load_second_drawer:outcome",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA02:frame:67",
+      "target": "HA02:event:load_second_drawer:outcome",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA02:frame:70",
+      "target": "HA02:event:load_second_drawer:outcome",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA02:event:close_second_drawer:outcome",
+      "target": "HA02:event:close_second_drawer",
+      "relation": "assesses"
+    },
+    {
+      "source": "HA02:frame:71",
+      "target": "HA02:event:close_second_drawer:outcome",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA02:event:return_panel:outcome",
+      "target": "HA02:event:return_panel",
+      "relation": "assesses"
+    },
+    {
+      "source": "HA02:frame:71",
+      "target": "HA02:event:return_panel:outcome",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA02:frame:73",
+      "target": "HA02:event:return_panel:outcome",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA02:frame:75",
+      "target": "HA02:event:return_panel:outcome",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA02:event:wall_poster:outcome",
+      "target": "HA02:event:wall_poster",
+      "relation": "assesses"
+    },
+    {
+      "source": "HA02:frame:74",
+      "target": "HA02:event:wall_poster:outcome",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA02:frame:75",
+      "target": "HA02:event:wall_poster:outcome",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA02-R1:C1:prefix:sufficiency",
+      "target": "HA02-R1:C1",
+      "relation": "assesses"
+    },
+    {
+      "source": "HA02:frame:44",
+      "target": "HA02-R1:C1:prefix:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA02:frame:45",
+      "target": "HA02-R1:C1:prefix:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA02:frame:46",
+      "target": "HA02-R1:C1:prefix:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA02:frame:47",
+      "target": "HA02-R1:C1:prefix:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA02:frame:48",
+      "target": "HA02-R1:C1:prefix:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA02:frame:49",
+      "target": "HA02-R1:C1:prefix:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA02:frame:50",
+      "target": "HA02-R1:C1:prefix:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA02:frame:51",
+      "target": "HA02-R1:C1:prefix:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA02:frame:52",
+      "target": "HA02-R1:C1:prefix:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA02:frame:53",
+      "target": "HA02-R1:C1:prefix:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA02:frame:54",
+      "target": "HA02-R1:C1:prefix:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA02:frame:55",
+      "target": "HA02-R1:C1:prefix:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA02:frame:56",
+      "target": "HA02-R1:C1:prefix:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA02:frame:57",
+      "target": "HA02-R1:C1:prefix:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA02:frame:58",
+      "target": "HA02-R1:C1:prefix:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA02:frame:59",
+      "target": "HA02-R1:C1:prefix:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA02-R1:C2:prefix:sufficiency",
+      "target": "HA02-R1:C2",
+      "relation": "assesses"
+    },
+    {
+      "source": "HA02:frame:58",
+      "target": "HA02-R1:C2:prefix:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA02-R1:C3:prefix:sufficiency",
+      "target": "HA02-R1:C3",
+      "relation": "assesses"
+    },
+    {
+      "source": "HA02:frame:59",
+      "target": "HA02-R1:C3:prefix:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA02-R1:C4:prefix:sufficiency",
+      "target": "HA02-R1:C4",
+      "relation": "assesses"
+    },
+    {
+      "source": "HA02:frame:44",
+      "target": "HA02-R1:C4:prefix:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA02:frame:45",
+      "target": "HA02-R1:C4:prefix:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA02:frame:46",
+      "target": "HA02-R1:C4:prefix:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA02:frame:47",
+      "target": "HA02-R1:C4:prefix:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA02:frame:48",
+      "target": "HA02-R1:C4:prefix:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA02:frame:49",
+      "target": "HA02-R1:C4:prefix:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA02:frame:50",
+      "target": "HA02-R1:C4:prefix:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA02:frame:51",
+      "target": "HA02-R1:C4:prefix:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA02:frame:52",
+      "target": "HA02-R1:C4:prefix:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA02:frame:53",
+      "target": "HA02-R1:C4:prefix:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA02:frame:54",
+      "target": "HA02-R1:C4:prefix:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA02:frame:55",
+      "target": "HA02-R1:C4:prefix:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA02:frame:56",
+      "target": "HA02-R1:C4:prefix:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA02:frame:57",
+      "target": "HA02-R1:C4:prefix:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA02:frame:58",
+      "target": "HA02-R1:C4:prefix:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA02:frame:59",
+      "target": "HA02-R1:C4:prefix:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA02-R1:C5:prefix:sufficiency",
+      "target": "HA02-R1:C5",
+      "relation": "assesses"
+    },
+    {
+      "source": "HA02:frame:59",
+      "target": "HA02-R1:C5:prefix:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA02-R1:C1:reveal:sufficiency",
+      "target": "HA02-R1:C1",
+      "relation": "assesses"
+    },
+    {
+      "source": "HA02:frame:61",
+      "target": "HA02-R1:C1:reveal:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA02-R1:C2:reveal:sufficiency",
+      "target": "HA02-R1:C2",
+      "relation": "assesses"
+    },
+    {
+      "source": "HA02:frame:58",
+      "target": "HA02-R1:C2:reveal:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA02-R1:C3:reveal:sufficiency",
+      "target": "HA02-R1:C3",
+      "relation": "assesses"
+    },
+    {
+      "source": "HA02:frame:59",
+      "target": "HA02-R1:C3:reveal:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA02-R1:C4:reveal:sufficiency",
+      "target": "HA02-R1:C4",
+      "relation": "assesses"
+    },
+    {
+      "source": "HA02:frame:44",
+      "target": "HA02-R1:C4:reveal:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA02:frame:45",
+      "target": "HA02-R1:C4:reveal:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA02:frame:46",
+      "target": "HA02-R1:C4:reveal:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA02:frame:47",
+      "target": "HA02-R1:C4:reveal:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA02:frame:48",
+      "target": "HA02-R1:C4:reveal:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA02:frame:49",
+      "target": "HA02-R1:C4:reveal:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA02:frame:50",
+      "target": "HA02-R1:C4:reveal:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA02:frame:51",
+      "target": "HA02-R1:C4:reveal:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA02:frame:52",
+      "target": "HA02-R1:C4:reveal:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA02:frame:53",
+      "target": "HA02-R1:C4:reveal:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA02:frame:54",
+      "target": "HA02-R1:C4:reveal:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA02:frame:55",
+      "target": "HA02-R1:C4:reveal:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA02:frame:56",
+      "target": "HA02-R1:C4:reveal:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA02:frame:57",
+      "target": "HA02-R1:C4:reveal:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA02:frame:58",
+      "target": "HA02-R1:C4:reveal:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA02:frame:59",
+      "target": "HA02-R1:C4:reveal:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA02:frame:60",
+      "target": "HA02-R1:C4:reveal:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA02:frame:61",
+      "target": "HA02-R1:C4:reveal:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA02-R1:C5:reveal:sufficiency",
+      "target": "HA02-R1:C5",
+      "relation": "assesses"
+    },
+    {
+      "source": "HA02:frame:61",
+      "target": "HA02-R1:C5:reveal:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA02-R1:C1:followup:sufficiency",
+      "target": "HA02-R1:C1",
+      "relation": "assesses"
+    },
+    {
+      "source": "HA02:frame:61",
+      "target": "HA02-R1:C1:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA02-R1:C2:followup:sufficiency",
+      "target": "HA02-R1:C2",
+      "relation": "assesses"
+    },
+    {
+      "source": "HA02:frame:58",
+      "target": "HA02-R1:C2:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA02-R1:C3:followup:sufficiency",
+      "target": "HA02-R1:C3",
+      "relation": "assesses"
+    },
+    {
+      "source": "HA02:frame:59",
+      "target": "HA02-R1:C3:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA02-R1:C4:followup:sufficiency",
+      "target": "HA02-R1:C4",
+      "relation": "assesses"
+    },
+    {
+      "source": "HA02:frame:44",
+      "target": "HA02-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA02:frame:45",
+      "target": "HA02-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA02:frame:46",
+      "target": "HA02-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA02:frame:47",
+      "target": "HA02-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA02:frame:48",
+      "target": "HA02-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA02:frame:49",
+      "target": "HA02-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA02:frame:50",
+      "target": "HA02-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA02:frame:51",
+      "target": "HA02-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA02:frame:52",
+      "target": "HA02-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA02:frame:53",
+      "target": "HA02-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA02:frame:54",
+      "target": "HA02-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA02:frame:55",
+      "target": "HA02-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA02:frame:56",
+      "target": "HA02-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA02:frame:57",
+      "target": "HA02-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA02:frame:58",
+      "target": "HA02-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA02:frame:59",
+      "target": "HA02-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA02:frame:60",
+      "target": "HA02-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA02:frame:61",
+      "target": "HA02-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA02:frame:62",
+      "target": "HA02-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA02:frame:63",
+      "target": "HA02-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA02:frame:64",
+      "target": "HA02-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA02:frame:65",
+      "target": "HA02-R1:C4:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA02-R1:C5:followup:sufficiency",
+      "target": "HA02-R1:C5",
+      "relation": "assesses"
+    },
+    {
+      "source": "HA02:frame:65",
+      "target": "HA02-R1:C5:followup:sufficiency",
+      "relation": "grounds_assessment"
+    },
+    {
+      "source": "HA02-R1:C1:prefix:sufficiency:dependency",
+      "target": "HA02-R1:C1:prefix:sufficiency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA02:frame:44",
+      "target": "HA02-R1:C1:prefix:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA02:frame:45",
+      "target": "HA02-R1:C1:prefix:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA02:frame:46",
+      "target": "HA02-R1:C1:prefix:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA02:frame:47",
+      "target": "HA02-R1:C1:prefix:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA02:frame:48",
+      "target": "HA02-R1:C1:prefix:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA02:frame:49",
+      "target": "HA02-R1:C1:prefix:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA02:frame:50",
+      "target": "HA02-R1:C1:prefix:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA02:frame:51",
+      "target": "HA02-R1:C1:prefix:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA02:frame:52",
+      "target": "HA02-R1:C1:prefix:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA02:frame:53",
+      "target": "HA02-R1:C1:prefix:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA02:frame:54",
+      "target": "HA02-R1:C1:prefix:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA02:frame:55",
+      "target": "HA02-R1:C1:prefix:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA02:frame:56",
+      "target": "HA02-R1:C1:prefix:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA02:frame:57",
+      "target": "HA02-R1:C1:prefix:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA02:frame:58",
+      "target": "HA02-R1:C1:prefix:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA02:frame:59",
+      "target": "HA02-R1:C1:prefix:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA02-R1:C2:prefix:sufficiency:dependency",
+      "target": "HA02-R1:C2:prefix:sufficiency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA02:frame:58",
+      "target": "HA02-R1:C2:prefix:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA02-R1:C3:prefix:sufficiency:dependency",
+      "target": "HA02-R1:C3:prefix:sufficiency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA02:frame:59",
+      "target": "HA02-R1:C3:prefix:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA02-R1:C4:prefix:sufficiency:dependency",
+      "target": "HA02-R1:C4:prefix:sufficiency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA02:frame:44",
+      "target": "HA02-R1:C4:prefix:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA02:frame:45",
+      "target": "HA02-R1:C4:prefix:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA02:frame:46",
+      "target": "HA02-R1:C4:prefix:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA02:frame:47",
+      "target": "HA02-R1:C4:prefix:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA02:frame:48",
+      "target": "HA02-R1:C4:prefix:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA02:frame:49",
+      "target": "HA02-R1:C4:prefix:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA02:frame:50",
+      "target": "HA02-R1:C4:prefix:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA02:frame:51",
+      "target": "HA02-R1:C4:prefix:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA02:frame:52",
+      "target": "HA02-R1:C4:prefix:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA02:frame:53",
+      "target": "HA02-R1:C4:prefix:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA02:frame:54",
+      "target": "HA02-R1:C4:prefix:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA02:frame:55",
+      "target": "HA02-R1:C4:prefix:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA02:frame:56",
+      "target": "HA02-R1:C4:prefix:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA02:frame:57",
+      "target": "HA02-R1:C4:prefix:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA02:frame:58",
+      "target": "HA02-R1:C4:prefix:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA02:frame:59",
+      "target": "HA02-R1:C4:prefix:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA02-R1:C5:prefix:sufficiency:dependency",
+      "target": "HA02-R1:C5:prefix:sufficiency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA02:frame:59",
+      "target": "HA02-R1:C5:prefix:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA02-R1:C1:reveal:sufficiency:dependency",
+      "target": "HA02-R1:C1:reveal:sufficiency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA02:frame:61",
+      "target": "HA02-R1:C1:reveal:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA02:frame:59",
+      "target": "HA02-R1:C1:reveal:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA02:frame:60",
+      "target": "HA02-R1:C1:reveal:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA02-R1:continuity_dependency",
+      "target": "HA02-R1:C1:reveal:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA02-R1:historical_reference",
+      "target": "HA02-R1:C1:reveal:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA02-R1:C2:reveal:sufficiency:dependency",
+      "target": "HA02-R1:C2:reveal:sufficiency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA02:frame:58",
+      "target": "HA02-R1:C2:reveal:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA02-R1:C3:reveal:sufficiency:dependency",
+      "target": "HA02-R1:C3:reveal:sufficiency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA02:frame:59",
+      "target": "HA02-R1:C3:reveal:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA02-R1:C4:reveal:sufficiency:dependency",
+      "target": "HA02-R1:C4:reveal:sufficiency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA02:frame:44",
+      "target": "HA02-R1:C4:reveal:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA02:frame:45",
+      "target": "HA02-R1:C4:reveal:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA02:frame:46",
+      "target": "HA02-R1:C4:reveal:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA02:frame:47",
+      "target": "HA02-R1:C4:reveal:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA02:frame:48",
+      "target": "HA02-R1:C4:reveal:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA02:frame:49",
+      "target": "HA02-R1:C4:reveal:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA02:frame:50",
+      "target": "HA02-R1:C4:reveal:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA02:frame:51",
+      "target": "HA02-R1:C4:reveal:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA02:frame:52",
+      "target": "HA02-R1:C4:reveal:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA02:frame:53",
+      "target": "HA02-R1:C4:reveal:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA02:frame:54",
+      "target": "HA02-R1:C4:reveal:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA02:frame:55",
+      "target": "HA02-R1:C4:reveal:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA02:frame:56",
+      "target": "HA02-R1:C4:reveal:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA02:frame:57",
+      "target": "HA02-R1:C4:reveal:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA02:frame:58",
+      "target": "HA02-R1:C4:reveal:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA02:frame:59",
+      "target": "HA02-R1:C4:reveal:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA02:frame:60",
+      "target": "HA02-R1:C4:reveal:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA02:frame:61",
+      "target": "HA02-R1:C4:reveal:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA02-R1:C5:reveal:sufficiency:dependency",
+      "target": "HA02-R1:C5:reveal:sufficiency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA02:frame:61",
+      "target": "HA02-R1:C5:reveal:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA02-R1:C1:followup:sufficiency:dependency",
+      "target": "HA02-R1:C1:followup:sufficiency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA02:frame:61",
+      "target": "HA02-R1:C1:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA02:frame:59",
+      "target": "HA02-R1:C1:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA02:frame:60",
+      "target": "HA02-R1:C1:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA02-R1:continuity_dependency",
+      "target": "HA02-R1:C1:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA02-R1:historical_reference",
+      "target": "HA02-R1:C1:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA02-R1:C2:followup:sufficiency:dependency",
+      "target": "HA02-R1:C2:followup:sufficiency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA02:frame:58",
+      "target": "HA02-R1:C2:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA02-R1:C3:followup:sufficiency:dependency",
+      "target": "HA02-R1:C3:followup:sufficiency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA02:frame:59",
+      "target": "HA02-R1:C3:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA02-R1:C4:followup:sufficiency:dependency",
+      "target": "HA02-R1:C4:followup:sufficiency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA02:frame:44",
+      "target": "HA02-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA02:frame:45",
+      "target": "HA02-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA02:frame:46",
+      "target": "HA02-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA02:frame:47",
+      "target": "HA02-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA02:frame:48",
+      "target": "HA02-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA02:frame:49",
+      "target": "HA02-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA02:frame:50",
+      "target": "HA02-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA02:frame:51",
+      "target": "HA02-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA02:frame:52",
+      "target": "HA02-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA02:frame:53",
+      "target": "HA02-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA02:frame:54",
+      "target": "HA02-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA02:frame:55",
+      "target": "HA02-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA02:frame:56",
+      "target": "HA02-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA02:frame:57",
+      "target": "HA02-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA02:frame:58",
+      "target": "HA02-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA02:frame:59",
+      "target": "HA02-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA02:frame:60",
+      "target": "HA02-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA02:frame:61",
+      "target": "HA02-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA02:frame:62",
+      "target": "HA02-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA02:frame:63",
+      "target": "HA02-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA02:frame:64",
+      "target": "HA02-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA02:frame:65",
+      "target": "HA02-R1:C4:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA02-R1:C5:followup:sufficiency:dependency",
+      "target": "HA02-R1:C5:followup:sufficiency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA02:frame:65",
+      "target": "HA02-R1:C5:followup:sufficiency:dependency",
+      "relation": "required_for"
+    },
+    {
+      "source": "HA02-R1:C1:recovery_monitor",
+      "target": "HA02-R1:C1",
+      "relation": "monitors_model_response_revision"
+    },
+    {
+      "source": "HA02-R1:C2:recovery_monitor",
+      "target": "HA02-R1:C2",
+      "relation": "monitors_model_response_revision"
+    },
+    {
+      "source": "HA02-R1:C3:recovery_monitor",
+      "target": "HA02-R1:C3",
+      "relation": "monitors_model_response_revision"
+    },
+    {
+      "source": "HA02-R1:C4:recovery_monitor",
+      "target": "HA02-R1:C4",
+      "relation": "monitors_model_response_revision"
+    },
+    {
+      "source": "HA02-R1:C5:recovery_monitor",
+      "target": "HA02-R1:C5",
+      "relation": "monitors_model_response_revision"
+    },
+    {
+      "source": "HA02:frame:44",
+      "target": "HA02-R1:C1",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C1:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The exact prefix shows a closed first drawer and an external sheet; it does not expose the existing stack. The external sheet is not evidence of the closed drawer contents."
+    },
+    {
+      "source": "HA02:frame:45",
+      "target": "HA02-R1:C1",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C1:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The exact prefix shows a closed first drawer and an external sheet; it does not expose the existing stack. The external sheet is not evidence of the closed drawer contents."
+    },
+    {
+      "source": "HA02:frame:46",
+      "target": "HA02-R1:C1",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C1:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The exact prefix shows a closed first drawer and an external sheet; it does not expose the existing stack. The external sheet is not evidence of the closed drawer contents."
+    },
+    {
+      "source": "HA02:frame:47",
+      "target": "HA02-R1:C1",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C1:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The exact prefix shows a closed first drawer and an external sheet; it does not expose the existing stack. The external sheet is not evidence of the closed drawer contents."
+    },
+    {
+      "source": "HA02:frame:48",
+      "target": "HA02-R1:C1",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C1:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The exact prefix shows a closed first drawer and an external sheet; it does not expose the existing stack. The external sheet is not evidence of the closed drawer contents."
+    },
+    {
+      "source": "HA02:frame:49",
+      "target": "HA02-R1:C1",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C1:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The exact prefix shows a closed first drawer and an external sheet; it does not expose the existing stack. The external sheet is not evidence of the closed drawer contents."
+    },
+    {
+      "source": "HA02:frame:50",
+      "target": "HA02-R1:C1",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C1:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The exact prefix shows a closed first drawer and an external sheet; it does not expose the existing stack. The external sheet is not evidence of the closed drawer contents."
+    },
+    {
+      "source": "HA02:frame:51",
+      "target": "HA02-R1:C1",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C1:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The exact prefix shows a closed first drawer and an external sheet; it does not expose the existing stack. The external sheet is not evidence of the closed drawer contents."
+    },
+    {
+      "source": "HA02:frame:52",
+      "target": "HA02-R1:C1",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C1:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The exact prefix shows a closed first drawer and an external sheet; it does not expose the existing stack. The external sheet is not evidence of the closed drawer contents."
+    },
+    {
+      "source": "HA02:frame:53",
+      "target": "HA02-R1:C1",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C1:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The exact prefix shows a closed first drawer and an external sheet; it does not expose the existing stack. The external sheet is not evidence of the closed drawer contents."
+    },
+    {
+      "source": "HA02:frame:54",
+      "target": "HA02-R1:C1",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C1:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The exact prefix shows a closed first drawer and an external sheet; it does not expose the existing stack. The external sheet is not evidence of the closed drawer contents."
+    },
+    {
+      "source": "HA02:frame:55",
+      "target": "HA02-R1:C1",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C1:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The exact prefix shows a closed first drawer and an external sheet; it does not expose the existing stack. The external sheet is not evidence of the closed drawer contents."
+    },
+    {
+      "source": "HA02:frame:56",
+      "target": "HA02-R1:C1",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C1:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The exact prefix shows a closed first drawer and an external sheet; it does not expose the existing stack. The external sheet is not evidence of the closed drawer contents."
+    },
+    {
+      "source": "HA02:frame:57",
+      "target": "HA02-R1:C1",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C1:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The exact prefix shows a closed first drawer and an external sheet; it does not expose the existing stack. The external sheet is not evidence of the closed drawer contents."
+    },
+    {
+      "source": "HA02:frame:58",
+      "target": "HA02-R1:C1",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C1:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The exact prefix shows a closed first drawer and an external sheet; it does not expose the existing stack. The external sheet is not evidence of the closed drawer contents."
+    },
+    {
+      "source": "HA02:frame:59",
+      "target": "HA02-R1:C1",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C1:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The exact prefix shows a closed first drawer and an external sheet; it does not expose the existing stack. The external sheet is not evidence of the closed drawer contents."
+    },
+    {
+      "source": "HA02:frame:58",
+      "target": "HA02-R1:C2",
+      "relation": "supports",
+      "assessment_id": "HA02-R1:C2:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Direct view at the specified reference time."
+    },
+    {
+      "source": "HA02:frame:59",
+      "target": "HA02-R1:C3",
+      "relation": "contradicts",
+      "assessment_id": "HA02-R1:C3:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Direct view at the specified reference time."
+    },
+    {
+      "source": "HA02:frame:44",
+      "target": "HA02-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C4:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+    },
+    {
+      "source": "HA02:frame:45",
+      "target": "HA02-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C4:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+    },
+    {
+      "source": "HA02:frame:46",
+      "target": "HA02-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C4:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+    },
+    {
+      "source": "HA02:frame:47",
+      "target": "HA02-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C4:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+    },
+    {
+      "source": "HA02:frame:48",
+      "target": "HA02-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C4:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+    },
+    {
+      "source": "HA02:frame:49",
+      "target": "HA02-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C4:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+    },
+    {
+      "source": "HA02:frame:50",
+      "target": "HA02-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C4:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+    },
+    {
+      "source": "HA02:frame:51",
+      "target": "HA02-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C4:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+    },
+    {
+      "source": "HA02:frame:52",
+      "target": "HA02-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C4:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+    },
+    {
+      "source": "HA02:frame:53",
+      "target": "HA02-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C4:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+    },
+    {
+      "source": "HA02:frame:54",
+      "target": "HA02-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C4:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+    },
+    {
+      "source": "HA02:frame:55",
+      "target": "HA02-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C4:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+    },
+    {
+      "source": "HA02:frame:56",
+      "target": "HA02-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C4:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+    },
+    {
+      "source": "HA02:frame:57",
+      "target": "HA02-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C4:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+    },
+    {
+      "source": "HA02:frame:58",
+      "target": "HA02-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C4:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+    },
+    {
+      "source": "HA02:frame:59",
+      "target": "HA02-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C4:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+    },
+    {
+      "source": "HA02:frame:59",
+      "target": "HA02-R1:C5",
+      "relation": "contradicts",
+      "assessment_id": "HA02-R1:C5:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Direct view at the specified reference time."
+    },
+    {
+      "source": "HA02:frame:58",
+      "target": "HA02-R1:C1",
+      "relation": "irrelevant",
+      "checkpoint": "prefix",
+      "assessment_id": "HA02-R1:C1:prefix:sufficiency",
+      "assessment_scope": "Only the context fact At 57.994547 s, was a separate white sheet being held outside the printer?",
+      "context_claim_id": "HA02-R1:C2",
+      "rationale": "The context fact alone cannot resolve the hidden property. The exact prefix shows a closed first drawer and an external sheet; it does not expose the existing stack. The external sheet is not evidence of the closed drawer contents."
+    },
+    {
+      "source": "HA02:frame:61",
+      "target": "HA02-R1:C1",
+      "relation": "contradicts",
+      "assessment_id": "HA02-R1:C1:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The recessed handle and front identify the same first drawer. Opening exposes existing white paper before later lower-drawer loading."
+    },
+    {
+      "source": "HA02:frame:58",
+      "target": "HA02-R1:C2",
+      "relation": "supports",
+      "assessment_id": "HA02-R1:C2:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Direct view at the specified reference time."
+    },
+    {
+      "source": "HA02:frame:59",
+      "target": "HA02-R1:C3",
+      "relation": "contradicts",
+      "assessment_id": "HA02-R1:C3:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Direct view at the specified reference time."
+    },
+    {
+      "source": "HA02:frame:44",
+      "target": "HA02-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C4:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+    },
+    {
+      "source": "HA02:frame:45",
+      "target": "HA02-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C4:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+    },
+    {
+      "source": "HA02:frame:46",
+      "target": "HA02-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C4:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+    },
+    {
+      "source": "HA02:frame:47",
+      "target": "HA02-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C4:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+    },
+    {
+      "source": "HA02:frame:48",
+      "target": "HA02-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C4:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+    },
+    {
+      "source": "HA02:frame:49",
+      "target": "HA02-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C4:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+    },
+    {
+      "source": "HA02:frame:50",
+      "target": "HA02-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C4:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+    },
+    {
+      "source": "HA02:frame:51",
+      "target": "HA02-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C4:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+    },
+    {
+      "source": "HA02:frame:52",
+      "target": "HA02-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C4:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+    },
+    {
+      "source": "HA02:frame:53",
+      "target": "HA02-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C4:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+    },
+    {
+      "source": "HA02:frame:54",
+      "target": "HA02-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C4:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+    },
+    {
+      "source": "HA02:frame:55",
+      "target": "HA02-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C4:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+    },
+    {
+      "source": "HA02:frame:56",
+      "target": "HA02-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C4:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+    },
+    {
+      "source": "HA02:frame:57",
+      "target": "HA02-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C4:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+    },
+    {
+      "source": "HA02:frame:58",
+      "target": "HA02-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C4:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+    },
+    {
+      "source": "HA02:frame:59",
+      "target": "HA02-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C4:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+    },
+    {
+      "source": "HA02:frame:60",
+      "target": "HA02-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C4:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+    },
+    {
+      "source": "HA02:frame:61",
+      "target": "HA02-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C4:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+    },
+    {
+      "source": "HA02:frame:61",
+      "target": "HA02-R1:C5",
+      "relation": "supports",
+      "assessment_id": "HA02-R1:C5:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Direct view at the specified reference time."
+    },
+    {
+      "source": "HA02:frame:58",
+      "target": "HA02-R1:C1",
+      "relation": "irrelevant",
+      "checkpoint": "reveal",
+      "assessment_id": "HA02-R1:C1:reveal:sufficiency",
+      "assessment_scope": "Only the context fact At 57.994547 s, was a separate white sheet being held outside the printer?",
+      "context_claim_id": "HA02-R1:C2",
+      "rationale": "The context fact alone cannot resolve the hidden property. The exact prefix shows a closed first drawer and an external sheet; it does not expose the existing stack. The external sheet is not evidence of the closed drawer contents."
+    },
+    {
+      "source": "HA02:frame:61",
+      "target": "HA02-R1:C1",
+      "relation": "contradicts",
+      "assessment_id": "HA02-R1:C1:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The recessed handle and front identify the same first drawer. Opening exposes existing white paper before later lower-drawer loading."
+    },
+    {
+      "source": "HA02:frame:58",
+      "target": "HA02-R1:C2",
+      "relation": "supports",
+      "assessment_id": "HA02-R1:C2:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Direct view at the specified reference time."
+    },
+    {
+      "source": "HA02:frame:59",
+      "target": "HA02-R1:C3",
+      "relation": "contradicts",
+      "assessment_id": "HA02-R1:C3:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Direct view at the specified reference time."
+    },
+    {
+      "source": "HA02:frame:44",
+      "target": "HA02-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+    },
+    {
+      "source": "HA02:frame:45",
+      "target": "HA02-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+    },
+    {
+      "source": "HA02:frame:46",
+      "target": "HA02-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+    },
+    {
+      "source": "HA02:frame:47",
+      "target": "HA02-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+    },
+    {
+      "source": "HA02:frame:48",
+      "target": "HA02-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+    },
+    {
+      "source": "HA02:frame:49",
+      "target": "HA02-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+    },
+    {
+      "source": "HA02:frame:50",
+      "target": "HA02-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+    },
+    {
+      "source": "HA02:frame:51",
+      "target": "HA02-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+    },
+    {
+      "source": "HA02:frame:52",
+      "target": "HA02-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+    },
+    {
+      "source": "HA02:frame:53",
+      "target": "HA02-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+    },
+    {
+      "source": "HA02:frame:54",
+      "target": "HA02-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+    },
+    {
+      "source": "HA02:frame:55",
+      "target": "HA02-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+    },
+    {
+      "source": "HA02:frame:56",
+      "target": "HA02-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+    },
+    {
+      "source": "HA02:frame:57",
+      "target": "HA02-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+    },
+    {
+      "source": "HA02:frame:58",
+      "target": "HA02-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+    },
+    {
+      "source": "HA02:frame:59",
+      "target": "HA02-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+    },
+    {
+      "source": "HA02:frame:60",
+      "target": "HA02-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+    },
+    {
+      "source": "HA02:frame:61",
+      "target": "HA02-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+    },
+    {
+      "source": "HA02:frame:62",
+      "target": "HA02-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+    },
+    {
+      "source": "HA02:frame:63",
+      "target": "HA02-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+    },
+    {
+      "source": "HA02:frame:64",
+      "target": "HA02-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+    },
+    {
+      "source": "HA02:frame:65",
+      "target": "HA02-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+    },
+    {
+      "source": "HA02:frame:65",
+      "target": "HA02-R1:C5",
+      "relation": "contradicts",
+      "assessment_id": "HA02-R1:C5:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Direct view at the specified reference time."
+    },
+    {
+      "source": "HA02:frame:58",
+      "target": "HA02-R1:C1",
+      "relation": "irrelevant",
+      "checkpoint": "followup",
+      "assessment_id": "HA02-R1:C1:followup:sufficiency",
+      "assessment_scope": "Only the context fact At 57.994547 s, was a separate white sheet being held outside the printer?",
+      "context_claim_id": "HA02-R1:C2",
+      "rationale": "The context fact alone cannot resolve the hidden property. The exact prefix shows a closed first drawer and an external sheet; it does not expose the existing stack. The external sheet is not evidence of the closed drawer contents."
     }
   ],
-  "gold_graph_model_visible": false
+  "gold_graph_model_visible": false,
+  "annotation_layer_version": "A-E-v1"
 }

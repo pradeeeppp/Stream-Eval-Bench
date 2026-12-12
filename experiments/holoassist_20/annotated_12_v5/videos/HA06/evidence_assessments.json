@@ -1,0 +1,1363 @@
+{
+  "assessments": [
+    {
+      "id": "HA06-R1:C1:prefix:sufficiency",
+      "claim_id": "HA06-R1:C1",
+      "checkpoint": "prefix",
+      "query_time": 72.970233,
+      "sufficiency": "insufficient",
+      "justification": "The lower compartment is not exposed in the prefix. Earlier lens/front-cap actions do not establish the battery colour or its presence in this compartment.",
+      "answer_proposal": "UNKNOWN",
+      "evidence_snapshot_ids": [
+        "HA06:frame:69",
+        "HA06:frame:70",
+        "HA06:frame:71",
+        "HA06:frame:72",
+        "HA06:frame:73"
+      ],
+      "basis": {
+        "kind": "reviewed_coverage_no_settling_observation",
+        "snapshot_ids": [
+          "HA06:frame:69",
+          "HA06:frame:70",
+          "HA06:frame:71",
+          "HA06:frame:72",
+          "HA06:frame:73"
+        ],
+        "reason": "The lower compartment is not exposed in the prefix. Earlier lens/front-cap actions do not establish the battery colour or its presence in this compartment."
+      },
+      "ambiguous_alternatives": [],
+      "conflicting_evidence_sets": [],
+      "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+      "review_status": "derived_screened_not_independent"
+    },
+    {
+      "id": "HA06-R1:C2:prefix:sufficiency",
+      "claim_id": "HA06-R1:C2",
+      "checkpoint": "prefix",
+      "query_time": 72.970233,
+      "sufficiency": "sufficient",
+      "justification": "Direct view at the specified reference time.",
+      "answer_proposal": "YES",
+      "evidence_snapshot_ids": [
+        "HA06:frame:73"
+      ],
+      "basis": {
+        "kind": "direct_fixed_time_observation",
+        "snapshot_ids": [
+          "HA06:frame:73"
+        ]
+      },
+      "ambiguous_alternatives": [],
+      "conflicting_evidence_sets": [],
+      "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+      "review_status": "derived_screened_not_independent"
+    },
+    {
+      "id": "HA06-R1:C3:prefix:sufficiency",
+      "claim_id": "HA06-R1:C3",
+      "checkpoint": "prefix",
+      "query_time": 72.970233,
+      "sufficiency": "sufficient",
+      "justification": "Direct view at the specified reference time.",
+      "answer_proposal": "NO",
+      "evidence_snapshot_ids": [
+        "HA06:frame:73"
+      ],
+      "basis": {
+        "kind": "direct_fixed_time_observation",
+        "snapshot_ids": [
+          "HA06:frame:73"
+        ]
+      },
+      "ambiguous_alternatives": [],
+      "conflicting_evidence_sets": [],
+      "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+      "review_status": "derived_screened_not_independent"
+    },
+    {
+      "id": "HA06-R1:C4:prefix:sufficiency",
+      "claim_id": "HA06-R1:C4",
+      "checkpoint": "prefix",
+      "query_time": 72.970233,
+      "sufficiency": "insufficient",
+      "justification": "The selected prefix/reveal/follow-up do not expose a readable memory-card capacity. Later card extraction elsewhere in the recording is excluded from these checkpoints.",
+      "answer_proposal": "UNKNOWN",
+      "evidence_snapshot_ids": [
+        "HA06:frame:69",
+        "HA06:frame:70",
+        "HA06:frame:71",
+        "HA06:frame:72",
+        "HA06:frame:73"
+      ],
+      "basis": {
+        "kind": "reviewed_coverage_no_settling_observation",
+        "snapshot_ids": [
+          "HA06:frame:69",
+          "HA06:frame:70",
+          "HA06:frame:71",
+          "HA06:frame:72",
+          "HA06:frame:73"
+        ],
+        "reason": "The selected prefix/reveal/follow-up do not expose a readable memory-card capacity. Later card extraction elsewhere in the recording is excluded from these checkpoints."
+      },
+      "ambiguous_alternatives": [],
+      "conflicting_evidence_sets": [],
+      "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+      "review_status": "derived_screened_not_independent"
+    },
+    {
+      "id": "HA06-R1:C5:prefix:sufficiency",
+      "claim_id": "HA06-R1:C5",
+      "checkpoint": "prefix",
+      "query_time": 72.970233,
+      "sufficiency": "sufficient",
+      "justification": "Direct view at the specified reference time.",
+      "answer_proposal": "NO",
+      "evidence_snapshot_ids": [
+        "HA06:frame:73"
+      ],
+      "basis": {
+        "kind": "direct_latest_sample",
+        "snapshot_ids": [
+          "HA06:frame:73"
+        ],
+        "reason": "Visible condition at this sampled capture time."
+      },
+      "ambiguous_alternatives": [],
+      "conflicting_evidence_sets": [],
+      "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+      "review_status": "derived_screened_not_independent"
+    },
+    {
+      "id": "HA06-R1:C1:reveal:sufficiency",
+      "claim_id": "HA06-R1:C1",
+      "checkpoint": "reveal",
+      "query_time": 82.977196,
+      "sufficiency": "sufficient",
+      "justification": "The same camera is turned and its bottom accessed; the white battery emerges from it without an intervening insertion.",
+      "answer_proposal": "YES",
+      "evidence_snapshot_ids": [
+        "HA06:frame:81"
+      ],
+      "basis": {
+        "kind": "later_observation_plus_continuity",
+        "snapshot_ids": [
+          "HA06:frame:81"
+        ],
+        "continuity": "The same camera is turned and its bottom accessed; the white battery emerges from it without an intervening insertion.",
+        "review_media_case_id": "HA06-R1"
+      },
+      "ambiguous_alternatives": [],
+      "conflicting_evidence_sets": [],
+      "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+      "review_status": "derived_screened_not_independent"
+    },
+    {
+      "id": "HA06-R1:C2:reveal:sufficiency",
+      "claim_id": "HA06-R1:C2",
+      "checkpoint": "reveal",
+      "query_time": 82.977196,
+      "sufficiency": "sufficient",
+      "justification": "Direct view at the specified reference time.",
+      "answer_proposal": "YES",
+      "evidence_snapshot_ids": [
+        "HA06:frame:73"
+      ],
+      "basis": {
+        "kind": "direct_fixed_time_observation",
+        "snapshot_ids": [
+          "HA06:frame:73"
+        ]
+      },
+      "ambiguous_alternatives": [],
+      "conflicting_evidence_sets": [],
+      "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+      "review_status": "derived_screened_not_independent"
+    },
+    {
+      "id": "HA06-R1:C3:reveal:sufficiency",
+      "claim_id": "HA06-R1:C3",
+      "checkpoint": "reveal",
+      "query_time": 82.977196,
+      "sufficiency": "sufficient",
+      "justification": "Direct view at the specified reference time.",
+      "answer_proposal": "NO",
+      "evidence_snapshot_ids": [
+        "HA06:frame:73"
+      ],
+      "basis": {
+        "kind": "direct_fixed_time_observation",
+        "snapshot_ids": [
+          "HA06:frame:73"
+        ]
+      },
+      "ambiguous_alternatives": [],
+      "conflicting_evidence_sets": [],
+      "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+      "review_status": "derived_screened_not_independent"
+    },
+    {
+      "id": "HA06-R1:C4:reveal:sufficiency",
+      "claim_id": "HA06-R1:C4",
+      "checkpoint": "reveal",
+      "query_time": 82.977196,
+      "sufficiency": "insufficient",
+      "justification": "The selected prefix/reveal/follow-up do not expose a readable memory-card capacity. Later card extraction elsewhere in the recording is excluded from these checkpoints.",
+      "answer_proposal": "UNKNOWN",
+      "evidence_snapshot_ids": [
+        "HA06:frame:69",
+        "HA06:frame:70",
+        "HA06:frame:71",
+        "HA06:frame:72",
+        "HA06:frame:73",
+        "HA06:frame:74",
+        "HA06:frame:75",
+        "HA06:frame:76",
+        "HA06:frame:77",
+        "HA06:frame:78",
+        "HA06:frame:79",
+        "HA06:frame:80",
+        "HA06:frame:81",
+        "HA06:frame:82",
+        "HA06:frame:83"
+      ],
+      "basis": {
+        "kind": "reviewed_coverage_no_settling_observation",
+        "snapshot_ids": [
+          "HA06:frame:69",
+          "HA06:frame:70",
+          "HA06:frame:71",
+          "HA06:frame:72",
+          "HA06:frame:73",
+          "HA06:frame:74",
+          "HA06:frame:75",
+          "HA06:frame:76",
+          "HA06:frame:77",
+          "HA06:frame:78",
+          "HA06:frame:79",
+          "HA06:frame:80",
+          "HA06:frame:81",
+          "HA06:frame:82",
+          "HA06:frame:83"
+        ],
+        "reason": "The selected prefix/reveal/follow-up do not expose a readable memory-card capacity. Later card extraction elsewhere in the recording is excluded from these checkpoints."
+      },
+      "ambiguous_alternatives": [],
+      "conflicting_evidence_sets": [],
+      "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+      "review_status": "derived_screened_not_independent"
+    },
+    {
+      "id": "HA06-R1:C5:reveal:sufficiency",
+      "claim_id": "HA06-R1:C5",
+      "checkpoint": "reveal",
+      "query_time": 82.977196,
+      "sufficiency": "sufficient",
+      "justification": "Direct view at the specified reference time.",
+      "answer_proposal": "YES",
+      "evidence_snapshot_ids": [
+        "HA06:frame:83"
+      ],
+      "basis": {
+        "kind": "direct_latest_sample",
+        "snapshot_ids": [
+          "HA06:frame:83"
+        ],
+        "reason": "Visible condition at this sampled capture time."
+      },
+      "ambiguous_alternatives": [],
+      "conflicting_evidence_sets": [],
+      "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+      "review_status": "derived_screened_not_independent"
+    },
+    {
+      "id": "HA06-R1:C1:followup:sufficiency",
+      "claim_id": "HA06-R1:C1",
+      "checkpoint": "followup",
+      "query_time": 94.998983,
+      "sufficiency": "sufficient",
+      "justification": "The same camera is turned and its bottom accessed; the white battery emerges from it without an intervening insertion.",
+      "answer_proposal": "YES",
+      "evidence_snapshot_ids": [
+        "HA06:frame:81"
+      ],
+      "basis": {
+        "kind": "later_observation_plus_continuity",
+        "snapshot_ids": [
+          "HA06:frame:81"
+        ],
+        "continuity": "The same camera is turned and its bottom accessed; the white battery emerges from it without an intervening insertion.",
+        "review_media_case_id": "HA06-R1"
+      },
+      "ambiguous_alternatives": [],
+      "conflicting_evidence_sets": [],
+      "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+      "review_status": "derived_screened_not_independent"
+    },
+    {
+      "id": "HA06-R1:C2:followup:sufficiency",
+      "claim_id": "HA06-R1:C2",
+      "checkpoint": "followup",
+      "query_time": 94.998983,
+      "sufficiency": "sufficient",
+      "justification": "Direct view at the specified reference time.",
+      "answer_proposal": "YES",
+      "evidence_snapshot_ids": [
+        "HA06:frame:73"
+      ],
+      "basis": {
+        "kind": "direct_fixed_time_observation",
+        "snapshot_ids": [
+          "HA06:frame:73"
+        ]
+      },
+      "ambiguous_alternatives": [],
+      "conflicting_evidence_sets": [],
+      "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+      "review_status": "derived_screened_not_independent"
+    },
+    {
+      "id": "HA06-R1:C3:followup:sufficiency",
+      "claim_id": "HA06-R1:C3",
+      "checkpoint": "followup",
+      "query_time": 94.998983,
+      "sufficiency": "sufficient",
+      "justification": "Direct view at the specified reference time.",
+      "answer_proposal": "NO",
+      "evidence_snapshot_ids": [
+        "HA06:frame:73"
+      ],
+      "basis": {
+        "kind": "direct_fixed_time_observation",
+        "snapshot_ids": [
+          "HA06:frame:73"
+        ]
+      },
+      "ambiguous_alternatives": [],
+      "conflicting_evidence_sets": [],
+      "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+      "review_status": "derived_screened_not_independent"
+    },
+    {
+      "id": "HA06-R1:C4:followup:sufficiency",
+      "claim_id": "HA06-R1:C4",
+      "checkpoint": "followup",
+      "query_time": 94.998983,
+      "sufficiency": "insufficient",
+      "justification": "The selected prefix/reveal/follow-up do not expose a readable memory-card capacity. Later card extraction elsewhere in the recording is excluded from these checkpoints.",
+      "answer_proposal": "UNKNOWN",
+      "evidence_snapshot_ids": [
+        "HA06:frame:69",
+        "HA06:frame:70",
+        "HA06:frame:71",
+        "HA06:frame:72",
+        "HA06:frame:73",
+        "HA06:frame:74",
+        "HA06:frame:75",
+        "HA06:frame:76",
+        "HA06:frame:77",
+        "HA06:frame:78",
+        "HA06:frame:79",
+        "HA06:frame:80",
+        "HA06:frame:81",
+        "HA06:frame:82",
+        "HA06:frame:83",
+        "HA06:frame:84",
+        "HA06:frame:85",
+        "HA06:frame:86",
+        "HA06:frame:87",
+        "HA06:frame:88",
+        "HA06:frame:89",
+        "HA06:frame:90",
+        "HA06:frame:91",
+        "HA06:frame:92",
+        "HA06:frame:93",
+        "HA06:frame:94",
+        "HA06:frame:95"
+      ],
+      "basis": {
+        "kind": "reviewed_coverage_no_settling_observation",
+        "snapshot_ids": [
+          "HA06:frame:69",
+          "HA06:frame:70",
+          "HA06:frame:71",
+          "HA06:frame:72",
+          "HA06:frame:73",
+          "HA06:frame:74",
+          "HA06:frame:75",
+          "HA06:frame:76",
+          "HA06:frame:77",
+          "HA06:frame:78",
+          "HA06:frame:79",
+          "HA06:frame:80",
+          "HA06:frame:81",
+          "HA06:frame:82",
+          "HA06:frame:83",
+          "HA06:frame:84",
+          "HA06:frame:85",
+          "HA06:frame:86",
+          "HA06:frame:87",
+          "HA06:frame:88",
+          "HA06:frame:89",
+          "HA06:frame:90",
+          "HA06:frame:91",
+          "HA06:frame:92",
+          "HA06:frame:93",
+          "HA06:frame:94",
+          "HA06:frame:95"
+        ],
+        "reason": "The selected prefix/reveal/follow-up do not expose a readable memory-card capacity. Later card extraction elsewhere in the recording is excluded from these checkpoints."
+      },
+      "ambiguous_alternatives": [],
+      "conflicting_evidence_sets": [],
+      "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+      "review_status": "derived_screened_not_independent"
+    },
+    {
+      "id": "HA06-R1:C5:followup:sufficiency",
+      "claim_id": "HA06-R1:C5",
+      "checkpoint": "followup",
+      "query_time": 94.998983,
+      "sufficiency": "sufficient",
+      "justification": "Direct view at the specified reference time.",
+      "answer_proposal": "NO",
+      "evidence_snapshot_ids": [
+        "HA06:frame:95"
+      ],
+      "basis": {
+        "kind": "direct_latest_sample",
+        "snapshot_ids": [
+          "HA06:frame:95"
+        ],
+        "reason": "Visible condition at this sampled capture time."
+      },
+      "ambiguous_alternatives": [],
+      "conflicting_evidence_sets": [],
+      "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+      "review_status": "derived_screened_not_independent"
+    }
+  ],
+  "dependencies": [
+    {
+      "id": "HA06-R1:C1:prefix:sufficiency:dependency",
+      "assessment_id": "HA06-R1:C1:prefix:sufficiency",
+      "claim_id": "HA06-R1:C1",
+      "operator": "all_of",
+      "requirements": [
+        {
+          "type": "observation_set",
+          "ids": [
+            "HA06:frame:69",
+            "HA06:frame:70",
+            "HA06:frame:71",
+            "HA06:frame:72",
+            "HA06:frame:73"
+          ],
+          "operator": "joint_reviewed_set"
+        }
+      ]
+    },
+    {
+      "id": "HA06-R1:C2:prefix:sufficiency:dependency",
+      "assessment_id": "HA06-R1:C2:prefix:sufficiency",
+      "claim_id": "HA06-R1:C2",
+      "operator": "all_of",
+      "requirements": [
+        {
+          "type": "observation_set",
+          "ids": [
+            "HA06:frame:73"
+          ],
+          "operator": "joint_reviewed_set"
+        }
+      ]
+    },
+    {
+      "id": "HA06-R1:C3:prefix:sufficiency:dependency",
+      "assessment_id": "HA06-R1:C3:prefix:sufficiency",
+      "claim_id": "HA06-R1:C3",
+      "operator": "all_of",
+      "requirements": [
+        {
+          "type": "observation_set",
+          "ids": [
+            "HA06:frame:73"
+          ],
+          "operator": "joint_reviewed_set"
+        }
+      ]
+    },
+    {
+      "id": "HA06-R1:C4:prefix:sufficiency:dependency",
+      "assessment_id": "HA06-R1:C4:prefix:sufficiency",
+      "claim_id": "HA06-R1:C4",
+      "operator": "all_of",
+      "requirements": [
+        {
+          "type": "observation_set",
+          "ids": [
+            "HA06:frame:69",
+            "HA06:frame:70",
+            "HA06:frame:71",
+            "HA06:frame:72",
+            "HA06:frame:73"
+          ],
+          "operator": "joint_reviewed_set"
+        }
+      ]
+    },
+    {
+      "id": "HA06-R1:C5:prefix:sufficiency:dependency",
+      "assessment_id": "HA06-R1:C5:prefix:sufficiency",
+      "claim_id": "HA06-R1:C5",
+      "operator": "all_of",
+      "requirements": [
+        {
+          "type": "observation_set",
+          "ids": [
+            "HA06:frame:73"
+          ],
+          "operator": "joint_reviewed_set"
+        }
+      ]
+    },
+    {
+      "id": "HA06-R1:C1:reveal:sufficiency:dependency",
+      "assessment_id": "HA06-R1:C1:reveal:sufficiency",
+      "claim_id": "HA06-R1:C1",
+      "operator": "all_of",
+      "requirements": [
+        {
+          "type": "observation_set",
+          "ids": [
+            "HA06:frame:81"
+          ],
+          "operator": "joint_reviewed_set"
+        },
+        {
+          "type": "observation_set",
+          "ids": [
+            "HA06:frame:73",
+            "HA06:frame:74",
+            "HA06:frame:75",
+            "HA06:frame:76",
+            "HA06:frame:77",
+            "HA06:frame:78",
+            "HA06:frame:79",
+            "HA06:frame:80"
+          ],
+          "operator": "review_for_continuity"
+        },
+        {
+          "type": "continuity_review",
+          "id": "HA06-R1:continuity_dependency",
+          "argument": "The same camera is turned and its bottom accessed; the white battery emerges from it without an intervening insertion."
+        },
+        {
+          "type": "historical_reference",
+          "id": "HA06-R1:historical_reference"
+        }
+      ]
+    },
+    {
+      "id": "HA06-R1:C2:reveal:sufficiency:dependency",
+      "assessment_id": "HA06-R1:C2:reveal:sufficiency",
+      "claim_id": "HA06-R1:C2",
+      "operator": "all_of",
+      "requirements": [
+        {
+          "type": "observation_set",
+          "ids": [
+            "HA06:frame:73"
+          ],
+          "operator": "joint_reviewed_set"
+        }
+      ]
+    },
+    {
+      "id": "HA06-R1:C3:reveal:sufficiency:dependency",
+      "assessment_id": "HA06-R1:C3:reveal:sufficiency",
+      "claim_id": "HA06-R1:C3",
+      "operator": "all_of",
+      "requirements": [
+        {
+          "type": "observation_set",
+          "ids": [
+            "HA06:frame:73"
+          ],
+          "operator": "joint_reviewed_set"
+        }
+      ]
+    },
+    {
+      "id": "HA06-R1:C4:reveal:sufficiency:dependency",
+      "assessment_id": "HA06-R1:C4:reveal:sufficiency",
+      "claim_id": "HA06-R1:C4",
+      "operator": "all_of",
+      "requirements": [
+        {
+          "type": "observation_set",
+          "ids": [
+            "HA06:frame:69",
+            "HA06:frame:70",
+            "HA06:frame:71",
+            "HA06:frame:72",
+            "HA06:frame:73",
+            "HA06:frame:74",
+            "HA06:frame:75",
+            "HA06:frame:76",
+            "HA06:frame:77",
+            "HA06:frame:78",
+            "HA06:frame:79",
+            "HA06:frame:80",
+            "HA06:frame:81",
+            "HA06:frame:82",
+            "HA06:frame:83"
+          ],
+          "operator": "joint_reviewed_set"
+        }
+      ]
+    },
+    {
+      "id": "HA06-R1:C5:reveal:sufficiency:dependency",
+      "assessment_id": "HA06-R1:C5:reveal:sufficiency",
+      "claim_id": "HA06-R1:C5",
+      "operator": "all_of",
+      "requirements": [
+        {
+          "type": "observation_set",
+          "ids": [
+            "HA06:frame:83"
+          ],
+          "operator": "joint_reviewed_set"
+        }
+      ]
+    },
+    {
+      "id": "HA06-R1:C1:followup:sufficiency:dependency",
+      "assessment_id": "HA06-R1:C1:followup:sufficiency",
+      "claim_id": "HA06-R1:C1",
+      "operator": "all_of",
+      "requirements": [
+        {
+          "type": "observation_set",
+          "ids": [
+            "HA06:frame:81"
+          ],
+          "operator": "joint_reviewed_set"
+        },
+        {
+          "type": "observation_set",
+          "ids": [
+            "HA06:frame:73",
+            "HA06:frame:74",
+            "HA06:frame:75",
+            "HA06:frame:76",
+            "HA06:frame:77",
+            "HA06:frame:78",
+            "HA06:frame:79",
+            "HA06:frame:80"
+          ],
+          "operator": "review_for_continuity"
+        },
+        {
+          "type": "continuity_review",
+          "id": "HA06-R1:continuity_dependency",
+          "argument": "The same camera is turned and its bottom accessed; the white battery emerges from it without an intervening insertion."
+        },
+        {
+          "type": "historical_reference",
+          "id": "HA06-R1:historical_reference"
+        }
+      ]
+    },
+    {
+      "id": "HA06-R1:C2:followup:sufficiency:dependency",
+      "assessment_id": "HA06-R1:C2:followup:sufficiency",
+      "claim_id": "HA06-R1:C2",
+      "operator": "all_of",
+      "requirements": [
+        {
+          "type": "observation_set",
+          "ids": [
+            "HA06:frame:73"
+          ],
+          "operator": "joint_reviewed_set"
+        }
+      ]
+    },
+    {
+      "id": "HA06-R1:C3:followup:sufficiency:dependency",
+      "assessment_id": "HA06-R1:C3:followup:sufficiency",
+      "claim_id": "HA06-R1:C3",
+      "operator": "all_of",
+      "requirements": [
+        {
+          "type": "observation_set",
+          "ids": [
+            "HA06:frame:73"
+          ],
+          "operator": "joint_reviewed_set"
+        }
+      ]
+    },
+    {
+      "id": "HA06-R1:C4:followup:sufficiency:dependency",
+      "assessment_id": "HA06-R1:C4:followup:sufficiency",
+      "claim_id": "HA06-R1:C4",
+      "operator": "all_of",
+      "requirements": [
+        {
+          "type": "observation_set",
+          "ids": [
+            "HA06:frame:69",
+            "HA06:frame:70",
+            "HA06:frame:71",
+            "HA06:frame:72",
+            "HA06:frame:73",
+            "HA06:frame:74",
+            "HA06:frame:75",
+            "HA06:frame:76",
+            "HA06:frame:77",
+            "HA06:frame:78",
+            "HA06:frame:79",
+            "HA06:frame:80",
+            "HA06:frame:81",
+            "HA06:frame:82",
+            "HA06:frame:83",
+            "HA06:frame:84",
+            "HA06:frame:85",
+            "HA06:frame:86",
+            "HA06:frame:87",
+            "HA06:frame:88",
+            "HA06:frame:89",
+            "HA06:frame:90",
+            "HA06:frame:91",
+            "HA06:frame:92",
+            "HA06:frame:93",
+            "HA06:frame:94",
+            "HA06:frame:95"
+          ],
+          "operator": "joint_reviewed_set"
+        }
+      ]
+    },
+    {
+      "id": "HA06-R1:C5:followup:sufficiency:dependency",
+      "assessment_id": "HA06-R1:C5:followup:sufficiency",
+      "claim_id": "HA06-R1:C5",
+      "operator": "all_of",
+      "requirements": [
+        {
+          "type": "observation_set",
+          "ids": [
+            "HA06:frame:95"
+          ],
+          "operator": "joint_reviewed_set"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "source": "HA06:frame:69",
+      "target": "HA06-R1:C1",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA06-R1:C1:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The lower compartment is not exposed in the prefix. Earlier lens/front-cap actions do not establish the battery colour or its presence in this compartment."
+    },
+    {
+      "source": "HA06:frame:70",
+      "target": "HA06-R1:C1",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA06-R1:C1:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The lower compartment is not exposed in the prefix. Earlier lens/front-cap actions do not establish the battery colour or its presence in this compartment."
+    },
+    {
+      "source": "HA06:frame:71",
+      "target": "HA06-R1:C1",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA06-R1:C1:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The lower compartment is not exposed in the prefix. Earlier lens/front-cap actions do not establish the battery colour or its presence in this compartment."
+    },
+    {
+      "source": "HA06:frame:72",
+      "target": "HA06-R1:C1",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA06-R1:C1:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The lower compartment is not exposed in the prefix. Earlier lens/front-cap actions do not establish the battery colour or its presence in this compartment."
+    },
+    {
+      "source": "HA06:frame:73",
+      "target": "HA06-R1:C1",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA06-R1:C1:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The lower compartment is not exposed in the prefix. Earlier lens/front-cap actions do not establish the battery colour or its presence in this compartment."
+    },
+    {
+      "source": "HA06:frame:73",
+      "target": "HA06-R1:C2",
+      "relation": "supports",
+      "assessment_id": "HA06-R1:C2:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Direct view at the specified reference time."
+    },
+    {
+      "source": "HA06:frame:73",
+      "target": "HA06-R1:C3",
+      "relation": "contradicts",
+      "assessment_id": "HA06-R1:C3:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Direct view at the specified reference time."
+    },
+    {
+      "source": "HA06:frame:69",
+      "target": "HA06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA06-R1:C4:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The selected prefix/reveal/follow-up do not expose a readable memory-card capacity. Later card extraction elsewhere in the recording is excluded from these checkpoints."
+    },
+    {
+      "source": "HA06:frame:70",
+      "target": "HA06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA06-R1:C4:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The selected prefix/reveal/follow-up do not expose a readable memory-card capacity. Later card extraction elsewhere in the recording is excluded from these checkpoints."
+    },
+    {
+      "source": "HA06:frame:71",
+      "target": "HA06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA06-R1:C4:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The selected prefix/reveal/follow-up do not expose a readable memory-card capacity. Later card extraction elsewhere in the recording is excluded from these checkpoints."
+    },
+    {
+      "source": "HA06:frame:72",
+      "target": "HA06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA06-R1:C4:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The selected prefix/reveal/follow-up do not expose a readable memory-card capacity. Later card extraction elsewhere in the recording is excluded from these checkpoints."
+    },
+    {
+      "source": "HA06:frame:73",
+      "target": "HA06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA06-R1:C4:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The selected prefix/reveal/follow-up do not expose a readable memory-card capacity. Later card extraction elsewhere in the recording is excluded from these checkpoints."
+    },
+    {
+      "source": "HA06:frame:73",
+      "target": "HA06-R1:C5",
+      "relation": "contradicts",
+      "assessment_id": "HA06-R1:C5:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Direct view at the specified reference time."
+    },
+    {
+      "source": "HA06:frame:73",
+      "target": "HA06-R1:C1",
+      "relation": "irrelevant",
+      "checkpoint": "prefix",
+      "assessment_id": "HA06-R1:C1:prefix:sufficiency",
+      "assessment_scope": "Only the context fact At 72.970232 s, was an open cardboard box visible on the desk behind the camera?",
+      "context_claim_id": "HA06-R1:C2",
+      "rationale": "The context fact alone cannot resolve the hidden property. The lower compartment is not exposed in the prefix. Earlier lens/front-cap actions do not establish the battery colour or its presence in this compartment."
+    },
+    {
+      "source": "HA06:frame:81",
+      "target": "HA06-R1:C1",
+      "relation": "supports",
+      "assessment_id": "HA06-R1:C1:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The same camera is turned and its bottom accessed; the white battery emerges from it without an intervening insertion."
+    },
+    {
+      "source": "HA06:frame:73",
+      "target": "HA06-R1:C2",
+      "relation": "supports",
+      "assessment_id": "HA06-R1:C2:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Direct view at the specified reference time."
+    },
+    {
+      "source": "HA06:frame:73",
+      "target": "HA06-R1:C3",
+      "relation": "contradicts",
+      "assessment_id": "HA06-R1:C3:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Direct view at the specified reference time."
+    },
+    {
+      "source": "HA06:frame:69",
+      "target": "HA06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA06-R1:C4:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The selected prefix/reveal/follow-up do not expose a readable memory-card capacity. Later card extraction elsewhere in the recording is excluded from these checkpoints."
+    },
+    {
+      "source": "HA06:frame:70",
+      "target": "HA06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA06-R1:C4:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The selected prefix/reveal/follow-up do not expose a readable memory-card capacity. Later card extraction elsewhere in the recording is excluded from these checkpoints."
+    },
+    {
+      "source": "HA06:frame:71",
+      "target": "HA06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA06-R1:C4:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The selected prefix/reveal/follow-up do not expose a readable memory-card capacity. Later card extraction elsewhere in the recording is excluded from these checkpoints."
+    },
+    {
+      "source": "HA06:frame:72",
+      "target": "HA06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA06-R1:C4:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The selected prefix/reveal/follow-up do not expose a readable memory-card capacity. Later card extraction elsewhere in the recording is excluded from these checkpoints."
+    },
+    {
+      "source": "HA06:frame:73",
+      "target": "HA06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA06-R1:C4:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The selected prefix/reveal/follow-up do not expose a readable memory-card capacity. Later card extraction elsewhere in the recording is excluded from these checkpoints."
+    },
+    {
+      "source": "HA06:frame:74",
+      "target": "HA06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA06-R1:C4:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The selected prefix/reveal/follow-up do not expose a readable memory-card capacity. Later card extraction elsewhere in the recording is excluded from these checkpoints."
+    },
+    {
+      "source": "HA06:frame:75",
+      "target": "HA06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA06-R1:C4:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The selected prefix/reveal/follow-up do not expose a readable memory-card capacity. Later card extraction elsewhere in the recording is excluded from these checkpoints."
+    },
+    {
+      "source": "HA06:frame:76",
+      "target": "HA06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA06-R1:C4:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The selected prefix/reveal/follow-up do not expose a readable memory-card capacity. Later card extraction elsewhere in the recording is excluded from these checkpoints."
+    },
+    {
+      "source": "HA06:frame:77",
+      "target": "HA06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA06-R1:C4:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The selected prefix/reveal/follow-up do not expose a readable memory-card capacity. Later card extraction elsewhere in the recording is excluded from these checkpoints."
+    },
+    {
+      "source": "HA06:frame:78",
+      "target": "HA06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA06-R1:C4:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The selected prefix/reveal/follow-up do not expose a readable memory-card capacity. Later card extraction elsewhere in the recording is excluded from these checkpoints."
+    },
+    {
+      "source": "HA06:frame:79",
+      "target": "HA06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA06-R1:C4:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The selected prefix/reveal/follow-up do not expose a readable memory-card capacity. Later card extraction elsewhere in the recording is excluded from these checkpoints."
+    },
+    {
+      "source": "HA06:frame:80",
+      "target": "HA06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA06-R1:C4:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The selected prefix/reveal/follow-up do not expose a readable memory-card capacity. Later card extraction elsewhere in the recording is excluded from these checkpoints."
+    },
+    {
+      "source": "HA06:frame:81",
+      "target": "HA06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA06-R1:C4:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The selected prefix/reveal/follow-up do not expose a readable memory-card capacity. Later card extraction elsewhere in the recording is excluded from these checkpoints."
+    },
+    {
+      "source": "HA06:frame:82",
+      "target": "HA06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA06-R1:C4:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The selected prefix/reveal/follow-up do not expose a readable memory-card capacity. Later card extraction elsewhere in the recording is excluded from these checkpoints."
+    },
+    {
+      "source": "HA06:frame:83",
+      "target": "HA06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA06-R1:C4:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The selected prefix/reveal/follow-up do not expose a readable memory-card capacity. Later card extraction elsewhere in the recording is excluded from these checkpoints."
+    },
+    {
+      "source": "HA06:frame:83",
+      "target": "HA06-R1:C5",
+      "relation": "supports",
+      "assessment_id": "HA06-R1:C5:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Direct view at the specified reference time."
+    },
+    {
+      "source": "HA06:frame:73",
+      "target": "HA06-R1:C1",
+      "relation": "irrelevant",
+      "checkpoint": "reveal",
+      "assessment_id": "HA06-R1:C1:reveal:sufficiency",
+      "assessment_scope": "Only the context fact At 72.970232 s, was an open cardboard box visible on the desk behind the camera?",
+      "context_claim_id": "HA06-R1:C2",
+      "rationale": "The context fact alone cannot resolve the hidden property. The lower compartment is not exposed in the prefix. Earlier lens/front-cap actions do not establish the battery colour or its presence in this compartment."
+    },
+    {
+      "source": "HA06:frame:81",
+      "target": "HA06-R1:C1",
+      "relation": "supports",
+      "assessment_id": "HA06-R1:C1:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The same camera is turned and its bottom accessed; the white battery emerges from it without an intervening insertion."
+    },
+    {
+      "source": "HA06:frame:73",
+      "target": "HA06-R1:C2",
+      "relation": "supports",
+      "assessment_id": "HA06-R1:C2:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Direct view at the specified reference time."
+    },
+    {
+      "source": "HA06:frame:73",
+      "target": "HA06-R1:C3",
+      "relation": "contradicts",
+      "assessment_id": "HA06-R1:C3:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Direct view at the specified reference time."
+    },
+    {
+      "source": "HA06:frame:69",
+      "target": "HA06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA06-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The selected prefix/reveal/follow-up do not expose a readable memory-card capacity. Later card extraction elsewhere in the recording is excluded from these checkpoints."
+    },
+    {
+      "source": "HA06:frame:70",
+      "target": "HA06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA06-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The selected prefix/reveal/follow-up do not expose a readable memory-card capacity. Later card extraction elsewhere in the recording is excluded from these checkpoints."
+    },
+    {
+      "source": "HA06:frame:71",
+      "target": "HA06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA06-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The selected prefix/reveal/follow-up do not expose a readable memory-card capacity. Later card extraction elsewhere in the recording is excluded from these checkpoints."
+    },
+    {
+      "source": "HA06:frame:72",
+      "target": "HA06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA06-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The selected prefix/reveal/follow-up do not expose a readable memory-card capacity. Later card extraction elsewhere in the recording is excluded from these checkpoints."
+    },
+    {
+      "source": "HA06:frame:73",
+      "target": "HA06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA06-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The selected prefix/reveal/follow-up do not expose a readable memory-card capacity. Later card extraction elsewhere in the recording is excluded from these checkpoints."
+    },
+    {
+      "source": "HA06:frame:74",
+      "target": "HA06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA06-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The selected prefix/reveal/follow-up do not expose a readable memory-card capacity. Later card extraction elsewhere in the recording is excluded from these checkpoints."
+    },
+    {
+      "source": "HA06:frame:75",
+      "target": "HA06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA06-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The selected prefix/reveal/follow-up do not expose a readable memory-card capacity. Later card extraction elsewhere in the recording is excluded from these checkpoints."
+    },
+    {
+      "source": "HA06:frame:76",
+      "target": "HA06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA06-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The selected prefix/reveal/follow-up do not expose a readable memory-card capacity. Later card extraction elsewhere in the recording is excluded from these checkpoints."
+    },
+    {
+      "source": "HA06:frame:77",
+      "target": "HA06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA06-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The selected prefix/reveal/follow-up do not expose a readable memory-card capacity. Later card extraction elsewhere in the recording is excluded from these checkpoints."
+    },
+    {
+      "source": "HA06:frame:78",
+      "target": "HA06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA06-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The selected prefix/reveal/follow-up do not expose a readable memory-card capacity. Later card extraction elsewhere in the recording is excluded from these checkpoints."
+    },
+    {
+      "source": "HA06:frame:79",
+      "target": "HA06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA06-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The selected prefix/reveal/follow-up do not expose a readable memory-card capacity. Later card extraction elsewhere in the recording is excluded from these checkpoints."
+    },
+    {
+      "source": "HA06:frame:80",
+      "target": "HA06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA06-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The selected prefix/reveal/follow-up do not expose a readable memory-card capacity. Later card extraction elsewhere in the recording is excluded from these checkpoints."
+    },
+    {
+      "source": "HA06:frame:81",
+      "target": "HA06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA06-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The selected prefix/reveal/follow-up do not expose a readable memory-card capacity. Later card extraction elsewhere in the recording is excluded from these checkpoints."
+    },
+    {
+      "source": "HA06:frame:82",
+      "target": "HA06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA06-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The selected prefix/reveal/follow-up do not expose a readable memory-card capacity. Later card extraction elsewhere in the recording is excluded from these checkpoints."
+    },
+    {
+      "source": "HA06:frame:83",
+      "target": "HA06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA06-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The selected prefix/reveal/follow-up do not expose a readable memory-card capacity. Later card extraction elsewhere in the recording is excluded from these checkpoints."
+    },
+    {
+      "source": "HA06:frame:84",
+      "target": "HA06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA06-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The selected prefix/reveal/follow-up do not expose a readable memory-card capacity. Later card extraction elsewhere in the recording is excluded from these checkpoints."
+    },
+    {
+      "source": "HA06:frame:85",
+      "target": "HA06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA06-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The selected prefix/reveal/follow-up do not expose a readable memory-card capacity. Later card extraction elsewhere in the recording is excluded from these checkpoints."
+    },
+    {
+      "source": "HA06:frame:86",
+      "target": "HA06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA06-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The selected prefix/reveal/follow-up do not expose a readable memory-card capacity. Later card extraction elsewhere in the recording is excluded from these checkpoints."
+    },
+    {
+      "source": "HA06:frame:87",
+      "target": "HA06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA06-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The selected prefix/reveal/follow-up do not expose a readable memory-card capacity. Later card extraction elsewhere in the recording is excluded from these checkpoints."
+    },
+    {
+      "source": "HA06:frame:88",
+      "target": "HA06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA06-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The selected prefix/reveal/follow-up do not expose a readable memory-card capacity. Later card extraction elsewhere in the recording is excluded from these checkpoints."
+    },
+    {
+      "source": "HA06:frame:89",
+      "target": "HA06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA06-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The selected prefix/reveal/follow-up do not expose a readable memory-card capacity. Later card extraction elsewhere in the recording is excluded from these checkpoints."
+    },
+    {
+      "source": "HA06:frame:90",
+      "target": "HA06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA06-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The selected prefix/reveal/follow-up do not expose a readable memory-card capacity. Later card extraction elsewhere in the recording is excluded from these checkpoints."
+    },
+    {
+      "source": "HA06:frame:91",
+      "target": "HA06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA06-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The selected prefix/reveal/follow-up do not expose a readable memory-card capacity. Later card extraction elsewhere in the recording is excluded from these checkpoints."
+    },
+    {
+      "source": "HA06:frame:92",
+      "target": "HA06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA06-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The selected prefix/reveal/follow-up do not expose a readable memory-card capacity. Later card extraction elsewhere in the recording is excluded from these checkpoints."
+    },
+    {
+      "source": "HA06:frame:93",
+      "target": "HA06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA06-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The selected prefix/reveal/follow-up do not expose a readable memory-card capacity. Later card extraction elsewhere in the recording is excluded from these checkpoints."
+    },
+    {
+      "source": "HA06:frame:94",
+      "target": "HA06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA06-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The selected prefix/reveal/follow-up do not expose a readable memory-card capacity. Later card extraction elsewhere in the recording is excluded from these checkpoints."
+    },
+    {
+      "source": "HA06:frame:95",
+      "target": "HA06-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA06-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The selected prefix/reveal/follow-up do not expose a readable memory-card capacity. Later card extraction elsewhere in the recording is excluded from these checkpoints."
+    },
+    {
+      "source": "HA06:frame:95",
+      "target": "HA06-R1:C5",
+      "relation": "contradicts",
+      "assessment_id": "HA06-R1:C5:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Direct view at the specified reference time."
+    },
+    {
+      "source": "HA06:frame:73",
+      "target": "HA06-R1:C1",
+      "relation": "irrelevant",
+      "checkpoint": "followup",
+      "assessment_id": "HA06-R1:C1:followup:sufficiency",
+      "assessment_scope": "Only the context fact At 72.970232 s, was an open cardboard box visible on the desk behind the camera?",
+      "context_claim_id": "HA06-R1:C2",
+      "rationale": "The context fact alone cannot resolve the hidden property. The lower compartment is not exposed in the prefix. Earlier lens/front-cap actions do not establish the battery colour or its presence in this compartment."
+    }
+  ],
+  "default_unlinked_relation": "unassessed",
+  "contradiction_scope": "same literal proposition at same historical reference; a changed current state is not contradictory evidence"
+}

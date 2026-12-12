@@ -1195,5 +1195,686 @@
   "independent_review_requirements": [
     "blinded_prefix_judgment",
     "separate_continuity_and_label_adjudication"
-  ]
+  ],
+  "annotation_layers": {
+    "sufficiency_assessments": [
+      {
+        "id": "HA03-R1:C1:prefix:sufficiency",
+        "claim_id": "HA03-R1:C1",
+        "checkpoint": "prefix",
+        "query_time": 76.976824,
+        "sufficiency": "insufficient",
+        "justification": "The rimmed face is shown; the opposite marked face has not been exposed in the reviewed 1 Hz prefix.",
+        "answer_proposal": "UNKNOWN",
+        "evidence_snapshot_ids": [
+          "HA03:frame:74",
+          "HA03:frame:75",
+          "HA03:frame:76",
+          "HA03:frame:77"
+        ],
+        "basis": {
+          "kind": "reviewed_coverage_no_settling_observation",
+          "snapshot_ids": [
+            "HA03:frame:74",
+            "HA03:frame:75",
+            "HA03:frame:76",
+            "HA03:frame:77"
+          ],
+          "reason": "The rimmed face is shown; the opposite marked face has not been exposed in the reviewed 1 Hz prefix."
+        },
+        "ambiguous_alternatives": [],
+        "conflicting_evidence_sets": [],
+        "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+        "review_status": "derived_screened_not_independent"
+      },
+      {
+        "id": "HA03-R1:C2:prefix:sufficiency",
+        "claim_id": "HA03-R1:C2",
+        "checkpoint": "prefix",
+        "query_time": 76.976824,
+        "sufficiency": "sufficient",
+        "justification": "Direct view at the specified reference time.",
+        "answer_proposal": "YES",
+        "evidence_snapshot_ids": [
+          "HA03:frame:77"
+        ],
+        "basis": {
+          "kind": "direct_fixed_time_observation",
+          "snapshot_ids": [
+            "HA03:frame:77"
+          ]
+        },
+        "ambiguous_alternatives": [],
+        "conflicting_evidence_sets": [],
+        "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+        "review_status": "derived_screened_not_independent"
+      },
+      {
+        "id": "HA03-R1:C3:prefix:sufficiency",
+        "claim_id": "HA03-R1:C3",
+        "checkpoint": "prefix",
+        "query_time": 76.976824,
+        "sufficiency": "sufficient",
+        "justification": "Direct view at the specified reference time.",
+        "answer_proposal": "NO",
+        "evidence_snapshot_ids": [
+          "HA03:frame:77"
+        ],
+        "basis": {
+          "kind": "direct_fixed_time_observation",
+          "snapshot_ids": [
+            "HA03:frame:77"
+          ]
+        },
+        "ambiguous_alternatives": [],
+        "conflicting_evidence_sets": [],
+        "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+        "review_status": "derived_screened_not_independent"
+      },
+      {
+        "id": "HA03-R1:C4:prefix:sufficiency",
+        "claim_id": "HA03-R1:C4",
+        "checkpoint": "prefix",
+        "query_time": 76.976824,
+        "sufficiency": "insufficient",
+        "justification": "Visible tightening actions do not verify the mechanical security of every fastener.",
+        "answer_proposal": "UNKNOWN",
+        "evidence_snapshot_ids": [
+          "HA03:frame:74",
+          "HA03:frame:75",
+          "HA03:frame:76",
+          "HA03:frame:77"
+        ],
+        "basis": {
+          "kind": "reviewed_coverage_no_settling_observation",
+          "snapshot_ids": [
+            "HA03:frame:74",
+            "HA03:frame:75",
+            "HA03:frame:76",
+            "HA03:frame:77"
+          ],
+          "reason": "Visible tightening actions do not verify the mechanical security of every fastener."
+        },
+        "ambiguous_alternatives": [],
+        "conflicting_evidence_sets": [],
+        "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+        "review_status": "derived_screened_not_independent"
+      },
+      {
+        "id": "HA03-R1:C5:prefix:sufficiency",
+        "claim_id": "HA03-R1:C5",
+        "checkpoint": "prefix",
+        "query_time": 76.976824,
+        "sufficiency": "sufficient",
+        "justification": "Direct view at the specified reference time.",
+        "answer_proposal": "NO",
+        "evidence_snapshot_ids": [
+          "HA03:frame:77"
+        ],
+        "basis": {
+          "kind": "direct_latest_sample",
+          "snapshot_ids": [
+            "HA03:frame:77"
+          ],
+          "reason": "Visible condition at this sampled capture time."
+        },
+        "ambiguous_alternatives": [],
+        "conflicting_evidence_sets": [],
+        "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+        "review_status": "derived_screened_not_independent"
+      },
+      {
+        "id": "HA03-R1:C1:reveal:sufficiency",
+        "claim_id": "HA03-R1:C1",
+        "checkpoint": "reveal",
+        "query_time": 79.982427,
+        "sufficiency": "sufficient",
+        "justification": "The rigid round panel is followed through a turn. Markings are on its opposite face; no writing or object replacement is seen in the dense transition.",
+        "answer_proposal": "YES",
+        "evidence_snapshot_ids": [
+          "HA03:frame:79"
+        ],
+        "basis": {
+          "kind": "later_observation_plus_continuity",
+          "snapshot_ids": [
+            "HA03:frame:79"
+          ],
+          "continuity": "The rigid round panel is followed through a turn. Markings are on its opposite face; no writing or object replacement is seen in the dense transition.",
+          "review_media_case_id": "HA03-R1"
+        },
+        "ambiguous_alternatives": [],
+        "conflicting_evidence_sets": [],
+        "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+        "review_status": "derived_screened_not_independent"
+      },
+      {
+        "id": "HA03-R1:C2:reveal:sufficiency",
+        "claim_id": "HA03-R1:C2",
+        "checkpoint": "reveal",
+        "query_time": 79.982427,
+        "sufficiency": "sufficient",
+        "justification": "Direct view at the specified reference time.",
+        "answer_proposal": "YES",
+        "evidence_snapshot_ids": [
+          "HA03:frame:77"
+        ],
+        "basis": {
+          "kind": "direct_fixed_time_observation",
+          "snapshot_ids": [
+            "HA03:frame:77"
+          ]
+        },
+        "ambiguous_alternatives": [],
+        "conflicting_evidence_sets": [],
+        "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+        "review_status": "derived_screened_not_independent"
+      },
+      {
+        "id": "HA03-R1:C3:reveal:sufficiency",
+        "claim_id": "HA03-R1:C3",
+        "checkpoint": "reveal",
+        "query_time": 79.982427,
+        "sufficiency": "sufficient",
+        "justification": "Direct view at the specified reference time.",
+        "answer_proposal": "NO",
+        "evidence_snapshot_ids": [
+          "HA03:frame:77"
+        ],
+        "basis": {
+          "kind": "direct_fixed_time_observation",
+          "snapshot_ids": [
+            "HA03:frame:77"
+          ]
+        },
+        "ambiguous_alternatives": [],
+        "conflicting_evidence_sets": [],
+        "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+        "review_status": "derived_screened_not_independent"
+      },
+      {
+        "id": "HA03-R1:C4:reveal:sufficiency",
+        "claim_id": "HA03-R1:C4",
+        "checkpoint": "reveal",
+        "query_time": 79.982427,
+        "sufficiency": "insufficient",
+        "justification": "Visible tightening actions do not verify the mechanical security of every fastener.",
+        "answer_proposal": "UNKNOWN",
+        "evidence_snapshot_ids": [
+          "HA03:frame:74",
+          "HA03:frame:75",
+          "HA03:frame:76",
+          "HA03:frame:77",
+          "HA03:frame:78",
+          "HA03:frame:79",
+          "HA03:frame:80"
+        ],
+        "basis": {
+          "kind": "reviewed_coverage_no_settling_observation",
+          "snapshot_ids": [
+            "HA03:frame:74",
+            "HA03:frame:75",
+            "HA03:frame:76",
+            "HA03:frame:77",
+            "HA03:frame:78",
+            "HA03:frame:79",
+            "HA03:frame:80"
+          ],
+          "reason": "Visible tightening actions do not verify the mechanical security of every fastener."
+        },
+        "ambiguous_alternatives": [],
+        "conflicting_evidence_sets": [],
+        "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+        "review_status": "derived_screened_not_independent"
+      },
+      {
+        "id": "HA03-R1:C5:reveal:sufficiency",
+        "claim_id": "HA03-R1:C5",
+        "checkpoint": "reveal",
+        "query_time": 79.982427,
+        "sufficiency": "sufficient",
+        "justification": "Direct view at the specified reference time.",
+        "answer_proposal": "YES",
+        "evidence_snapshot_ids": [
+          "HA03:frame:80"
+        ],
+        "basis": {
+          "kind": "direct_latest_sample",
+          "snapshot_ids": [
+            "HA03:frame:80"
+          ],
+          "reason": "Visible condition at this sampled capture time."
+        },
+        "ambiguous_alternatives": [],
+        "conflicting_evidence_sets": [],
+        "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+        "review_status": "derived_screened_not_independent"
+      },
+      {
+        "id": "HA03-R1:C1:followup:sufficiency",
+        "claim_id": "HA03-R1:C1",
+        "checkpoint": "followup",
+        "query_time": 84.991765,
+        "sufficiency": "sufficient",
+        "justification": "The rigid round panel is followed through a turn. Markings are on its opposite face; no writing or object replacement is seen in the dense transition.",
+        "answer_proposal": "YES",
+        "evidence_snapshot_ids": [
+          "HA03:frame:79"
+        ],
+        "basis": {
+          "kind": "later_observation_plus_continuity",
+          "snapshot_ids": [
+            "HA03:frame:79"
+          ],
+          "continuity": "The rigid round panel is followed through a turn. Markings are on its opposite face; no writing or object replacement is seen in the dense transition.",
+          "review_media_case_id": "HA03-R1"
+        },
+        "ambiguous_alternatives": [],
+        "conflicting_evidence_sets": [],
+        "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+        "review_status": "derived_screened_not_independent"
+      },
+      {
+        "id": "HA03-R1:C2:followup:sufficiency",
+        "claim_id": "HA03-R1:C2",
+        "checkpoint": "followup",
+        "query_time": 84.991765,
+        "sufficiency": "sufficient",
+        "justification": "Direct view at the specified reference time.",
+        "answer_proposal": "YES",
+        "evidence_snapshot_ids": [
+          "HA03:frame:77"
+        ],
+        "basis": {
+          "kind": "direct_fixed_time_observation",
+          "snapshot_ids": [
+            "HA03:frame:77"
+          ]
+        },
+        "ambiguous_alternatives": [],
+        "conflicting_evidence_sets": [],
+        "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+        "review_status": "derived_screened_not_independent"
+      },
+      {
+        "id": "HA03-R1:C3:followup:sufficiency",
+        "claim_id": "HA03-R1:C3",
+        "checkpoint": "followup",
+        "query_time": 84.991765,
+        "sufficiency": "sufficient",
+        "justification": "Direct view at the specified reference time.",
+        "answer_proposal": "NO",
+        "evidence_snapshot_ids": [
+          "HA03:frame:77"
+        ],
+        "basis": {
+          "kind": "direct_fixed_time_observation",
+          "snapshot_ids": [
+            "HA03:frame:77"
+          ]
+        },
+        "ambiguous_alternatives": [],
+        "conflicting_evidence_sets": [],
+        "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+        "review_status": "derived_screened_not_independent"
+      },
+      {
+        "id": "HA03-R1:C4:followup:sufficiency",
+        "claim_id": "HA03-R1:C4",
+        "checkpoint": "followup",
+        "query_time": 84.991765,
+        "sufficiency": "insufficient",
+        "justification": "Visible tightening actions do not verify the mechanical security of every fastener.",
+        "answer_proposal": "UNKNOWN",
+        "evidence_snapshot_ids": [
+          "HA03:frame:74",
+          "HA03:frame:75",
+          "HA03:frame:76",
+          "HA03:frame:77",
+          "HA03:frame:78",
+          "HA03:frame:79",
+          "HA03:frame:80",
+          "HA03:frame:81",
+          "HA03:frame:82",
+          "HA03:frame:83",
+          "HA03:frame:84",
+          "HA03:frame:85"
+        ],
+        "basis": {
+          "kind": "reviewed_coverage_no_settling_observation",
+          "snapshot_ids": [
+            "HA03:frame:74",
+            "HA03:frame:75",
+            "HA03:frame:76",
+            "HA03:frame:77",
+            "HA03:frame:78",
+            "HA03:frame:79",
+            "HA03:frame:80",
+            "HA03:frame:81",
+            "HA03:frame:82",
+            "HA03:frame:83",
+            "HA03:frame:84",
+            "HA03:frame:85"
+          ],
+          "reason": "Visible tightening actions do not verify the mechanical security of every fastener."
+        },
+        "ambiguous_alternatives": [],
+        "conflicting_evidence_sets": [],
+        "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+        "review_status": "derived_screened_not_independent"
+      },
+      {
+        "id": "HA03-R1:C5:followup:sufficiency",
+        "claim_id": "HA03-R1:C5",
+        "checkpoint": "followup",
+        "query_time": 84.991765,
+        "sufficiency": "sufficient",
+        "justification": "Direct view at the specified reference time.",
+        "answer_proposal": "NO",
+        "evidence_snapshot_ids": [
+          "HA03:frame:85"
+        ],
+        "basis": {
+          "kind": "direct_latest_sample",
+          "snapshot_ids": [
+            "HA03:frame:85"
+          ],
+          "reason": "Visible condition at this sampled capture time."
+        },
+        "ambiguous_alternatives": [],
+        "conflicting_evidence_sets": [],
+        "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+        "review_status": "derived_screened_not_independent"
+      }
+    ],
+    "dependency_assessments": [
+      {
+        "id": "HA03-R1:C1:prefix:sufficiency:dependency",
+        "assessment_id": "HA03-R1:C1:prefix:sufficiency",
+        "claim_id": "HA03-R1:C1",
+        "operator": "all_of",
+        "requirements": [
+          {
+            "type": "observation_set",
+            "ids": [
+              "HA03:frame:74",
+              "HA03:frame:75",
+              "HA03:frame:76",
+              "HA03:frame:77"
+            ],
+            "operator": "joint_reviewed_set"
+          }
+        ]
+      },
+      {
+        "id": "HA03-R1:C2:prefix:sufficiency:dependency",
+        "assessment_id": "HA03-R1:C2:prefix:sufficiency",
+        "claim_id": "HA03-R1:C2",
+        "operator": "all_of",
+        "requirements": [
+          {
+            "type": "observation_set",
+            "ids": [
+              "HA03:frame:77"
+            ],
+            "operator": "joint_reviewed_set"
+          }
+        ]
+      },
+      {
+        "id": "HA03-R1:C3:prefix:sufficiency:dependency",
+        "assessment_id": "HA03-R1:C3:prefix:sufficiency",
+        "claim_id": "HA03-R1:C3",
+        "operator": "all_of",
+        "requirements": [
+          {
+            "type": "observation_set",
+            "ids": [
+              "HA03:frame:77"
+            ],
+            "operator": "joint_reviewed_set"
+          }
+        ]
+      },
+      {
+        "id": "HA03-R1:C4:prefix:sufficiency:dependency",
+        "assessment_id": "HA03-R1:C4:prefix:sufficiency",
+        "claim_id": "HA03-R1:C4",
+        "operator": "all_of",
+        "requirements": [
+          {
+            "type": "observation_set",
+            "ids": [
+              "HA03:frame:74",
+              "HA03:frame:75",
+              "HA03:frame:76",
+              "HA03:frame:77"
+            ],
+            "operator": "joint_reviewed_set"
+          }
+        ]
+      },
+      {
+        "id": "HA03-R1:C5:prefix:sufficiency:dependency",
+        "assessment_id": "HA03-R1:C5:prefix:sufficiency",
+        "claim_id": "HA03-R1:C5",
+        "operator": "all_of",
+        "requirements": [
+          {
+            "type": "observation_set",
+            "ids": [
+              "HA03:frame:77"
+            ],
+            "operator": "joint_reviewed_set"
+          }
+        ]
+      },
+      {
+        "id": "HA03-R1:C1:reveal:sufficiency:dependency",
+        "assessment_id": "HA03-R1:C1:reveal:sufficiency",
+        "claim_id": "HA03-R1:C1",
+        "operator": "all_of",
+        "requirements": [
+          {
+            "type": "observation_set",
+            "ids": [
+              "HA03:frame:79"
+            ],
+            "operator": "joint_reviewed_set"
+          },
+          {
+            "type": "observation_set",
+            "ids": [
+              "HA03:frame:77",
+              "HA03:frame:78"
+            ],
+            "operator": "review_for_continuity"
+          },
+          {
+            "type": "continuity_review",
+            "id": "HA03-R1:continuity_dependency",
+            "argument": "The rigid round panel is followed through a turn. Markings are on its opposite face; no writing or object replacement is seen in the dense transition."
+          },
+          {
+            "type": "historical_reference",
+            "id": "HA03-R1:historical_reference"
+          }
+        ]
+      },
+      {
+        "id": "HA03-R1:C2:reveal:sufficiency:dependency",
+        "assessment_id": "HA03-R1:C2:reveal:sufficiency",
+        "claim_id": "HA03-R1:C2",
+        "operator": "all_of",
+        "requirements": [
+          {
+            "type": "observation_set",
+            "ids": [
+              "HA03:frame:77"
+            ],
+            "operator": "joint_reviewed_set"
+          }
+        ]
+      },
+      {
+        "id": "HA03-R1:C3:reveal:sufficiency:dependency",
+        "assessment_id": "HA03-R1:C3:reveal:sufficiency",
+        "claim_id": "HA03-R1:C3",
+        "operator": "all_of",
+        "requirements": [
+          {
+            "type": "observation_set",
+            "ids": [
+              "HA03:frame:77"
+            ],
+            "operator": "joint_reviewed_set"
+          }
+        ]
+      },
+      {
+        "id": "HA03-R1:C4:reveal:sufficiency:dependency",
+        "assessment_id": "HA03-R1:C4:reveal:sufficiency",
+        "claim_id": "HA03-R1:C4",
+        "operator": "all_of",
+        "requirements": [
+          {
+            "type": "observation_set",
+            "ids": [
+              "HA03:frame:74",
+              "HA03:frame:75",
+              "HA03:frame:76",
+              "HA03:frame:77",
+              "HA03:frame:78",
+              "HA03:frame:79",
+              "HA03:frame:80"
+            ],
+            "operator": "joint_reviewed_set"
+          }
+        ]
+      },
+      {
+        "id": "HA03-R1:C5:reveal:sufficiency:dependency",
+        "assessment_id": "HA03-R1:C5:reveal:sufficiency",
+        "claim_id": "HA03-R1:C5",
+        "operator": "all_of",
+        "requirements": [
+          {
+            "type": "observation_set",
+            "ids": [
+              "HA03:frame:80"
+            ],
+            "operator": "joint_reviewed_set"
+          }
+        ]
+      },
+      {
+        "id": "HA03-R1:C1:followup:sufficiency:dependency",
+        "assessment_id": "HA03-R1:C1:followup:sufficiency",
+        "claim_id": "HA03-R1:C1",
+        "operator": "all_of",
+        "requirements": [
+          {
+            "type": "observation_set",
+            "ids": [
+              "HA03:frame:79"
+            ],
+            "operator": "joint_reviewed_set"
+          },
+          {
+            "type": "observation_set",
+            "ids": [
+              "HA03:frame:77",
+              "HA03:frame:78"
+            ],
+            "operator": "review_for_continuity"
+          },
+          {
+            "type": "continuity_review",
+            "id": "HA03-R1:continuity_dependency",
+            "argument": "The rigid round panel is followed through a turn. Markings are on its opposite face; no writing or object replacement is seen in the dense transition."
+          },
+          {
+            "type": "historical_reference",
+            "id": "HA03-R1:historical_reference"
+          }
+        ]
+      },
+      {
+        "id": "HA03-R1:C2:followup:sufficiency:dependency",
+        "assessment_id": "HA03-R1:C2:followup:sufficiency",
+        "claim_id": "HA03-R1:C2",
+        "operator": "all_of",
+        "requirements": [
+          {
+            "type": "observation_set",
+            "ids": [
+              "HA03:frame:77"
+            ],
+            "operator": "joint_reviewed_set"
+          }
+        ]
+      },
+      {
+        "id": "HA03-R1:C3:followup:sufficiency:dependency",
+        "assessment_id": "HA03-R1:C3:followup:sufficiency",
+        "claim_id": "HA03-R1:C3",
+        "operator": "all_of",
+        "requirements": [
+          {
+            "type": "observation_set",
+            "ids": [
+              "HA03:frame:77"
+            ],
+            "operator": "joint_reviewed_set"
+          }
+        ]
+      },
+      {
+        "id": "HA03-R1:C4:followup:sufficiency:dependency",
+        "assessment_id": "HA03-R1:C4:followup:sufficiency",
+        "claim_id": "HA03-R1:C4",
+        "operator": "all_of",
+        "requirements": [
+          {
+            "type": "observation_set",
+            "ids": [
+              "HA03:frame:74",
+              "HA03:frame:75",
+              "HA03:frame:76",
+              "HA03:frame:77",
+              "HA03:frame:78",
+              "HA03:frame:79",
+              "HA03:frame:80",
+              "HA03:frame:81",
+              "HA03:frame:82",
+              "HA03:frame:83",
+              "HA03:frame:84",
+              "HA03:frame:85"
+            ],
+            "operator": "joint_reviewed_set"
+          }
+        ]
+      },
+      {
+        "id": "HA03-R1:C5:followup:sufficiency:dependency",
+        "assessment_id": "HA03-R1:C5:followup:sufficiency",
+        "claim_id": "HA03-R1:C5",
+        "operator": "all_of",
+        "requirements": [
+          {
+            "type": "observation_set",
+            "ids": [
+              "HA03:frame:85"
+            ],
+            "operator": "joint_reviewed_set"
+          }
+        ]
+      }
+    ],
+    "physical_transitions_path": "videos/HA03/state_transitions.json",
+    "action_outcomes_path": "videos/HA03/action_outcomes.json",
+    "model_error_recovery": {
+      "status": "requires_actual_responses",
+      "protocol": "claim-level causal streaming traces; no model errors inferred from video labels"
+    }
+  }
 }
