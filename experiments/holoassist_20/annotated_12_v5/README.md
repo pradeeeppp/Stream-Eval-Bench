@@ -15,7 +15,7 @@ answers, prefix judgments and evidence arguments. [summary.json](summary.json)
 contains the machine-readable counts and status.
 
 **Ready for a screened pilot. Independent benchmark admission remains pending.**
-No new Qwen inference was run while preparing this package. The image processor
+See the [partial Qwen diagnostic evaluation](qwen3b_results/README.md). The image processor
 was checked without loading model weights.
 
 ## Evidence sufficiency, transitions, dependencies and outcomes
@@ -36,8 +36,7 @@ recovery. Model mistakes are never inferred solely from oracle video labels.
 Optional A/B/C/E tasks and private labels are saved in
 `annotation_layer_inputs.json` and `annotation_layer_expected.json`. These are
 atomic diagnostic probes, separate from the 91-request baseline. The scorer
-accepts external predictions; no model execution adapter is supplied for these
-new probes. A uses frozen 448×252 baseline frames; B/C/E use the referenced
+accepts external predictions and outputs from run_probes.py. A uses frozen 448×252 baseline frames; B/C/E use the referenced
 640×360 source samples. Layer C receives causal continuity context. No failed,
 partial, ambiguous or conflicting examples were fabricated to balance labels.
 
