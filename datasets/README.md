@@ -9,6 +9,9 @@ development episodes and their draft tasks. Independent adjudication is
 pending. Existing HoloAssist diagnostic data remain in their original
 experiment directories.
 
+[Stream-QA v1](stream_qa_v1/README.md) combines both sources (29 videos) into
+one set of reactive tasks and proactive Q&A, with a scorer.
+
 For future collection, store candidate records in a source/version-specific
 directory, retain rejected/deferred records and never mix unreviewed candidates
 with scored test labels. Keep original recording identifiers for split grouping.

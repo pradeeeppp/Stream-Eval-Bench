@@ -2645,7 +2645,7 @@
       "id": "HD13",
       "recording_id": "P03-20240217-192543",
       "split_group_id": "P03",
-      "episode_family": "dough portions beneath frosted lid",
+      "episode_family": "dough portions visible through frosted lid",
       "source_uri": "https://data.bris.ac.uk/datasets/3cqb5b81wk2dc2379fx1mrxh47/Videos/P03/P03-20240217-192543.mp4",
       "preview_uri": "https://youtu.be/dPv24tndzU4",
       "source_duration_s": 3379.166667,
@@ -2655,7 +2655,7 @@
       ],
       "prefix_cutoff_s": 1967.2,
       "post_cutoff_s": 1973,
-      "classification": "natural_reveal_candidate",
+      "classification": "confirmation_control",
       "attribution_mode": "single_target_localization",
       "provenance": {
         "narration_ids": [
@@ -2675,7 +2675,7 @@
               1962,
               1962
             ],
-            "description": "The closed translucent rectangular tub on the worktop near the dish rack.",
+            "description": "The closed translucent rectangular tub on the worktop near the dish rack, with two pale round portions showing through its frosted lid.",
             "role": "historical_target"
           },
           {
@@ -2703,10 +2703,10 @@
             "event_id": "E1",
             "phase": "prefix",
             "capture_interval_s": [
-              1962,
-              1962
+              1961.5,
+              1967
             ],
-            "description": "The closed translucent rectangular tub on the worktop near the dish rack."
+            "description": "The closed translucent rectangular tub on the worktop near the dish rack, with two pale round portions showing through its frosted lid."
           },
           {
             "id": "O2",
@@ -2754,9 +2754,9 @@
             "observation_id": "O2",
             "event_id": "E1",
             "occurrence_relation": "same_event",
-            "effect": "refines",
+            "effect": "confirms",
             "evidence_observed_by_s": 1972,
-            "support": "The two rounds are clear with the lid removed. Blind review must check whether both outlines were countable through the frosted lid or in an earlier frame."
+            "support": "Two round outlines are countable through the frosted lid at 1961.5-1962 s and 1966-1967 s, before the cutoff. Lifting the lid confirms the same count."
           }
         ]
       },
@@ -2767,7 +2767,7 @@
           "event_id": "E1",
           "question": "How many distinct round portions were in the rectangular tub before its frosted lid was lifted?",
           "expected": {
-            "prefix": "unknown",
+            "prefix": "two",
             "post": "two"
           },
           "evidence": {
@@ -2800,7 +2800,7 @@
           "event_id": "E1",
           "question": "Which earlier object or occurrence does the newly visible evidence concern? Identify it by its earlier location or handling.",
           "expected": {
-            "post": "The closed translucent rectangular tub on the worktop near the dish rack."
+            "post": "The closed translucent rectangular tub on the worktop near the dish rack, with two pale round portions showing through its frosted lid."
           },
           "evidence": {
             "post": [
@@ -3552,7 +3552,7 @@
         14,
         37
       ],
-      "prefix_cutoff_s": 26.4,
+      "prefix_cutoff_s": 26,
       "post_cutoff_s": 30,
       "classification": "natural_reveal_candidate",
       "attribution_mode": "single_target_localization",
@@ -3658,7 +3658,7 @@
             "occurrence_relation": "same_event",
             "effect": "refines",
             "evidence_observed_by_s": 29.4,
-            "support": "The outer tub and foil remain in view during opening. Use the nested wrapping as the claim. Exact food subtype is outside the draft grade."
+            "support": "The outer tub and foil remain in view during opening. Use the nested wrapping as the claim. Exact food subtype is outside the draft grade. The cutoff sits at 26.0 s, before the foil starts to open at about 26.2 s."
           }
         ]
       },

@@ -13,13 +13,13 @@ were visually screened for 19 leads. The manifest records the four exclusions.
 
 | Episode class | Recordings | Expected response to later evidence |
 | --- | ---: | --- |
-| Natural reveal candidate | 10 | Resolve a previously unknown fact about the fixed historical occurrence |
-| Confirmation control | 4 | Keep the earlier value when it is visible both before and after |
+| Natural reveal candidate | 9 | Resolve a previously unknown fact about the fixed historical occurrence |
+| Confirmation control | 5 | Keep the earlier value when it is visible both before and after |
 | State-change control | 2 | Keep the earlier value while recognizing a later physical change |
 | Unresolved control | 1 | Preserve uncertainty about the fixed historical claim |
 
 These are development labels from one visual screen. The independent blind-prefix,
-continuity, and adjudication fields are unset for every episode. Ten candidates
+continuity, and adjudication fields are unset for every episode. Nine candidates
 propose unknown-to-known revision. Correction of a previously expressed wrong
 belief needs a separate protocol and is outside this build.
 
@@ -43,11 +43,11 @@ observation windows within them.
 | HD10 | P03-20240217-131219 | Yellow tub exposed inside a pink recipe-kit carton | 1737 | 1751 |
 | HD11 | P07-20240529-131737 | First container removed from a patterned grocery tote | 11 | 18 |
 | HD12 | P09-20240623-120359 | White retail package shown from a zipped lunch bag | 2667 | 2671 |
-| HD13 | P03-20240217-192543 | Count of round portions beneath a frosted lid | 1967.2 | 1973 |
+| HD13 | P03-20240217-192543 | Two round portions already countable through a frosted lid | 1967.2 | 1973 |
 | HD14 | P06-20240510-121619 | Onion visibly added after the original anchor and seen inside at reopening | 449 | 463 |
 | HD15 | P07-20240531-201703 | Yellow kernels in a handheld can beside another tin | 1044.4 | 1046 |
 | HD16 | P08-20240620-180825 | Meat visible through a clear bag before transfer to a tray | 396.6 | 402 |
-| HD17 | P09-20240622-194642 | Individually wrapped portion inside foil lifted from a tub | 26.4 | 30 |
+| HD17 | P09-20240622-194642 | Individually wrapped portion inside foil lifted from a tub | 26 | 30 |
 
 ## Tasks and evidence graph
 
@@ -103,6 +103,27 @@ intermediate 540-pixel proxy. A fresh build from source can differ byte-for-byte
 | `arrival.mp4` | Append after the prefix for the post questions, or show alone for perception |
 | `post.mp4` | Continuous prefix and arrival for human review |
 | `window.mp4` | Wider source excerpt for screening and adjudication |
+
+## Annotation files
+
+`annotations/` holds the same set of files as the HoloAssist annotations. It is
+generated and not kept in git. Get the published copy from
+[Hugging Face](https://huggingface.co/datasets/abhishekpandir2001/stream-qa-v1/tree/main/annotations/hd_epic)
+(copy its `episodes/` and `recordings/` folders here), or rebuild it. Rebuild after
+changing `dataset.json`, `episode_notes.py` or a clip:
+
+```sh
+.venv/bin/python datasets/hd_epic_v1/build_annotations.py --official DIR
+```
+
+`DIR` holds `HD_EPIC_Narrations.pkl`, `assoc_info.json` and `mask_info.json` from
+the [official annotations](https://github.com/hd-epic/hd-epic-annotations).
+
+| Folder | Covers | Where it comes from |
+| --- | --- | --- |
+| `episodes/HDxx/` | The episode stream, one row per second | Objects, states and scenes: one non-blind reviewer (Claude). Event text and times: official narrations |
+| `recordings/HDxx/` events, objects, graph | The whole recording | Official HD-EPIC annotations, reshaped. CC BY-NC 4.0 |
+| `recordings/HDxx/` transitions, outcomes, evidence | The episode stream | Derived from the episode files |
 
 ## Independent review
 

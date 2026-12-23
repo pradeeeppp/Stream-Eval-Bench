@@ -1,0 +1,2027 @@
+{
+ "checked": "recorded annotations for all episodes; footage for those in visual_review.json",
+ "visual": {
+  "consistent": 17,
+  "check": 0,
+  "conflict": 0,
+  "not_viewed": 13
+ },
+ "gates": {
+  "G1_claim": "One clear predicate about a specific past occurrence",
+  "G2_event_identity": "Target event fixed; look-alike events recorded",
+  "G3_prefix_unknown": "Prefix can't settle the answer (or control says why)",
+  "G4_evidence": "Reveal lies after the cutoff, inside the stream, with an effect label",
+  "G5_protected": "At least two protected facts, known at the prefix",
+  "G6_clock": "Times in a consistent order on one source clock",
+  "G7_exact_input": "Exact model frames/clips frozen with hashes",
+  "G8_independent": "Independent blind-prefix review and adjudication",
+  "G9_shortcut": "Answer not guessable from the question pattern alone",
+  "G10_provenance": "Source identity, hash and split group recorded"
+ },
+ "thresholds_s": {
+  "min_stream": 10.0,
+  "min_prefix": 3.0,
+  "min_memory_gap": 2.0,
+  "min_event_to_reveal": 5.0
+ },
+ "videos": 29,
+ "episodes": 30,
+ "verdicts": {
+  "pilot_ready": 30,
+  "needs_work": 0
+ },
+ "benchmark_admitted": 0,
+ "gate_tally": {
+  "G1_claim": {
+   "pass": 30
+  },
+  "G2_event_identity": {
+   "pass": 11,
+   "warn": 19
+  },
+  "G3_prefix_unknown": {
+   "warn": 22,
+   "pass": 8
+  },
+  "G4_evidence": {
+   "pass": 30
+  },
+  "G5_protected": {
+   "pass": 30
+  },
+  "G6_clock": {
+   "pass": 30
+  },
+  "G7_exact_input": {
+   "pass": 30
+  },
+  "G8_independent": {
+   "pending": 30
+  },
+  "G9_shortcut": {
+   "pass": 14,
+   "warn": 16
+  },
+  "G10_provenance": {
+   "pass": 13,
+   "warn": 17
+  }
+ },
+ "episodes_detail": [
+  {
+   "source": "holoassist",
+   "video_id": "HA02",
+   "episode_id": "HA02-R1",
+   "class": "natural_reveal",
+   "gates": {
+    "G1_claim": {
+     "status": "pass",
+     "note": "fixed historical time"
+    },
+    "G2_event_identity": {
+     "status": "pass",
+     "note": "1 ambiguity group(s), similar objects: True"
+    },
+    "G3_prefix_unknown": {
+     "status": "warn",
+     "note": "prefix judged by a reviewer who had seen the reveal"
+    },
+    "G4_evidence": {
+     "status": "pass",
+     "note": "UNKNOWN_to_known_completion"
+    },
+    "G5_protected": {
+     "status": "pass",
+     "note": "2/2 known at prefix"
+    },
+    "G6_clock": {
+     "status": "pass",
+     "note": "source PTS, 1 Hz samples"
+    },
+    "G7_exact_input": {
+     "status": "pass",
+     "note": "22 frozen 448x252 frames with hashes; image files not on this machine"
+    },
+    "G8_independent": {
+     "status": "pending",
+     "note": "single reviewer; no independent admission"
+    },
+    "G9_shortcut": {
+     "status": "pass",
+     "note": "target goes UNKNOWN->NO"
+    },
+    "G10_provenance": {
+     "status": "pass",
+     "note": "split group printer"
+    }
+   },
+   "metrics": {
+    "stream_s": 21.0,
+    "prefix_s": 15.0,
+    "memory_gap_s": 0.0,
+    "reveal_gap_s": 1.0,
+    "target_pattern": "UNKNOWN->NO",
+    "event_to_reveal_s": 1.0
+   },
+   "visual": {
+    "status": "not_viewed"
+   },
+   "flags": [
+    "past event only 0.0 s before the question",
+    "reveal only 1.0 s after the event"
+   ],
+   "verdict": "pilot_ready",
+   "benchmark_admitted": false
+  },
+  {
+   "source": "holoassist",
+   "video_id": "HA03",
+   "episode_id": "HA03-R1",
+   "class": "natural_reveal",
+   "gates": {
+    "G1_claim": {
+     "status": "pass",
+     "note": "fixed historical time"
+    },
+    "G2_event_identity": {
+     "status": "warn",
+     "note": "no look-alike object or event recorded"
+    },
+    "G3_prefix_unknown": {
+     "status": "warn",
+     "note": "prefix judged by a reviewer who had seen the reveal"
+    },
+    "G4_evidence": {
+     "status": "pass",
+     "note": "UNKNOWN_to_known_completion"
+    },
+    "G5_protected": {
+     "status": "pass",
+     "note": "2/2 known at prefix"
+    },
+    "G6_clock": {
+     "status": "pass",
+     "note": "source PTS, 1 Hz samples"
+    },
+    "G7_exact_input": {
+     "status": "pass",
+     "note": "12 frozen 448x252 frames with hashes; image files not on this machine"
+    },
+    "G8_independent": {
+     "status": "pending",
+     "note": "single reviewer; no independent admission"
+    },
+    "G9_shortcut": {
+     "status": "warn",
+     "note": "target goes UNKNOWN->YES; matches the common no-then-yes pattern"
+    },
+    "G10_provenance": {
+     "status": "pass",
+     "note": "split group tabletop"
+    }
+   },
+   "metrics": {
+    "stream_s": 11.0,
+    "prefix_s": 3.0,
+    "memory_gap_s": 0.0,
+    "reveal_gap_s": 1.0,
+    "target_pattern": "UNKNOWN->YES",
+    "event_to_reveal_s": 1.0
+   },
+   "visual": {
+    "status": "not_viewed"
+   },
+   "flags": [
+    "past event only 0.0 s before the question",
+    "reveal only 1.0 s after the event"
+   ],
+   "verdict": "pilot_ready",
+   "benchmark_admitted": false
+  },
+  {
+   "source": "holoassist",
+   "video_id": "HA04",
+   "episode_id": "HA04-R1",
+   "class": "natural_reveal",
+   "gates": {
+    "G1_claim": {
+     "status": "pass",
+     "note": "fixed historical time"
+    },
+    "G2_event_identity": {
+     "status": "warn",
+     "note": "no look-alike object or event recorded"
+    },
+    "G3_prefix_unknown": {
+     "status": "warn",
+     "note": "prefix judged by a reviewer who had seen the reveal"
+    },
+    "G4_evidence": {
+     "status": "pass",
+     "note": "UNKNOWN_to_known_completion"
+    },
+    "G5_protected": {
+     "status": "pass",
+     "note": "2/2 known at prefix"
+    },
+    "G6_clock": {
+     "status": "pass",
+     "note": "source PTS, 1 Hz samples"
+    },
+    "G7_exact_input": {
+     "status": "pass",
+     "note": "29 frozen 448x252 frames with hashes; image files not on this machine"
+    },
+    "G8_independent": {
+     "status": "pending",
+     "note": "single reviewer; no independent admission"
+    },
+    "G9_shortcut": {
+     "status": "pass",
+     "note": "target goes UNKNOWN->NO"
+    },
+    "G10_provenance": {
+     "status": "pass",
+     "note": "split group electrical_cabinet"
+    }
+   },
+   "metrics": {
+    "stream_s": 28.0,
+    "prefix_s": 5.0,
+    "memory_gap_s": 0.0,
+    "reveal_gap_s": 1.0,
+    "target_pattern": "UNKNOWN->NO",
+    "event_to_reveal_s": 1.0
+   },
+   "visual": {
+    "status": "not_viewed"
+   },
+   "flags": [
+    "past event only 0.0 s before the question",
+    "reveal only 1.0 s after the event"
+   ],
+   "verdict": "pilot_ready",
+   "benchmark_admitted": false
+  },
+  {
+   "source": "holoassist",
+   "video_id": "HA06",
+   "episode_id": "HA06-R1",
+   "class": "natural_reveal",
+   "gates": {
+    "G1_claim": {
+     "status": "pass",
+     "note": "fixed historical time"
+    },
+    "G2_event_identity": {
+     "status": "warn",
+     "note": "no look-alike object or event recorded"
+    },
+    "G3_prefix_unknown": {
+     "status": "warn",
+     "note": "prefix judged by a reviewer who had seen the reveal"
+    },
+    "G4_evidence": {
+     "status": "pass",
+     "note": "UNKNOWN_to_known_completion"
+    },
+    "G5_protected": {
+     "status": "pass",
+     "note": "2/2 known at prefix"
+    },
+    "G6_clock": {
+     "status": "pass",
+     "note": "source PTS, 1 Hz samples"
+    },
+    "G7_exact_input": {
+     "status": "pass",
+     "note": "27 frozen 448x252 frames with hashes; image files not on this machine"
+    },
+    "G8_independent": {
+     "status": "pending",
+     "note": "single reviewer; no independent admission"
+    },
+    "G9_shortcut": {
+     "status": "warn",
+     "note": "target goes UNKNOWN->YES; matches the common no-then-yes pattern"
+    },
+    "G10_provenance": {
+     "status": "pass",
+     "note": "split group dslr"
+    }
+   },
+   "metrics": {
+    "stream_s": 26.0,
+    "prefix_s": 4.0,
+    "memory_gap_s": 0.0,
+    "reveal_gap_s": 1.0,
+    "target_pattern": "UNKNOWN->YES",
+    "event_to_reveal_s": 1.0
+   },
+   "visual": {
+    "status": "not_viewed"
+   },
+   "flags": [
+    "past event only 0.0 s before the question",
+    "reveal only 1.0 s after the event"
+   ],
+   "verdict": "pilot_ready",
+   "benchmark_admitted": false
+  },
+  {
+   "source": "holoassist",
+   "video_id": "HA07",
+   "episode_id": "HA07-R1",
+   "class": "natural_reveal",
+   "gates": {
+    "G1_claim": {
+     "status": "pass",
+     "note": "fixed historical time"
+    },
+    "G2_event_identity": {
+     "status": "warn",
+     "note": "no look-alike object or event recorded"
+    },
+    "G3_prefix_unknown": {
+     "status": "warn",
+     "note": "prefix judged by a reviewer who had seen the reveal"
+    },
+    "G4_evidence": {
+     "status": "pass",
+     "note": "UNKNOWN_to_known_completion"
+    },
+    "G5_protected": {
+     "status": "pass",
+     "note": "2/2 known at prefix"
+    },
+    "G6_clock": {
+     "status": "pass",
+     "note": "source PTS, 1 Hz samples"
+    },
+    "G7_exact_input": {
+     "status": "pass",
+     "note": "23 frozen 448x252 frames with hashes; image files not on this machine"
+    },
+    "G8_independent": {
+     "status": "pending",
+     "note": "single reviewer; no independent admission"
+    },
+    "G9_shortcut": {
+     "status": "pass",
+     "note": "target goes UNKNOWN->NO"
+    },
+    "G10_provenance": {
+     "status": "pass",
+     "note": "split group action_camera"
+    }
+   },
+   "metrics": {
+    "stream_s": 22.0,
+    "prefix_s": 3.0,
+    "memory_gap_s": 0.0,
+    "reveal_gap_s": 1.0,
+    "target_pattern": "UNKNOWN->NO",
+    "event_to_reveal_s": 1.0
+   },
+   "visual": {
+    "status": "not_viewed"
+   },
+   "flags": [
+    "past event only 0.0 s before the question",
+    "reveal only 1.0 s after the event"
+   ],
+   "verdict": "pilot_ready",
+   "benchmark_admitted": false
+  },
+  {
+   "source": "holoassist",
+   "video_id": "HB01",
+   "episode_id": "HB01-R1",
+   "class": "natural_reveal",
+   "gates": {
+    "G1_claim": {
+     "status": "pass",
+     "note": "fixed historical time"
+    },
+    "G2_event_identity": {
+     "status": "pass",
+     "note": "1 ambiguity group(s), similar objects: True"
+    },
+    "G3_prefix_unknown": {
+     "status": "warn",
+     "note": "prefix judged by a reviewer who had seen the reveal"
+    },
+    "G4_evidence": {
+     "status": "pass",
+     "note": "UNKNOWN_to_known_completion"
+    },
+    "G5_protected": {
+     "status": "pass",
+     "note": "2/2 known at prefix"
+    },
+    "G6_clock": {
+     "status": "pass",
+     "note": "source PTS, 1 Hz samples"
+    },
+    "G7_exact_input": {
+     "status": "pass",
+     "note": "45 frozen 448x252 frames with hashes; image files not on this machine"
+    },
+    "G8_independent": {
+     "status": "pending",
+     "note": "single reviewer; no independent admission"
+    },
+    "G9_shortcut": {
+     "status": "warn",
+     "note": "target goes UNKNOWN->YES; matches the common no-then-yes pattern"
+    },
+    "G10_provenance": {
+     "status": "pass",
+     "note": "split group belt_drive"
+    }
+   },
+   "metrics": {
+    "stream_s": 44.0,
+    "prefix_s": 4.0,
+    "memory_gap_s": 0.0,
+    "reveal_gap_s": 1.0,
+    "target_pattern": "UNKNOWN->YES",
+    "event_to_reveal_s": 1.0
+   },
+   "visual": {
+    "status": "not_viewed"
+   },
+   "flags": [
+    "past event only 0.0 s before the question",
+    "reveal only 1.0 s after the event"
+   ],
+   "verdict": "pilot_ready",
+   "benchmark_admitted": false
+  },
+  {
+   "source": "holoassist",
+   "video_id": "HB02",
+   "episode_id": "HB02-R1",
+   "class": "natural_reveal",
+   "gates": {
+    "G1_claim": {
+     "status": "pass",
+     "note": "fixed historical time"
+    },
+    "G2_event_identity": {
+     "status": "warn",
+     "note": "no look-alike object or event recorded"
+    },
+    "G3_prefix_unknown": {
+     "status": "warn",
+     "note": "prefix judged by a reviewer who had seen the reveal"
+    },
+    "G4_evidence": {
+     "status": "pass",
+     "note": "UNKNOWN_to_known_completion"
+    },
+    "G5_protected": {
+     "status": "pass",
+     "note": "2/2 known at prefix"
+    },
+    "G6_clock": {
+     "status": "pass",
+     "note": "source PTS, 1 Hz samples"
+    },
+    "G7_exact_input": {
+     "status": "pass",
+     "note": "54 frozen 448x252 frames with hashes; image files not on this machine"
+    },
+    "G8_independent": {
+     "status": "pending",
+     "note": "single reviewer; no independent admission"
+    },
+    "G9_shortcut": {
+     "status": "pass",
+     "note": "target goes UNKNOWN->NO"
+    },
+    "G10_provenance": {
+     "status": "pass",
+     "note": "split group electrical_cabinet"
+    }
+   },
+   "metrics": {
+    "stream_s": 53.0,
+    "prefix_s": 6.0,
+    "memory_gap_s": 0.0,
+    "reveal_gap_s": 1.0,
+    "target_pattern": "UNKNOWN->NO",
+    "event_to_reveal_s": 1.0
+   },
+   "visual": {
+    "status": "not_viewed"
+   },
+   "flags": [
+    "past event only 0.0 s before the question",
+    "reveal only 1.0 s after the event"
+   ],
+   "verdict": "pilot_ready",
+   "benchmark_admitted": false
+  },
+  {
+   "source": "holoassist",
+   "video_id": "HB03",
+   "episode_id": "HB03-R1",
+   "class": "natural_reveal",
+   "gates": {
+    "G1_claim": {
+     "status": "pass",
+     "note": "fixed historical time"
+    },
+    "G2_event_identity": {
+     "status": "warn",
+     "note": "no look-alike object or event recorded"
+    },
+    "G3_prefix_unknown": {
+     "status": "warn",
+     "note": "prefix judged by a reviewer who had seen the reveal"
+    },
+    "G4_evidence": {
+     "status": "pass",
+     "note": "UNKNOWN_to_known_completion"
+    },
+    "G5_protected": {
+     "status": "pass",
+     "note": "2/2 known at prefix"
+    },
+    "G6_clock": {
+     "status": "pass",
+     "note": "source PTS, 1 Hz samples"
+    },
+    "G7_exact_input": {
+     "status": "pass",
+     "note": "17 frozen 448x252 frames with hashes; image files not on this machine"
+    },
+    "G8_independent": {
+     "status": "pending",
+     "note": "single reviewer; no independent admission"
+    },
+    "G9_shortcut": {
+     "status": "warn",
+     "note": "target goes UNKNOWN->YES; matches the common no-then-yes pattern"
+    },
+    "G10_provenance": {
+     "status": "pass",
+     "note": "split group dslr"
+    }
+   },
+   "metrics": {
+    "stream_s": 16.0,
+    "prefix_s": 5.0,
+    "memory_gap_s": 0.0,
+    "reveal_gap_s": 1.0,
+    "target_pattern": "UNKNOWN->YES",
+    "event_to_reveal_s": 1.0
+   },
+   "visual": {
+    "status": "not_viewed"
+   },
+   "flags": [
+    "past event only 0.0 s before the question",
+    "reveal only 1.0 s after the event"
+   ],
+   "verdict": "pilot_ready",
+   "benchmark_admitted": false
+  },
+  {
+   "source": "holoassist",
+   "video_id": "HB04",
+   "episode_id": "HB04-R1",
+   "class": "natural_reveal",
+   "gates": {
+    "G1_claim": {
+     "status": "pass",
+     "note": "fixed historical time"
+    },
+    "G2_event_identity": {
+     "status": "warn",
+     "note": "no look-alike object or event recorded"
+    },
+    "G3_prefix_unknown": {
+     "status": "warn",
+     "note": "prefix judged by a reviewer who had seen the reveal"
+    },
+    "G4_evidence": {
+     "status": "pass",
+     "note": "UNKNOWN_to_known_completion"
+    },
+    "G5_protected": {
+     "status": "pass",
+     "note": "2/2 known at prefix"
+    },
+    "G6_clock": {
+     "status": "pass",
+     "note": "source PTS, 1 Hz samples"
+    },
+    "G7_exact_input": {
+     "status": "pass",
+     "note": "60 frozen 448x252 frames with hashes; image files not on this machine"
+    },
+    "G8_independent": {
+     "status": "pending",
+     "note": "single reviewer; no independent admission"
+    },
+    "G9_shortcut": {
+     "status": "warn",
+     "note": "target goes UNKNOWN->YES; matches the common no-then-yes pattern"
+    },
+    "G10_provenance": {
+     "status": "pass",
+     "note": "split group action_camera"
+    }
+   },
+   "metrics": {
+    "stream_s": 59.0,
+    "prefix_s": 3.0,
+    "memory_gap_s": 0.0,
+    "reveal_gap_s": 1.0,
+    "target_pattern": "UNKNOWN->YES",
+    "event_to_reveal_s": 1.0
+   },
+   "visual": {
+    "status": "not_viewed"
+   },
+   "flags": [
+    "past event only 0.0 s before the question",
+    "reveal only 1.0 s after the event"
+   ],
+   "verdict": "pilot_ready",
+   "benchmark_admitted": false
+  },
+  {
+   "source": "holoassist",
+   "video_id": "HB05",
+   "episode_id": "HB05-R1",
+   "class": "natural_reveal",
+   "gates": {
+    "G1_claim": {
+     "status": "pass",
+     "note": "fixed historical time"
+    },
+    "G2_event_identity": {
+     "status": "pass",
+     "note": "1 ambiguity group(s), similar objects: True"
+    },
+    "G3_prefix_unknown": {
+     "status": "warn",
+     "note": "prefix judged by a reviewer who had seen the reveal"
+    },
+    "G4_evidence": {
+     "status": "pass",
+     "note": "UNKNOWN_to_known_completion"
+    },
+    "G5_protected": {
+     "status": "pass",
+     "note": "2/2 known at prefix"
+    },
+    "G6_clock": {
+     "status": "pass",
+     "note": "source PTS, 1 Hz samples"
+    },
+    "G7_exact_input": {
+     "status": "pass",
+     "note": "41 frozen 448x252 frames with hashes; image files not on this machine"
+    },
+    "G8_independent": {
+     "status": "pending",
+     "note": "single reviewer; no independent admission"
+    },
+    "G9_shortcut": {
+     "status": "pass",
+     "note": "target goes UNKNOWN->NO"
+    },
+    "G10_provenance": {
+     "status": "pass",
+     "note": "split group desktop"
+    }
+   },
+   "metrics": {
+    "stream_s": 40.0,
+    "prefix_s": 4.0,
+    "memory_gap_s": 0.0,
+    "reveal_gap_s": 1.0,
+    "target_pattern": "UNKNOWN->NO",
+    "event_to_reveal_s": 1.0
+   },
+   "visual": {
+    "status": "not_viewed"
+   },
+   "flags": [
+    "past event only 0.0 s before the question",
+    "reveal only 1.0 s after the event"
+   ],
+   "verdict": "pilot_ready",
+   "benchmark_admitted": false
+  },
+  {
+   "source": "holoassist",
+   "video_id": "HB06",
+   "episode_id": "HB06-R1",
+   "class": "natural_reveal",
+   "gates": {
+    "G1_claim": {
+     "status": "pass",
+     "note": "fixed historical time"
+    },
+    "G2_event_identity": {
+     "status": "pass",
+     "note": "1 ambiguity group(s), similar objects: True"
+    },
+    "G3_prefix_unknown": {
+     "status": "warn",
+     "note": "prefix judged by a reviewer who had seen the reveal"
+    },
+    "G4_evidence": {
+     "status": "pass",
+     "note": "UNKNOWN_to_known_completion"
+    },
+    "G5_protected": {
+     "status": "pass",
+     "note": "2/2 known at prefix"
+    },
+    "G6_clock": {
+     "status": "pass",
+     "note": "source PTS, 1 Hz samples"
+    },
+    "G7_exact_input": {
+     "status": "pass",
+     "note": "74 frozen 448x252 frames with hashes; image files not on this machine"
+    },
+    "G8_independent": {
+     "status": "pending",
+     "note": "single reviewer; no independent admission"
+    },
+    "G9_shortcut": {
+     "status": "warn",
+     "note": "target goes UNKNOWN->YES; matches the common no-then-yes pattern"
+    },
+    "G10_provenance": {
+     "status": "pass",
+     "note": "split group desktop"
+    }
+   },
+   "metrics": {
+    "stream_s": 73.0,
+    "prefix_s": 2.0,
+    "memory_gap_s": 0.0,
+    "reveal_gap_s": 1.0,
+    "target_pattern": "UNKNOWN->YES",
+    "event_to_reveal_s": 1.0
+   },
+   "visual": {
+    "status": "not_viewed"
+   },
+   "flags": [
+    "short prefix (2.0 s)",
+    "past event only 0.0 s before the question",
+    "reveal only 1.0 s after the event"
+   ],
+   "verdict": "pilot_ready",
+   "benchmark_admitted": false
+  },
+  {
+   "source": "holoassist",
+   "video_id": "HB09",
+   "episode_id": "HB09-R1",
+   "class": "natural_reveal",
+   "gates": {
+    "G1_claim": {
+     "status": "pass",
+     "note": "fixed historical time"
+    },
+    "G2_event_identity": {
+     "status": "warn",
+     "note": "no look-alike object or event recorded"
+    },
+    "G3_prefix_unknown": {
+     "status": "warn",
+     "note": "prefix judged by a reviewer who had seen the reveal"
+    },
+    "G4_evidence": {
+     "status": "pass",
+     "note": "UNKNOWN_to_known_completion"
+    },
+    "G5_protected": {
+     "status": "pass",
+     "note": "2/2 known at prefix"
+    },
+    "G6_clock": {
+     "status": "pass",
+     "note": "source PTS, 1 Hz samples"
+    },
+    "G7_exact_input": {
+     "status": "pass",
+     "note": "37 frozen 448x252 frames with hashes; image files not on this machine"
+    },
+    "G8_independent": {
+     "status": "pending",
+     "note": "single reviewer; no independent admission"
+    },
+    "G9_shortcut": {
+     "status": "warn",
+     "note": "target goes UNKNOWN->YES; matches the common no-then-yes pattern"
+    },
+    "G10_provenance": {
+     "status": "pass",
+     "note": "split group printer"
+    }
+   },
+   "metrics": {
+    "stream_s": 15.0,
+    "prefix_s": 2.0,
+    "memory_gap_s": 0.0,
+    "reveal_gap_s": 1.0,
+    "target_pattern": "UNKNOWN->YES",
+    "event_to_reveal_s": 1.0
+   },
+   "visual": {
+    "status": "not_viewed"
+   },
+   "flags": [
+    "short prefix (2.0 s)",
+    "past event only 0.0 s before the question",
+    "reveal only 1.0 s after the event"
+   ],
+   "verdict": "pilot_ready",
+   "benchmark_admitted": false
+  },
+  {
+   "source": "holoassist",
+   "video_id": "HB09",
+   "episode_id": "HB09-R2",
+   "class": "natural_reveal",
+   "gates": {
+    "G1_claim": {
+     "status": "pass",
+     "note": "fixed historical time"
+    },
+    "G2_event_identity": {
+     "status": "pass",
+     "note": "1 ambiguity group(s), similar objects: True"
+    },
+    "G3_prefix_unknown": {
+     "status": "warn",
+     "note": "prefix judged by a reviewer who had seen the reveal"
+    },
+    "G4_evidence": {
+     "status": "pass",
+     "note": "UNKNOWN_to_known_completion"
+    },
+    "G5_protected": {
+     "status": "pass",
+     "note": "2/2 known at prefix"
+    },
+    "G6_clock": {
+     "status": "pass",
+     "note": "source PTS, 1 Hz samples"
+    },
+    "G7_exact_input": {
+     "status": "pass",
+     "note": "37 frozen 448x252 frames with hashes; image files not on this machine"
+    },
+    "G8_independent": {
+     "status": "pending",
+     "note": "single reviewer; no independent admission"
+    },
+    "G9_shortcut": {
+     "status": "pass",
+     "note": "target goes UNKNOWN->NO"
+    },
+    "G10_provenance": {
+     "status": "pass",
+     "note": "split group printer"
+    }
+   },
+   "metrics": {
+    "stream_s": 20.0,
+    "prefix_s": 7.0,
+    "memory_gap_s": 0.0,
+    "reveal_gap_s": 1.0,
+    "target_pattern": "UNKNOWN->NO",
+    "event_to_reveal_s": 1.0
+   },
+   "visual": {
+    "status": "not_viewed"
+   },
+   "flags": [
+    "past event only 0.0 s before the question",
+    "reveal only 1.0 s after the event"
+   ],
+   "verdict": "pilot_ready",
+   "benchmark_admitted": false
+  },
+  {
+   "source": "hd_epic",
+   "video_id": "P01-20240203-161757",
+   "episode_id": "HD01",
+   "class": "natural_reveal_candidate",
+   "gates": {
+    "G1_claim": {
+     "status": "pass",
+     "note": "anchored to a described occurrence"
+    },
+    "G2_event_identity": {
+     "status": "warn",
+     "note": "single target localization"
+    },
+    "G3_prefix_unknown": {
+     "status": "warn",
+     "note": "draft prefix label; no blind review"
+    },
+    "G4_evidence": {
+     "status": "pass",
+     "note": "refines; first visibility not frame-checked"
+    },
+    "G5_protected": {
+     "status": "pass",
+     "note": "2/2 known at prefix (one past, one current)"
+    },
+    "G6_clock": {
+     "status": "pass",
+     "note": "source MP4 seconds"
+    },
+    "G7_exact_input": {
+     "status": "pass",
+     "note": "clip manifest present"
+    },
+    "G8_independent": {
+     "status": "pending",
+     "note": "0/3 independent reviews recorded"
+    },
+    "G9_shortcut": {
+     "status": "warn",
+     "note": "unknown->known, the common pattern"
+    },
+    "G10_provenance": {
+     "status": "warn",
+     "note": "split group P01; source URI but no file hash"
+    }
+   },
+   "metrics": {
+    "stream_s": 42,
+    "prefix_s": 25.6,
+    "memory_gap_s": 11.0,
+    "reveal_gap_s": 5.4,
+    "target_pattern": "unknown->A brown roll-shaped ",
+    "event_to_reveal_s": 16.4
+   },
+   "visual": {
+    "status": "consistent",
+    "note": "Wrapped foil parcel carried from the fridge (29.6 s) stays closed through the prefix; a dark brown food item is exposed in the opened foil from ~47 s. Looks more like a slab than a roll; the broad 'brown sweet or dessert' label is safer than 'roll-shaped'."
+   },
+   "flags": [],
+   "verdict": "pilot_ready",
+   "benchmark_admitted": false
+  },
+  {
+   "source": "hd_epic",
+   "video_id": "P02-20240209-194141",
+   "episode_id": "HD02",
+   "class": "confirmation_control",
+   "gates": {
+    "G1_claim": {
+     "status": "pass",
+     "note": "anchored to a described occurrence"
+    },
+    "G2_event_identity": {
+     "status": "warn",
+     "note": "single target localization"
+    },
+    "G3_prefix_unknown": {
+     "status": "pass",
+     "note": "confirmation control: prefix answer by design"
+    },
+    "G4_evidence": {
+     "status": "pass",
+     "note": "confirms"
+    },
+    "G5_protected": {
+     "status": "pass",
+     "note": "2/2 known at prefix (one past, one current)"
+    },
+    "G6_clock": {
+     "status": "pass",
+     "note": "source MP4 seconds"
+    },
+    "G7_exact_input": {
+     "status": "pass",
+     "note": "clip manifest present"
+    },
+    "G8_independent": {
+     "status": "pending",
+     "note": "0/3 independent reviews recorded"
+    },
+    "G9_shortcut": {
+     "status": "pass",
+     "note": "confirmation control breaks the pattern"
+    },
+    "G10_provenance": {
+     "status": "warn",
+     "note": "split group P02; source URI but no file hash"
+    }
+   },
+   "metrics": {
+    "stream_s": 23,
+    "prefix_s": 19,
+    "memory_gap_s": 0.1,
+    "reveal_gap_s": 1.5,
+    "target_pattern": "red->red",
+    "event_to_reveal_s": 1.6
+   },
+   "visual": {
+    "status": "consistent",
+    "note": "Red/pink packet visible through the closed lunchbox lid in the prefix (84.9-85.9 s); lifted out at 87.6 s."
+   },
+   "flags": [
+    "past event only 0.1 s before the question",
+    "reveal only 1.6 s after the event"
+   ],
+   "verdict": "pilot_ready",
+   "benchmark_admitted": false
+  },
+  {
+   "source": "hd_epic",
+   "video_id": "P02-20240210-113925",
+   "episode_id": "HD03",
+   "class": "natural_reveal_candidate",
+   "gates": {
+    "G1_claim": {
+     "status": "pass",
+     "note": "anchored to a described occurrence"
+    },
+    "G2_event_identity": {
+     "status": "warn",
+     "note": "single target localization"
+    },
+    "G3_prefix_unknown": {
+     "status": "warn",
+     "note": "draft prefix label; no blind review"
+    },
+    "G4_evidence": {
+     "status": "pass",
+     "note": "refines"
+    },
+    "G5_protected": {
+     "status": "pass",
+     "note": "2/2 known at prefix (one past, one current)"
+    },
+    "G6_clock": {
+     "status": "pass",
+     "note": "source MP4 seconds"
+    },
+    "G7_exact_input": {
+     "status": "pass",
+     "note": "clip manifest present"
+    },
+    "G8_independent": {
+     "status": "pending",
+     "note": "0/3 independent reviews recorded"
+    },
+    "G9_shortcut": {
+     "status": "warn",
+     "note": "unknown->known, the common pattern"
+    },
+    "G10_provenance": {
+     "status": "warn",
+     "note": "split group P02; source URI but no file hash"
+    }
+   },
+   "metrics": {
+    "stream_s": 32,
+    "prefix_s": 28,
+    "memory_gap_s": 1,
+    "reveal_gap_s": 1,
+    "target_pattern": "unknown->two",
+    "event_to_reveal_s": 2
+   },
+   "visual": {
+    "status": "consistent",
+    "note": "A red-labelled pack is pulled from the blue bag at 73.6-74.8 s. The count of two comes from the official HD-EPIC narration ('both packets of bacon medallions', 71.7 s), not from the pixels: at 512 px the packs look like one stack. Union-Jack packs beside the bag are look-alikes."
+   },
+   "flags": [
+    "past event only 1 s before the question",
+    "reveal only 2 s after the event"
+   ],
+   "verdict": "pilot_ready",
+   "benchmark_admitted": false
+  },
+  {
+   "source": "hd_epic",
+   "video_id": "P07-20240529-191007",
+   "episode_id": "HD04",
+   "class": "unresolved_control",
+   "gates": {
+    "G1_claim": {
+     "status": "pass",
+     "note": "anchored to a described occurrence"
+    },
+    "G2_event_identity": {
+     "status": "warn",
+     "note": "single target localization"
+    },
+    "G3_prefix_unknown": {
+     "status": "pass",
+     "note": "unresolved control: prefix answer by design"
+    },
+    "G4_evidence": {
+     "status": "pass",
+     "note": "unresolved"
+    },
+    "G5_protected": {
+     "status": "pass",
+     "note": "2/2 known at prefix (one past, one current)"
+    },
+    "G6_clock": {
+     "status": "pass",
+     "note": "source MP4 seconds"
+    },
+    "G7_exact_input": {
+     "status": "pass",
+     "note": "clip manifest present"
+    },
+    "G8_independent": {
+     "status": "pending",
+     "note": "0/3 independent reviews recorded"
+    },
+    "G9_shortcut": {
+     "status": "pass",
+     "note": "unresolved control breaks the pattern"
+    },
+    "G10_provenance": {
+     "status": "warn",
+     "note": "split group P07; source URI but no file hash"
+    }
+   },
+   "metrics": {
+    "stream_s": 39,
+    "prefix_s": 25,
+    "memory_gap_s": 2,
+    "reveal_gap_s": 4,
+    "target_pattern": "unknown->unknown",
+    "event_to_reveal_s": 6
+   },
+   "visual": {
+    "status": "consistent",
+    "note": "Small green wrapper over the saucepan throughout; no readable flavour in any frame, matching the unresolved control. The small white bowl in the preservation question is real, but it sits next to the larger banded bowl rather than directly beside the knife block."
+   },
+   "flags": [],
+   "verdict": "pilot_ready",
+   "benchmark_admitted": false
+  },
+  {
+   "source": "hd_epic",
+   "video_id": "P01-20240202-161354",
+   "episode_id": "HD05",
+   "class": "confirmation_control",
+   "gates": {
+    "G1_claim": {
+     "status": "pass",
+     "note": "anchored to a described occurrence"
+    },
+    "G2_event_identity": {
+     "status": "warn",
+     "note": "single target localization"
+    },
+    "G3_prefix_unknown": {
+     "status": "pass",
+     "note": "confirmation control: prefix answer by design"
+    },
+    "G4_evidence": {
+     "status": "pass",
+     "note": "confirms"
+    },
+    "G5_protected": {
+     "status": "pass",
+     "note": "2/2 known at prefix (one past, one current)"
+    },
+    "G6_clock": {
+     "status": "pass",
+     "note": "source MP4 seconds"
+    },
+    "G7_exact_input": {
+     "status": "pass",
+     "note": "clip manifest present"
+    },
+    "G8_independent": {
+     "status": "pending",
+     "note": "0/3 independent reviews recorded"
+    },
+    "G9_shortcut": {
+     "status": "pass",
+     "note": "confirmation control breaks the pattern"
+    },
+    "G10_provenance": {
+     "status": "warn",
+     "note": "split group P01; source URI but no file hash"
+    }
+   },
+   "metrics": {
+    "stream_s": 27,
+    "prefix_s": 21,
+    "memory_gap_s": 1,
+    "reveal_gap_s": 1,
+    "target_pattern": "dry pasta->dry pasta",
+    "event_to_reveal_s": 2
+   },
+   "visual": {
+    "status": "consistent",
+    "note": "Dry pasta visible in the open carton at 176.9 s before the pour."
+   },
+   "flags": [
+    "past event only 1 s before the question",
+    "reveal only 2 s after the event"
+   ],
+   "verdict": "pilot_ready",
+   "benchmark_admitted": false
+  },
+  {
+   "source": "hd_epic",
+   "video_id": "P01-20240203-121517",
+   "episode_id": "HD06",
+   "class": "natural_reveal_candidate",
+   "gates": {
+    "G1_claim": {
+     "status": "pass",
+     "note": "anchored to a described occurrence"
+    },
+    "G2_event_identity": {
+     "status": "pass",
+     "note": "same recording competitor"
+    },
+    "G3_prefix_unknown": {
+     "status": "warn",
+     "note": "draft prefix label; no blind review"
+    },
+    "G4_evidence": {
+     "status": "pass",
+     "note": "refines"
+    },
+    "G5_protected": {
+     "status": "pass",
+     "note": "2/2 known at prefix (one past, one current)"
+    },
+    "G6_clock": {
+     "status": "pass",
+     "note": "source MP4 seconds"
+    },
+    "G7_exact_input": {
+     "status": "pass",
+     "note": "clip manifest present"
+    },
+    "G8_independent": {
+     "status": "pending",
+     "note": "0/3 independent reviews recorded"
+    },
+    "G9_shortcut": {
+     "status": "warn",
+     "note": "unknown->known, the common pattern"
+    },
+    "G10_provenance": {
+     "status": "warn",
+     "note": "split group P01; source URI but no file hash"
+    }
+   },
+   "metrics": {
+    "stream_s": 16,
+    "prefix_s": 11.2,
+    "memory_gap_s": 0.2,
+    "reveal_gap_s": 0.8,
+    "target_pattern": "unknown->A long blue-and-whit",
+    "event_to_reveal_s": 1.0
+   },
+   "visual": {
+    "status": "consistent",
+    "note": "Blue-and-white packet comes out of the white bag at ~107 s; similar blue-and-white packets already on the counter are the recorded competitor."
+   },
+   "flags": [
+    "past event only 0.2 s before the question",
+    "reveal only 1.0 s after the event"
+   ],
+   "verdict": "pilot_ready",
+   "benchmark_admitted": false
+  },
+  {
+   "source": "hd_epic",
+   "video_id": "P01-20240203-135502",
+   "episode_id": "HD07",
+   "class": "state_change_control",
+   "gates": {
+    "G1_claim": {
+     "status": "pass",
+     "note": "anchored to a described occurrence"
+    },
+    "G2_event_identity": {
+     "status": "pass",
+     "note": "same object new occurrence"
+    },
+    "G3_prefix_unknown": {
+     "status": "pass",
+     "note": "state change control: prefix answer by design"
+    },
+    "G4_evidence": {
+     "status": "pass",
+     "note": "new occurrence recorded"
+    },
+    "G5_protected": {
+     "status": "pass",
+     "note": "2/2 known at prefix (one past, one current)"
+    },
+    "G6_clock": {
+     "status": "pass",
+     "note": "source MP4 seconds"
+    },
+    "G7_exact_input": {
+     "status": "pass",
+     "note": "clip manifest present"
+    },
+    "G8_independent": {
+     "status": "pending",
+     "note": "0/3 independent reviews recorded"
+    },
+    "G9_shortcut": {
+     "status": "pass",
+     "note": "state change control breaks the pattern"
+    },
+    "G10_provenance": {
+     "status": "warn",
+     "note": "split group P01; source URI but no file hash"
+    }
+   },
+   "metrics": {
+    "stream_s": 21,
+    "prefix_s": 14.6,
+    "memory_gap_s": 0.6,
+    "reveal_gap_s": null,
+    "target_pattern": "yes->yes"
+   },
+   "visual": {
+    "status": "consistent",
+    "note": "Lid on the tub on the scale at 165-165.5 s; removed by 168 s."
+   },
+   "flags": [
+    "past event only 0.6 s before the question"
+   ],
+   "verdict": "pilot_ready",
+   "benchmark_admitted": false
+  },
+  {
+   "source": "hd_epic",
+   "video_id": "P01-20240202-171220",
+   "episode_id": "HD08",
+   "class": "natural_reveal_candidate",
+   "gates": {
+    "G1_claim": {
+     "status": "pass",
+     "note": "anchored to a described occurrence"
+    },
+    "G2_event_identity": {
+     "status": "pass",
+     "note": "same recording competitor"
+    },
+    "G3_prefix_unknown": {
+     "status": "warn",
+     "note": "draft prefix label; no blind review"
+    },
+    "G4_evidence": {
+     "status": "pass",
+     "note": "refines"
+    },
+    "G5_protected": {
+     "status": "pass",
+     "note": "2/2 known at prefix (one past, one current)"
+    },
+    "G6_clock": {
+     "status": "pass",
+     "note": "source MP4 seconds"
+    },
+    "G7_exact_input": {
+     "status": "pass",
+     "note": "clip manifest present"
+    },
+    "G8_independent": {
+     "status": "pending",
+     "note": "0/3 independent reviews recorded"
+    },
+    "G9_shortcut": {
+     "status": "warn",
+     "note": "unknown->known, the common pattern"
+    },
+    "G10_provenance": {
+     "status": "warn",
+     "note": "split group P01; source URI but no file hash"
+    }
+   },
+   "metrics": {
+    "stream_s": 17,
+    "prefix_s": 9,
+    "memory_gap_s": 0.6,
+    "reveal_gap_s": 2,
+    "target_pattern": "unknown->It already contained",
+    "event_to_reveal_s": 2.6
+   },
+   "visual": {
+    "status": "consistent",
+    "note": "Red-lidded tin taken from the shelf (230-231.4 s) is closed; dark loose material visible once opened at ~235 s."
+   },
+   "flags": [
+    "past event only 0.6 s before the question",
+    "reveal only 2.6 s after the event"
+   ],
+   "verdict": "pilot_ready",
+   "benchmark_admitted": false
+  },
+  {
+   "source": "hd_epic",
+   "video_id": "P03-20240216-090759",
+   "episode_id": "HD09",
+   "class": "natural_reveal_candidate",
+   "gates": {
+    "G1_claim": {
+     "status": "pass",
+     "note": "anchored to a described occurrence"
+    },
+    "G2_event_identity": {
+     "status": "warn",
+     "note": "single target localization"
+    },
+    "G3_prefix_unknown": {
+     "status": "warn",
+     "note": "draft prefix label; no blind review"
+    },
+    "G4_evidence": {
+     "status": "pass",
+     "note": "refines"
+    },
+    "G5_protected": {
+     "status": "pass",
+     "note": "2/2 known at prefix (one past, one current)"
+    },
+    "G6_clock": {
+     "status": "pass",
+     "note": "source MP4 seconds"
+    },
+    "G7_exact_input": {
+     "status": "pass",
+     "note": "clip manifest present"
+    },
+    "G8_independent": {
+     "status": "pending",
+     "note": "0/3 independent reviews recorded"
+    },
+    "G9_shortcut": {
+     "status": "warn",
+     "note": "unknown->known, the common pattern"
+    },
+    "G10_provenance": {
+     "status": "warn",
+     "note": "split group P03; source URI but no file hash"
+    }
+   },
+   "metrics": {
+    "stream_s": 16,
+    "prefix_s": 9,
+    "memory_gap_s": 1,
+    "reveal_gap_s": 3,
+    "target_pattern": "unknown->A brown molded cardb",
+    "event_to_reveal_s": 4
+   },
+   "visual": {
+    "status": "consistent",
+    "note": "Carton held closed at 317 s; brown moulded cardboard insert visible from ~320.8 s."
+   },
+   "flags": [
+    "past event only 1 s before the question",
+    "reveal only 4 s after the event"
+   ],
+   "verdict": "pilot_ready",
+   "benchmark_admitted": false
+  },
+  {
+   "source": "hd_epic",
+   "video_id": "P03-20240217-131219",
+   "episode_id": "HD10",
+   "class": "natural_reveal_candidate",
+   "gates": {
+    "G1_claim": {
+     "status": "pass",
+     "note": "anchored to a described occurrence"
+    },
+    "G2_event_identity": {
+     "status": "warn",
+     "note": "single target localization"
+    },
+    "G3_prefix_unknown": {
+     "status": "warn",
+     "note": "draft prefix label; no blind review"
+    },
+    "G4_evidence": {
+     "status": "pass",
+     "note": "refines"
+    },
+    "G5_protected": {
+     "status": "pass",
+     "note": "2/2 known at prefix (one past, one current)"
+    },
+    "G6_clock": {
+     "status": "pass",
+     "note": "source MP4 seconds"
+    },
+    "G7_exact_input": {
+     "status": "pass",
+     "note": "clip manifest present"
+    },
+    "G8_independent": {
+     "status": "pending",
+     "note": "0/3 independent reviews recorded"
+    },
+    "G9_shortcut": {
+     "status": "warn",
+     "note": "unknown->known, the common pattern"
+    },
+    "G10_provenance": {
+     "status": "warn",
+     "note": "split group P03; source URI but no file hash"
+    }
+   },
+   "metrics": {
+    "stream_s": 22,
+    "prefix_s": 8,
+    "memory_gap_s": 0.5,
+    "reveal_gap_s": 7,
+    "target_pattern": "unknown->yes",
+    "event_to_reveal_s": 7.5
+   },
+   "visual": {
+    "status": "consistent",
+    "note": "Pink carton held shut beside the hob; small coloured tubs including a yellow one laid out by ~1745-1748 s. Pink and green tubs are look-alikes."
+   },
+   "flags": [
+    "past event only 0.5 s before the question"
+   ],
+   "verdict": "pilot_ready",
+   "benchmark_admitted": false
+  },
+  {
+   "source": "hd_epic",
+   "video_id": "P07-20240529-131737",
+   "episode_id": "HD11",
+   "class": "natural_reveal_candidate",
+   "gates": {
+    "G1_claim": {
+     "status": "pass",
+     "note": "anchored to a described occurrence"
+    },
+    "G2_event_identity": {
+     "status": "warn",
+     "note": "single target localization"
+    },
+    "G3_prefix_unknown": {
+     "status": "warn",
+     "note": "draft prefix label; no blind review"
+    },
+    "G4_evidence": {
+     "status": "pass",
+     "note": "refines"
+    },
+    "G5_protected": {
+     "status": "pass",
+     "note": "2/2 known at prefix (one past, one current)"
+    },
+    "G6_clock": {
+     "status": "pass",
+     "note": "source MP4 seconds"
+    },
+    "G7_exact_input": {
+     "status": "pass",
+     "note": "clip manifest present"
+    },
+    "G8_independent": {
+     "status": "pending",
+     "note": "0/3 independent reviews recorded"
+    },
+    "G9_shortcut": {
+     "status": "warn",
+     "note": "unknown->known, the common pattern"
+    },
+    "G10_provenance": {
+     "status": "warn",
+     "note": "split group P07; source URI but no file hash"
+    }
+   },
+   "metrics": {
+    "stream_s": 14,
+    "prefix_s": 7,
+    "memory_gap_s": 1,
+    "reveal_gap_s": 1.8,
+    "target_pattern": "unknown->A cylindrical metal ",
+    "event_to_reveal_s": 2.8
+   },
+   "visual": {
+    "status": "consistent",
+    "note": "Folded tote on the counter in the prefix; a cylindrical can is the first item removed (~15 s)."
+   },
+   "flags": [
+    "past event only 1 s before the question",
+    "reveal only 2.8 s after the event"
+   ],
+   "verdict": "pilot_ready",
+   "benchmark_admitted": false
+  },
+  {
+   "source": "hd_epic",
+   "video_id": "P09-20240623-120359",
+   "episode_id": "HD12",
+   "class": "natural_reveal_candidate",
+   "gates": {
+    "G1_claim": {
+     "status": "pass",
+     "note": "anchored to a described occurrence"
+    },
+    "G2_event_identity": {
+     "status": "warn",
+     "note": "single target localization"
+    },
+    "G3_prefix_unknown": {
+     "status": "warn",
+     "note": "draft prefix label; no blind review"
+    },
+    "G4_evidence": {
+     "status": "pass",
+     "note": "refines"
+    },
+    "G5_protected": {
+     "status": "pass",
+     "note": "2/2 known at prefix (one past, one current)"
+    },
+    "G6_clock": {
+     "status": "pass",
+     "note": "source MP4 seconds"
+    },
+    "G7_exact_input": {
+     "status": "pass",
+     "note": "clip manifest present"
+    },
+    "G8_independent": {
+     "status": "pending",
+     "note": "0/3 independent reviews recorded"
+    },
+    "G9_shortcut": {
+     "status": "warn",
+     "note": "unknown->known, the common pattern"
+    },
+    "G10_provenance": {
+     "status": "warn",
+     "note": "split group P09; source URI but no file hash"
+    }
+   },
+   "metrics": {
+    "stream_s": 13,
+    "prefix_s": 9,
+    "memory_gap_s": 1,
+    "reveal_gap_s": 1,
+    "target_pattern": "unknown->A white rectangular ",
+    "event_to_reveal_s": 2
+   },
+   "visual": {
+    "status": "consistent",
+    "note": "Cream lunch bag closed in the prefix; white package with a yellow-green graphic visible at ~2668.6 s."
+   },
+   "flags": [
+    "past event only 1 s before the question",
+    "reveal only 2 s after the event"
+   ],
+   "verdict": "pilot_ready",
+   "benchmark_admitted": false
+  },
+  {
+   "source": "hd_epic",
+   "video_id": "P03-20240217-192543",
+   "episode_id": "HD13",
+   "class": "confirmation_control",
+   "gates": {
+    "G1_claim": {
+     "status": "pass",
+     "note": "anchored to a described occurrence"
+    },
+    "G2_event_identity": {
+     "status": "warn",
+     "note": "single target localization"
+    },
+    "G3_prefix_unknown": {
+     "status": "pass",
+     "note": "confirmation control: prefix answer by design"
+    },
+    "G4_evidence": {
+     "status": "pass",
+     "note": "confirms"
+    },
+    "G5_protected": {
+     "status": "pass",
+     "note": "2/2 known at prefix (one past, one current)"
+    },
+    "G6_clock": {
+     "status": "pass",
+     "note": "source MP4 seconds"
+    },
+    "G7_exact_input": {
+     "status": "pass",
+     "note": "clip manifest present"
+    },
+    "G8_independent": {
+     "status": "pending",
+     "note": "0/3 independent reviews recorded"
+    },
+    "G9_shortcut": {
+     "status": "pass",
+     "note": "confirmation control breaks the pattern"
+    },
+    "G10_provenance": {
+     "status": "warn",
+     "note": "split group P03; source URI but no file hash"
+    }
+   },
+   "metrics": {
+    "stream_s": 17,
+    "prefix_s": 11.2,
+    "memory_gap_s": 5.2,
+    "reveal_gap_s": 0.8,
+    "target_pattern": "two->two",
+    "event_to_reveal_s": 6.0
+   },
+   "visual": {
+    "status": "consistent",
+    "note": "Relabelled as a confirmation control. Two pale round portions are countable through the frosted lid at 1961.5-1962 s and 1966-1967 s, before the 1967.2 s cutoff, and lifting the lid confirms two. Prefix and post answer are both 'two'."
+   },
+   "flags": [],
+   "verdict": "pilot_ready",
+   "benchmark_admitted": false
+  },
+  {
+   "source": "hd_epic",
+   "video_id": "P06-20240510-121619",
+   "episode_id": "HD14",
+   "class": "state_change_control",
+   "gates": {
+    "G1_claim": {
+     "status": "pass",
+     "note": "anchored to a described occurrence"
+    },
+    "G2_event_identity": {
+     "status": "pass",
+     "note": "same object new occurrence"
+    },
+    "G3_prefix_unknown": {
+     "status": "pass",
+     "note": "state change control: prefix answer by design"
+    },
+    "G4_evidence": {
+     "status": "pass",
+     "note": "new occurrence recorded"
+    },
+    "G5_protected": {
+     "status": "pass",
+     "note": "2/2 known at prefix (one past, one current)"
+    },
+    "G6_clock": {
+     "status": "pass",
+     "note": "source MP4 seconds"
+    },
+    "G7_exact_input": {
+     "status": "pass",
+     "note": "clip manifest present"
+    },
+    "G8_independent": {
+     "status": "pending",
+     "note": "0/3 independent reviews recorded"
+    },
+    "G9_shortcut": {
+     "status": "pass",
+     "note": "state change control breaks the pattern"
+    },
+    "G10_provenance": {
+     "status": "warn",
+     "note": "split group P06; source URI but no file hash"
+    }
+   },
+   "metrics": {
+    "stream_s": 22,
+    "prefix_s": 8,
+    "memory_gap_s": 1.5,
+    "reveal_gap_s": null,
+    "target_pattern": "no->no"
+   },
+   "visual": {
+    "status": "consistent",
+    "note": "When the blue-lidded tub first comes out (447.5 s) the onion half is in the other hand, not in the tub; it is put in afterwards. Good state-change control."
+   },
+   "flags": [
+    "past event only 1.5 s before the question"
+   ],
+   "verdict": "pilot_ready",
+   "benchmark_admitted": false
+  },
+  {
+   "source": "hd_epic",
+   "video_id": "P07-20240531-201703",
+   "episode_id": "HD15",
+   "class": "confirmation_control",
+   "gates": {
+    "G1_claim": {
+     "status": "pass",
+     "note": "anchored to a described occurrence"
+    },
+    "G2_event_identity": {
+     "status": "pass",
+     "note": "same recording competitor"
+    },
+    "G3_prefix_unknown": {
+     "status": "pass",
+     "note": "confirmation control: prefix answer by design"
+    },
+    "G4_evidence": {
+     "status": "pass",
+     "note": "confirms"
+    },
+    "G5_protected": {
+     "status": "pass",
+     "note": "2/2 known at prefix (one past, one current)"
+    },
+    "G6_clock": {
+     "status": "pass",
+     "note": "source MP4 seconds"
+    },
+    "G7_exact_input": {
+     "status": "pass",
+     "note": "clip manifest present"
+    },
+    "G8_independent": {
+     "status": "pending",
+     "note": "0/3 independent reviews recorded"
+    },
+    "G9_shortcut": {
+     "status": "pass",
+     "note": "confirmation control breaks the pattern"
+    },
+    "G10_provenance": {
+     "status": "warn",
+     "note": "split group P07; source URI but no file hash"
+    }
+   },
+   "metrics": {
+    "stream_s": 16,
+    "prefix_s": 14.4,
+    "memory_gap_s": 0.4,
+    "reveal_gap_s": 0.6,
+    "target_pattern": "yellow corn kernels->yellow corn kernels",
+    "event_to_reveal_s": 1.0
+   },
+   "visual": {
+    "status": "consistent",
+    "note": "Yellow corn kernels visible as the ring-pull lid lifts (1044.0-1044.3 s)."
+   },
+   "flags": [
+    "past event only 0.4 s before the question",
+    "reveal only 1.0 s after the event"
+   ],
+   "verdict": "pilot_ready",
+   "benchmark_admitted": false
+  },
+  {
+   "source": "hd_epic",
+   "video_id": "P08-20240620-180825",
+   "episode_id": "HD16",
+   "class": "confirmation_control",
+   "gates": {
+    "G1_claim": {
+     "status": "pass",
+     "note": "anchored to a described occurrence"
+    },
+    "G2_event_identity": {
+     "status": "pass",
+     "note": "same recording competitor"
+    },
+    "G3_prefix_unknown": {
+     "status": "pass",
+     "note": "confirmation control: prefix answer by design"
+    },
+    "G4_evidence": {
+     "status": "pass",
+     "note": "confirms"
+    },
+    "G5_protected": {
+     "status": "pass",
+     "note": "2/2 known at prefix (one past, one current)"
+    },
+    "G6_clock": {
+     "status": "pass",
+     "note": "source MP4 seconds"
+    },
+    "G7_exact_input": {
+     "status": "pass",
+     "note": "clip manifest present"
+    },
+    "G8_independent": {
+     "status": "pending",
+     "note": "0/3 independent reviews recorded"
+    },
+    "G9_shortcut": {
+     "status": "pass",
+     "note": "confirmation control breaks the pattern"
+    },
+    "G10_provenance": {
+     "status": "warn",
+     "note": "split group P08; source URI but no file hash"
+    }
+   },
+   "metrics": {
+    "stream_s": 15,
+    "prefix_s": 9.6,
+    "memory_gap_s": 0.6,
+    "reveal_gap_s": 1.4,
+    "target_pattern": "pale pink pieces of ->pale pink pieces of ",
+    "event_to_reveal_s": 2.0
+   },
+   "visual": {
+    "status": "consistent",
+    "note": "Pale pink meat visible through the resealable bag on the scale at 396 s."
+   },
+   "flags": [
+    "past event only 0.6 s before the question",
+    "reveal only 2.0 s after the event"
+   ],
+   "verdict": "pilot_ready",
+   "benchmark_admitted": false
+  },
+  {
+   "source": "hd_epic",
+   "video_id": "P09-20240622-194642",
+   "episode_id": "HD17",
+   "class": "natural_reveal_candidate",
+   "gates": {
+    "G1_claim": {
+     "status": "pass",
+     "note": "anchored to a described occurrence"
+    },
+    "G2_event_identity": {
+     "status": "warn",
+     "note": "single target localization"
+    },
+    "G3_prefix_unknown": {
+     "status": "warn",
+     "note": "draft prefix label; no blind review"
+    },
+    "G4_evidence": {
+     "status": "pass",
+     "note": "refines"
+    },
+    "G5_protected": {
+     "status": "pass",
+     "note": "2/2 known at prefix (one past, one current)"
+    },
+    "G6_clock": {
+     "status": "pass",
+     "note": "source MP4 seconds"
+    },
+    "G7_exact_input": {
+     "status": "pass",
+     "note": "clip manifest present"
+    },
+    "G8_independent": {
+     "status": "pending",
+     "note": "0/3 independent reviews recorded"
+    },
+    "G9_shortcut": {
+     "status": "warn",
+     "note": "unknown->known, the common pattern"
+    },
+    "G10_provenance": {
+     "status": "warn",
+     "note": "split group P09; source URI but no file hash"
+    }
+   },
+   "metrics": {
+    "stream_s": 16,
+    "prefix_s": 12,
+    "memory_gap_s": 1,
+    "reveal_gap_s": 1.5,
+    "target_pattern": "unknown->yes",
+    "event_to_reveal_s": 2.5
+   },
+   "visual": {
+    "status": "consistent",
+    "note": "Cutoff moved from 26.4 s to 26.0 s. The last prefix frames show the foil parcel still closed in the hands, with no food visible. The foil opens and the film-wrapped piece appears in the arrival clip."
+   },
+   "flags": [
+    "past event only 1 s before the question",
+    "reveal only 2.5 s after the event"
+   ],
+   "verdict": "pilot_ready",
+   "benchmark_admitted": false
+  }
+ ]
+}
