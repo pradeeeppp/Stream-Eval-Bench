@@ -1,0 +1,196 @@
+[
+  {
+    "key": "latch",
+    "start": 12,
+    "end": 17,
+    "description": "Manipulate external latch/handle.",
+    "objects": [
+      "door",
+      "handle"
+    ]
+  },
+  {
+    "key": "main_open",
+    "start": 18,
+    "end": 21,
+    "description": "Open main door to expose installed bay components.",
+    "objects": [
+      "door",
+      "copper",
+      "wiring"
+    ]
+  },
+  {
+    "key": "interior_inspect",
+    "start": 22,
+    "end": 34,
+    "description": "Move viewpoint over installed components.",
+    "objects": [
+      "copper",
+      "breaker_left",
+      "breaker_right",
+      "contactor"
+    ]
+  },
+  {
+    "key": "adjacent_gate",
+    "start": 35,
+    "end": 40,
+    "description": "Shift to separate safety gate/shelf; a small module appears in hand.",
+    "objects": [
+      "white_gate",
+      "worktop",
+      "held_module"
+    ]
+  },
+  {
+    "key": "closed_exterior",
+    "start": 0,
+    "end": 11,
+    "description": "Observe closed main cabinet and exterior controls.",
+    "objects": [
+      "cabinet",
+      "door",
+      "caution"
+    ]
+  },
+  {
+    "key": "shelf_inspect",
+    "start": 41,
+    "end": 43,
+    "description": "Look at separate shelf and small loose part; exact match to the hand-held part is provisional.",
+    "objects": [
+      "shelf_module",
+      "worktop"
+    ]
+  },
+  {
+    "key": "chest_approach",
+    "start": 48,
+    "end": 53,
+    "description": "Approach red tool-chest stack.",
+    "objects": [
+      "red_chest"
+    ]
+  },
+  {
+    "key": "chest_drawer_open",
+    "start": 54,
+    "end": 54,
+    "description": "Pull out upper chest drawer containing papers.",
+    "objects": [
+      "chest_drawer",
+      "drawer_papers"
+    ]
+  },
+  {
+    "key": "chest_lid_open",
+    "start": 55,
+    "end": 58,
+    "description": "Open separate chest lid and retrieve a small replacement module.",
+    "objects": [
+      "chest_lid",
+      "spare_module",
+      "yellow_tool",
+      "metal_tool"
+    ]
+  },
+  {
+    "key": "chest_close",
+    "start": 59,
+    "end": 60,
+    "description": "Close chest access while holding retrieved module.",
+    "objects": [
+      "red_chest",
+      "spare_module"
+    ]
+  },
+  {
+    "key": "module_insert",
+    "start": 63,
+    "end": 73,
+    "description": "Carry replacement module to cabinet and manipulate it at the coil/terminal area.",
+    "objects": [
+      "spare_module",
+      "copper"
+    ]
+  },
+  {
+    "key": "main_close_first",
+    "start": 74,
+    "end": 78,
+    "description": "Close main cabinet after interior work.",
+    "objects": [
+      "door"
+    ]
+  },
+  {
+    "key": "exterior_buttons",
+    "start": 79,
+    "end": 88,
+    "description": "Manipulate external controls/inspect cabinet exterior.",
+    "objects": [
+      "door",
+      "panel_buttons"
+    ]
+  },
+  {
+    "key": "beacon_view",
+    "start": 90,
+    "end": 107,
+    "description": "Inspect top beacon and exterior; red illumination is visible in selected views.",
+    "objects": [
+      "beacon",
+      "cabinet"
+    ]
+  },
+  {
+    "key": "main_open_second",
+    "start": 108,
+    "end": 113,
+    "description": "Reopen main door after a closed interval: a new opening occurrence.",
+    "objects": [
+      "door"
+    ]
+  },
+  {
+    "key": "module_remove_later",
+    "start": 114,
+    "end": 122,
+    "description": "Handle an internal small module; later physical instance match remains provisional.",
+    "objects": [
+      "copper",
+      "return_module"
+    ]
+  },
+  {
+    "key": "main_close_second",
+    "start": 123,
+    "end": 128,
+    "description": "Close main access after the later interior work.",
+    "objects": [
+      "door"
+    ]
+  },
+  {
+    "key": "return_chest",
+    "start": 129,
+    "end": 137,
+    "description": "Carry a small part toward chest and access chest again.",
+    "objects": [
+      "return_module",
+      "chest_lid"
+    ]
+  },
+  {
+    "key": "final_exterior",
+    "start": 138,
+    "end": 143,
+    "description": "Return viewpoint to the cabinet exterior.",
+    "objects": [
+      "cabinet",
+      "door",
+      "beacon"
+    ]
+  }
+]

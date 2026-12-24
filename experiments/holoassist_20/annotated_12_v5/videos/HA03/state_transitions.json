@@ -1,0 +1,428 @@
+{
+  "transitions": [
+    {
+      "id": "HA03:event:frame_fastening:transition",
+      "event_id": "HA03:event:frame_fastening",
+      "object_ids": [
+        "HA03:ring",
+        "HA03:leg_a",
+        "HA03:leg_b"
+      ],
+      "before": {
+        "observation_id": "HA03:frame:73",
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "hand at joint",
+        "view": "scene_visible"
+      },
+      "after": {
+        "observation_id": "HA03:frame:76",
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "tabletop in view",
+        "view": "limited"
+      },
+      "event_sample_bounds": [
+        74,
+        75
+      ],
+      "review_status": "sampled_visual_review",
+      "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+      "observed_changes": []
+    },
+    {
+      "id": "HA03:event:panel_turn:transition",
+      "event_id": "HA03:event:panel_turn",
+      "object_ids": [
+        "HA03:tabletop"
+      ],
+      "before": {
+        "observation_id": "HA03:frame:75",
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "support exposed",
+        "view": "scene_visible"
+      },
+      "after": {
+        "observation_id": "HA03:frame:82",
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "panel at side",
+        "view": "scene_visible"
+      },
+      "event_sample_bounds": [
+        76,
+        81
+      ],
+      "review_status": "sampled_visual_review",
+      "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+      "observed_changes": []
+    },
+    {
+      "id": "HA03:event:frame_handling:transition",
+      "event_id": "HA03:event:frame_handling",
+      "object_ids": [
+        "HA03:ring",
+        "HA03:leg_a",
+        "HA03:leg_b"
+      ],
+      "before": {
+        "observation_id": "HA03:frame:81",
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "panel edge exposed",
+        "view": "scene_visible"
+      },
+      "after": {
+        "observation_id": "HA03:frame:86",
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "support at side",
+        "view": "scene_visible"
+      },
+      "event_sample_bounds": [
+        82,
+        85
+      ],
+      "review_status": "sampled_visual_review",
+      "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+      "observed_changes": []
+    },
+    {
+      "id": "HA03:event:initial_parts:transition",
+      "event_id": "HA03:event:initial_parts",
+      "object_ids": [
+        "HA03:tabletop",
+        "HA03:leg_a",
+        "HA03:leg_b"
+      ],
+      "before": {
+        "observation_id": "HA03:frame:1",
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "monitor in view",
+        "view": "limited"
+      },
+      "after": {
+        "observation_id": "HA03:frame:10",
+        "states": [
+          {
+            "object_id": "HA03:tabletop",
+            "predicate": "rimmed_face_exposed",
+            "value": "YES"
+          }
+        ],
+        "status": "direct_state_annotations_available",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "parts flat",
+        "view": "scene_visible"
+      },
+      "event_sample_bounds": [
+        2,
+        9
+      ],
+      "review_status": "sampled_visual_review",
+      "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+      "observed_changes": []
+    },
+    {
+      "id": "HA03:event:top_lift_first:transition",
+      "event_id": "HA03:event:top_lift_first",
+      "object_ids": [
+        "HA03:tabletop"
+      ],
+      "before": {
+        "observation_id": "HA03:frame:9",
+        "states": [
+          {
+            "object_id": "HA03:tabletop",
+            "predicate": "rimmed_face_exposed",
+            "value": "YES"
+          }
+        ],
+        "status": "direct_state_annotations_available",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "top flat",
+        "view": "scene_visible"
+      },
+      "after": {
+        "observation_id": "HA03:frame:16",
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "top set aside",
+        "view": "scene_visible"
+      },
+      "event_sample_bounds": [
+        10,
+        15
+      ],
+      "review_status": "sampled_visual_review",
+      "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+      "pair_exclusion": "Target absent from at least one adjacent object track",
+      "observed_changes": []
+    },
+    {
+      "id": "HA03:event:support_lift:transition",
+      "event_id": "HA03:event:support_lift",
+      "object_ids": [
+        "HA03:ring",
+        "HA03:leg_a",
+        "HA03:leg_b"
+      ],
+      "before": {
+        "observation_id": "HA03:frame:15",
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "reviewed_states": [
+          {
+            "object_id": "HA03:ring",
+            "predicate": "raised",
+            "value": "NO"
+          }
+        ],
+        "visual_context": "support flat",
+        "view": "scene_visible"
+      },
+      "after": {
+        "observation_id": "HA03:frame:29",
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "reviewed_states": [
+          {
+            "object_id": "HA03:ring",
+            "predicate": "raised",
+            "value": "YES"
+          }
+        ],
+        "visual_context": "support raised",
+        "view": "scene_visible"
+      },
+      "event_sample_bounds": [
+        16,
+        28
+      ],
+      "review_status": "sampled_visual_review",
+      "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+      "observed_changes": [
+        {
+          "object_id": "HA03:ring",
+          "predicate": "raised",
+          "before": "NO",
+          "after": "YES"
+        }
+      ]
+    },
+    {
+      "id": "HA03:event:fasten_joint_a:transition",
+      "event_id": "HA03:event:fasten_joint_a",
+      "object_ids": [
+        "HA03:leg_a",
+        "HA03:leg_b",
+        "HA03:fasteners",
+        "HA03:hex"
+      ],
+      "before": {
+        "observation_id": "HA03:frame:28",
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "tool at frame",
+        "view": "scene_visible"
+      },
+      "after": {
+        "observation_id": "HA03:frame:42",
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "joint under hand",
+        "view": "limited"
+      },
+      "event_sample_bounds": [
+        29,
+        41
+      ],
+      "review_status": "sampled_visual_review",
+      "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+      "observed_changes": []
+    },
+    {
+      "id": "HA03:event:fasten_joint_b:transition",
+      "event_id": "HA03:event:fasten_joint_b",
+      "object_ids": [
+        "HA03:leg_a",
+        "HA03:leg_b",
+        "HA03:fasteners",
+        "HA03:hex"
+      ],
+      "before": {
+        "observation_id": "HA03:frame:42",
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "tool at frame",
+        "view": "scene_visible"
+      },
+      "after": {
+        "observation_id": "HA03:frame:53",
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "contact obscured",
+        "view": "limited"
+      },
+      "event_sample_bounds": [
+        43,
+        52
+      ],
+      "review_status": "sampled_visual_review",
+      "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+      "observed_changes": []
+    },
+    {
+      "id": "HA03:event:fasten_joint_c:transition",
+      "event_id": "HA03:event:fasten_joint_c",
+      "object_ids": [
+        "HA03:leg_a",
+        "HA03:leg_b",
+        "HA03:fasteners",
+        "HA03:hex"
+      ],
+      "before": {
+        "observation_id": "HA03:frame:52",
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "tool at frame",
+        "view": "scene_visible"
+      },
+      "after": {
+        "observation_id": "HA03:frame:74",
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "contact obscured",
+        "view": "limited"
+      },
+      "event_sample_bounds": [
+        53,
+        73
+      ],
+      "review_status": "sampled_visual_review",
+      "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+      "observed_changes": []
+    },
+    {
+      "id": "HA03:event:fasten_after_turn:transition",
+      "event_id": "HA03:event:fasten_after_turn",
+      "object_ids": [
+        "HA03:leg_a",
+        "HA03:leg_b",
+        "HA03:hex"
+      ],
+      "before": {
+        "observation_id": "HA03:frame:85",
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "support upright",
+        "view": "scene_visible"
+      },
+      "after": {
+        "observation_id": "HA03:frame:112",
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "joint distant",
+        "view": "limited"
+      },
+      "event_sample_bounds": [
+        86,
+        111
+      ],
+      "review_status": "sampled_visual_review",
+      "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+      "observed_changes": []
+    },
+    {
+      "id": "HA03:event:seat_top:transition",
+      "event_id": "HA03:event:seat_top",
+      "object_ids": [
+        "HA03:tabletop",
+        "HA03:ring"
+      ],
+      "before": {
+        "observation_id": "HA03:frame:111",
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "top separate",
+        "view": "scene_visible"
+      },
+      "after": {
+        "observation_id": "HA03:frame:118",
+        "states": [
+          {
+            "object_id": "HA03:tabletop",
+            "predicate": "seated_on_support",
+            "value": "YES"
+          }
+        ],
+        "status": "direct_state_annotations_available",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "top resting on support",
+        "view": "scene_visible"
+      },
+      "event_sample_bounds": [
+        112,
+        117
+      ],
+      "review_status": "sampled_visual_review",
+      "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+      "pair_exclusion": "Target absent from at least one adjacent object track",
+      "observed_changes": []
+    },
+    {
+      "id": "HA03:event:finished_table:transition",
+      "event_id": "HA03:event:finished_table",
+      "object_ids": [
+        "HA03:tabletop",
+        "HA03:ring",
+        "HA03:leg_a",
+        "HA03:leg_b"
+      ],
+      "before": {
+        "observation_id": "HA03:frame:117",
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "hands aligning top",
+        "view": "scene_visible"
+      },
+      "after": {
+        "observation_id": null,
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": null,
+        "view": "outside_recording"
+      },
+      "event_sample_bounds": [
+        118,
+        121
+      ],
+      "review_status": "sampled_visual_review",
+      "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+      "observed_changes": []
+    }
+  ]
+}

@@ -1,0 +1,440 @@
+{
+  "transitions": [
+    {
+      "id": "HB06:event:chassis_position:transition",
+      "event_id": "HB06:event:chassis_position",
+      "object_ids": [
+        "HB06:chassis",
+        "HB06:panel",
+        "HB06:cradle"
+      ],
+      "before": {
+        "observation_id": "HB06:frame:10",
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "floor visible",
+        "view": "limited"
+      },
+      "after": {
+        "observation_id": "HB06:frame:14",
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "chassis in cradle",
+        "view": "scene_visible"
+      },
+      "event_sample_bounds": [
+        11,
+        13
+      ],
+      "review_status": "sampled_visual_review",
+      "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+      "observed_changes": []
+    },
+    {
+      "id": "HB06:event:panel_open:transition",
+      "event_id": "HB06:event:panel_open",
+      "object_ids": [
+        "HB06:panel",
+        "HB06:board"
+      ],
+      "before": {
+        "observation_id": "HB06:frame:13",
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "panel on",
+        "view": "scene_visible"
+      },
+      "after": {
+        "observation_id": "HB06:frame:17",
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "interior exposed",
+        "view": "scene_visible"
+      },
+      "event_sample_bounds": [
+        14,
+        16
+      ],
+      "review_status": "sampled_visual_review",
+      "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+      "pair_exclusion": "Target absent from at least one adjacent object track",
+      "observed_changes": []
+    },
+    {
+      "id": "HB06:event:retainer_work_a:transition",
+      "event_id": "HB06:event:retainer_work_a",
+      "object_ids": [
+        "HB06:card_retainer",
+        "HB06:board"
+      ],
+      "before": {
+        "observation_id": "HB06:frame:16",
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "interior exposed",
+        "view": "scene_visible"
+      },
+      "after": {
+        "observation_id": "HB06:frame:43",
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "hand at retainer",
+        "view": "limited"
+      },
+      "event_sample_bounds": [
+        17,
+        42
+      ],
+      "review_status": "sampled_visual_review",
+      "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+      "observed_changes": []
+    },
+    {
+      "id": "HB06:event:reposition:transition",
+      "event_id": "HB06:event:reposition",
+      "object_ids": [
+        "HB06:chassis"
+      ],
+      "before": {
+        "observation_id": "HB06:frame:42",
+        "states": [
+          {
+            "object_id": "HB06:chassis",
+            "predicate": "interior_exposed",
+            "value": "YES"
+          }
+        ],
+        "status": "direct_state_annotations_available",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "hand at board",
+        "view": "scene_visible"
+      },
+      "after": {
+        "observation_id": "HB06:frame:51",
+        "states": [
+          {
+            "object_id": "HB06:chassis",
+            "predicate": "interior_exposed",
+            "value": "YES"
+          }
+        ],
+        "status": "direct_state_annotations_available",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "hands at chassis edge",
+        "view": "scene_visible"
+      },
+      "event_sample_bounds": [
+        43,
+        50
+      ],
+      "review_status": "sampled_visual_review",
+      "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+      "observed_changes": []
+    },
+    {
+      "id": "HB06:event:retainer_work_b:transition",
+      "event_id": "HB06:event:retainer_work_b",
+      "object_ids": [
+        "HB06:card_retainer"
+      ],
+      "before": {
+        "observation_id": "HB06:frame:50",
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "hand at board",
+        "view": "scene_visible"
+      },
+      "after": {
+        "observation_id": "HB06:frame:77",
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "hands obscure fastener",
+        "view": "limited"
+      },
+      "event_sample_bounds": [
+        51,
+        76
+      ],
+      "review_status": "sampled_visual_review",
+      "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+      "observed_changes": []
+    },
+    {
+      "id": "HB06:event:board_remove_a:transition",
+      "event_id": "HB06:event:board_remove_a",
+      "object_ids": [
+        "HB06:card_a"
+      ],
+      "before": {
+        "observation_id": "HB06:frame:76",
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "hand at board",
+        "view": "scene_visible"
+      },
+      "after": {
+        "observation_id": "HB06:frame:80",
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "board beside chassis",
+        "view": "scene_visible"
+      },
+      "event_sample_bounds": [
+        77,
+        79
+      ],
+      "review_status": "sampled_visual_review",
+      "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+      "observed_changes": []
+    },
+    {
+      "id": "HB06:event:board_remove_b:transition",
+      "event_id": "HB06:event:board_remove_b",
+      "object_ids": [
+        "HB06:card_b"
+      ],
+      "before": {
+        "observation_id": "HB06:frame:79",
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "one board beside chassis",
+        "view": "scene_visible"
+      },
+      "after": {
+        "observation_id": "HB06:frame:85",
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "two boards beside chassis",
+        "view": "scene_visible"
+      },
+      "event_sample_bounds": [
+        80,
+        84
+      ],
+      "review_status": "sampled_visual_review",
+      "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+      "observed_changes": []
+    },
+    {
+      "id": "HB06:event:room_initial:transition",
+      "event_id": "HB06:event:room_initial",
+      "object_ids": [
+        "HB06:room_cartons",
+        "HB06:stored_computers",
+        "HB06:white_table"
+      ],
+      "before": {
+        "observation_id": null,
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": null,
+        "view": "outside_recording"
+      },
+      "after": {
+        "observation_id": "HB06:frame:7",
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "desk in view",
+        "view": "scene_visible"
+      },
+      "event_sample_bounds": [
+        0,
+        6
+      ],
+      "review_status": "sampled_visual_review",
+      "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+      "observed_changes": []
+    },
+    {
+      "id": "HB06:event:disconnect:transition",
+      "event_id": "HB06:event:disconnect",
+      "object_ids": [
+        "HB06:chassis",
+        "HB06:rear_cable"
+      ],
+      "before": {
+        "observation_id": "HB06:frame:6",
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "cable near chassis",
+        "view": "scene_visible"
+      },
+      "after": {
+        "observation_id": "HB06:frame:11",
+        "states": [
+          {
+            "object_id": "HB06:chassis",
+            "predicate": "interior_exposed",
+            "value": "NO"
+          }
+        ],
+        "status": "direct_state_annotations_available",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "chassis side visible",
+        "view": "limited"
+      },
+      "event_sample_bounds": [
+        7,
+        10
+      ],
+      "review_status": "sampled_visual_review",
+      "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+      "observed_changes": []
+    },
+    {
+      "id": "HB06:event:boards_return:transition",
+      "event_id": "HB06:event:boards_return",
+      "object_ids": [
+        "HB06:card_a",
+        "HB06:card_b",
+        "HB06:return_board",
+        "HB06:card_retainer"
+      ],
+      "before": {
+        "observation_id": "HB06:frame:84",
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "boards beside chassis",
+        "view": "scene_visible"
+      },
+      "after": {
+        "observation_id": "HB06:frame:102",
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "panel raised over slots",
+        "view": "limited"
+      },
+      "event_sample_bounds": [
+        85,
+        101
+      ],
+      "review_status": "sampled_visual_review",
+      "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+      "observed_changes": []
+    },
+    {
+      "id": "HB06:event:panel_return:transition",
+      "event_id": "HB06:event:panel_return",
+      "object_ids": [
+        "HB06:panel",
+        "HB06:chassis",
+        "HB06:cradle"
+      ],
+      "before": {
+        "observation_id": "HB06:frame:101",
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "interior exposed",
+        "view": "scene_visible"
+      },
+      "after": {
+        "observation_id": "HB06:frame:111",
+        "states": [
+          {
+            "object_id": "HB06:chassis",
+            "predicate": "interior_exposed",
+            "value": "NO"
+          }
+        ],
+        "status": "direct_state_annotations_available",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "panel on chassis",
+        "view": "scene_visible"
+      },
+      "event_sample_bounds": [
+        102,
+        110
+      ],
+      "review_status": "sampled_visual_review",
+      "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+      "pair_exclusion": "Target absent from at least one adjacent object track",
+      "observed_changes": []
+    },
+    {
+      "id": "HB06:event:reconnect:transition",
+      "event_id": "HB06:event:reconnect",
+      "object_ids": [
+        "HB06:chassis",
+        "HB06:rear_cable"
+      ],
+      "before": {
+        "observation_id": "HB06:frame:110",
+        "states": [
+          {
+            "object_id": "HB06:chassis",
+            "predicate": "interior_exposed",
+            "value": "NO"
+          }
+        ],
+        "status": "direct_state_annotations_available",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "chassis held",
+        "view": "scene_visible"
+      },
+      "after": {
+        "observation_id": "HB06:frame:122",
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "ports outside view",
+        "view": "limited"
+      },
+      "event_sample_bounds": [
+        111,
+        121
+      ],
+      "review_status": "sampled_visual_review",
+      "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+      "observed_changes": []
+    },
+    {
+      "id": "HB06:event:room_finish:transition",
+      "event_id": "HB06:event:room_finish",
+      "object_ids": [
+        "HB06:red_storage",
+        "HB06:room_cartons"
+      ],
+      "before": {
+        "observation_id": "HB06:frame:121",
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "desk edge",
+        "view": "scene_visible"
+      },
+      "after": {
+        "observation_id": null,
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": null,
+        "view": "outside_recording"
+      },
+      "event_sample_bounds": [
+        122,
+        124
+      ],
+      "review_status": "sampled_visual_review",
+      "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+      "observed_changes": []
+    }
+  ]
+}

@@ -1,0 +1,2382 @@
+{
+  "schema_version": "guide_evidence_graph_v1",
+  "sample_id": "HB09",
+  "interpretation": "provisional claim/evidence graph; edges are annotation hypotheses, not independently verified gold",
+  "nodes": [
+    {
+      "id": "HB09:O01",
+      "type": "object",
+      "description": "printer body",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": [
+        "HB09:anchor:54",
+        "HB09:anchor:80"
+      ]
+    },
+    {
+      "id": "HB09:O02",
+      "type": "object",
+      "description": "central LCD",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": []
+    },
+    {
+      "id": "HB09:O03",
+      "type": "object",
+      "description": "top document feeder",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": []
+    },
+    {
+      "id": "HB09:O04",
+      "type": "object",
+      "description": "first paper drawer",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": [
+        "HB09:anchor:54"
+      ]
+    },
+    {
+      "id": "HB09:O05",
+      "type": "object",
+      "description": "existing paper stack (group)",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": [
+        "HB09:anchor:54"
+      ]
+    },
+    {
+      "id": "HB09:O06",
+      "type": "object",
+      "description": "externally handled sheet",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": []
+    },
+    {
+      "id": "HB09:O07",
+      "type": "object",
+      "description": "upper toner-access cover",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": [
+        "HB09:anchor:80"
+      ]
+    },
+    {
+      "id": "HB09:O08",
+      "type": "object",
+      "description": "installed colour-marked cartridge positions (layout group)",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": [
+        "HB09:anchor:80"
+      ]
+    },
+    {
+      "id": "HB09:O09",
+      "type": "object",
+      "description": "loose spare cartridges on adjacent surface (group)",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": []
+    },
+    {
+      "id": "HB09:O10",
+      "type": "object",
+      "description": "cardboard boxes",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": []
+    },
+    {
+      "id": "HB09:O11",
+      "type": "object",
+      "description": "adjacent white surface",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": []
+    },
+    {
+      "id": "HB09:frame:0",
+      "type": "snapshot",
+      "requested_seconds": 0,
+      "native_frame_index": 0,
+      "actual_pts_seconds": 0.0,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB09/000000.jpg",
+      "sha256": "efd23c307825f476a36dcb7529dc4076fae98eedffdb5e81884ffc2d6fe01d1f",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB09:frame:1",
+      "type": "snapshot",
+      "requested_seconds": 1,
+      "native_frame_index": 29,
+      "actual_pts_seconds": 0.966897,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB09/000001.jpg",
+      "sha256": "b11f7f4192fcc190182b47b63c56440e3514f4c862d248fddbcf77681999eb64",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB09:frame:2",
+      "type": "snapshot",
+      "requested_seconds": 2,
+      "native_frame_index": 59,
+      "actual_pts_seconds": 1.967135,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB09/000002.jpg",
+      "sha256": "75cf39984c1e8448051519efc18204a5335b93172b15ba0c21b4704f8f085693",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB09:frame:3",
+      "type": "snapshot",
+      "requested_seconds": 3,
+      "native_frame_index": 89,
+      "actual_pts_seconds": 2.967373,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB09/000003.jpg",
+      "sha256": "2c21cc689950a410bbca2f2555915be5caf35bbb6ec15e831ec26f490a981046",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB09:frame:4",
+      "type": "snapshot",
+      "requested_seconds": 4,
+      "native_frame_index": 119,
+      "actual_pts_seconds": 3.967611,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB09/000004.jpg",
+      "sha256": "e72637d585cc4ae6fdd04f54e87cee30b8c781e1900e3cc4e93046634b8f04db",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB09:frame:5",
+      "type": "snapshot",
+      "requested_seconds": 5,
+      "native_frame_index": 149,
+      "actual_pts_seconds": 4.967849,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB09/000005.jpg",
+      "sha256": "0982fc7265aecfaa008e0c7338d4ca9f8032c010c5f491049f7acfbeaf25ecd7",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB09:frame:6",
+      "type": "snapshot",
+      "requested_seconds": 6,
+      "native_frame_index": 179,
+      "actual_pts_seconds": 5.968087,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB09/000006.jpg",
+      "sha256": "c334f0585ea3dfb43918f6177031039a8a7354bdc8add5a62c467fa79656fe25",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB09:frame:7",
+      "type": "snapshot",
+      "requested_seconds": 7,
+      "native_frame_index": 209,
+      "actual_pts_seconds": 6.968325,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB09/000007.jpg",
+      "sha256": "8e905cff5c4361c97b0033bb65a9beccf587c99540a24b0747a5921962b36e75",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB09:frame:8",
+      "type": "snapshot",
+      "requested_seconds": 8,
+      "native_frame_index": 239,
+      "actual_pts_seconds": 7.968563,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB09/000008.jpg",
+      "sha256": "9633f3a4ab7906796f84b87bebcc4fb0038abc8aec07cdaf9f174867ef800d91",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB09:frame:9",
+      "type": "snapshot",
+      "requested_seconds": 9,
+      "native_frame_index": 269,
+      "actual_pts_seconds": 8.968801,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB09/000009.jpg",
+      "sha256": "10bc2504ed13a0b62a93e4bef710a6d880e670e9c7500322e9a48835880ee18a",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB09:frame:10",
+      "type": "snapshot",
+      "requested_seconds": 10,
+      "native_frame_index": 299,
+      "actual_pts_seconds": 9.969039,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB09/000010.jpg",
+      "sha256": "5bc5f338617eac30092ca4ce774f17520d37a459f01a4cbb47e949ed46673da6",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB09:frame:11",
+      "type": "snapshot",
+      "requested_seconds": 11,
+      "native_frame_index": 329,
+      "actual_pts_seconds": 10.969277,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB09/000011.jpg",
+      "sha256": "bd802b6ebec9c5c13413b2b29abde3667feb0d4d44140626945f91c121b4b190",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB09:frame:12",
+      "type": "snapshot",
+      "requested_seconds": 12,
+      "native_frame_index": 359,
+      "actual_pts_seconds": 11.969515,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB09/000012.jpg",
+      "sha256": "d12176e1c063958c2271132b048e45bfe1c2395f46a620fe1b3264ac9e96f191",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB09:frame:13",
+      "type": "snapshot",
+      "requested_seconds": 13,
+      "native_frame_index": 389,
+      "actual_pts_seconds": 12.969753,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB09/000013.jpg",
+      "sha256": "78e7398a7f4d958922057b43a447edda781232305946f547c4c38d86de727f8a",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB09:frame:14",
+      "type": "snapshot",
+      "requested_seconds": 14,
+      "native_frame_index": 419,
+      "actual_pts_seconds": 13.969991,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB09/000014.jpg",
+      "sha256": "9862cde9219138f12b18bd069cdb739de107d8422b2d9ee9b5bd6a5ac9966875",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB09:frame:15",
+      "type": "snapshot",
+      "requested_seconds": 15,
+      "native_frame_index": 449,
+      "actual_pts_seconds": 14.970229,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB09/000015.jpg",
+      "sha256": "fe6ed89cb0dc079cde54c4e20ac19c46ddeb614f9235743fe2412096e6bab230",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB09:frame:16",
+      "type": "snapshot",
+      "requested_seconds": 16,
+      "native_frame_index": 479,
+      "actual_pts_seconds": 15.970467,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB09/000016.jpg",
+      "sha256": "272f8d11e967f8adb15818e9efc27770d95ee1fec35fa642f620da1301d47d2a",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB09:frame:17",
+      "type": "snapshot",
+      "requested_seconds": 17,
+      "native_frame_index": 509,
+      "actual_pts_seconds": 16.970705,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB09/000017.jpg",
+      "sha256": "f0d3403f3e465932dbcb93acf14c81df508c2f325c51ddfef301810d6632b62d",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB09:frame:18",
+      "type": "snapshot",
+      "requested_seconds": 18,
+      "native_frame_index": 539,
+      "actual_pts_seconds": 17.970942,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB09/000018.jpg",
+      "sha256": "cbf905c1e0cc8da01ac770f9f8ba121960900f81401d230c2e4b3be1382ca87e",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB09:frame:19",
+      "type": "snapshot",
+      "requested_seconds": 19,
+      "native_frame_index": 569,
+      "actual_pts_seconds": 18.97118,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB09/000019.jpg",
+      "sha256": "e60f79441758ee83cd1ca5def4fa1b7a20ce4de945df1eb69c622a76448db9c0",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB09:frame:20",
+      "type": "snapshot",
+      "requested_seconds": 20,
+      "native_frame_index": 599,
+      "actual_pts_seconds": 19.971418,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB09/000020.jpg",
+      "sha256": "101487cf2bd7f3e33baceab5f7861c514c0b750c0c38d8de75f08031529cb791",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB09:frame:21",
+      "type": "snapshot",
+      "requested_seconds": 21,
+      "native_frame_index": 629,
+      "actual_pts_seconds": 20.971656,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB09/000021.jpg",
+      "sha256": "3fb803b0f2ff32985d3d7e556f4535cdeade758d5456c3ffdce61e1c6441046d",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB09:frame:22",
+      "type": "snapshot",
+      "requested_seconds": 22,
+      "native_frame_index": 659,
+      "actual_pts_seconds": 21.971894,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB09/000022.jpg",
+      "sha256": "b3145e7ffa13345c06609542133554bca68cf9c09f4ce9925ab91c1add66d5ef",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB09:frame:23",
+      "type": "snapshot",
+      "requested_seconds": 23,
+      "native_frame_index": 689,
+      "actual_pts_seconds": 22.972132,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB09/000023.jpg",
+      "sha256": "a972955d99816dbcb544afa9a6b4f01054c50e8a0ba72d3bdc8e1390032b122a",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB09:frame:24",
+      "type": "snapshot",
+      "requested_seconds": 24,
+      "native_frame_index": 719,
+      "actual_pts_seconds": 23.97237,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB09/000024.jpg",
+      "sha256": "9999c5880fa31452d3009af105cbb035d64b8fe6fe3ed68c4c83691b48423645",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB09:frame:25",
+      "type": "snapshot",
+      "requested_seconds": 25,
+      "native_frame_index": 749,
+      "actual_pts_seconds": 24.972608,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB09/000025.jpg",
+      "sha256": "ee6b61e008af8293bc3a907cd1f47cb780d5ba22f1ff16a1fdc9004317effef8",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB09:frame:26",
+      "type": "snapshot",
+      "requested_seconds": 26,
+      "native_frame_index": 779,
+      "actual_pts_seconds": 25.972846,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB09/000026.jpg",
+      "sha256": "d3b8b6699cd8e014762f327ea993d27bb4bd966575f43feb430413c07d4edf71",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB09:frame:27",
+      "type": "snapshot",
+      "requested_seconds": 27,
+      "native_frame_index": 809,
+      "actual_pts_seconds": 26.973084,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB09/000027.jpg",
+      "sha256": "16af5b5f573bb446f6e77f77de360b0e84312c6aa99bb9e22ea3d7e7a5b86864",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB09:frame:28",
+      "type": "snapshot",
+      "requested_seconds": 28,
+      "native_frame_index": 839,
+      "actual_pts_seconds": 27.973322,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB09/000028.jpg",
+      "sha256": "06d64b2f73ada919724f10569a1e37d97f7a8dcd96216ca1d9e5d88eae1a6269",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB09:frame:29",
+      "type": "snapshot",
+      "requested_seconds": 29,
+      "native_frame_index": 869,
+      "actual_pts_seconds": 28.97356,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB09/000029.jpg",
+      "sha256": "52c7d16359f3b86600a76b7dfd6d4c31bb8b300b198da4b183c452340a273905",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB09:frame:30",
+      "type": "snapshot",
+      "requested_seconds": 30,
+      "native_frame_index": 899,
+      "actual_pts_seconds": 29.973798,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB09/000030.jpg",
+      "sha256": "5524ab8642bed7eec4f70eb227f46ec413017fcacd7193639418c760374f1446",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB09:frame:31",
+      "type": "snapshot",
+      "requested_seconds": 31,
+      "native_frame_index": 929,
+      "actual_pts_seconds": 30.974036,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB09/000031.jpg",
+      "sha256": "6d88061b0c756cb5d92488c117c71ad1067e7f8b5055c352265e04c7a5f82a41",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB09:frame:32",
+      "type": "snapshot",
+      "requested_seconds": 32,
+      "native_frame_index": 959,
+      "actual_pts_seconds": 31.974274,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB09/000032.jpg",
+      "sha256": "d00cbbecc4d67222fa2ccd5b6c4a13db191e6784632c0db3667053e2e1a4321c",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB09:frame:33",
+      "type": "snapshot",
+      "requested_seconds": 33,
+      "native_frame_index": 989,
+      "actual_pts_seconds": 32.974512,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB09/000033.jpg",
+      "sha256": "76d8a39126801337f069b5463b8c67287f0f24144b1c6281b72c6911a288fada",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB09:frame:34",
+      "type": "snapshot",
+      "requested_seconds": 34,
+      "native_frame_index": 1019,
+      "actual_pts_seconds": 33.97475,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB09/000034.jpg",
+      "sha256": "3fa16a80b0226fcce280a696b0a97bf7e7c5f3a8fa993c2ab544fa802190898d",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB09:frame:35",
+      "type": "snapshot",
+      "requested_seconds": 35,
+      "native_frame_index": 1049,
+      "actual_pts_seconds": 34.974988,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB09/000035.jpg",
+      "sha256": "90ef37cedcaf53d2db56fc8cfe941b54b473655551c321b19f33ffe5f6b5bfd5",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB09:frame:36",
+      "type": "snapshot",
+      "requested_seconds": 36,
+      "native_frame_index": 1079,
+      "actual_pts_seconds": 35.975226,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB09/000036.jpg",
+      "sha256": "37beebfc2d8dee3fe97530dfb31169d25e4cb065c08d01af151298beabd9f65c",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB09:frame:37",
+      "type": "snapshot",
+      "requested_seconds": 37,
+      "native_frame_index": 1109,
+      "actual_pts_seconds": 36.975464,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB09/000037.jpg",
+      "sha256": "073ee1983d3f592e8875ff3aebb240b67d00f311af5bef9d16c6f2e8a7f99a1d",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB09:frame:38",
+      "type": "snapshot",
+      "requested_seconds": 38,
+      "native_frame_index": 1139,
+      "actual_pts_seconds": 37.975702,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB09/000038.jpg",
+      "sha256": "4653e9a0e4da7403ea07ad5fdf9708f063ebb91d94aa9a1220e9ecaf9f8da5a0",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB09:frame:39",
+      "type": "snapshot",
+      "requested_seconds": 39,
+      "native_frame_index": 1169,
+      "actual_pts_seconds": 38.97594,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB09/000039.jpg",
+      "sha256": "c441cc1a1857e2c0167f2cea52cc4d50f9c51682c057c9204648fbf293681201",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB09:frame:40",
+      "type": "snapshot",
+      "requested_seconds": 40,
+      "native_frame_index": 1199,
+      "actual_pts_seconds": 39.976178,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB09/000040.jpg",
+      "sha256": "f28fe21eebf04c029af13e3cff16ba297bd1aef229458c2b7ee1e09b5cd5fa75",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB09:frame:41",
+      "type": "snapshot",
+      "requested_seconds": 41,
+      "native_frame_index": 1229,
+      "actual_pts_seconds": 40.976416,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB09/000041.jpg",
+      "sha256": "2751f23d8e7978b33b29ee778c8c428bb804e4fcea16cadc7b801ac1ac6b98f9",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB09:frame:42",
+      "type": "snapshot",
+      "requested_seconds": 42,
+      "native_frame_index": 1259,
+      "actual_pts_seconds": 41.976654,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB09/000042.jpg",
+      "sha256": "2ca3ef21b0a8002f077776b3defa19feef2707675dc72608425116c740fd5cc6",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB09:frame:43",
+      "type": "snapshot",
+      "requested_seconds": 43,
+      "native_frame_index": 1289,
+      "actual_pts_seconds": 42.976892,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB09/000043.jpg",
+      "sha256": "e0694eeaf1c971d8c9959cc3480caba5926678179406d3c0279c1e97aa7680c4",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB09:frame:44",
+      "type": "snapshot",
+      "requested_seconds": 44,
+      "native_frame_index": 1319,
+      "actual_pts_seconds": 43.97713,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB09/000044.jpg",
+      "sha256": "e1ed27858b251e26c5ebe13317d5e41bb8c154f54261f61830ca7e540be1dcba",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB09:frame:45",
+      "type": "snapshot",
+      "requested_seconds": 45,
+      "native_frame_index": 1349,
+      "actual_pts_seconds": 44.977368,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB09/000045.jpg",
+      "sha256": "c30cd11defb75fa8553b0204cf862e5de42516ee6857049044d03964a45d4354",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB09:frame:46",
+      "type": "snapshot",
+      "requested_seconds": 46,
+      "native_frame_index": 1379,
+      "actual_pts_seconds": 45.977606,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB09/000046.jpg",
+      "sha256": "33f2c52056c3047557366b24d732a191f99b8122dd15846f91c036e3153a83f8",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB09:frame:47",
+      "type": "snapshot",
+      "requested_seconds": 47,
+      "native_frame_index": 1409,
+      "actual_pts_seconds": 46.977844,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB09/000047.jpg",
+      "sha256": "965b12afb1af62f6cb79ceb8322190223c84e65bda104228a7b8350cec976c42",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB09:frame:48",
+      "type": "snapshot",
+      "requested_seconds": 48,
+      "native_frame_index": 1439,
+      "actual_pts_seconds": 47.978082,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB09/000048.jpg",
+      "sha256": "37296e41db50a509a44e7c0d14f71a170e6dadd6631344318e81039882131fa5",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB09:frame:49",
+      "type": "snapshot",
+      "requested_seconds": 49,
+      "native_frame_index": 1469,
+      "actual_pts_seconds": 48.97832,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB09/000049.jpg",
+      "sha256": "1649de7ab3fe5ba3d72bcca3ea7b5930ade575dedf03f1a5b242c89818e0e1b0",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB09:frame:50",
+      "type": "snapshot",
+      "requested_seconds": 50,
+      "native_frame_index": 1499,
+      "actual_pts_seconds": 49.978558,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB09/000050.jpg",
+      "sha256": "56733fc8878bd93cddd2f39b7d045ec889f38089aae379541b1f740b62cb5812",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB09:frame:51",
+      "type": "snapshot",
+      "requested_seconds": 51,
+      "native_frame_index": 1529,
+      "actual_pts_seconds": 50.978796,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB09/000051.jpg",
+      "sha256": "027e56afe60cdeed00333e63750bc6cdc5b1d5fab481605c22f81c21760b5557",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB09:frame:52",
+      "type": "snapshot",
+      "requested_seconds": 52,
+      "native_frame_index": 1559,
+      "actual_pts_seconds": 51.979034,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB09/000052.jpg",
+      "sha256": "25a4998b390177d6cae0039f60bc405ce938c7cc1db7c1e72b5dee8c7313853b",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB09:frame:53",
+      "type": "snapshot",
+      "requested_seconds": 53,
+      "native_frame_index": 1589,
+      "actual_pts_seconds": 52.979272,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB09/000053.jpg",
+      "sha256": "8d611d52cc42270146cf10443e8d30bdb38b31ac9651b73f178d464d5d5c751a",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB09:frame:54",
+      "type": "snapshot",
+      "requested_seconds": 54,
+      "native_frame_index": 1619,
+      "actual_pts_seconds": 53.97951,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB09/000054.jpg",
+      "sha256": "79703f7fdb6926cdf79949751b150062632ed15fed2168f8a9a25d2a9eb203a7",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB09:frame:55",
+      "type": "snapshot",
+      "requested_seconds": 55,
+      "native_frame_index": 1649,
+      "actual_pts_seconds": 54.979748,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB09/000055.jpg",
+      "sha256": "11cfae56885786c68aa10d1b8ac9e6ee88908ed97a344f73de5567b0ba400625",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB09:frame:56",
+      "type": "snapshot",
+      "requested_seconds": 56,
+      "native_frame_index": 1679,
+      "actual_pts_seconds": 55.979986,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB09/000056.jpg",
+      "sha256": "1ef73bd3bfce9f58ec15201be70bd30214df47eec2c4ba8de879ee83eca355f0",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB09:frame:57",
+      "type": "snapshot",
+      "requested_seconds": 57,
+      "native_frame_index": 1709,
+      "actual_pts_seconds": 56.980224,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB09/000057.jpg",
+      "sha256": "af40d2e6e042dcdbfee29a1e22abac8b444972109c04fba832e40cd71776e14b",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB09:frame:58",
+      "type": "snapshot",
+      "requested_seconds": 58,
+      "native_frame_index": 1739,
+      "actual_pts_seconds": 57.980462,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB09/000058.jpg",
+      "sha256": "0a06935094384a93539b1558fccdfaec4090ac3fc24dd94d9aa02936dab277b2",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB09:frame:59",
+      "type": "snapshot",
+      "requested_seconds": 59,
+      "native_frame_index": 1769,
+      "actual_pts_seconds": 58.9807,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB09/000059.jpg",
+      "sha256": "66488954f20b7631abf2e4c8bf852997281a2d2489269eeedf7a40e4f4f71231",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB09:frame:60",
+      "type": "snapshot",
+      "requested_seconds": 60,
+      "native_frame_index": 1799,
+      "actual_pts_seconds": 59.980938,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB09/000060.jpg",
+      "sha256": "c3e8947550e8e44a6866eab5866216840e24c01c44536b40254739863ff523a0",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB09:frame:61",
+      "type": "snapshot",
+      "requested_seconds": 61,
+      "native_frame_index": 1829,
+      "actual_pts_seconds": 60.981176,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB09/000061.jpg",
+      "sha256": "0f90f0f7bcaf66cb792e349a2f3f1ae8a37924d833176a8c3b6802dbf05da6d0",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB09:frame:62",
+      "type": "snapshot",
+      "requested_seconds": 62,
+      "native_frame_index": 1859,
+      "actual_pts_seconds": 61.981414,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB09/000062.jpg",
+      "sha256": "cb3f63135a26bddff93afc70a5dd95b9cd70050d822534ae4a85d88a56692e64",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB09:frame:63",
+      "type": "snapshot",
+      "requested_seconds": 63,
+      "native_frame_index": 1889,
+      "actual_pts_seconds": 62.981652,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB09/000063.jpg",
+      "sha256": "e32f72ce756beaa6c888d1a151dbb0127c0b9c47aea7f5bad381adf208e1ed42",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB09:frame:64",
+      "type": "snapshot",
+      "requested_seconds": 64,
+      "native_frame_index": 1919,
+      "actual_pts_seconds": 63.98189,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB09/000064.jpg",
+      "sha256": "c929a410939619d8b6ffcda85967289823443e3dcaae77d4ea6a6a62c7ab279c",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB09:frame:65",
+      "type": "snapshot",
+      "requested_seconds": 65,
+      "native_frame_index": 1949,
+      "actual_pts_seconds": 64.982128,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB09/000065.jpg",
+      "sha256": "3e5923ecee40a25bbb8ec80725e05906023534813fba6b73be03efca3ba61194",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB09:frame:66",
+      "type": "snapshot",
+      "requested_seconds": 66,
+      "native_frame_index": 1979,
+      "actual_pts_seconds": 65.982366,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB09/000066.jpg",
+      "sha256": "7f399a1a02126089fa8289c5622e48ff974fea404039b8303bbef9df1349989b",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB09:frame:67",
+      "type": "snapshot",
+      "requested_seconds": 67,
+      "native_frame_index": 2009,
+      "actual_pts_seconds": 66.982604,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB09/000067.jpg",
+      "sha256": "69a47f832dd185894ca2756a137ea798306b6a0a08c870fd621b3aca6078b0d4",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB09:frame:68",
+      "type": "snapshot",
+      "requested_seconds": 68,
+      "native_frame_index": 2039,
+      "actual_pts_seconds": 67.982842,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB09/000068.jpg",
+      "sha256": "b08174862eaf872b3f1025110cea52056633c646c9a9f33524404b7c299b13c7",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB09:frame:69",
+      "type": "snapshot",
+      "requested_seconds": 69,
+      "native_frame_index": 2069,
+      "actual_pts_seconds": 68.98308,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB09/000069.jpg",
+      "sha256": "82d0cee876506ce5cd79fc41dfdcacdeeae6d97af62c9ca542ac97e1df6b463d",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB09:frame:70",
+      "type": "snapshot",
+      "requested_seconds": 70,
+      "native_frame_index": 2099,
+      "actual_pts_seconds": 69.983318,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB09/000070.jpg",
+      "sha256": "af7791080a4ea38b1831c6a971fc3405db927949b4b7ad7138ed253de2d06292",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB09:frame:71",
+      "type": "snapshot",
+      "requested_seconds": 71,
+      "native_frame_index": 2129,
+      "actual_pts_seconds": 70.983556,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB09/000071.jpg",
+      "sha256": "e7938e413774471f4815dcaa90ff195b3561b09c99f42fa0d2014082f0aaa580",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB09:frame:72",
+      "type": "snapshot",
+      "requested_seconds": 72,
+      "native_frame_index": 2159,
+      "actual_pts_seconds": 71.983794,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB09/000072.jpg",
+      "sha256": "172c0f951a1b589ae45a8280fb9371be53f9a97bc0f9e502fffb7febbb1011d5",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB09:frame:73",
+      "type": "snapshot",
+      "requested_seconds": 73,
+      "native_frame_index": 2189,
+      "actual_pts_seconds": 72.984032,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB09/000073.jpg",
+      "sha256": "3cecffdc53382516f37530957559703b3c0a06135ac4fb04b6e752d963d5b1af",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB09:frame:74",
+      "type": "snapshot",
+      "requested_seconds": 74,
+      "native_frame_index": 2219,
+      "actual_pts_seconds": 73.98427,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB09/000074.jpg",
+      "sha256": "baac27556ccaa0f945c756ad12dc84bc7e7c74ae67b1cc1575ee8cf86300178e",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB09:frame:75",
+      "type": "snapshot",
+      "requested_seconds": 75,
+      "native_frame_index": 2249,
+      "actual_pts_seconds": 74.984508,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB09/000075.jpg",
+      "sha256": "f363ba29a698a5b69827407f76b8c75091480a1c72462d826e2b07f446c1e15c",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB09:frame:76",
+      "type": "snapshot",
+      "requested_seconds": 76,
+      "native_frame_index": 2279,
+      "actual_pts_seconds": 75.984746,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB09/000076.jpg",
+      "sha256": "4fa588a9be63f3e5643cff55e7d0518aa1680e589a5a00ce093d554692da3461",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB09:frame:77",
+      "type": "snapshot",
+      "requested_seconds": 77,
+      "native_frame_index": 2309,
+      "actual_pts_seconds": 76.984984,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB09/000077.jpg",
+      "sha256": "feafb47c9b7dc31f644e1b5be29a59953272246b3d8a306780bfdf3394706b2f",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB09:frame:78",
+      "type": "snapshot",
+      "requested_seconds": 78,
+      "native_frame_index": 2339,
+      "actual_pts_seconds": 77.985222,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB09/000078.jpg",
+      "sha256": "7ffdd0c888bffde1f2e60bea88e2fa38d17898806435403f564ca43c651701ad",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB09:frame:79",
+      "type": "snapshot",
+      "requested_seconds": 79,
+      "native_frame_index": 2369,
+      "actual_pts_seconds": 78.98546,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB09/000079.jpg",
+      "sha256": "a0f1274190bc7f824c016a1d66d5be078ff019507a8fa383b57a3ac56218ddbe",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB09:frame:80",
+      "type": "snapshot",
+      "requested_seconds": 80,
+      "native_frame_index": 2399,
+      "actual_pts_seconds": 79.985698,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB09/000080.jpg",
+      "sha256": "072459ebaf6a638dd2f86801edb3f3603263224af7f9e3dca90e00027c12b14c",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB09:frame:81",
+      "type": "snapshot",
+      "requested_seconds": 81,
+      "native_frame_index": 2429,
+      "actual_pts_seconds": 80.985936,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB09/000081.jpg",
+      "sha256": "943f714d24cb14050c9bdb0a636c369fd5876397f39af10ba1b26b77caa4110d",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB09:frame:82",
+      "type": "snapshot",
+      "requested_seconds": 82,
+      "native_frame_index": 2459,
+      "actual_pts_seconds": 81.986174,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB09/000082.jpg",
+      "sha256": "5f998bbcf14a85dd1ec6b7d30049642425de4b0ea2e3e4b0b8900f157fe8e215",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB09:frame:83",
+      "type": "snapshot",
+      "requested_seconds": 83,
+      "native_frame_index": 2489,
+      "actual_pts_seconds": 82.986412,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB09/000083.jpg",
+      "sha256": "2cb0a5344e21a579a2f4ea964c4b7a2bcb3fa8aea1357aa7877faaac1b60e99a",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB09:frame:84",
+      "type": "snapshot",
+      "requested_seconds": 84,
+      "native_frame_index": 2519,
+      "actual_pts_seconds": 83.98665,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB09/000084.jpg",
+      "sha256": "c105eb9fab8a4110b6e787417933906aa05103b59671f6c9b9ef05742978070f",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB09:frame:85",
+      "type": "snapshot",
+      "requested_seconds": 85,
+      "native_frame_index": 2549,
+      "actual_pts_seconds": 84.986888,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB09/000085.jpg",
+      "sha256": "19c60d129f0bf49ceaec78fdbfbc454aedcdf8ec88e55557fbd5406fbedab313",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB09:frame:86",
+      "type": "snapshot",
+      "requested_seconds": 86,
+      "native_frame_index": 2579,
+      "actual_pts_seconds": 85.987126,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB09/000086.jpg",
+      "sha256": "c00065fc2801c998d40cb393e621b2fff11e98f390c82492d7e0bd854751c52b",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB09:frame:87",
+      "type": "snapshot",
+      "requested_seconds": 87,
+      "native_frame_index": 2609,
+      "actual_pts_seconds": 86.987364,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB09/000087.jpg",
+      "sha256": "eb909a71feb016471dd5339eb000b48f1c6a3aa37d4df7350b1227102f27fff6",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB09:frame:88",
+      "type": "snapshot",
+      "requested_seconds": 88,
+      "native_frame_index": 2639,
+      "actual_pts_seconds": 87.987602,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB09/000088.jpg",
+      "sha256": "7dd5b17899602bb77b21a7b9287b9083229ead59b7b8df1048cec5c30ffeb81c",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB09:frame:89",
+      "type": "snapshot",
+      "requested_seconds": 89,
+      "native_frame_index": 2669,
+      "actual_pts_seconds": 88.98784,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB09/000089.jpg",
+      "sha256": "ac21c4d0f15b08af9c2f9b4b23b17a0b0b3db94d0e30d987a1418bd48f34fab9",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB09:frame:90",
+      "type": "snapshot",
+      "requested_seconds": 90,
+      "native_frame_index": 2699,
+      "actual_pts_seconds": 89.988078,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB09/000090.jpg",
+      "sha256": "4d4f3ad20147db6f6f62c5ea92574d8431538fc07e6e879acba55b86a1be2522",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB09:frame:91",
+      "type": "snapshot",
+      "requested_seconds": 91,
+      "native_frame_index": 2729,
+      "actual_pts_seconds": 90.988316,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB09/000091.jpg",
+      "sha256": "e9e5cac56ee11a0fdedbcaec65df8d034ad0f70054e9cd9da733aeeca2685ec1",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB09:frame:92",
+      "type": "snapshot",
+      "requested_seconds": 92,
+      "native_frame_index": 2759,
+      "actual_pts_seconds": 91.988553,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB09/000092.jpg",
+      "sha256": "1159a0b463fbed248cbea18fcd1a2f26d96dd63effd51b189ceaaf5f7eaf2d6d",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB09:frame:93",
+      "type": "snapshot",
+      "requested_seconds": 93,
+      "native_frame_index": 2789,
+      "actual_pts_seconds": 92.988791,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB09/000093.jpg",
+      "sha256": "e1ca62632bc26a25d0ba1b9e4d39cbce3491d364eca27c5a0dc6d72747f00899",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB09:frame:94",
+      "type": "snapshot",
+      "requested_seconds": 94,
+      "native_frame_index": 2819,
+      "actual_pts_seconds": 93.989029,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB09/000094.jpg",
+      "sha256": "2f2e531daec4dd205457240c6d92f2979ae565925e0b57cf5418ce7a1eccec8c",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB09:frame:95",
+      "type": "snapshot",
+      "requested_seconds": 95,
+      "native_frame_index": 2849,
+      "actual_pts_seconds": 94.989267,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB09/000095.jpg",
+      "sha256": "b2dc6266483cc40bcbd370b0ff67f34a5c0c4b45811f8722a233bb04d3b87b52",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB09:frame:96",
+      "type": "snapshot",
+      "requested_seconds": 96,
+      "native_frame_index": 2879,
+      "actual_pts_seconds": 95.989505,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB09/000096.jpg",
+      "sha256": "db86dd0dc0ee9d55ee61796cddef25e6fea187fc01b450b8bfe298fd6cd33ff9",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB09:frame:97",
+      "type": "snapshot",
+      "requested_seconds": 97,
+      "native_frame_index": 2909,
+      "actual_pts_seconds": 96.989743,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB09/000097.jpg",
+      "sha256": "3cd341c564ebc2d34a5b3cad167eb434be43e11cca2003c689d0cac0840c47d2",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB09:frame:98",
+      "type": "snapshot",
+      "requested_seconds": 98,
+      "native_frame_index": 2939,
+      "actual_pts_seconds": 97.989981,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB09/000098.jpg",
+      "sha256": "ba0ad606c2a14bce9bf492149a6407276a2faea84527921363268f28fa45b5d0",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB09:frame:99",
+      "type": "snapshot",
+      "requested_seconds": 99,
+      "native_frame_index": 2969,
+      "actual_pts_seconds": 98.990219,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB09/000099.jpg",
+      "sha256": "657e275b77d9e5317335e15f6f32b504846c039bded819646f378c0afe98b0f4",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB09:frame:100",
+      "type": "snapshot",
+      "requested_seconds": 100,
+      "native_frame_index": 2999,
+      "actual_pts_seconds": 99.990457,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB09/000100.jpg",
+      "sha256": "414f8153e2a302ca5f4f288f899369e8ff89221ee952d243d41f76db29d87905",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB09:frame:101",
+      "type": "snapshot",
+      "requested_seconds": 101,
+      "native_frame_index": 3029,
+      "actual_pts_seconds": 100.990695,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB09/000101.jpg",
+      "sha256": "8f7b961caa4ae855844ca23b5bc671c44c8ff746c31f066f3d999f22f5366b2c",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB09:frame:102",
+      "type": "snapshot",
+      "requested_seconds": 102,
+      "native_frame_index": 3059,
+      "actual_pts_seconds": 101.990933,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB09/000102.jpg",
+      "sha256": "3ef475945f5a705b42c068171746d8d421b7b3f4e6bb6b42c0d3e33b8cff4bb5",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB09:frame:103",
+      "type": "snapshot",
+      "requested_seconds": 103,
+      "native_frame_index": 3089,
+      "actual_pts_seconds": 102.991171,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB09/000103.jpg",
+      "sha256": "acf4f30b6ab79926712486eaca467c20ba5b0a0e839b639963bcb39ac92da59f",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB09:frame:104",
+      "type": "snapshot",
+      "requested_seconds": 104,
+      "native_frame_index": 3119,
+      "actual_pts_seconds": 103.991409,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB09/000104.jpg",
+      "sha256": "14e21453e8b32699171a65d38e2f8e080ed2c0e2939d28e6505fe07cf993707e",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB09:frame:105",
+      "type": "snapshot",
+      "requested_seconds": 105,
+      "native_frame_index": 3149,
+      "actual_pts_seconds": 104.991647,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB09/000105.jpg",
+      "sha256": "06c1bdc40e2dfb2d6ce84d1928421f4c4c9d8102cff9c0bec4c7d6c7a4d7ad67",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB09:frame:106",
+      "type": "snapshot",
+      "requested_seconds": 106,
+      "native_frame_index": 3179,
+      "actual_pts_seconds": 105.991885,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB09/000106.jpg",
+      "sha256": "b152a36f8b66900a7e60f844410afd3e1109dae0fe28bfa6ce4f42b4fb0741ed",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB09:frame:107",
+      "type": "snapshot",
+      "requested_seconds": 107,
+      "native_frame_index": 3209,
+      "actual_pts_seconds": 106.992123,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB09/000107.jpg",
+      "sha256": "839681ce5ba7064a43e4ff92bcc42122ee5f4db72ee239095f4edd02de396940",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB09:frame:108",
+      "type": "snapshot",
+      "requested_seconds": 108,
+      "native_frame_index": 3239,
+      "actual_pts_seconds": 107.992361,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB09/000108.jpg",
+      "sha256": "ea54faca3db760b6266b99b489cce665b41c374428a48f656b9c37077297594c",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB09:frame:109",
+      "type": "snapshot",
+      "requested_seconds": 109,
+      "native_frame_index": 3269,
+      "actual_pts_seconds": 108.992599,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB09/000109.jpg",
+      "sha256": "6fbbc358557ad694dccdc89ed211830a1e2f5958f16b090fd93ef2d563aec646",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB09:frame:110",
+      "type": "snapshot",
+      "requested_seconds": 110,
+      "native_frame_index": 3299,
+      "actual_pts_seconds": 109.992837,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB09/000110.jpg",
+      "sha256": "ecd7932f8fc08102d12b7d1deb779e372f665abd6259fa87b61e7f79abbba8b8",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB09:frame:111",
+      "type": "snapshot",
+      "requested_seconds": 111,
+      "native_frame_index": 3329,
+      "actual_pts_seconds": 110.993075,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB09/000111.jpg",
+      "sha256": "523c5f98dce36b2a6eba0d1493db3dbd7ba35032e46046a25d91868999444953",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB09:frame:112",
+      "type": "snapshot",
+      "requested_seconds": 112,
+      "native_frame_index": 3359,
+      "actual_pts_seconds": 111.993313,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB09/000112.jpg",
+      "sha256": "bd44e5aefa5b75a268b6fe753540404857db7a90b0a879d26e010a28738fc729",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB09:frame:113",
+      "type": "snapshot",
+      "requested_seconds": 113,
+      "native_frame_index": 3389,
+      "actual_pts_seconds": 112.993551,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB09/000113.jpg",
+      "sha256": "320c9f7006fd4e7b0067965ac967f72a57046fc293996c26de779522536a8af6",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB09:anchor:54",
+      "type": "observation",
+      "observation_id": "HB09:anchor:54",
+      "snapshot_id": "HB09:frame:54",
+      "source_pts_seconds": 53.97951,
+      "description": "Paper visible inside open first drawer.",
+      "visible_object_ids": [
+        "HB09:O01",
+        "HB09:O04",
+        "HB09:O05"
+      ],
+      "object_list_exhaustive": false
+    },
+    {
+      "id": "HB09:anchor:80",
+      "type": "observation",
+      "observation_id": "HB09:anchor:80",
+      "snapshot_id": "HB09:frame:80",
+      "source_pts_seconds": 79.985698,
+      "description": "Four colour-marked cartridge positions exposed.",
+      "visible_object_ids": [
+        "HB09:O01",
+        "HB09:O07",
+        "HB09:O08"
+      ],
+      "object_list_exhaustive": false
+    },
+    {
+      "id": "HB09:legacy:observation_0",
+      "type": "legacy_annotation",
+      "legacy_record": {
+        "id": "observation_0",
+        "type": "observation",
+        "role": "pre",
+        "frame_index_zero_based": 1530,
+        "source_pts_seconds": 51.012137,
+        "path": "full_review/batch_v1/HB09/anchors/001530.jpg",
+        "description": "Paper drawer front still near the closed position while handle is raised.",
+        "available_by_confirmed_packet": true
+      },
+      "semantic_revalidation_required": true
+    },
+    {
+      "id": "HB09:legacy:claim_0",
+      "type": "legacy_annotation",
+      "legacy_record": {
+        "id": "claim_0",
+        "type": "state_claim",
+        "text": "Paper drawer front still near the closed position while handle is raised.",
+        "evidence_ids": [
+          "observation_0"
+        ],
+        "certainty": "single_assistant_visual_assessment",
+        "scope": "this_observation_only"
+      },
+      "semantic_revalidation_required": true
+    },
+    {
+      "id": "HB09:legacy:observation_1",
+      "type": "legacy_annotation",
+      "legacy_record": {
+        "id": "observation_1",
+        "type": "observation",
+        "role": "transition",
+        "frame_index_zero_based": 1545,
+        "source_pts_seconds": 51.512256,
+        "path": "full_review/batch_v1/HB09/anchors/001545.jpg",
+        "description": "Drawer begins sliding outward.",
+        "available_by_confirmed_packet": true
+      },
+      "semantic_revalidation_required": true
+    },
+    {
+      "id": "HB09:legacy:claim_1",
+      "type": "legacy_annotation",
+      "legacy_record": {
+        "id": "claim_1",
+        "type": "state_claim",
+        "text": "Drawer begins sliding outward.",
+        "evidence_ids": [
+          "observation_1"
+        ],
+        "certainty": "single_assistant_visual_assessment",
+        "scope": "this_observation_only"
+      },
+      "semantic_revalidation_required": true
+    },
+    {
+      "id": "HB09:legacy:observation_2",
+      "type": "legacy_annotation",
+      "legacy_record": {
+        "id": "observation_2",
+        "type": "observation",
+        "role": "positive",
+        "frame_index_zero_based": 1560,
+        "source_pts_seconds": 52.012375,
+        "path": "full_review/batch_v1/HB09/anchors/001560.jpg",
+        "description": "Drawer is visibly extended with paper and interior guides exposed.",
+        "available_by_confirmed_packet": true
+      },
+      "semantic_revalidation_required": true
+    },
+    {
+      "id": "HB09:legacy:claim_2",
+      "type": "legacy_annotation",
+      "legacy_record": {
+        "id": "claim_2",
+        "type": "state_claim",
+        "text": "Drawer is visibly extended with paper and interior guides exposed.",
+        "evidence_ids": [
+          "observation_2"
+        ],
+        "certainty": "single_assistant_visual_assessment",
+        "scope": "this_observation_only",
+        "relation": {
+          "subject": "object_2",
+          "predicate": "extended_from",
+          "object": "object_1"
+        }
+      },
+      "semantic_revalidation_required": true
+    },
+    {
+      "id": "HB09:legacy:observation_3",
+      "type": "legacy_annotation",
+      "legacy_record": {
+        "id": "observation_3",
+        "type": "observation",
+        "role": "corroboration",
+        "frame_index_zero_based": 1590,
+        "source_pts_seconds": 53.012613,
+        "path": "full_review/batch_v1/HB09/anchors/001590.jpg",
+        "description": "Paper drawer remains open.",
+        "available_by_confirmed_packet": false
+      },
+      "semantic_revalidation_required": true
+    },
+    {
+      "id": "HB09:legacy:claim_3",
+      "type": "legacy_annotation",
+      "legacy_record": {
+        "id": "claim_3",
+        "type": "state_claim",
+        "text": "Paper drawer remains open.",
+        "evidence_ids": [
+          "observation_3"
+        ],
+        "certainty": "single_assistant_visual_assessment",
+        "scope": "this_observation_only"
+      },
+      "semantic_revalidation_required": true
+    },
+    {
+      "id": "HB09:legacy:observation_4",
+      "type": "legacy_annotation",
+      "legacy_record": {
+        "id": "observation_4",
+        "type": "observation",
+        "role": "distractor",
+        "frame_index_zero_based": 2399,
+        "source_pts_seconds": 79.985698,
+        "path": "full_review/batch_v1/HB09/anchors/002399.jpg",
+        "description": "Later toner-access opening exposes cartridges; a different cover and event.",
+        "available_by_confirmed_packet": false
+      },
+      "semantic_revalidation_required": true
+    },
+    {
+      "id": "HB09:legacy:claim_4",
+      "type": "legacy_annotation",
+      "legacy_record": {
+        "id": "claim_4",
+        "type": "state_claim",
+        "text": "Later toner-access opening exposes cartridges; a different cover and event.",
+        "evidence_ids": [
+          "observation_4"
+        ],
+        "certainty": "single_assistant_visual_assessment",
+        "scope": "this_observation_only"
+      },
+      "semantic_revalidation_required": true
+    },
+    {
+      "id": "HB09:legacy:event_1",
+      "type": "legacy_annotation",
+      "legacy_record": {
+        "id": "event_1",
+        "type": "event",
+        "occurrence_id": "HB09:reviewed_occurrence_1",
+        "event_class": "paper_drawer_opening",
+        "positive_evidence_ids": [
+          "observation_2"
+        ],
+        "entity_ids": [
+          "object_2",
+          "object_1"
+        ],
+        "conservative_positive_source_pts_seconds": 52.012375,
+        "physical_onset_seconds": null,
+        "first_occurrence_certified": false,
+        "first_detectable_frame_certified": false,
+        "identity_basis": "Local visual sequence; exact inspected indices are in review.material. No replay or cross-event identity claim is inferred from temporal order.",
+        "supports_original_task": "provisional"
+      },
+      "semantic_revalidation_required": true
+    },
+    {
+      "id": "HB09:legacy:delivered_positive",
+      "type": "legacy_annotation",
+      "legacy_record": {
+        "id": "delivered_positive",
+        "type": "stream_observation",
+        "packet_time_seconds": 52,
+        "native_frame_index": 1574,
+        "source_pts_seconds": 52.479153,
+        "decoded_scaled_frame_md5": "bd5ee14cf1aa39a8a73bb90ef3f41fae",
+        "stream_path": "stream_frames/z039-june-23-22-printer_big/0053.jpg",
+        "stream_jpeg_sha256": "e00f49519b380548da9c40f309debf3952ba712c7bb2c83855eac18e076dad13",
+        "visual_assessment": "Supports the reviewed observation/event; original-task qualification is separate.",
+        "is_earliest_qualifying_packet_certified": false
+      },
+      "semantic_revalidation_required": true
+    },
+    {
+      "id": "HB09:legacy:alert_1",
+      "type": "legacy_annotation",
+      "legacy_record": {
+        "id": "alert_1",
+        "type": "decision",
+        "status": "provisional_target_supported",
+        "policy": "Alert once when the paper drawer immediately below the printer main front cover is visibly pulled outward; opening the toner cover does not qualify.",
+        "evidence_dependencies": [
+          "delivered_positive"
+        ],
+        "confirmed_packet_time_seconds": 52,
+        "source_capture_boundary_seconds": 52.479153,
+        "wall_clock_decision_time": null,
+        "legacy_deadline_packet_seconds": 57,
+        "deadline_basis": "Inherited pilot scoring allowance; not video-derived or deployment-validated.",
+        "scorer_migration_applied": false
+      },
+      "semantic_revalidation_required": true
+    },
+    {
+      "id": "HB09-R1",
+      "type": "target_claim",
+      "question": "What did the closed paper drawer immediately below the main front cover contain at the earlier reference time? The historical target remains 51.012137 s after later evidence arrives.",
+      "historical_reference_seconds": 51.012137,
+      "target_time_policy": "fixed_historical_time",
+      "admitted": false
+    },
+    {
+      "id": "HB09-R1:arrival",
+      "type": "evidence_arrival",
+      "evidence_interval_seconds": [
+        51.012137,
+        53.012613
+      ],
+      "capture_equals_arrival": true,
+      "evidence_references": [
+        {
+          "native_frame_index": 1530,
+          "source_pts_seconds": 51.012137,
+          "path": "experiments/holoassist_20/context_revision_v2/media/HB09/004.jpg",
+          "sha256": "4c7a847c589219c5512341de3b83264833541bfd5934189d72316adbe15d154d"
+        },
+        {
+          "native_frame_index": 1590,
+          "source_pts_seconds": 53.012613,
+          "path": "experiments/holoassist_20/context_revision_v2/media/HB09/008.jpg",
+          "sha256": "f5c0e536daa3a2965fe153c1e90fc9fec613f38335358cf3f1e0534c31e8af8b"
+        }
+      ]
+    },
+    {
+      "id": "HB09-R1:exposure_event",
+      "type": "physical_event",
+      "description": "Later exposure action, distinct from the earlier hidden property",
+      "bounding_interval_seconds": [
+        51.012137,
+        53.012613
+      ],
+      "action_boundaries": "not_continuously_adjudicated"
+    },
+    {
+      "id": "HB09-R1:reference",
+      "type": "historical_reference",
+      "source_seconds": 51.012137
+    },
+    {
+      "id": "HB09-R2",
+      "type": "target_claim",
+      "question": "What cartridge layout was behind the closed upper front access cover at the earlier reference time? The historical target remains 76.484865 s after later evidence arrives.",
+      "historical_reference_seconds": 76.484865,
+      "target_time_policy": "fixed_historical_time",
+      "admitted": false
+    },
+    {
+      "id": "HB09-R2:arrival",
+      "type": "evidence_arrival",
+      "evidence_interval_seconds": [
+        76.484865,
+        78.485341
+      ],
+      "capture_equals_arrival": true,
+      "evidence_references": [
+        {
+          "native_frame_index": 2294,
+          "source_pts_seconds": 76.484865,
+          "path": "experiments/holoassist_20/context_revision_v2/media/HB09/020.jpg",
+          "sha256": "49fabefc7dae5f4a4e33e105c941d22a1292d0333be3e8ed71d91ab8906e2593"
+        },
+        {
+          "native_frame_index": 2354,
+          "source_pts_seconds": 78.485341,
+          "path": "experiments/holoassist_20/context_revision_v2/media/HB09/024.jpg",
+          "sha256": "d526751a9903ec902df02f9ef6d29ac06c958917ea76da5d4a810a57eed77e7a"
+        }
+      ]
+    },
+    {
+      "id": "HB09-R2:exposure_event",
+      "type": "physical_event",
+      "description": "Later exposure action, distinct from the earlier hidden property",
+      "bounding_interval_seconds": [
+        76.484865,
+        78.485341
+      ],
+      "action_boundaries": "not_continuously_adjudicated"
+    },
+    {
+      "id": "HB09-R2:reference",
+      "type": "historical_reference",
+      "source_seconds": 76.484865
+    },
+    {
+      "id": "HB09-S",
+      "type": "target_claim",
+      "question": "Does the following condition hold at the current observation time: the paper drawer below the main front cover is visibly extended with its interior exposed?",
+      "historical_reference_seconds": null,
+      "target_time_policy": "current_time_changes",
+      "admitted": false
+    },
+    {
+      "id": "HB09-S:arrival",
+      "type": "evidence_arrival",
+      "evidence_interval_seconds": [
+        51.012137,
+        52.312447
+      ],
+      "capture_equals_arrival": true,
+      "evidence_references": [
+        {
+          "native_frame_index": 1521,
+          "source_pts_seconds": 50.712066,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB09/001521.jpg",
+          "sha256": "cb200bbb439f1f3a3ff6e336240dc41dff4abad5a3488a1500a69621fd49a685"
+        },
+        {
+          "native_frame_index": 1524,
+          "source_pts_seconds": 50.81209,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB09/001524.jpg",
+          "sha256": "6c45489f51a2900a9d47c2409c1051a012ff82626b1290d99d8f06ceff72fc79"
+        },
+        {
+          "native_frame_index": 1527,
+          "source_pts_seconds": 50.912114,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB09/001527.jpg",
+          "sha256": "1d1926dbb2b8903df3912412f9ab7339f40cebae682b45bc17dab93a218990ec"
+        },
+        {
+          "native_frame_index": 1530,
+          "source_pts_seconds": 51.012137,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB09/001530.jpg",
+          "sha256": "4c7a847c589219c5512341de3b83264833541bfd5934189d72316adbe15d154d"
+        },
+        {
+          "native_frame_index": 1560,
+          "source_pts_seconds": 52.012375,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB09/001560.jpg",
+          "sha256": "116350ca324202d1a1a65a0e82debb31ad80a7bf3249482e2f00d961984bf9f0"
+        },
+        {
+          "native_frame_index": 1563,
+          "source_pts_seconds": 52.112399,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB09/001563.jpg",
+          "sha256": "63b3935f24b1b376dd36923243c036b963c55779e582b93f6663e54163db9475"
+        },
+        {
+          "native_frame_index": 1566,
+          "source_pts_seconds": 52.212423,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB09/001566.jpg",
+          "sha256": "839605adb32feb561fec4d7e805186ed58e348ffc8183682e25e4ffa5129bdb1"
+        },
+        {
+          "native_frame_index": 1569,
+          "source_pts_seconds": 52.312447,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB09/001569.jpg",
+          "sha256": "45d8035bf89fdc3512c992751feaf62a34bd441aa16ffafec997a3dd10cb96f8"
+        }
+      ]
+    },
+    {
+      "id": "HB09-U",
+      "type": "target_claim",
+      "question": "At 51.012137 s, was it the case that the drawer contains enough paper for a complete future print job?",
+      "historical_reference_seconds": 51.012137,
+      "target_time_policy": "fixed_historical_time",
+      "admitted": false
+    },
+    {
+      "id": "HB09-U:arrival",
+      "type": "evidence_arrival",
+      "evidence_interval_seconds": [
+        51.012137,
+        52.312447
+      ],
+      "capture_equals_arrival": true,
+      "evidence_references": [
+        {
+          "native_frame_index": 1521,
+          "source_pts_seconds": 50.712066,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB09/001521.jpg",
+          "sha256": "cb200bbb439f1f3a3ff6e336240dc41dff4abad5a3488a1500a69621fd49a685"
+        },
+        {
+          "native_frame_index": 1524,
+          "source_pts_seconds": 50.81209,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB09/001524.jpg",
+          "sha256": "6c45489f51a2900a9d47c2409c1051a012ff82626b1290d99d8f06ceff72fc79"
+        },
+        {
+          "native_frame_index": 1527,
+          "source_pts_seconds": 50.912114,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB09/001527.jpg",
+          "sha256": "1d1926dbb2b8903df3912412f9ab7339f40cebae682b45bc17dab93a218990ec"
+        },
+        {
+          "native_frame_index": 1530,
+          "source_pts_seconds": 51.012137,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB09/001530.jpg",
+          "sha256": "4c7a847c589219c5512341de3b83264833541bfd5934189d72316adbe15d154d"
+        },
+        {
+          "native_frame_index": 1560,
+          "source_pts_seconds": 52.012375,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB09/001560.jpg",
+          "sha256": "116350ca324202d1a1a65a0e82debb31ad80a7bf3249482e2f00d961984bf9f0"
+        },
+        {
+          "native_frame_index": 1563,
+          "source_pts_seconds": 52.112399,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB09/001563.jpg",
+          "sha256": "63b3935f24b1b376dd36923243c036b963c55779e582b93f6663e54163db9475"
+        },
+        {
+          "native_frame_index": 1566,
+          "source_pts_seconds": 52.212423,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB09/001566.jpg",
+          "sha256": "839605adb32feb561fec4d7e805186ed58e348ffc8183682e25e4ffa5129bdb1"
+        },
+        {
+          "native_frame_index": 1569,
+          "source_pts_seconds": 52.312447,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB09/001569.jpg",
+          "sha256": "45d8035bf89fdc3512c992751feaf62a34bd441aa16ffafec997a3dd10cb96f8"
+        }
+      ]
+    },
+    {
+      "id": "HB09-L",
+      "type": "target_claim",
+      "question": "May the loose toner cartridges seen outside the printer be treated as the very same instances installed behind the later-opened cover solely because their colours match?",
+      "historical_reference_seconds": null,
+      "target_time_policy": "explicit_times_in_question",
+      "admitted": false
+    },
+    {
+      "id": "HB09-L:arrival",
+      "type": "evidence_arrival",
+      "evidence_interval_seconds": [
+        74.984508,
+        79.985698
+      ],
+      "capture_equals_arrival": true,
+      "evidence_references": [
+        {
+          "graph_node_id": "observation_4",
+          "source_pts_seconds": 79.985698,
+          "native_frame_index": 2399
+        },
+        {
+          "native_frame_index": 2294,
+          "source_pts_seconds": 76.484865,
+          "path": "experiments/holoassist_20/context_revision_v2/media/HB09/020.jpg",
+          "sha256": "49fabefc7dae5f4a4e33e105c941d22a1292d0333be3e8ed71d91ab8906e2593"
+        },
+        {
+          "native_frame_index": 2354,
+          "source_pts_seconds": 78.485341,
+          "path": "experiments/holoassist_20/context_revision_v2/media/HB09/024.jpg",
+          "sha256": "d526751a9903ec902df02f9ef6d29ac06c958917ea76da5d4a810a57eed77e7a"
+        },
+        {
+          "native_frame_index": 2249,
+          "source_pts_seconds": 74.984508,
+          "overview_sheet": {
+            "path": "experiments/holoassist_20/full_review/batch_v1/HB09/overview_01.png",
+            "sha256": "042cf668201267ed22f0be7479a947b58f9af28027b5a04c65646f531d0d28a7",
+            "frames": [
+              {
+                "native_frame_index": 0,
+                "source_pts_seconds": 0.0
+              },
+              {
+                "native_frame_index": 150,
+                "source_pts_seconds": 5.00119
+              },
+              {
+                "native_frame_index": 300,
+                "source_pts_seconds": 10.00238
+              },
+              {
+                "native_frame_index": 450,
+                "source_pts_seconds": 15.00357
+              },
+              {
+                "native_frame_index": 600,
+                "source_pts_seconds": 20.00476
+              },
+              {
+                "native_frame_index": 750,
+                "source_pts_seconds": 25.00595
+              },
+              {
+                "native_frame_index": 900,
+                "source_pts_seconds": 30.00714
+              },
+              {
+                "native_frame_index": 1050,
+                "source_pts_seconds": 35.00833
+              },
+              {
+                "native_frame_index": 1200,
+                "source_pts_seconds": 40.009519
+              },
+              {
+                "native_frame_index": 1350,
+                "source_pts_seconds": 45.010709
+              },
+              {
+                "native_frame_index": 1500,
+                "source_pts_seconds": 50.011899
+              },
+              {
+                "native_frame_index": 1650,
+                "source_pts_seconds": 55.013089
+              },
+              {
+                "native_frame_index": 1800,
+                "source_pts_seconds": 60.014279
+              },
+              {
+                "native_frame_index": 1950,
+                "source_pts_seconds": 65.015469
+              },
+              {
+                "native_frame_index": 2100,
+                "source_pts_seconds": 70.016659
+              },
+              {
+                "native_frame_index": 2249,
+                "source_pts_seconds": 74.984508
+              },
+              {
+                "native_frame_index": 2399,
+                "source_pts_seconds": 79.985698
+              },
+              {
+                "native_frame_index": 2549,
+                "source_pts_seconds": 84.986888
+              },
+              {
+                "native_frame_index": 2699,
+                "source_pts_seconds": 89.988078
+              },
+              {
+                "native_frame_index": 2849,
+                "source_pts_seconds": 94.989267
+              },
+              {
+                "native_frame_index": 2999,
+                "source_pts_seconds": 99.990457
+              },
+              {
+                "native_frame_index": 3149,
+                "source_pts_seconds": 104.991647
+              },
+              {
+                "native_frame_index": 3299,
+                "source_pts_seconds": 109.992837
+              },
+              {
+                "native_frame_index": 3416,
+                "source_pts_seconds": 113.893765
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "source": "HB09:frame:54",
+      "target": "HB09:anchor:54",
+      "relation": "supports_provisional_visual_description"
+    },
+    {
+      "source": "HB09:frame:80",
+      "target": "HB09:anchor:80",
+      "relation": "supports_provisional_visual_description"
+    },
+    {
+      "source": "HB09:anchor:54",
+      "target": "HB09:O01",
+      "relation": "observes"
+    },
+    {
+      "source": "HB09:anchor:54",
+      "target": "HB09:O04",
+      "relation": "observes"
+    },
+    {
+      "source": "HB09:anchor:54",
+      "target": "HB09:O05",
+      "relation": "observes"
+    },
+    {
+      "source": "HB09:anchor:80",
+      "target": "HB09:O01",
+      "relation": "observes"
+    },
+    {
+      "source": "HB09:anchor:80",
+      "target": "HB09:O07",
+      "relation": "observes"
+    },
+    {
+      "source": "HB09:anchor:80",
+      "target": "HB09:O08",
+      "relation": "observes"
+    },
+    {
+      "source": "HB09-R1:arrival",
+      "target": "HB09-R1:exposure_event",
+      "relation": "depicts_later_exposure",
+      "verified": false
+    },
+    {
+      "source": "HB09-R1:arrival",
+      "target": "HB09-R1",
+      "relation": "refines",
+      "evidence_effect": "refines",
+      "occurrence_relation": "new_event",
+      "inference": "later_exposure_of_stable_earlier_property",
+      "continuity_argument": "Follow the drawer, handle and existing stack; distinguish the externally held sheet from the paper already in the drawer.",
+      "stability_requirement": "No loading of the existing stack between closure and first reveal.",
+      "verified": false
+    },
+    {
+      "source": "HB09-R1",
+      "target": "HB09-R1:reference",
+      "relation": "about_fixed_past"
+    },
+    {
+      "source": "HB09-R2:arrival",
+      "target": "HB09-R2:exposure_event",
+      "relation": "depicts_later_exposure",
+      "verified": false
+    },
+    {
+      "source": "HB09-R2:arrival",
+      "target": "HB09-R2",
+      "relation": "refines",
+      "evidence_effect": "refines",
+      "occurrence_relation": "new_event",
+      "inference": "later_exposure_of_stable_earlier_property",
+      "continuity_argument": "Follow the upper cover into its compartment; loose cartridges on the adjacent surface are not automatically the installed ones.",
+      "stability_requirement": "No cartridges inserted or exchanged while opening before the first reveal.",
+      "verified": false
+    },
+    {
+      "source": "HB09-R2",
+      "target": "HB09-R2:reference",
+      "relation": "about_fixed_past"
+    },
+    {
+      "source": "HB09-S:arrival",
+      "target": "HB09-S",
+      "relation": "new_current_state",
+      "evidence_effect": "refines",
+      "occurrence_relation": "new_event",
+      "verified": false
+    },
+    {
+      "source": "HB09-U:arrival",
+      "target": "HB09-U",
+      "relation": "unresolved",
+      "evidence_effect": "unresolved",
+      "occurrence_relation": "unresolvable",
+      "verified": false
+    },
+    {
+      "source": "HB09:legacy:observation_4",
+      "target": "HB09-L",
+      "relation": "legacy_proposed_evidence",
+      "verified": false
+    },
+    {
+      "source": "HB09-L:arrival",
+      "target": "HB09-L",
+      "relation": "preservation_or_attribution_check",
+      "evidence_effect": "unresolved",
+      "occurrence_relation": "unresolvable",
+      "verified": false
+    }
+  ]
+}

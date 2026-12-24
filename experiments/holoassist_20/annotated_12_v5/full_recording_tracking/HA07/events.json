@@ -1,0 +1,192 @@
+[
+  {
+    "key": "side_release",
+    "start": 43,
+    "end": 51,
+    "description": "Manipulate side latch/door.",
+    "objects": [
+      "camera",
+      "side_door"
+    ]
+  },
+  {
+    "key": "battery_extract",
+    "start": 52,
+    "end": 57,
+    "description": "Expose and extract blue-ended battery.",
+    "objects": [
+      "camera",
+      "battery"
+    ]
+  },
+  {
+    "key": "battery_retry",
+    "start": 58,
+    "end": 66,
+    "description": "Repeated battery insertion/extraction handling; keep separate from packaging extraction.",
+    "objects": [
+      "camera",
+      "battery"
+    ]
+  },
+  {
+    "key": "case_initial",
+    "start": 0,
+    "end": 10,
+    "description": "Approach desk with small closed case.",
+    "objects": [
+      "small_case",
+      "desk"
+    ]
+  },
+  {
+    "key": "unpack_camera",
+    "start": 11,
+    "end": 14,
+    "description": "Open small zip case and lift action camera from insert.",
+    "objects": [
+      "small_case",
+      "insert",
+      "camera"
+    ]
+  },
+  {
+    "key": "camera_controls_early",
+    "start": 15,
+    "end": 42,
+    "description": "Rotate camera and examine displays/controls before side access.",
+    "objects": [
+      "camera"
+    ]
+  },
+  {
+    "key": "battery_repeats",
+    "start": 67,
+    "end": 104,
+    "description": "Repeated battery-bay handling and camera rotations.",
+    "objects": [
+      "camera",
+      "side_door",
+      "battery"
+    ]
+  },
+  {
+    "key": "tiny_insert_access",
+    "start": 105,
+    "end": 119,
+    "description": "Pinch a tiny item at side bay; distinct from large blue-ended battery.",
+    "objects": [
+      "camera",
+      "tiny_insert"
+    ]
+  },
+  {
+    "key": "battery_repeat_last",
+    "start": 120,
+    "end": 130,
+    "description": "Another battery extraction/return then close side access.",
+    "objects": [
+      "camera",
+      "battery",
+      "side_door"
+    ]
+  },
+  {
+    "key": "camera_controls_late",
+    "start": 131,
+    "end": 147,
+    "description": "Handle front/rear controls after closing side access.",
+    "objects": [
+      "camera"
+    ]
+  },
+  {
+    "key": "mount_trials",
+    "start": 148,
+    "end": 192,
+    "description": "Compare separate mounting plates/connectors at folding camera fingers.",
+    "objects": [
+      "camera",
+      "folding_fingers",
+      "clip_mount",
+      "red_pad_mount",
+      "mount_connector"
+    ]
+  },
+  {
+    "key": "mount_fastening",
+    "start": 193,
+    "end": 239,
+    "description": "Manipulate mounting connector and screw, then inspect camera.",
+    "objects": [
+      "camera",
+      "mount_connector",
+      "thumbscrew"
+    ]
+  },
+  {
+    "key": "mount_remove",
+    "start": 240,
+    "end": 245,
+    "description": "Handle/remove small mounting pieces before opening large case.",
+    "objects": [
+      "camera",
+      "mount_connector",
+      "thumbscrew"
+    ]
+  },
+  {
+    "key": "large_case_open",
+    "start": 246,
+    "end": 252,
+    "description": "Open larger case; retrieve yellow grip and reveal leaflets.",
+    "objects": [
+      "large_case",
+      "float_grip",
+      "case_leaflets"
+    ]
+  },
+  {
+    "key": "float_attach",
+    "start": 255,
+    "end": 269,
+    "description": "Align yellow grip and tighten mounting screw at camera base.",
+    "objects": [
+      "camera",
+      "float_grip",
+      "thumbscrew"
+    ]
+  },
+  {
+    "key": "float_detach_retry",
+    "start": 270,
+    "end": 280,
+    "description": "Separate and realign grip/camera, then continue fastening.",
+    "objects": [
+      "camera",
+      "float_grip",
+      "thumbscrew"
+    ]
+  },
+  {
+    "key": "repack",
+    "start": 281,
+    "end": 287,
+    "description": "Put yellow grip in large case and bring camera back to small insert.",
+    "objects": [
+      "camera",
+      "float_grip",
+      "large_case",
+      "small_case"
+    ]
+  },
+  {
+    "key": "wall_finish",
+    "start": 288,
+    "end": 288,
+    "description": "Return viewpoint to wall.",
+    "objects": [
+      "board"
+    ]
+  }
+]

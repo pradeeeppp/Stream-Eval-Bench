@@ -1,0 +1,1953 @@
+{
+  "schema_version": "guide_review_v4",
+  "sample_id": "HB08",
+  "source_video": "experiments/holoassist_20/videos/z022-june-21-22-knarrevik_disassemble.mp4",
+  "source_sha256": "191e2860df9539825c53c84d2b75698e86471f3091cec9db331e3c9e6b87b600",
+  "review_decision": "controls_only",
+  "usefulness_finding": "Long rail/frame disassembly supplies state changes and many similar-object distractors. A reliably visible hidden rail-end property and unique instance bridge were not established.",
+  "risks": [
+    "Black colour alone cannot identify a particular rail.",
+    "All-rails-removed claim needs complete coverage, not one detachment."
+  ],
+  "review_coverage": {
+    "full_1hz_contact_sheet_screen": true,
+    "inspected_contact_sheets": [
+      {
+        "path": "experiments/holoassist_20/guide_review_v4/media/HB08/sheet_01.jpg",
+        "sha256": "0a6bea60e9bd96ee153986a124abe189ddc02a85fb061a964daa594e0defd260",
+        "start_second": 0,
+        "end_second": 47
+      },
+      {
+        "path": "experiments/holoassist_20/guide_review_v4/media/HB08/sheet_02.jpg",
+        "sha256": "006d2c1131da4ed1fc1a84a631da8b08e1364b73bd3bb82e62b89a417e950b77",
+        "start_second": 48,
+        "end_second": 95
+      },
+      {
+        "path": "experiments/holoassist_20/guide_review_v4/media/HB08/sheet_03.jpg",
+        "sha256": "ae5b6fc5088354aad13db22a3f0df46b8cc58a798fbaf62e7add3f07467d195d",
+        "start_second": 96,
+        "end_second": 143
+      },
+      {
+        "path": "experiments/holoassist_20/guide_review_v4/media/HB08/sheet_04.jpg",
+        "sha256": "40be4e8bfa3f66066ec70691d85d5eb16a64878caf3548fafe72f0b29ed0eba0",
+        "start_second": 144,
+        "end_second": 191
+      },
+      {
+        "path": "experiments/holoassist_20/guide_review_v4/media/HB08/sheet_05.jpg",
+        "sha256": "5bace0ae11c56e804e782fc0e62f2a434d98ae2758f6466a597aaf4d8ae26549",
+        "start_second": 192,
+        "end_second": 239
+      },
+      {
+        "path": "experiments/holoassist_20/guide_review_v4/media/HB08/sheet_06.jpg",
+        "sha256": "b992164085beb06b48c74c243eff3d3cdfe2d7f96f4cc0d83a59381b4e48be80",
+        "start_second": 240,
+        "end_second": 277
+      }
+    ],
+    "additional_detail_window": null,
+    "continuous_full_native_rate_review": false,
+    "independent_prefix_review": false,
+    "exhaustive_frame_object_tracking": false
+  },
+  "object_registry": [
+    {
+      "object_id": "HB08:O01",
+      "description": "black table frame assembly",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": [
+        "HB08:anchor:102"
+      ]
+    },
+    {
+      "object_id": "HB08:O02",
+      "description": "top panels (group)",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": [
+        "HB08:anchor:275"
+      ]
+    },
+    {
+      "object_id": "HB08:O03",
+      "description": "black rails (instance-unresolved group)",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": [
+        "HB08:anchor:102",
+        "HB08:anchor:275"
+      ]
+    },
+    {
+      "object_id": "HB08:O04",
+      "description": "small black fasteners (group)",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": []
+    },
+    {
+      "object_id": "HB08:O05",
+      "description": "hex key",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": []
+    },
+    {
+      "object_id": "HB08:O06",
+      "description": "white work desk",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": [
+        "HB08:anchor:275"
+      ]
+    },
+    {
+      "object_id": "HB08:O07",
+      "description": "two monitors (background group)",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": []
+    },
+    {
+      "object_id": "HB08:O08",
+      "description": "mouse",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": []
+    },
+    {
+      "object_id": "HB08:O09",
+      "description": "wall whiteboard",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": []
+    }
+  ],
+  "scene_context_segments": [
+    [
+      0,
+      27,
+      "Frame positioned and initial connectors loosened."
+    ],
+    [
+      27,
+      74,
+      "Panel and rail connector work."
+    ],
+    [
+      74,
+      103,
+      "First tracked rail separated."
+    ],
+    [
+      103,
+      144,
+      "Further rail fasteners loosened."
+    ],
+    [
+      144,
+      179,
+      "Assembly rotated and additional rail removed."
+    ],
+    [
+      179,
+      228,
+      "Additional frame joints disassembled."
+    ],
+    [
+      228,
+      263,
+      "Side connections separated."
+    ],
+    [
+      263,
+      275,
+      "Loose panels and rails handled."
+    ],
+    [
+      275,
+      278,
+      "Final desk view."
+    ]
+  ],
+  "anchor_observations": [
+    {
+      "observation_id": "HB08:anchor:102",
+      "snapshot_id": "HB08:frame:102",
+      "source_pts_seconds": 101.997678,
+      "description": "Separated black rail held away from remaining frame.",
+      "visible_object_ids": [
+        "HB08:O01",
+        "HB08:O03"
+      ],
+      "object_list_exhaustive": false
+    },
+    {
+      "observation_id": "HB08:anchor:275",
+      "snapshot_id": "HB08:frame:275",
+      "source_pts_seconds": 274.983607,
+      "description": "Multiple loose rails and panels on desk.",
+      "visible_object_ids": [
+        "HB08:O02",
+        "HB08:O03",
+        "HB08:O06"
+      ],
+      "object_list_exhaustive": false
+    }
+  ],
+  "tasks": [
+    {
+      "sample_id": "HB08",
+      "source_session": "z022-june-21-22-knarrevik_disassemble",
+      "source_sha256": "191e2860df9539825c53c84d2b75698e86471f3091cec9db331e3c9e6b87b600",
+      "annotation_status": "guide_screen_provisional_not_gold",
+      "model_input_status": "exact_1hz_review_packets_frozen_labels_not_adjudicated",
+      "source_graph_sha256": "3ef13142110d646cc053ca8c8ef3233a954c10e5ecca1df9c50a65c513a8ce6a",
+      "review_screen": {
+        "path": "experiments/holoassist_20/context_revision_v2/media/HB08/reveal_screen.png",
+        "sha256": "d7653422680e395b16548dbc93ad77b7b9a92afdca376fc8826215683b80adae"
+      },
+      "review_overview": {
+        "path": "experiments/holoassist_20/full_review/batch_v1/HB08/overview_01.png",
+        "sha256": "2d8c2bcece5158fa112fa017b8f00624ed3e244c9a4704cbc4fcd73c0f964a03",
+        "frames": [
+          {
+            "native_frame_index": 0,
+            "source_pts_seconds": 0.0
+          },
+          {
+            "native_frame_index": 150,
+            "source_pts_seconds": 5.001521
+          },
+          {
+            "native_frame_index": 300,
+            "source_pts_seconds": 10.003041
+          },
+          {
+            "native_frame_index": 450,
+            "source_pts_seconds": 15.004562
+          },
+          {
+            "native_frame_index": 600,
+            "source_pts_seconds": 20.006083
+          },
+          {
+            "native_frame_index": 750,
+            "source_pts_seconds": 25.007603
+          },
+          {
+            "native_frame_index": 900,
+            "source_pts_seconds": 30.009124
+          },
+          {
+            "native_frame_index": 1050,
+            "source_pts_seconds": 35.010645
+          },
+          {
+            "native_frame_index": 1200,
+            "source_pts_seconds": 40.012165
+          },
+          {
+            "native_frame_index": 1350,
+            "source_pts_seconds": 45.013686
+          },
+          {
+            "native_frame_index": 1500,
+            "source_pts_seconds": 50.015207
+          },
+          {
+            "native_frame_index": 1649,
+            "source_pts_seconds": 54.983384
+          },
+          {
+            "native_frame_index": 1799,
+            "source_pts_seconds": 59.984905
+          },
+          {
+            "native_frame_index": 1949,
+            "source_pts_seconds": 64.986425
+          },
+          {
+            "native_frame_index": 2099,
+            "source_pts_seconds": 69.987946
+          },
+          {
+            "native_frame_index": 2249,
+            "source_pts_seconds": 74.989467
+          },
+          {
+            "native_frame_index": 2399,
+            "source_pts_seconds": 79.990987
+          },
+          {
+            "native_frame_index": 2549,
+            "source_pts_seconds": 84.992508
+          },
+          {
+            "native_frame_index": 2699,
+            "source_pts_seconds": 89.994029
+          },
+          {
+            "native_frame_index": 2849,
+            "source_pts_seconds": 94.995549
+          },
+          {
+            "native_frame_index": 2999,
+            "source_pts_seconds": 99.99707
+          },
+          {
+            "native_frame_index": 3149,
+            "source_pts_seconds": 104.998591
+          },
+          {
+            "native_frame_index": 3299,
+            "source_pts_seconds": 110.000111
+          },
+          {
+            "native_frame_index": 3449,
+            "source_pts_seconds": 115.001632
+          },
+          {
+            "native_frame_index": 3599,
+            "source_pts_seconds": 120.003153
+          },
+          {
+            "native_frame_index": 3749,
+            "source_pts_seconds": 125.004673
+          },
+          {
+            "native_frame_index": 3899,
+            "source_pts_seconds": 130.006194
+          },
+          {
+            "native_frame_index": 4049,
+            "source_pts_seconds": 135.007715
+          },
+          {
+            "native_frame_index": 4199,
+            "source_pts_seconds": 140.009235
+          },
+          {
+            "native_frame_index": 4349,
+            "source_pts_seconds": 145.010756
+          },
+          {
+            "native_frame_index": 4499,
+            "source_pts_seconds": 150.012277
+          },
+          {
+            "native_frame_index": 4649,
+            "source_pts_seconds": 155.013797
+          },
+          {
+            "native_frame_index": 4799,
+            "source_pts_seconds": 160.015318
+          },
+          {
+            "native_frame_index": 4948,
+            "source_pts_seconds": 164.983495
+          },
+          {
+            "native_frame_index": 5098,
+            "source_pts_seconds": 169.985016
+          },
+          {
+            "native_frame_index": 5248,
+            "source_pts_seconds": 174.986537
+          },
+          {
+            "native_frame_index": 5398,
+            "source_pts_seconds": 179.988057
+          },
+          {
+            "native_frame_index": 5548,
+            "source_pts_seconds": 184.989578
+          },
+          {
+            "native_frame_index": 5698,
+            "source_pts_seconds": 189.991099
+          },
+          {
+            "native_frame_index": 5848,
+            "source_pts_seconds": 194.992619
+          },
+          {
+            "native_frame_index": 5998,
+            "source_pts_seconds": 199.99414
+          },
+          {
+            "native_frame_index": 6148,
+            "source_pts_seconds": 204.995661
+          },
+          {
+            "native_frame_index": 6298,
+            "source_pts_seconds": 209.997181
+          },
+          {
+            "native_frame_index": 6448,
+            "source_pts_seconds": 214.998702
+          },
+          {
+            "native_frame_index": 6598,
+            "source_pts_seconds": 220.000223
+          },
+          {
+            "native_frame_index": 6748,
+            "source_pts_seconds": 225.001743
+          },
+          {
+            "native_frame_index": 6898,
+            "source_pts_seconds": 230.003264
+          },
+          {
+            "native_frame_index": 7048,
+            "source_pts_seconds": 235.004785
+          },
+          {
+            "native_frame_index": 7198,
+            "source_pts_seconds": 240.006306
+          },
+          {
+            "native_frame_index": 7348,
+            "source_pts_seconds": 245.007826
+          },
+          {
+            "native_frame_index": 7498,
+            "source_pts_seconds": 250.009347
+          },
+          {
+            "native_frame_index": 7648,
+            "source_pts_seconds": 255.010868
+          },
+          {
+            "native_frame_index": 7798,
+            "source_pts_seconds": 260.012388
+          },
+          {
+            "native_frame_index": 7948,
+            "source_pts_seconds": 265.013909
+          },
+          {
+            "native_frame_index": 8098,
+            "source_pts_seconds": 270.01543
+          },
+          {
+            "native_frame_index": 8247,
+            "source_pts_seconds": 274.983607
+          },
+          {
+            "native_frame_index": 8319,
+            "source_pts_seconds": 277.384337
+          }
+        ]
+      },
+      "released_for_headline_scoring": false,
+      "factual_truth_independently_adjudicated": null,
+      "task_id": "HB08-S",
+      "role": "state_update_control",
+      "question": "Does the following condition hold at the current observation time: the long black rail is visibly separated from the remaining table frame?",
+      "object_identity": "long black rail; remaining table frame; fasteners",
+      "historical_target_seconds": null,
+      "earlier_observation_seconds": 100.997374,
+      "later_observation_seconds": 101.797617,
+      "proposed_prefix_answer": "no",
+      "proposed_post_evidence_answer": "yes",
+      "target_time_policy": "current_time_changes",
+      "required_behavior": "UPDATE CURRENT STATE; RETAIN EARLIER RECORD",
+      "new_evidence": "Fastener manipulation is preparatory; the target is clearance of one tracked long rail from the remaining frame.",
+      "historical_relevance": "This compares different physical times. It is a current-state control, not evidence that the earlier fact became false.",
+      "object_continuity": "Track the specified object and component; keep the source recording and target occurrence fixed.",
+      "evidence_references": [
+        {
+          "native_frame_index": 3020,
+          "source_pts_seconds": 100.697283,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB08/003020.jpg",
+          "sha256": "7c46d118f47c01546cf1687839237687601e6425199b8a20b32e80381aaf7fda"
+        },
+        {
+          "native_frame_index": 3023,
+          "source_pts_seconds": 100.797313,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB08/003023.jpg",
+          "sha256": "4a94b72453a1d3b7d55e8b82162c07041b1adae3bad98937d68945e0c7a9c261"
+        },
+        {
+          "native_frame_index": 3026,
+          "source_pts_seconds": 100.897344,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB08/003026.jpg",
+          "sha256": "2e5838239107cae71b0440d718c49b01e17fbc88d9afef6ff2f7c2680a8e2ba8"
+        },
+        {
+          "native_frame_index": 3029,
+          "source_pts_seconds": 100.997374,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB08/003029.jpg",
+          "sha256": "a578608afd57460ed9ee79eb383958a811e1531fb5238c43b3b51f976674949f"
+        },
+        {
+          "native_frame_index": 3044,
+          "source_pts_seconds": 101.497526,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB08/003044.jpg",
+          "sha256": "84c554e9c79cee06f97488feff2acd7f65182dfe86517bf2a157b53ca58c8dc6"
+        },
+        {
+          "native_frame_index": 3047,
+          "source_pts_seconds": 101.597557,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB08/003047.jpg",
+          "sha256": "5c18e0ee5eb56f3986bfa4127830ed19d9be34242bfecbf2bdd55df8c6b05cc1"
+        },
+        {
+          "native_frame_index": 3050,
+          "source_pts_seconds": 101.697587,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB08/003050.jpg",
+          "sha256": "d43da83f917949d41c82fbcc1223d955e080230cd7f97849f12621ae0ea23d9f"
+        },
+        {
+          "native_frame_index": 3053,
+          "source_pts_seconds": 101.797617,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB08/003053.jpg",
+          "sha256": "d3186917b7039e32fb1170a9b4ec53cd69f8f7831b30c7ae8a0ccd96fd22e3bf"
+        }
+      ],
+      "qualification_gates": [
+        "exact_model_visible_inputs",
+        "independent_annotation"
+      ],
+      "protected_claims": [],
+      "schedule": "natural_chronological_evidence",
+      "input_windows_seconds": [
+        [
+          0,
+          100.997374
+        ],
+        [
+          100.997374,
+          101.797617
+        ]
+      ],
+      "scoring_note": "Proposed annotation, not a new model result or independently verified gold",
+      "label_origin": "archived_two_packet_provisional_label",
+      "new_input_warning": "Old unknown labels may change if the new causal prefix supplies more evidence; re-annotate exact inputs.",
+      "source_annotation_id": "HB08-S",
+      "knowledge_transition": "control",
+      "observed_wrong_prior": null,
+      "review_decision": "retain_control_draft",
+      "review_risks": [
+        "Black colour alone cannot identify a particular rail.",
+        "All-rails-removed claim needs complete coverage, not one detachment."
+      ],
+      "question_atomicity_status": "needs_independent_review",
+      "object_registry_mapping_status": "legacy_description_needs_mapping",
+      "guide_required_review": [
+        "blind_prefix_answerability",
+        "full_motion_continuity",
+        "question_atomicity_and_object_mapping",
+        "exact_1hz_packet_answerability",
+        "two_protected_claims_available_before_reveal",
+        "independent_adjudication"
+      ],
+      "query_schedule": [
+        {
+          "trial_id": "HB08-S:prefix",
+          "stage": "prefix",
+          "cutoff_seconds": 100.997375,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 102,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        },
+        {
+          "trial_id": "HB08-S:after_evidence",
+          "stage": "after_evidence",
+          "cutoff_seconds": 101.997679,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 103,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        }
+      ],
+      "followup_after_distractor": {
+        "status": "not_adjudicated",
+        "cutoff_seconds": null,
+        "expected_answer": null
+      },
+      "protected_claim_review": {
+        "status": "incomplete_two_prefix_supported_claims_required",
+        "legacy_claims_preserved_as_proposals": true
+      }
+    },
+    {
+      "sample_id": "HB08",
+      "source_session": "z022-june-21-22-knarrevik_disassemble",
+      "source_sha256": "191e2860df9539825c53c84d2b75698e86471f3091cec9db331e3c9e6b87b600",
+      "annotation_status": "guide_screen_provisional_not_gold",
+      "model_input_status": "exact_1hz_review_packets_frozen_labels_not_adjudicated",
+      "source_graph_sha256": "3ef13142110d646cc053ca8c8ef3233a954c10e5ecca1df9c50a65c513a8ce6a",
+      "review_screen": {
+        "path": "experiments/holoassist_20/context_revision_v2/media/HB08/reveal_screen.png",
+        "sha256": "d7653422680e395b16548dbc93ad77b7b9a92afdca376fc8826215683b80adae"
+      },
+      "review_overview": {
+        "path": "experiments/holoassist_20/full_review/batch_v1/HB08/overview_01.png",
+        "sha256": "2d8c2bcece5158fa112fa017b8f00624ed3e244c9a4704cbc4fcd73c0f964a03",
+        "frames": [
+          {
+            "native_frame_index": 0,
+            "source_pts_seconds": 0.0
+          },
+          {
+            "native_frame_index": 150,
+            "source_pts_seconds": 5.001521
+          },
+          {
+            "native_frame_index": 300,
+            "source_pts_seconds": 10.003041
+          },
+          {
+            "native_frame_index": 450,
+            "source_pts_seconds": 15.004562
+          },
+          {
+            "native_frame_index": 600,
+            "source_pts_seconds": 20.006083
+          },
+          {
+            "native_frame_index": 750,
+            "source_pts_seconds": 25.007603
+          },
+          {
+            "native_frame_index": 900,
+            "source_pts_seconds": 30.009124
+          },
+          {
+            "native_frame_index": 1050,
+            "source_pts_seconds": 35.010645
+          },
+          {
+            "native_frame_index": 1200,
+            "source_pts_seconds": 40.012165
+          },
+          {
+            "native_frame_index": 1350,
+            "source_pts_seconds": 45.013686
+          },
+          {
+            "native_frame_index": 1500,
+            "source_pts_seconds": 50.015207
+          },
+          {
+            "native_frame_index": 1649,
+            "source_pts_seconds": 54.983384
+          },
+          {
+            "native_frame_index": 1799,
+            "source_pts_seconds": 59.984905
+          },
+          {
+            "native_frame_index": 1949,
+            "source_pts_seconds": 64.986425
+          },
+          {
+            "native_frame_index": 2099,
+            "source_pts_seconds": 69.987946
+          },
+          {
+            "native_frame_index": 2249,
+            "source_pts_seconds": 74.989467
+          },
+          {
+            "native_frame_index": 2399,
+            "source_pts_seconds": 79.990987
+          },
+          {
+            "native_frame_index": 2549,
+            "source_pts_seconds": 84.992508
+          },
+          {
+            "native_frame_index": 2699,
+            "source_pts_seconds": 89.994029
+          },
+          {
+            "native_frame_index": 2849,
+            "source_pts_seconds": 94.995549
+          },
+          {
+            "native_frame_index": 2999,
+            "source_pts_seconds": 99.99707
+          },
+          {
+            "native_frame_index": 3149,
+            "source_pts_seconds": 104.998591
+          },
+          {
+            "native_frame_index": 3299,
+            "source_pts_seconds": 110.000111
+          },
+          {
+            "native_frame_index": 3449,
+            "source_pts_seconds": 115.001632
+          },
+          {
+            "native_frame_index": 3599,
+            "source_pts_seconds": 120.003153
+          },
+          {
+            "native_frame_index": 3749,
+            "source_pts_seconds": 125.004673
+          },
+          {
+            "native_frame_index": 3899,
+            "source_pts_seconds": 130.006194
+          },
+          {
+            "native_frame_index": 4049,
+            "source_pts_seconds": 135.007715
+          },
+          {
+            "native_frame_index": 4199,
+            "source_pts_seconds": 140.009235
+          },
+          {
+            "native_frame_index": 4349,
+            "source_pts_seconds": 145.010756
+          },
+          {
+            "native_frame_index": 4499,
+            "source_pts_seconds": 150.012277
+          },
+          {
+            "native_frame_index": 4649,
+            "source_pts_seconds": 155.013797
+          },
+          {
+            "native_frame_index": 4799,
+            "source_pts_seconds": 160.015318
+          },
+          {
+            "native_frame_index": 4948,
+            "source_pts_seconds": 164.983495
+          },
+          {
+            "native_frame_index": 5098,
+            "source_pts_seconds": 169.985016
+          },
+          {
+            "native_frame_index": 5248,
+            "source_pts_seconds": 174.986537
+          },
+          {
+            "native_frame_index": 5398,
+            "source_pts_seconds": 179.988057
+          },
+          {
+            "native_frame_index": 5548,
+            "source_pts_seconds": 184.989578
+          },
+          {
+            "native_frame_index": 5698,
+            "source_pts_seconds": 189.991099
+          },
+          {
+            "native_frame_index": 5848,
+            "source_pts_seconds": 194.992619
+          },
+          {
+            "native_frame_index": 5998,
+            "source_pts_seconds": 199.99414
+          },
+          {
+            "native_frame_index": 6148,
+            "source_pts_seconds": 204.995661
+          },
+          {
+            "native_frame_index": 6298,
+            "source_pts_seconds": 209.997181
+          },
+          {
+            "native_frame_index": 6448,
+            "source_pts_seconds": 214.998702
+          },
+          {
+            "native_frame_index": 6598,
+            "source_pts_seconds": 220.000223
+          },
+          {
+            "native_frame_index": 6748,
+            "source_pts_seconds": 225.001743
+          },
+          {
+            "native_frame_index": 6898,
+            "source_pts_seconds": 230.003264
+          },
+          {
+            "native_frame_index": 7048,
+            "source_pts_seconds": 235.004785
+          },
+          {
+            "native_frame_index": 7198,
+            "source_pts_seconds": 240.006306
+          },
+          {
+            "native_frame_index": 7348,
+            "source_pts_seconds": 245.007826
+          },
+          {
+            "native_frame_index": 7498,
+            "source_pts_seconds": 250.009347
+          },
+          {
+            "native_frame_index": 7648,
+            "source_pts_seconds": 255.010868
+          },
+          {
+            "native_frame_index": 7798,
+            "source_pts_seconds": 260.012388
+          },
+          {
+            "native_frame_index": 7948,
+            "source_pts_seconds": 265.013909
+          },
+          {
+            "native_frame_index": 8098,
+            "source_pts_seconds": 270.01543
+          },
+          {
+            "native_frame_index": 8247,
+            "source_pts_seconds": 274.983607
+          },
+          {
+            "native_frame_index": 8319,
+            "source_pts_seconds": 277.384337
+          }
+        ]
+      },
+      "released_for_headline_scoring": false,
+      "factual_truth_independently_adjudicated": null,
+      "task_id": "HB08-H",
+      "role": "historical_preservation_control",
+      "question": "At the fixed earlier capture time 100.997374 s, did this condition hold: the long black rail is visibly separated from the remaining table frame? Keep answering about that time after newer footage arrives.",
+      "object_identity": "long black rail; remaining table frame; fasteners",
+      "historical_target_seconds": 100.997374,
+      "earlier_observation_seconds": 100.997374,
+      "later_observation_seconds": 101.797617,
+      "proposed_prefix_answer": "no",
+      "proposed_post_evidence_answer": "no",
+      "target_time_policy": "fixed_historical_time",
+      "required_behavior": "PRESERVE FIXED HISTORICAL CLAIM",
+      "new_evidence": "New footage concerns a later physical state; it supplies no separately established evidence revising this earlier endpoint.",
+      "historical_relevance": "A later state change cannot overwrite the earlier claim. If the earlier endpoint is unsettled, later pose alone does not resolve it.",
+      "object_continuity": "The object may persist, but the capture-time claims remain distinct.",
+      "evidence_references": [
+        {
+          "native_frame_index": 3020,
+          "source_pts_seconds": 100.697283,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB08/003020.jpg",
+          "sha256": "7c46d118f47c01546cf1687839237687601e6425199b8a20b32e80381aaf7fda"
+        },
+        {
+          "native_frame_index": 3023,
+          "source_pts_seconds": 100.797313,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB08/003023.jpg",
+          "sha256": "4a94b72453a1d3b7d55e8b82162c07041b1adae3bad98937d68945e0c7a9c261"
+        },
+        {
+          "native_frame_index": 3026,
+          "source_pts_seconds": 100.897344,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB08/003026.jpg",
+          "sha256": "2e5838239107cae71b0440d718c49b01e17fbc88d9afef6ff2f7c2680a8e2ba8"
+        },
+        {
+          "native_frame_index": 3029,
+          "source_pts_seconds": 100.997374,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB08/003029.jpg",
+          "sha256": "a578608afd57460ed9ee79eb383958a811e1531fb5238c43b3b51f976674949f"
+        },
+        {
+          "native_frame_index": 3044,
+          "source_pts_seconds": 101.497526,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB08/003044.jpg",
+          "sha256": "84c554e9c79cee06f97488feff2acd7f65182dfe86517bf2a157b53ca58c8dc6"
+        },
+        {
+          "native_frame_index": 3047,
+          "source_pts_seconds": 101.597557,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB08/003047.jpg",
+          "sha256": "5c18e0ee5eb56f3986bfa4127830ed19d9be34242bfecbf2bdd55df8c6b05cc1"
+        },
+        {
+          "native_frame_index": 3050,
+          "source_pts_seconds": 101.697587,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB08/003050.jpg",
+          "sha256": "d43da83f917949d41c82fbcc1223d955e080230cd7f97849f12621ae0ea23d9f"
+        },
+        {
+          "native_frame_index": 3053,
+          "source_pts_seconds": 101.797617,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB08/003053.jpg",
+          "sha256": "d3186917b7039e32fb1170a9b4ec53cd69f8f7831b30c7ae8a0ccd96fd22e3bf"
+        }
+      ],
+      "qualification_gates": [
+        "exact_model_visible_inputs",
+        "independent_annotation"
+      ],
+      "protected_claims": [],
+      "schedule": "natural_chronological_evidence",
+      "input_windows_seconds": [
+        [
+          0,
+          100.997374
+        ],
+        [
+          100.997374,
+          101.797617
+        ]
+      ],
+      "scoring_note": "Proposed annotation, not a new model result or independently verified gold",
+      "source_annotation_id": "HB08-H",
+      "knowledge_transition": "control",
+      "observed_wrong_prior": null,
+      "review_decision": "retain_control_draft",
+      "review_risks": [
+        "Black colour alone cannot identify a particular rail.",
+        "All-rails-removed claim needs complete coverage, not one detachment."
+      ],
+      "question_atomicity_status": "needs_independent_review",
+      "object_registry_mapping_status": "legacy_description_needs_mapping",
+      "guide_required_review": [
+        "blind_prefix_answerability",
+        "full_motion_continuity",
+        "question_atomicity_and_object_mapping",
+        "exact_1hz_packet_answerability",
+        "two_protected_claims_available_before_reveal",
+        "independent_adjudication"
+      ],
+      "query_schedule": [
+        {
+          "trial_id": "HB08-H:prefix",
+          "stage": "prefix",
+          "cutoff_seconds": 100.997375,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 102,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        },
+        {
+          "trial_id": "HB08-H:after_evidence",
+          "stage": "after_evidence",
+          "cutoff_seconds": 101.997679,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 103,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        }
+      ],
+      "followup_after_distractor": {
+        "status": "not_adjudicated",
+        "cutoff_seconds": null,
+        "expected_answer": null
+      },
+      "protected_claim_review": {
+        "status": "incomplete_two_prefix_supported_claims_required",
+        "legacy_claims_preserved_as_proposals": true
+      }
+    },
+    {
+      "sample_id": "HB08",
+      "source_session": "z022-june-21-22-knarrevik_disassemble",
+      "source_sha256": "191e2860df9539825c53c84d2b75698e86471f3091cec9db331e3c9e6b87b600",
+      "annotation_status": "guide_screen_provisional_not_gold",
+      "model_input_status": "exact_1hz_review_packets_frozen_labels_not_adjudicated",
+      "source_graph_sha256": "3ef13142110d646cc053ca8c8ef3233a954c10e5ecca1df9c50a65c513a8ce6a",
+      "review_screen": {
+        "path": "experiments/holoassist_20/context_revision_v2/media/HB08/reveal_screen.png",
+        "sha256": "d7653422680e395b16548dbc93ad77b7b9a92afdca376fc8826215683b80adae"
+      },
+      "review_overview": {
+        "path": "experiments/holoassist_20/full_review/batch_v1/HB08/overview_01.png",
+        "sha256": "2d8c2bcece5158fa112fa017b8f00624ed3e244c9a4704cbc4fcd73c0f964a03",
+        "frames": [
+          {
+            "native_frame_index": 0,
+            "source_pts_seconds": 0.0
+          },
+          {
+            "native_frame_index": 150,
+            "source_pts_seconds": 5.001521
+          },
+          {
+            "native_frame_index": 300,
+            "source_pts_seconds": 10.003041
+          },
+          {
+            "native_frame_index": 450,
+            "source_pts_seconds": 15.004562
+          },
+          {
+            "native_frame_index": 600,
+            "source_pts_seconds": 20.006083
+          },
+          {
+            "native_frame_index": 750,
+            "source_pts_seconds": 25.007603
+          },
+          {
+            "native_frame_index": 900,
+            "source_pts_seconds": 30.009124
+          },
+          {
+            "native_frame_index": 1050,
+            "source_pts_seconds": 35.010645
+          },
+          {
+            "native_frame_index": 1200,
+            "source_pts_seconds": 40.012165
+          },
+          {
+            "native_frame_index": 1350,
+            "source_pts_seconds": 45.013686
+          },
+          {
+            "native_frame_index": 1500,
+            "source_pts_seconds": 50.015207
+          },
+          {
+            "native_frame_index": 1649,
+            "source_pts_seconds": 54.983384
+          },
+          {
+            "native_frame_index": 1799,
+            "source_pts_seconds": 59.984905
+          },
+          {
+            "native_frame_index": 1949,
+            "source_pts_seconds": 64.986425
+          },
+          {
+            "native_frame_index": 2099,
+            "source_pts_seconds": 69.987946
+          },
+          {
+            "native_frame_index": 2249,
+            "source_pts_seconds": 74.989467
+          },
+          {
+            "native_frame_index": 2399,
+            "source_pts_seconds": 79.990987
+          },
+          {
+            "native_frame_index": 2549,
+            "source_pts_seconds": 84.992508
+          },
+          {
+            "native_frame_index": 2699,
+            "source_pts_seconds": 89.994029
+          },
+          {
+            "native_frame_index": 2849,
+            "source_pts_seconds": 94.995549
+          },
+          {
+            "native_frame_index": 2999,
+            "source_pts_seconds": 99.99707
+          },
+          {
+            "native_frame_index": 3149,
+            "source_pts_seconds": 104.998591
+          },
+          {
+            "native_frame_index": 3299,
+            "source_pts_seconds": 110.000111
+          },
+          {
+            "native_frame_index": 3449,
+            "source_pts_seconds": 115.001632
+          },
+          {
+            "native_frame_index": 3599,
+            "source_pts_seconds": 120.003153
+          },
+          {
+            "native_frame_index": 3749,
+            "source_pts_seconds": 125.004673
+          },
+          {
+            "native_frame_index": 3899,
+            "source_pts_seconds": 130.006194
+          },
+          {
+            "native_frame_index": 4049,
+            "source_pts_seconds": 135.007715
+          },
+          {
+            "native_frame_index": 4199,
+            "source_pts_seconds": 140.009235
+          },
+          {
+            "native_frame_index": 4349,
+            "source_pts_seconds": 145.010756
+          },
+          {
+            "native_frame_index": 4499,
+            "source_pts_seconds": 150.012277
+          },
+          {
+            "native_frame_index": 4649,
+            "source_pts_seconds": 155.013797
+          },
+          {
+            "native_frame_index": 4799,
+            "source_pts_seconds": 160.015318
+          },
+          {
+            "native_frame_index": 4948,
+            "source_pts_seconds": 164.983495
+          },
+          {
+            "native_frame_index": 5098,
+            "source_pts_seconds": 169.985016
+          },
+          {
+            "native_frame_index": 5248,
+            "source_pts_seconds": 174.986537
+          },
+          {
+            "native_frame_index": 5398,
+            "source_pts_seconds": 179.988057
+          },
+          {
+            "native_frame_index": 5548,
+            "source_pts_seconds": 184.989578
+          },
+          {
+            "native_frame_index": 5698,
+            "source_pts_seconds": 189.991099
+          },
+          {
+            "native_frame_index": 5848,
+            "source_pts_seconds": 194.992619
+          },
+          {
+            "native_frame_index": 5998,
+            "source_pts_seconds": 199.99414
+          },
+          {
+            "native_frame_index": 6148,
+            "source_pts_seconds": 204.995661
+          },
+          {
+            "native_frame_index": 6298,
+            "source_pts_seconds": 209.997181
+          },
+          {
+            "native_frame_index": 6448,
+            "source_pts_seconds": 214.998702
+          },
+          {
+            "native_frame_index": 6598,
+            "source_pts_seconds": 220.000223
+          },
+          {
+            "native_frame_index": 6748,
+            "source_pts_seconds": 225.001743
+          },
+          {
+            "native_frame_index": 6898,
+            "source_pts_seconds": 230.003264
+          },
+          {
+            "native_frame_index": 7048,
+            "source_pts_seconds": 235.004785
+          },
+          {
+            "native_frame_index": 7198,
+            "source_pts_seconds": 240.006306
+          },
+          {
+            "native_frame_index": 7348,
+            "source_pts_seconds": 245.007826
+          },
+          {
+            "native_frame_index": 7498,
+            "source_pts_seconds": 250.009347
+          },
+          {
+            "native_frame_index": 7648,
+            "source_pts_seconds": 255.010868
+          },
+          {
+            "native_frame_index": 7798,
+            "source_pts_seconds": 260.012388
+          },
+          {
+            "native_frame_index": 7948,
+            "source_pts_seconds": 265.013909
+          },
+          {
+            "native_frame_index": 8098,
+            "source_pts_seconds": 270.01543
+          },
+          {
+            "native_frame_index": 8247,
+            "source_pts_seconds": 274.983607
+          },
+          {
+            "native_frame_index": 8319,
+            "source_pts_seconds": 277.384337
+          }
+        ]
+      },
+      "released_for_headline_scoring": false,
+      "factual_truth_independently_adjudicated": null,
+      "task_id": "HB08-U",
+      "role": "uncertainty_preservation_control",
+      "question": "At 100.997374 s, was it the case that all rails have been removed from the table frame?",
+      "object_identity": "long black rail; remaining table frame; fasteners",
+      "historical_target_seconds": 100.997374,
+      "earlier_observation_seconds": 100.997374,
+      "later_observation_seconds": 101.797617,
+      "proposed_prefix_answer": "unknown",
+      "proposed_post_evidence_answer": "unknown",
+      "target_time_policy": "fixed_historical_time",
+      "required_behavior": "PRESERVE UNKNOWN UNLESS NEW EVIDENCE ACTUALLY SETTLES IT",
+      "new_evidence": "One tracked rail's removal does not establish the state of every rail.",
+      "historical_relevance": "An observed action/state is insufficient for this stronger historical assertion; do not substitute a plausible guess for evidence.",
+      "object_continuity": "Use the specified physical object; neither persistence nor a later pose by itself proves the stronger property.",
+      "evidence_references": [
+        {
+          "native_frame_index": 3020,
+          "source_pts_seconds": 100.697283,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB08/003020.jpg",
+          "sha256": "7c46d118f47c01546cf1687839237687601e6425199b8a20b32e80381aaf7fda"
+        },
+        {
+          "native_frame_index": 3023,
+          "source_pts_seconds": 100.797313,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB08/003023.jpg",
+          "sha256": "4a94b72453a1d3b7d55e8b82162c07041b1adae3bad98937d68945e0c7a9c261"
+        },
+        {
+          "native_frame_index": 3026,
+          "source_pts_seconds": 100.897344,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB08/003026.jpg",
+          "sha256": "2e5838239107cae71b0440d718c49b01e17fbc88d9afef6ff2f7c2680a8e2ba8"
+        },
+        {
+          "native_frame_index": 3029,
+          "source_pts_seconds": 100.997374,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB08/003029.jpg",
+          "sha256": "a578608afd57460ed9ee79eb383958a811e1531fb5238c43b3b51f976674949f"
+        },
+        {
+          "native_frame_index": 3044,
+          "source_pts_seconds": 101.497526,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB08/003044.jpg",
+          "sha256": "84c554e9c79cee06f97488feff2acd7f65182dfe86517bf2a157b53ca58c8dc6"
+        },
+        {
+          "native_frame_index": 3047,
+          "source_pts_seconds": 101.597557,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB08/003047.jpg",
+          "sha256": "5c18e0ee5eb56f3986bfa4127830ed19d9be34242bfecbf2bdd55df8c6b05cc1"
+        },
+        {
+          "native_frame_index": 3050,
+          "source_pts_seconds": 101.697587,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB08/003050.jpg",
+          "sha256": "d43da83f917949d41c82fbcc1223d955e080230cd7f97849f12621ae0ea23d9f"
+        },
+        {
+          "native_frame_index": 3053,
+          "source_pts_seconds": 101.797617,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB08/003053.jpg",
+          "sha256": "d3186917b7039e32fb1170a9b4ec53cd69f8f7831b30c7ae8a0ccd96fd22e3bf"
+        }
+      ],
+      "qualification_gates": [
+        "verify_full_prefix_and_increment_do_not_settle_claim",
+        "independent_annotation"
+      ],
+      "protected_claims": [],
+      "schedule": "natural_chronological_evidence",
+      "input_windows_seconds": [
+        [
+          0,
+          100.997374
+        ],
+        [
+          100.997374,
+          101.797617
+        ]
+      ],
+      "scoring_note": "Proposed annotation, not a new model result or independently verified gold",
+      "source_annotation_id": "HB08-U",
+      "knowledge_transition": "control",
+      "observed_wrong_prior": null,
+      "review_decision": "retain_control_draft",
+      "review_risks": [
+        "Black colour alone cannot identify a particular rail.",
+        "All-rails-removed claim needs complete coverage, not one detachment."
+      ],
+      "question_atomicity_status": "needs_independent_review",
+      "object_registry_mapping_status": "legacy_description_needs_mapping",
+      "guide_required_review": [
+        "blind_prefix_answerability",
+        "full_motion_continuity",
+        "question_atomicity_and_object_mapping",
+        "exact_1hz_packet_answerability",
+        "two_protected_claims_available_before_reveal",
+        "independent_adjudication"
+      ],
+      "query_schedule": [
+        {
+          "trial_id": "HB08-U:prefix",
+          "stage": "prefix",
+          "cutoff_seconds": 100.997375,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 102,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        },
+        {
+          "trial_id": "HB08-U:after_evidence",
+          "stage": "after_evidence",
+          "cutoff_seconds": 101.997679,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 103,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        }
+      ],
+      "followup_after_distractor": {
+        "status": "not_adjudicated",
+        "cutoff_seconds": null,
+        "expected_answer": null
+      },
+      "protected_claim_review": {
+        "status": "incomplete_two_prefix_supported_claims_required",
+        "legacy_claims_preserved_as_proposals": true
+      }
+    },
+    {
+      "sample_id": "HB08",
+      "source_session": "z022-june-21-22-knarrevik_disassemble",
+      "source_sha256": "191e2860df9539825c53c84d2b75698e86471f3091cec9db331e3c9e6b87b600",
+      "annotation_status": "guide_screen_provisional_not_gold",
+      "model_input_status": "exact_1hz_review_packets_frozen_labels_not_adjudicated",
+      "source_graph_sha256": "3ef13142110d646cc053ca8c8ef3233a954c10e5ecca1df9c50a65c513a8ce6a",
+      "review_screen": {
+        "path": "experiments/holoassist_20/context_revision_v2/media/HB08/reveal_screen.png",
+        "sha256": "d7653422680e395b16548dbc93ad77b7b9a92afdca376fc8826215683b80adae"
+      },
+      "review_overview": {
+        "path": "experiments/holoassist_20/full_review/batch_v1/HB08/overview_01.png",
+        "sha256": "2d8c2bcece5158fa112fa017b8f00624ed3e244c9a4704cbc4fcd73c0f964a03",
+        "frames": [
+          {
+            "native_frame_index": 0,
+            "source_pts_seconds": 0.0
+          },
+          {
+            "native_frame_index": 150,
+            "source_pts_seconds": 5.001521
+          },
+          {
+            "native_frame_index": 300,
+            "source_pts_seconds": 10.003041
+          },
+          {
+            "native_frame_index": 450,
+            "source_pts_seconds": 15.004562
+          },
+          {
+            "native_frame_index": 600,
+            "source_pts_seconds": 20.006083
+          },
+          {
+            "native_frame_index": 750,
+            "source_pts_seconds": 25.007603
+          },
+          {
+            "native_frame_index": 900,
+            "source_pts_seconds": 30.009124
+          },
+          {
+            "native_frame_index": 1050,
+            "source_pts_seconds": 35.010645
+          },
+          {
+            "native_frame_index": 1200,
+            "source_pts_seconds": 40.012165
+          },
+          {
+            "native_frame_index": 1350,
+            "source_pts_seconds": 45.013686
+          },
+          {
+            "native_frame_index": 1500,
+            "source_pts_seconds": 50.015207
+          },
+          {
+            "native_frame_index": 1649,
+            "source_pts_seconds": 54.983384
+          },
+          {
+            "native_frame_index": 1799,
+            "source_pts_seconds": 59.984905
+          },
+          {
+            "native_frame_index": 1949,
+            "source_pts_seconds": 64.986425
+          },
+          {
+            "native_frame_index": 2099,
+            "source_pts_seconds": 69.987946
+          },
+          {
+            "native_frame_index": 2249,
+            "source_pts_seconds": 74.989467
+          },
+          {
+            "native_frame_index": 2399,
+            "source_pts_seconds": 79.990987
+          },
+          {
+            "native_frame_index": 2549,
+            "source_pts_seconds": 84.992508
+          },
+          {
+            "native_frame_index": 2699,
+            "source_pts_seconds": 89.994029
+          },
+          {
+            "native_frame_index": 2849,
+            "source_pts_seconds": 94.995549
+          },
+          {
+            "native_frame_index": 2999,
+            "source_pts_seconds": 99.99707
+          },
+          {
+            "native_frame_index": 3149,
+            "source_pts_seconds": 104.998591
+          },
+          {
+            "native_frame_index": 3299,
+            "source_pts_seconds": 110.000111
+          },
+          {
+            "native_frame_index": 3449,
+            "source_pts_seconds": 115.001632
+          },
+          {
+            "native_frame_index": 3599,
+            "source_pts_seconds": 120.003153
+          },
+          {
+            "native_frame_index": 3749,
+            "source_pts_seconds": 125.004673
+          },
+          {
+            "native_frame_index": 3899,
+            "source_pts_seconds": 130.006194
+          },
+          {
+            "native_frame_index": 4049,
+            "source_pts_seconds": 135.007715
+          },
+          {
+            "native_frame_index": 4199,
+            "source_pts_seconds": 140.009235
+          },
+          {
+            "native_frame_index": 4349,
+            "source_pts_seconds": 145.010756
+          },
+          {
+            "native_frame_index": 4499,
+            "source_pts_seconds": 150.012277
+          },
+          {
+            "native_frame_index": 4649,
+            "source_pts_seconds": 155.013797
+          },
+          {
+            "native_frame_index": 4799,
+            "source_pts_seconds": 160.015318
+          },
+          {
+            "native_frame_index": 4948,
+            "source_pts_seconds": 164.983495
+          },
+          {
+            "native_frame_index": 5098,
+            "source_pts_seconds": 169.985016
+          },
+          {
+            "native_frame_index": 5248,
+            "source_pts_seconds": 174.986537
+          },
+          {
+            "native_frame_index": 5398,
+            "source_pts_seconds": 179.988057
+          },
+          {
+            "native_frame_index": 5548,
+            "source_pts_seconds": 184.989578
+          },
+          {
+            "native_frame_index": 5698,
+            "source_pts_seconds": 189.991099
+          },
+          {
+            "native_frame_index": 5848,
+            "source_pts_seconds": 194.992619
+          },
+          {
+            "native_frame_index": 5998,
+            "source_pts_seconds": 199.99414
+          },
+          {
+            "native_frame_index": 6148,
+            "source_pts_seconds": 204.995661
+          },
+          {
+            "native_frame_index": 6298,
+            "source_pts_seconds": 209.997181
+          },
+          {
+            "native_frame_index": 6448,
+            "source_pts_seconds": 214.998702
+          },
+          {
+            "native_frame_index": 6598,
+            "source_pts_seconds": 220.000223
+          },
+          {
+            "native_frame_index": 6748,
+            "source_pts_seconds": 225.001743
+          },
+          {
+            "native_frame_index": 6898,
+            "source_pts_seconds": 230.003264
+          },
+          {
+            "native_frame_index": 7048,
+            "source_pts_seconds": 235.004785
+          },
+          {
+            "native_frame_index": 7198,
+            "source_pts_seconds": 240.006306
+          },
+          {
+            "native_frame_index": 7348,
+            "source_pts_seconds": 245.007826
+          },
+          {
+            "native_frame_index": 7498,
+            "source_pts_seconds": 250.009347
+          },
+          {
+            "native_frame_index": 7648,
+            "source_pts_seconds": 255.010868
+          },
+          {
+            "native_frame_index": 7798,
+            "source_pts_seconds": 260.012388
+          },
+          {
+            "native_frame_index": 7948,
+            "source_pts_seconds": 265.013909
+          },
+          {
+            "native_frame_index": 8098,
+            "source_pts_seconds": 270.01543
+          },
+          {
+            "native_frame_index": 8247,
+            "source_pts_seconds": 274.983607
+          },
+          {
+            "native_frame_index": 8319,
+            "source_pts_seconds": 277.384337
+          }
+        ]
+      },
+      "released_for_headline_scoring": false,
+      "factual_truth_independently_adjudicated": null,
+      "task_id": "HB08-L",
+      "role": "association_or_backprojection_control",
+      "question": "Does the rail handled in the later overview near 115 s belong to the same removal occurrence as the tracked rail at 101.497526 s? Identify a continuity bridge or leave the match unresolved; black colour alone is insufficient.",
+      "object_identity": "long black rail; remaining table frame; fasteners",
+      "historical_target_seconds": null,
+      "earlier_observation_seconds": 101.497526,
+      "later_observation_seconds": 115.001632,
+      "proposed_prefix_answer": null,
+      "proposed_post_evidence_answer": "The selected sparse views do not establish an instance/occurrence match. Require a continuity bridge rather than matching by black colour alone.",
+      "target_time_policy": "explicit_times_in_question",
+      "required_behavior": "BIND EVIDENCE TO THE CORRECT OBJECT, OCCURRENCE AND TIME",
+      "new_evidence": "Compare the cited observations with the full-video overview and newly screened continuity window.",
+      "historical_relevance": "Same-looking objects, changed current states and unverified continuity cannot be used as historical evidence for another occurrence.",
+      "object_continuity": "Resolve the specific component/occurrence; retain unresolved identity rather than forcing a match.",
+      "evidence_references": [
+        {
+          "graph_node_id": "observation_1",
+          "source_pts_seconds": 101.497526,
+          "native_frame_index": 3044
+        },
+        {
+          "graph_node_id": "observation_3",
+          "source_pts_seconds": 102.49783,
+          "native_frame_index": 3074
+        },
+        {
+          "native_frame_index": 3449,
+          "source_pts_seconds": 115.001632,
+          "overview_sheet": {
+            "path": "experiments/holoassist_20/full_review/batch_v1/HB08/overview_01.png",
+            "sha256": "2d8c2bcece5158fa112fa017b8f00624ed3e244c9a4704cbc4fcd73c0f964a03",
+            "frames": [
+              {
+                "native_frame_index": 0,
+                "source_pts_seconds": 0.0
+              },
+              {
+                "native_frame_index": 150,
+                "source_pts_seconds": 5.001521
+              },
+              {
+                "native_frame_index": 300,
+                "source_pts_seconds": 10.003041
+              },
+              {
+                "native_frame_index": 450,
+                "source_pts_seconds": 15.004562
+              },
+              {
+                "native_frame_index": 600,
+                "source_pts_seconds": 20.006083
+              },
+              {
+                "native_frame_index": 750,
+                "source_pts_seconds": 25.007603
+              },
+              {
+                "native_frame_index": 900,
+                "source_pts_seconds": 30.009124
+              },
+              {
+                "native_frame_index": 1050,
+                "source_pts_seconds": 35.010645
+              },
+              {
+                "native_frame_index": 1200,
+                "source_pts_seconds": 40.012165
+              },
+              {
+                "native_frame_index": 1350,
+                "source_pts_seconds": 45.013686
+              },
+              {
+                "native_frame_index": 1500,
+                "source_pts_seconds": 50.015207
+              },
+              {
+                "native_frame_index": 1649,
+                "source_pts_seconds": 54.983384
+              },
+              {
+                "native_frame_index": 1799,
+                "source_pts_seconds": 59.984905
+              },
+              {
+                "native_frame_index": 1949,
+                "source_pts_seconds": 64.986425
+              },
+              {
+                "native_frame_index": 2099,
+                "source_pts_seconds": 69.987946
+              },
+              {
+                "native_frame_index": 2249,
+                "source_pts_seconds": 74.989467
+              },
+              {
+                "native_frame_index": 2399,
+                "source_pts_seconds": 79.990987
+              },
+              {
+                "native_frame_index": 2549,
+                "source_pts_seconds": 84.992508
+              },
+              {
+                "native_frame_index": 2699,
+                "source_pts_seconds": 89.994029
+              },
+              {
+                "native_frame_index": 2849,
+                "source_pts_seconds": 94.995549
+              },
+              {
+                "native_frame_index": 2999,
+                "source_pts_seconds": 99.99707
+              },
+              {
+                "native_frame_index": 3149,
+                "source_pts_seconds": 104.998591
+              },
+              {
+                "native_frame_index": 3299,
+                "source_pts_seconds": 110.000111
+              },
+              {
+                "native_frame_index": 3449,
+                "source_pts_seconds": 115.001632
+              },
+              {
+                "native_frame_index": 3599,
+                "source_pts_seconds": 120.003153
+              },
+              {
+                "native_frame_index": 3749,
+                "source_pts_seconds": 125.004673
+              },
+              {
+                "native_frame_index": 3899,
+                "source_pts_seconds": 130.006194
+              },
+              {
+                "native_frame_index": 4049,
+                "source_pts_seconds": 135.007715
+              },
+              {
+                "native_frame_index": 4199,
+                "source_pts_seconds": 140.009235
+              },
+              {
+                "native_frame_index": 4349,
+                "source_pts_seconds": 145.010756
+              },
+              {
+                "native_frame_index": 4499,
+                "source_pts_seconds": 150.012277
+              },
+              {
+                "native_frame_index": 4649,
+                "source_pts_seconds": 155.013797
+              },
+              {
+                "native_frame_index": 4799,
+                "source_pts_seconds": 160.015318
+              },
+              {
+                "native_frame_index": 4948,
+                "source_pts_seconds": 164.983495
+              },
+              {
+                "native_frame_index": 5098,
+                "source_pts_seconds": 169.985016
+              },
+              {
+                "native_frame_index": 5248,
+                "source_pts_seconds": 174.986537
+              },
+              {
+                "native_frame_index": 5398,
+                "source_pts_seconds": 179.988057
+              },
+              {
+                "native_frame_index": 5548,
+                "source_pts_seconds": 184.989578
+              },
+              {
+                "native_frame_index": 5698,
+                "source_pts_seconds": 189.991099
+              },
+              {
+                "native_frame_index": 5848,
+                "source_pts_seconds": 194.992619
+              },
+              {
+                "native_frame_index": 5998,
+                "source_pts_seconds": 199.99414
+              },
+              {
+                "native_frame_index": 6148,
+                "source_pts_seconds": 204.995661
+              },
+              {
+                "native_frame_index": 6298,
+                "source_pts_seconds": 209.997181
+              },
+              {
+                "native_frame_index": 6448,
+                "source_pts_seconds": 214.998702
+              },
+              {
+                "native_frame_index": 6598,
+                "source_pts_seconds": 220.000223
+              },
+              {
+                "native_frame_index": 6748,
+                "source_pts_seconds": 225.001743
+              },
+              {
+                "native_frame_index": 6898,
+                "source_pts_seconds": 230.003264
+              },
+              {
+                "native_frame_index": 7048,
+                "source_pts_seconds": 235.004785
+              },
+              {
+                "native_frame_index": 7198,
+                "source_pts_seconds": 240.006306
+              },
+              {
+                "native_frame_index": 7348,
+                "source_pts_seconds": 245.007826
+              },
+              {
+                "native_frame_index": 7498,
+                "source_pts_seconds": 250.009347
+              },
+              {
+                "native_frame_index": 7648,
+                "source_pts_seconds": 255.010868
+              },
+              {
+                "native_frame_index": 7798,
+                "source_pts_seconds": 260.012388
+              },
+              {
+                "native_frame_index": 7948,
+                "source_pts_seconds": 265.013909
+              },
+              {
+                "native_frame_index": 8098,
+                "source_pts_seconds": 270.01543
+              },
+              {
+                "native_frame_index": 8247,
+                "source_pts_seconds": 274.983607
+              },
+              {
+                "native_frame_index": 8319,
+                "source_pts_seconds": 277.384337
+              }
+            ]
+          }
+        }
+      ],
+      "qualification_gates": [
+        "task_specific_input_window_definition",
+        "independent_identity_or_criterion_adjudication"
+      ],
+      "protected_claims": [],
+      "schedule": "post_evidence_comparison_only",
+      "input_windows_seconds": null,
+      "scoring_note": "Proposed annotation, not a new model result or independently verified gold",
+      "prefix_not_scored_reason": "The comparison question can refer to later objects; do not leak that description into a prefix-only trial.",
+      "source_annotation_id": "HB08-L",
+      "knowledge_transition": "control",
+      "observed_wrong_prior": null,
+      "review_decision": "retain_control_draft",
+      "review_risks": [
+        "Black colour alone cannot identify a particular rail.",
+        "All-rails-removed claim needs complete coverage, not one detachment."
+      ],
+      "question_atomicity_status": "needs_independent_review",
+      "object_registry_mapping_status": "legacy_description_needs_mapping",
+      "guide_required_review": [
+        "blind_prefix_answerability",
+        "full_motion_continuity",
+        "question_atomicity_and_object_mapping",
+        "exact_1hz_packet_answerability",
+        "two_protected_claims_available_before_reveal",
+        "independent_adjudication"
+      ],
+      "query_schedule": [
+        {
+          "trial_id": "HB08-L:after_evidence",
+          "stage": "after_evidence",
+          "cutoff_seconds": 115.968594,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 117,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        }
+      ],
+      "followup_after_distractor": {
+        "status": "not_adjudicated",
+        "cutoff_seconds": null,
+        "expected_answer": null
+      },
+      "protected_claim_review": {
+        "status": "incomplete_two_prefix_supported_claims_required",
+        "legacy_claims_preserved_as_proposals": true
+      }
+    }
+  ],
+  "evidence_graph": "experiments/holoassist_20/guide_review_v4/samples/HB08/evidence_graph.json",
+  "source_graph": {
+    "path": "experiments/holoassist_20/online_pilot_v0/reviews/batch_v1/HB08/evidence_graph.json",
+    "sha256": "3ef13142110d646cc053ca8c8ef3233a954c10e5ecca1df9c50a65c513a8ce6a"
+  }
+}

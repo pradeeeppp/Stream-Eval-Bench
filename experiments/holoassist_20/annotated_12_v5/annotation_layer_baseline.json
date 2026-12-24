@@ -1,0 +1,84 @@
+{
+  "source_commit": "fec02a5798b0e4ccf7e0bb4622535695693089b3",
+  "videos": {
+    "HA02": {
+      "snapshots": 77,
+      "direct_state_labels": 87,
+      "events": 11
+    },
+    "HA03": {
+      "snapshots": 122,
+      "direct_state_labels": 23,
+      "events": 12
+    },
+    "HA04": {
+      "snapshots": 144,
+      "direct_state_labels": 108,
+      "events": 19
+    },
+    "HA06": {
+      "snapshots": 117,
+      "direct_state_labels": 25,
+      "events": 15
+    },
+    "HA07": {
+      "snapshots": 289,
+      "direct_state_labels": 381,
+      "events": 18
+    },
+    "HB01": {
+      "snapshots": 176,
+      "direct_state_labels": 56,
+      "events": 17
+    },
+    "HB02": {
+      "snapshots": 115,
+      "direct_state_labels": 51,
+      "events": 15
+    },
+    "HB03": {
+      "snapshots": 56,
+      "direct_state_labels": 7,
+      "events": 12
+    },
+    "HB04": {
+      "snapshots": 159,
+      "direct_state_labels": 166,
+      "events": 19
+    },
+    "HB05": {
+      "snapshots": 122,
+      "direct_state_labels": 107,
+      "events": 13
+    },
+    "HB06": {
+      "snapshots": 125,
+      "direct_state_labels": 106,
+      "events": 13
+    },
+    "HB09": {
+      "snapshots": 114,
+      "direct_state_labels": 223,
+      "events": 15
+    }
+  },
+  "existing_graph_relations": {
+    "involves": 400,
+    "observes": 20201,
+    "observes_action_phase": 1569,
+    "refines": 13,
+    "about_fixed_past": 13,
+    "supports": 13,
+    "must_preserve": 26,
+    "predicate_about": 107,
+    "supports_checkpoint_judgment": 884,
+    "exposed_during": 13
+  },
+  "missing_explicit_layers": [
+    "claim_checkpoint_sufficiency",
+    "action_boundary_state_assessments",
+    "explicit_relevance_and_dependency_assessments",
+    "claim_level_error_recovery_traces",
+    "observable_goal_outcomes"
+  ]
+}

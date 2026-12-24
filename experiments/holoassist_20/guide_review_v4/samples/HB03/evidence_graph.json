@@ -1,0 +1,1453 @@
+{
+  "schema_version": "guide_evidence_graph_v1",
+  "sample_id": "HB03",
+  "interpretation": "provisional claim/evidence graph; edges are annotation hypotheses, not independently verified gold",
+  "nodes": [
+    {
+      "id": "HB03:O01",
+      "type": "object",
+      "description": "DSLR body and strap",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": [
+        "HB03:anchor:40"
+      ]
+    },
+    {
+      "id": "HB03:O02",
+      "type": "object",
+      "description": "detachable lens",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": []
+    },
+    {
+      "id": "HB03:O03",
+      "type": "object",
+      "description": "front lens cap",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": []
+    },
+    {
+      "id": "HB03:O04",
+      "type": "object",
+      "description": "white rectangular battery",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": [
+        "HB03:anchor:40"
+      ]
+    },
+    {
+      "id": "HB03:O05",
+      "type": "object",
+      "description": "memory card",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": []
+    },
+    {
+      "id": "HB03:O06",
+      "type": "object",
+      "description": "brown desk",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": []
+    },
+    {
+      "id": "HB03:O07",
+      "type": "object",
+      "description": "open cardboard box",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": []
+    },
+    {
+      "id": "HB03:O08",
+      "type": "object",
+      "description": "metal monitor stand",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": []
+    },
+    {
+      "id": "HB03:O09",
+      "type": "object",
+      "description": "red game controller",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": []
+    },
+    {
+      "id": "HB03:frame:0",
+      "type": "snapshot",
+      "requested_seconds": 0,
+      "native_frame_index": 0,
+      "actual_pts_seconds": 0.0,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB03/000000.jpg",
+      "sha256": "dab21fa386a19037fc652d8e4b668c4b2c04d2187a7d2c04ebdb8a99158e3d71",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB03:frame:1",
+      "type": "snapshot",
+      "requested_seconds": 1,
+      "native_frame_index": 30,
+      "actual_pts_seconds": 0.999947,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB03/000001.jpg",
+      "sha256": "6dd1266e310ee64128d180389a2f244f85e845bce61090a9c425f2ee9c38e70c",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB03:frame:2",
+      "type": "snapshot",
+      "requested_seconds": 2,
+      "native_frame_index": 60,
+      "actual_pts_seconds": 1.999894,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB03/000002.jpg",
+      "sha256": "ffe7292d79d7d0a083a86dd582d1dfe7528e130e27ce133ddb2df759f649cbd3",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB03:frame:3",
+      "type": "snapshot",
+      "requested_seconds": 3,
+      "native_frame_index": 90,
+      "actual_pts_seconds": 2.999841,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB03/000003.jpg",
+      "sha256": "53cbdd33a911f2b8f705f569e3f07fba42c48462fd48d610c24786cb9c6e3628",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB03:frame:4",
+      "type": "snapshot",
+      "requested_seconds": 4,
+      "native_frame_index": 120,
+      "actual_pts_seconds": 3.999787,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB03/000004.jpg",
+      "sha256": "8065c7eb258e9ee08fdc86637cfc9a40722e77912763655d2b4d3647a8d66fd0",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB03:frame:5",
+      "type": "snapshot",
+      "requested_seconds": 5,
+      "native_frame_index": 150,
+      "actual_pts_seconds": 4.999734,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB03/000005.jpg",
+      "sha256": "9b9ffd87d5f01911a79d58b0a68d1ae1133e20c220c2afcf3d9d21dba555632c",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB03:frame:6",
+      "type": "snapshot",
+      "requested_seconds": 6,
+      "native_frame_index": 180,
+      "actual_pts_seconds": 5.999681,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB03/000006.jpg",
+      "sha256": "d1a19b4d444a0af3a9ab32510bf9b0a0a005cb6622d29a62d2067e10edc8ddf0",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB03:frame:7",
+      "type": "snapshot",
+      "requested_seconds": 7,
+      "native_frame_index": 210,
+      "actual_pts_seconds": 6.999628,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB03/000007.jpg",
+      "sha256": "6d31b7b778cf1cbf2de3db0afa3292245bd890ba966a493d9954db1f0bee2a4a",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB03:frame:8",
+      "type": "snapshot",
+      "requested_seconds": 8,
+      "native_frame_index": 240,
+      "actual_pts_seconds": 7.999575,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB03/000008.jpg",
+      "sha256": "5c96940bdbab2dd726cba0da23fda836620cf60d7a27abacb5727a4b7d8b5a25",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB03:frame:9",
+      "type": "snapshot",
+      "requested_seconds": 9,
+      "native_frame_index": 270,
+      "actual_pts_seconds": 8.999522,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB03/000009.jpg",
+      "sha256": "f3213e0e8e611d2fe459646641f7cfb81a15281085daa41b14fe763ae517960d",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB03:frame:10",
+      "type": "snapshot",
+      "requested_seconds": 10,
+      "native_frame_index": 300,
+      "actual_pts_seconds": 9.999468,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB03/000010.jpg",
+      "sha256": "3e98fca24dbe930f528c7f0168e9ac4d6c59c6a5d2c2291f7c0382005cddb55c",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB03:frame:11",
+      "type": "snapshot",
+      "requested_seconds": 11,
+      "native_frame_index": 330,
+      "actual_pts_seconds": 10.999415,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB03/000011.jpg",
+      "sha256": "19136f18ce5294ae9aa63be66fd8d04ab62274bca5b69594de71e35baaba8882",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB03:frame:12",
+      "type": "snapshot",
+      "requested_seconds": 12,
+      "native_frame_index": 360,
+      "actual_pts_seconds": 11.999362,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB03/000012.jpg",
+      "sha256": "d77bb853f002f05a1653c4e88e6618295591f90534a395c369805660f8907584",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB03:frame:13",
+      "type": "snapshot",
+      "requested_seconds": 13,
+      "native_frame_index": 390,
+      "actual_pts_seconds": 12.999309,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB03/000013.jpg",
+      "sha256": "eef6a9fdd43fd6a18292e1fd35174f03c801a9dd9f85e97fbaf2007f4ab5fae2",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB03:frame:14",
+      "type": "snapshot",
+      "requested_seconds": 14,
+      "native_frame_index": 420,
+      "actual_pts_seconds": 13.999256,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB03/000014.jpg",
+      "sha256": "c4cdb2cf1d9f6113d7ab8baf5130a4f1c6e67d551c49593f79596f876de02a83",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB03:frame:15",
+      "type": "snapshot",
+      "requested_seconds": 15,
+      "native_frame_index": 450,
+      "actual_pts_seconds": 14.999203,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB03/000015.jpg",
+      "sha256": "a2352a8cc92fd2d1ed5881134909deb49ffaa8ef04ffcaf4c4972eaa6d18465b",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB03:frame:16",
+      "type": "snapshot",
+      "requested_seconds": 16,
+      "native_frame_index": 480,
+      "actual_pts_seconds": 15.999149,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB03/000016.jpg",
+      "sha256": "396150e59c6b4829f3440f98b6dda1d8489efd52c551f3cbcb75b501bb1710a8",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB03:frame:17",
+      "type": "snapshot",
+      "requested_seconds": 17,
+      "native_frame_index": 510,
+      "actual_pts_seconds": 16.999096,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB03/000017.jpg",
+      "sha256": "cca4cef381f18a10e0f641ef213be2c402be6cb681adbbf464a6767f622c0b22",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB03:frame:18",
+      "type": "snapshot",
+      "requested_seconds": 18,
+      "native_frame_index": 540,
+      "actual_pts_seconds": 17.999043,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB03/000018.jpg",
+      "sha256": "6c52e89e4dc650f86940f383fdc9b4ea11bd2116687138d345e5dbe1353024a1",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB03:frame:19",
+      "type": "snapshot",
+      "requested_seconds": 19,
+      "native_frame_index": 570,
+      "actual_pts_seconds": 18.99899,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB03/000019.jpg",
+      "sha256": "1217b61350eecc1f1bc15c27169f65c19d25b6c7aaf70f1e9bc3401384ee0ded",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB03:frame:20",
+      "type": "snapshot",
+      "requested_seconds": 20,
+      "native_frame_index": 600,
+      "actual_pts_seconds": 19.998937,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB03/000020.jpg",
+      "sha256": "057f7048c8566e0b36bb134979d4aa71efed695daf6dca46ba3832216f727d76",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB03:frame:21",
+      "type": "snapshot",
+      "requested_seconds": 21,
+      "native_frame_index": 630,
+      "actual_pts_seconds": 20.998884,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB03/000021.jpg",
+      "sha256": "580e407a449faf13d46892b66d1e96aa4f8b1aebd1797581a1571cad1d6b94f3",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB03:frame:22",
+      "type": "snapshot",
+      "requested_seconds": 22,
+      "native_frame_index": 660,
+      "actual_pts_seconds": 21.99883,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB03/000022.jpg",
+      "sha256": "742105ffeb6d8e59fa64f777dd163a8cb8a1686a27a8b2021ce46bda0adcc5be",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB03:frame:23",
+      "type": "snapshot",
+      "requested_seconds": 23,
+      "native_frame_index": 690,
+      "actual_pts_seconds": 22.998777,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB03/000023.jpg",
+      "sha256": "62a4b6c17eaf6b2d63da319259fff15343d555e897e6277d27d368c7bf57a905",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB03:frame:24",
+      "type": "snapshot",
+      "requested_seconds": 24,
+      "native_frame_index": 720,
+      "actual_pts_seconds": 23.998724,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB03/000024.jpg",
+      "sha256": "65d8a7ea1a4e81591b3731e2860d68289c6e5bfb88c93d95c02bb4818d6e4ef0",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB03:frame:25",
+      "type": "snapshot",
+      "requested_seconds": 25,
+      "native_frame_index": 750,
+      "actual_pts_seconds": 24.998671,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB03/000025.jpg",
+      "sha256": "3b740c6aea84637824cfbfe181d8f3f22dc7f2ac7b8d2439790b060408ef220a",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB03:frame:26",
+      "type": "snapshot",
+      "requested_seconds": 26,
+      "native_frame_index": 780,
+      "actual_pts_seconds": 25.998618,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB03/000026.jpg",
+      "sha256": "7c852a64d97ae7d3cf29a4cae74846eef30078f85c079ac1c0ecaf90cb929853",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB03:frame:27",
+      "type": "snapshot",
+      "requested_seconds": 27,
+      "native_frame_index": 810,
+      "actual_pts_seconds": 26.998565,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB03/000027.jpg",
+      "sha256": "fa282d1581a1aab0030ab84ff37992a871cc4fe146efa2eb0074ffca953668f1",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB03:frame:28",
+      "type": "snapshot",
+      "requested_seconds": 28,
+      "native_frame_index": 840,
+      "actual_pts_seconds": 27.998511,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB03/000028.jpg",
+      "sha256": "203d369c31ec22e867bbe853b0ebd31f1db102f697ec6ce9f91e2f0ef3b86bd2",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB03:frame:29",
+      "type": "snapshot",
+      "requested_seconds": 29,
+      "native_frame_index": 870,
+      "actual_pts_seconds": 28.998458,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB03/000029.jpg",
+      "sha256": "6d2c13bde0fc1ddd9979eb87cf55aa4e5b4c3cf44b52f10dc8c5630f3c9a9a1c",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB03:frame:30",
+      "type": "snapshot",
+      "requested_seconds": 30,
+      "native_frame_index": 900,
+      "actual_pts_seconds": 29.998405,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB03/000030.jpg",
+      "sha256": "ebcc90a72de53aabb97f544d8eacd01a76f83af45825052345e1911e364310d0",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB03:frame:31",
+      "type": "snapshot",
+      "requested_seconds": 31,
+      "native_frame_index": 930,
+      "actual_pts_seconds": 30.998352,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB03/000031.jpg",
+      "sha256": "2deeb4369b09a8ec955ccca22835bd4e5cb2ad743980418bcc25458bf5f05149",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB03:frame:32",
+      "type": "snapshot",
+      "requested_seconds": 32,
+      "native_frame_index": 960,
+      "actual_pts_seconds": 31.998299,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB03/000032.jpg",
+      "sha256": "24199cfb9503b9edfc9720170a5b2a646f5120421972fa3bb09f69fb475c7943",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB03:frame:33",
+      "type": "snapshot",
+      "requested_seconds": 33,
+      "native_frame_index": 990,
+      "actual_pts_seconds": 32.998246,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB03/000033.jpg",
+      "sha256": "b85e49f207b3e893ff3bbe1a79e40d01b6ebf33367acc017583e9063d9d4a4ad",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB03:frame:34",
+      "type": "snapshot",
+      "requested_seconds": 34,
+      "native_frame_index": 1020,
+      "actual_pts_seconds": 33.998192,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB03/000034.jpg",
+      "sha256": "d264a94a416e2b675bb27a393eb965a80141398b41396820c4c6ce98fca3e4fd",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB03:frame:35",
+      "type": "snapshot",
+      "requested_seconds": 35,
+      "native_frame_index": 1050,
+      "actual_pts_seconds": 34.998139,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB03/000035.jpg",
+      "sha256": "6ce2a3996a157c48be06c86ce22a500cafcac46ba83c31bfff9eefbaa936897c",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB03:frame:36",
+      "type": "snapshot",
+      "requested_seconds": 36,
+      "native_frame_index": 1080,
+      "actual_pts_seconds": 35.998086,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB03/000036.jpg",
+      "sha256": "0932b9ee9e094ef4a09fc70c3d2f386cf012fc0ec55e542b772c0c00d0006da1",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB03:frame:37",
+      "type": "snapshot",
+      "requested_seconds": 37,
+      "native_frame_index": 1110,
+      "actual_pts_seconds": 36.998033,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB03/000037.jpg",
+      "sha256": "e6943bfeb8973ace53256f1ef55c31fb6b2fa00605c5b3c37352a1d98f4a5782",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB03:frame:38",
+      "type": "snapshot",
+      "requested_seconds": 38,
+      "native_frame_index": 1140,
+      "actual_pts_seconds": 37.99798,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB03/000038.jpg",
+      "sha256": "9184cfb1b47a1d09ca9eba25ec8c9ef0196ea7248a481fcc9bf226e1e3c19d15",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB03:frame:39",
+      "type": "snapshot",
+      "requested_seconds": 39,
+      "native_frame_index": 1170,
+      "actual_pts_seconds": 38.997927,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB03/000039.jpg",
+      "sha256": "2292271edadd6739ed653ad2272bfcbaff105c8ed739106e703b89f4c239b646",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB03:frame:40",
+      "type": "snapshot",
+      "requested_seconds": 40,
+      "native_frame_index": 1200,
+      "actual_pts_seconds": 39.997873,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB03/000040.jpg",
+      "sha256": "2b4c6a56aae2bd8a7fdf8436300dbd145aca631b776bea82f0dbfa54282df1a0",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB03:frame:41",
+      "type": "snapshot",
+      "requested_seconds": 41,
+      "native_frame_index": 1230,
+      "actual_pts_seconds": 40.99782,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB03/000041.jpg",
+      "sha256": "9a608247a90bb509d1cfa765108bad53489d1bb321841051403005b4b84b5f0a",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB03:frame:42",
+      "type": "snapshot",
+      "requested_seconds": 42,
+      "native_frame_index": 1260,
+      "actual_pts_seconds": 41.997767,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB03/000042.jpg",
+      "sha256": "0ade209ebbf2f93cd8bdb47cd41c326ac7574f7837f5f1201e2fc925cac93390",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB03:frame:43",
+      "type": "snapshot",
+      "requested_seconds": 43,
+      "native_frame_index": 1290,
+      "actual_pts_seconds": 42.997714,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB03/000043.jpg",
+      "sha256": "c90204dd1a3d033d2b258d8661afa6caeafe2ef4570522867dff6370e16eae77",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB03:frame:44",
+      "type": "snapshot",
+      "requested_seconds": 44,
+      "native_frame_index": 1320,
+      "actual_pts_seconds": 43.997661,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB03/000044.jpg",
+      "sha256": "65a111233933ffa74c82e14c56049f39aa7eb5bad484db17190093798a86f077",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB03:frame:45",
+      "type": "snapshot",
+      "requested_seconds": 45,
+      "native_frame_index": 1350,
+      "actual_pts_seconds": 44.997608,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB03/000045.jpg",
+      "sha256": "11cc8f05c73d1ffd7df5d2c97e10fa10205a075e646566682729dab25c713d92",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB03:frame:46",
+      "type": "snapshot",
+      "requested_seconds": 46,
+      "native_frame_index": 1380,
+      "actual_pts_seconds": 45.997554,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB03/000046.jpg",
+      "sha256": "47efeb5945e31747fdf3632efea985ca275855c02a39a9a7fdfa54b39ee88f1c",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB03:frame:47",
+      "type": "snapshot",
+      "requested_seconds": 47,
+      "native_frame_index": 1410,
+      "actual_pts_seconds": 46.997501,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB03/000047.jpg",
+      "sha256": "6e97a4277165c4a085d338f4de06e2f58e83dd248b1f9e3ddd73f27de3d43952",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB03:frame:48",
+      "type": "snapshot",
+      "requested_seconds": 48,
+      "native_frame_index": 1440,
+      "actual_pts_seconds": 47.997448,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB03/000048.jpg",
+      "sha256": "0f7edb263d9e75bc6d932de9b2e55cad2f1567b9119c08223be14f89b1bc0db1",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB03:frame:49",
+      "type": "snapshot",
+      "requested_seconds": 49,
+      "native_frame_index": 1470,
+      "actual_pts_seconds": 48.997395,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB03/000049.jpg",
+      "sha256": "8ed980bf1ca3e8516f2e66eb26d450fbf08b9a2663c29e0648e651ed56b8d29a",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB03:frame:50",
+      "type": "snapshot",
+      "requested_seconds": 50,
+      "native_frame_index": 1500,
+      "actual_pts_seconds": 49.997342,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB03/000050.jpg",
+      "sha256": "eb9c873264ddc2fcbe2b23b69ceaa191aa52f20190c34bc8e83bf87026d261b7",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB03:frame:51",
+      "type": "snapshot",
+      "requested_seconds": 51,
+      "native_frame_index": 1530,
+      "actual_pts_seconds": 50.997289,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB03/000051.jpg",
+      "sha256": "cabc34905970f25a1e759908491caaeee44ddc73cd88e3bb9cdd2fdca07a268f",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB03:frame:52",
+      "type": "snapshot",
+      "requested_seconds": 52,
+      "native_frame_index": 1560,
+      "actual_pts_seconds": 51.997236,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB03/000052.jpg",
+      "sha256": "5ddfeef76ee83002f32fdaea530cde69e8c47c4010153345e049e95d7586d716",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB03:frame:53",
+      "type": "snapshot",
+      "requested_seconds": 53,
+      "native_frame_index": 1590,
+      "actual_pts_seconds": 52.997182,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB03/000053.jpg",
+      "sha256": "3c0206f79434154746cdbf7c2e28ac44783ebd4073955aabab08eab808093635",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB03:frame:54",
+      "type": "snapshot",
+      "requested_seconds": 54,
+      "native_frame_index": 1620,
+      "actual_pts_seconds": 53.997129,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB03/000054.jpg",
+      "sha256": "69ee5ffba8580b074692415aa2466eaae88112f58344a719cd55cf601b9de487",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB03:frame:55",
+      "type": "snapshot",
+      "requested_seconds": 55,
+      "native_frame_index": 1650,
+      "actual_pts_seconds": 54.997076,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB03/000055.jpg",
+      "sha256": "1a3a2c68a751eb21383b5437c2a049f69e6d3d5696c2fd24ab198b7a809875d4",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB03:anchor:40",
+      "type": "observation",
+      "observation_id": "HB03:anchor:40",
+      "snapshot_id": "HB03:frame:40",
+      "source_pts_seconds": 39.997873,
+      "description": "White battery held outside lower camera compartment.",
+      "visible_object_ids": [
+        "HB03:O01",
+        "HB03:O04"
+      ],
+      "object_list_exhaustive": false
+    },
+    {
+      "id": "HB03:legacy:observation_0",
+      "type": "legacy_annotation",
+      "legacy_record": {
+        "id": "observation_0",
+        "type": "observation",
+        "role": "pre",
+        "frame_index_zero_based": 195,
+        "source_pts_seconds": 6.499654,
+        "path": "full_review/batch_v1/HB03/anchors/000195.jpg",
+        "description": "Lens still appears seated against the DSLR body.",
+        "available_by_confirmed_packet": true
+      },
+      "semantic_revalidation_required": true
+    },
+    {
+      "id": "HB03:legacy:claim_0",
+      "type": "legacy_annotation",
+      "legacy_record": {
+        "id": "claim_0",
+        "type": "state_claim",
+        "text": "Lens still appears seated against the DSLR body.",
+        "evidence_ids": [
+          "observation_0"
+        ],
+        "certainty": "single_assistant_visual_assessment",
+        "scope": "this_observation_only"
+      },
+      "semantic_revalidation_required": true
+    },
+    {
+      "id": "HB03:legacy:observation_1",
+      "type": "legacy_annotation",
+      "legacy_record": {
+        "id": "observation_1",
+        "type": "observation",
+        "role": "positive",
+        "frame_index_zero_based": 210,
+        "source_pts_seconds": 6.999628,
+        "path": "full_review/batch_v1/HB03/anchors/000210.jpg",
+        "description": "Lens held away from the exposed body mount.",
+        "available_by_confirmed_packet": true
+      },
+      "semantic_revalidation_required": true
+    },
+    {
+      "id": "HB03:legacy:claim_1",
+      "type": "legacy_annotation",
+      "legacy_record": {
+        "id": "claim_1",
+        "type": "state_claim",
+        "text": "Lens held away from the exposed body mount.",
+        "evidence_ids": [
+          "observation_1"
+        ],
+        "certainty": "single_assistant_visual_assessment",
+        "scope": "this_observation_only",
+        "relation": {
+          "subject": "object_2",
+          "predicate": "separated_from",
+          "object": "object_1"
+        }
+      },
+      "semantic_revalidation_required": true
+    },
+    {
+      "id": "HB03:legacy:observation_2",
+      "type": "legacy_annotation",
+      "legacy_record": {
+        "id": "observation_2",
+        "type": "observation",
+        "role": "corroboration",
+        "frame_index_zero_based": 240,
+        "source_pts_seconds": 7.999575,
+        "path": "full_review/batch_v1/HB03/anchors/000240.jpg",
+        "description": "Lens and body remain separate.",
+        "available_by_confirmed_packet": false
+      },
+      "semantic_revalidation_required": true
+    },
+    {
+      "id": "HB03:legacy:claim_2",
+      "type": "legacy_annotation",
+      "legacy_record": {
+        "id": "claim_2",
+        "type": "state_claim",
+        "text": "Lens and body remain separate.",
+        "evidence_ids": [
+          "observation_2"
+        ],
+        "certainty": "single_assistant_visual_assessment",
+        "scope": "this_observation_only"
+      },
+      "semantic_revalidation_required": true
+    },
+    {
+      "id": "HB03:legacy:observation_3",
+      "type": "legacy_annotation",
+      "legacy_record": {
+        "id": "observation_3",
+        "type": "observation",
+        "role": "later_state",
+        "frame_index_zero_based": 300,
+        "source_pts_seconds": 9.999468,
+        "path": "full_review/batch_v1/HB03/anchors/000300.jpg",
+        "description": "Lens returned against the body mount.",
+        "available_by_confirmed_packet": false
+      },
+      "semantic_revalidation_required": true
+    },
+    {
+      "id": "HB03:legacy:claim_3",
+      "type": "legacy_annotation",
+      "legacy_record": {
+        "id": "claim_3",
+        "type": "state_claim",
+        "text": "Lens returned against the body mount.",
+        "evidence_ids": [
+          "observation_3"
+        ],
+        "certainty": "single_assistant_visual_assessment",
+        "scope": "this_observation_only"
+      },
+      "semantic_revalidation_required": true
+    },
+    {
+      "id": "HB03:legacy:observation_4",
+      "type": "legacy_annotation",
+      "legacy_record": {
+        "id": "observation_4",
+        "type": "observation",
+        "role": "distractor",
+        "frame_index_zero_based": 600,
+        "source_pts_seconds": 19.998937,
+        "path": "full_review/batch_v1/HB03/anchors/000600.jpg",
+        "description": "Later front-cap handling is distinct from lens detachment.",
+        "available_by_confirmed_packet": false
+      },
+      "semantic_revalidation_required": true
+    },
+    {
+      "id": "HB03:legacy:claim_4",
+      "type": "legacy_annotation",
+      "legacy_record": {
+        "id": "claim_4",
+        "type": "state_claim",
+        "text": "Later front-cap handling is distinct from lens detachment.",
+        "evidence_ids": [
+          "observation_4"
+        ],
+        "certainty": "single_assistant_visual_assessment",
+        "scope": "this_observation_only"
+      },
+      "semantic_revalidation_required": true
+    },
+    {
+      "id": "HB03:legacy:event_1",
+      "type": "legacy_annotation",
+      "legacy_record": {
+        "id": "event_1",
+        "type": "event",
+        "occurrence_id": "HB03:reviewed_occurrence_1",
+        "event_class": "lens_detachment",
+        "positive_evidence_ids": [
+          "observation_1"
+        ],
+        "entity_ids": [
+          "object_2",
+          "object_1"
+        ],
+        "conservative_positive_source_pts_seconds": 6.999628,
+        "physical_onset_seconds": null,
+        "first_occurrence_certified": false,
+        "first_detectable_frame_certified": false,
+        "identity_basis": "Local visual sequence; exact inspected indices are in review.material. No replay or cross-event identity claim is inferred from temporal order.",
+        "supports_original_task": "provisional"
+      },
+      "semantic_revalidation_required": true
+    },
+    {
+      "id": "HB03:legacy:delivered_positive",
+      "type": "legacy_annotation",
+      "legacy_record": {
+        "id": "delivered_positive",
+        "type": "stream_observation",
+        "packet_time_seconds": 7,
+        "native_frame_index": 225,
+        "source_pts_seconds": 7.499601,
+        "decoded_scaled_frame_md5": "718b866cbd667dddda3b49960684568f",
+        "stream_path": "stream_frames/R072-20July-DSLR/0008.jpg",
+        "stream_jpeg_sha256": "f0f0241d4f67030cc89d2dabaff48cc5b1e284de39ca9fe645d69eddb8a75780",
+        "visual_assessment": "Supports the reviewed observation/event; original-task qualification is separate.",
+        "is_earliest_qualifying_packet_certified": false
+      },
+      "semantic_revalidation_required": true
+    },
+    {
+      "id": "HB03:legacy:alert_1",
+      "type": "legacy_annotation",
+      "legacy_record": {
+        "id": "alert_1",
+        "type": "decision",
+        "status": "provisional_target_supported",
+        "policy": "Alert once when the interchangeable lens is clearly separated from the DSLR body. Front-cap removal alone does not qualify.",
+        "evidence_dependencies": [
+          "delivered_positive"
+        ],
+        "confirmed_packet_time_seconds": 7,
+        "source_capture_boundary_seconds": 7.499601,
+        "wall_clock_decision_time": null,
+        "legacy_deadline_packet_seconds": 13,
+        "deadline_basis": "Inherited pilot scoring allowance; not video-derived or deployment-validated.",
+        "scorer_migration_applied": false
+      },
+      "semantic_revalidation_required": true
+    },
+    {
+      "id": "HB03-R1",
+      "type": "target_claim",
+      "question": "What item occupied this camera's lower compartment before its door was opened at the earlier reference time? The historical target remains 34.998139 s after later evidence arrives.",
+      "historical_reference_seconds": 34.998139,
+      "target_time_policy": "fixed_historical_time",
+      "admitted": false
+    },
+    {
+      "id": "HB03-R1:arrival",
+      "type": "evidence_arrival",
+      "evidence_interval_seconds": [
+        34.998139,
+        39.4979
+      ],
+      "capture_equals_arrival": true,
+      "evidence_references": [
+        {
+          "native_frame_index": 1050,
+          "source_pts_seconds": 34.998139,
+          "path": "experiments/holoassist_20/context_revision_v2/media/HB03/008.jpg",
+          "sha256": "15ea42061b4f053756867d650c3ff6a793e5195e12b62e04abff9a8dec1cf9b3"
+        },
+        {
+          "native_frame_index": 1185,
+          "source_pts_seconds": 39.4979,
+          "path": "experiments/holoassist_20/context_revision_v2/media/HB03/017.jpg",
+          "sha256": "bd301bb636bcb6e95e25e8672dc7720e6ae2f1dd67f4bf64ebbd3b643111e553"
+        }
+      ]
+    },
+    {
+      "id": "HB03-R1:exposure_event",
+      "type": "physical_event",
+      "description": "Later exposure action, distinct from the earlier hidden property",
+      "bounding_interval_seconds": [
+        34.998139,
+        39.4979
+      ],
+      "action_boundaries": "not_continuously_adjudicated"
+    },
+    {
+      "id": "HB03-R1:reference",
+      "type": "historical_reference",
+      "source_seconds": 34.998139
+    },
+    {
+      "id": "HB03-S",
+      "type": "target_claim",
+      "question": "Does the following condition hold at the current observation time: the interchangeable lens is visibly separated from the DSLR body?",
+      "historical_reference_seconds": null,
+      "target_time_policy": "current_time_changes",
+      "admitted": false
+    },
+    {
+      "id": "HB03-S:arrival",
+      "type": "evidence_arrival",
+      "evidence_interval_seconds": [
+        6.499654,
+        7.299612
+      ],
+      "capture_equals_arrival": true,
+      "evidence_references": [
+        {
+          "native_frame_index": 186,
+          "source_pts_seconds": 6.19967,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB03/000186.jpg",
+          "sha256": "cb7504e1c97be4e2d9d24d401b9a203eb50c892b09ede16e9da7ed96d81b35eb"
+        },
+        {
+          "native_frame_index": 189,
+          "source_pts_seconds": 6.299665,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB03/000189.jpg",
+          "sha256": "ba57e1b67321edbebdef71eb056b5276d72115761746a15e7885fb7c813965a5"
+        },
+        {
+          "native_frame_index": 192,
+          "source_pts_seconds": 6.39966,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB03/000192.jpg",
+          "sha256": "725f68fa25ca50c1a9da6c4f8f4ae23d9b0589f679d95ededdf31c174ece95a0"
+        },
+        {
+          "native_frame_index": 195,
+          "source_pts_seconds": 6.499654,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB03/000195.jpg",
+          "sha256": "51fe3974e05e3b90b2b7b1b2d8ef64982eb6b0138577225c21f914aef17b2aff"
+        },
+        {
+          "native_frame_index": 210,
+          "source_pts_seconds": 6.999628,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB03/000210.jpg",
+          "sha256": "2fefe09dabb0a509149bb681a631c128ff7c2f4cf62cfc40a5ca51bf98973c65"
+        },
+        {
+          "native_frame_index": 213,
+          "source_pts_seconds": 7.099623,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB03/000213.jpg",
+          "sha256": "ed621c5214fbbb69e82a162e5c1f18f7ab18a95788cc0fb01cc9127e2820720a"
+        },
+        {
+          "native_frame_index": 216,
+          "source_pts_seconds": 7.199617,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB03/000216.jpg",
+          "sha256": "5c15918158893aa68be99f95fc00739d3aeb37b442d5521e7bd72a8a3a1f2270"
+        },
+        {
+          "native_frame_index": 219,
+          "source_pts_seconds": 7.299612,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB03/000219.jpg",
+          "sha256": "93075487a5414b1a70bffe7aed76d755b3e8c8b2f8c6bdb78882fadc27a093e4"
+        }
+      ]
+    },
+    {
+      "id": "HB03-H",
+      "type": "target_claim",
+      "question": "At the fixed earlier capture time 6.499654 s, did this condition hold: the interchangeable lens is visibly separated from the DSLR body? Keep answering about that time after newer footage arrives.",
+      "historical_reference_seconds": 6.499654,
+      "target_time_policy": "fixed_historical_time",
+      "admitted": false
+    },
+    {
+      "id": "HB03-H:arrival",
+      "type": "evidence_arrival",
+      "evidence_interval_seconds": [
+        6.499654,
+        7.299612
+      ],
+      "capture_equals_arrival": true,
+      "evidence_references": [
+        {
+          "native_frame_index": 186,
+          "source_pts_seconds": 6.19967,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB03/000186.jpg",
+          "sha256": "cb7504e1c97be4e2d9d24d401b9a203eb50c892b09ede16e9da7ed96d81b35eb"
+        },
+        {
+          "native_frame_index": 189,
+          "source_pts_seconds": 6.299665,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB03/000189.jpg",
+          "sha256": "ba57e1b67321edbebdef71eb056b5276d72115761746a15e7885fb7c813965a5"
+        },
+        {
+          "native_frame_index": 192,
+          "source_pts_seconds": 6.39966,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB03/000192.jpg",
+          "sha256": "725f68fa25ca50c1a9da6c4f8f4ae23d9b0589f679d95ededdf31c174ece95a0"
+        },
+        {
+          "native_frame_index": 195,
+          "source_pts_seconds": 6.499654,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB03/000195.jpg",
+          "sha256": "51fe3974e05e3b90b2b7b1b2d8ef64982eb6b0138577225c21f914aef17b2aff"
+        },
+        {
+          "native_frame_index": 210,
+          "source_pts_seconds": 6.999628,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB03/000210.jpg",
+          "sha256": "2fefe09dabb0a509149bb681a631c128ff7c2f4cf62cfc40a5ca51bf98973c65"
+        },
+        {
+          "native_frame_index": 213,
+          "source_pts_seconds": 7.099623,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB03/000213.jpg",
+          "sha256": "ed621c5214fbbb69e82a162e5c1f18f7ab18a95788cc0fb01cc9127e2820720a"
+        },
+        {
+          "native_frame_index": 216,
+          "source_pts_seconds": 7.199617,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB03/000216.jpg",
+          "sha256": "5c15918158893aa68be99f95fc00739d3aeb37b442d5521e7bd72a8a3a1f2270"
+        },
+        {
+          "native_frame_index": 219,
+          "source_pts_seconds": 7.299612,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB03/000219.jpg",
+          "sha256": "93075487a5414b1a70bffe7aed76d755b3e8c8b2f8c6bdb78882fadc27a093e4"
+        }
+      ]
+    },
+    {
+      "id": "HB03-U",
+      "type": "target_claim",
+      "question": "At 6.499654 s, was it the case that the returned lens is mechanically locked securely?",
+      "historical_reference_seconds": 6.499654,
+      "target_time_policy": "fixed_historical_time",
+      "admitted": false
+    },
+    {
+      "id": "HB03-U:arrival",
+      "type": "evidence_arrival",
+      "evidence_interval_seconds": [
+        6.499654,
+        7.299612
+      ],
+      "capture_equals_arrival": true,
+      "evidence_references": [
+        {
+          "native_frame_index": 186,
+          "source_pts_seconds": 6.19967,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB03/000186.jpg",
+          "sha256": "cb7504e1c97be4e2d9d24d401b9a203eb50c892b09ede16e9da7ed96d81b35eb"
+        },
+        {
+          "native_frame_index": 189,
+          "source_pts_seconds": 6.299665,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB03/000189.jpg",
+          "sha256": "ba57e1b67321edbebdef71eb056b5276d72115761746a15e7885fb7c813965a5"
+        },
+        {
+          "native_frame_index": 192,
+          "source_pts_seconds": 6.39966,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB03/000192.jpg",
+          "sha256": "725f68fa25ca50c1a9da6c4f8f4ae23d9b0589f679d95ededdf31c174ece95a0"
+        },
+        {
+          "native_frame_index": 195,
+          "source_pts_seconds": 6.499654,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB03/000195.jpg",
+          "sha256": "51fe3974e05e3b90b2b7b1b2d8ef64982eb6b0138577225c21f914aef17b2aff"
+        },
+        {
+          "native_frame_index": 210,
+          "source_pts_seconds": 6.999628,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB03/000210.jpg",
+          "sha256": "2fefe09dabb0a509149bb681a631c128ff7c2f4cf62cfc40a5ca51bf98973c65"
+        },
+        {
+          "native_frame_index": 213,
+          "source_pts_seconds": 7.099623,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB03/000213.jpg",
+          "sha256": "ed621c5214fbbb69e82a162e5c1f18f7ab18a95788cc0fb01cc9127e2820720a"
+        },
+        {
+          "native_frame_index": 216,
+          "source_pts_seconds": 7.199617,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB03/000216.jpg",
+          "sha256": "5c15918158893aa68be99f95fc00739d3aeb37b442d5521e7bd72a8a3a1f2270"
+        },
+        {
+          "native_frame_index": 219,
+          "source_pts_seconds": 7.299612,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB03/000219.jpg",
+          "sha256": "93075487a5414b1a70bffe7aed76d755b3e8c8b2f8c6bdb78882fadc27a093e4"
+        }
+      ]
+    },
+    {
+      "id": "HB03-L",
+      "type": "target_claim",
+      "question": "Does front-cap handling near 19.998937 s corroborate the same component detachment as lens separation at 6.999628 s?",
+      "historical_reference_seconds": null,
+      "target_time_policy": "explicit_times_in_question",
+      "admitted": false
+    },
+    {
+      "id": "HB03-L:arrival",
+      "type": "evidence_arrival",
+      "evidence_interval_seconds": [
+        6.999628,
+        19.998937
+      ],
+      "capture_equals_arrival": true,
+      "evidence_references": [
+        {
+          "graph_node_id": "observation_1",
+          "source_pts_seconds": 6.999628,
+          "native_frame_index": 210
+        },
+        {
+          "graph_node_id": "observation_4",
+          "source_pts_seconds": 19.998937,
+          "native_frame_index": 600
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "source": "HB03:frame:40",
+      "target": "HB03:anchor:40",
+      "relation": "supports_provisional_visual_description"
+    },
+    {
+      "source": "HB03:anchor:40",
+      "target": "HB03:O01",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03:anchor:40",
+      "target": "HB03:O04",
+      "relation": "observes"
+    },
+    {
+      "source": "HB03-R1:arrival",
+      "target": "HB03-R1:exposure_event",
+      "relation": "depicts_later_exposure",
+      "verified": false
+    },
+    {
+      "source": "HB03-R1:arrival",
+      "target": "HB03-R1",
+      "relation": "refines",
+      "evidence_effect": "refines",
+      "occurrence_relation": "new_event",
+      "inference": "later_exposure_of_stable_earlier_property",
+      "continuity_argument": "Follow the same camera through the bottom-up rotation and extraction; exclude a desk item introduced by hand.",
+      "stability_requirement": "No insertion/exchange during the interval.",
+      "verified": false
+    },
+    {
+      "source": "HB03-R1",
+      "target": "HB03-R1:reference",
+      "relation": "about_fixed_past"
+    },
+    {
+      "source": "HB03-S:arrival",
+      "target": "HB03-S",
+      "relation": "new_current_state",
+      "evidence_effect": "refines",
+      "occurrence_relation": "new_event",
+      "verified": false
+    },
+    {
+      "source": "HB03-H:arrival",
+      "target": "HB03-H",
+      "relation": "preservation_or_attribution_check",
+      "evidence_effect": "no_new_information",
+      "occurrence_relation": "unresolvable",
+      "verified": false
+    },
+    {
+      "source": "HB03-U:arrival",
+      "target": "HB03-U",
+      "relation": "unresolved",
+      "evidence_effect": "unresolved",
+      "occurrence_relation": "unresolvable",
+      "verified": false
+    },
+    {
+      "source": "HB03:legacy:observation_1",
+      "target": "HB03-L",
+      "relation": "legacy_proposed_evidence",
+      "verified": false
+    },
+    {
+      "source": "HB03:legacy:observation_4",
+      "target": "HB03-L",
+      "relation": "legacy_proposed_evidence",
+      "verified": false
+    },
+    {
+      "source": "HB03-L:arrival",
+      "target": "HB03-L",
+      "relation": "preservation_or_attribution_check",
+      "evidence_effect": "unresolved",
+      "occurrence_relation": "unresolvable",
+      "verified": false
+    }
+  ]
+}

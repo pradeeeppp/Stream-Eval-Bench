@@ -1,0 +1,122 @@
+[
+  {
+    "key": "camera_controls",
+    "start": 30,
+    "end": 35,
+    "description": "Turn camera and operate controls before lower-bay access.",
+    "objects": [
+      "camera",
+      "lens"
+    ]
+  },
+  {
+    "key": "battery_extract",
+    "start": 36,
+    "end": 39,
+    "description": "Open lower bay and remove white battery.",
+    "objects": [
+      "camera",
+      "battery_door",
+      "battery"
+    ]
+  },
+  {
+    "key": "battery_return",
+    "start": 40,
+    "end": 42,
+    "description": "Return battery and close lower compartment.",
+    "objects": [
+      "camera",
+      "battery"
+    ]
+  },
+  {
+    "key": "other_handling",
+    "start": 43,
+    "end": 46,
+    "description": "Turn camera toward separate side/rear area; no readable memory-card capacity.",
+    "objects": [
+      "camera"
+    ]
+  },
+  {
+    "key": "camera_initial",
+    "start": 0,
+    "end": 6,
+    "description": "Pick up camera and inspect front/top controls.",
+    "objects": [
+      "camera",
+      "lens"
+    ]
+  },
+  {
+    "key": "lens_separate_return",
+    "start": 7,
+    "end": 11,
+    "description": "Separate lens from camera mount then reattach.",
+    "objects": [
+      "camera",
+      "lens"
+    ]
+  },
+  {
+    "key": "lens_controls",
+    "start": 12,
+    "end": 17,
+    "description": "Handle lens/front controls with lens attached.",
+    "objects": [
+      "camera",
+      "lens"
+    ]
+  },
+  {
+    "key": "cap_separate_return",
+    "start": 18,
+    "end": 23,
+    "description": "Remove and replace round lens cap; different component and occurrence from lens removal.",
+    "objects": [
+      "lens_cap",
+      "lens"
+    ]
+  },
+  {
+    "key": "top_controls",
+    "start": 24,
+    "end": 29,
+    "description": "Turn camera and inspect top controls before lower-bay access.",
+    "objects": [
+      "camera"
+    ]
+  },
+  {
+    "key": "card_separate_return",
+    "start": 47,
+    "end": 52,
+    "description": "Open side bay, remove small memory card, then return it. This occurs after the evaluation follow-up cutoff.",
+    "objects": [
+      "camera",
+      "memory_card",
+      "card_door"
+    ]
+  },
+  {
+    "key": "rear_display_finish",
+    "start": 53,
+    "end": 54,
+    "description": "Inspect rear display after card return.",
+    "objects": [
+      "camera",
+      "rear_display"
+    ]
+  },
+  {
+    "key": "wall_finish",
+    "start": 55,
+    "end": 55,
+    "description": "Look toward wall and packaging.",
+    "objects": [
+      "wall_board",
+      "carton"
+    ]
+  }
+]

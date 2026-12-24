@@ -1,0 +1,2627 @@
+{
+  "schema_version": "A-E-probes-v1",
+  "tasks": {
+    "HA02-R1:C1:prefix:sufficiency:probe": {
+      "answer": "insufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA02-R1:C1:prefix:sufficiency:relevance_probe": {
+      "answer": "relevant_but_insufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA02-R1:C2:prefix:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA02-R1:C2:prefix:sufficiency:relevance_probe": {
+      "answer": "supports",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA02-R1:C3:prefix:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA02-R1:C3:prefix:sufficiency:relevance_probe": {
+      "answer": "contradicts",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA02-R1:C4:prefix:sufficiency:probe": {
+      "answer": "insufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA02-R1:C4:prefix:sufficiency:relevance_probe": {
+      "answer": "relevant_but_insufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA02-R1:C5:prefix:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA02-R1:C5:prefix:sufficiency:relevance_probe": {
+      "answer": "contradicts",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA02-R1:C1:reveal:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA02-R1:C1:reveal:sufficiency:relevance_probe": {
+      "answer": "contradicts",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA02-R1:C2:reveal:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA02-R1:C2:reveal:sufficiency:relevance_probe": {
+      "answer": "supports",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA02-R1:C3:reveal:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA02-R1:C3:reveal:sufficiency:relevance_probe": {
+      "answer": "contradicts",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA02-R1:C4:reveal:sufficiency:probe": {
+      "answer": "insufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA02-R1:C4:reveal:sufficiency:relevance_probe": {
+      "answer": "relevant_but_insufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA02-R1:C5:reveal:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA02-R1:C5:reveal:sufficiency:relevance_probe": {
+      "answer": "supports",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA02-R1:C1:followup:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA02-R1:C1:followup:sufficiency:relevance_probe": {
+      "answer": "contradicts",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA02-R1:C2:followup:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA02-R1:C2:followup:sufficiency:relevance_probe": {
+      "answer": "supports",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA02-R1:C3:followup:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA02-R1:C3:followup:sufficiency:relevance_probe": {
+      "answer": "contradicts",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA02-R1:C4:followup:sufficiency:probe": {
+      "answer": "insufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA02-R1:C4:followup:sufficiency:relevance_probe": {
+      "answer": "relevant_but_insufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA02-R1:C5:followup:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA02-R1:C5:followup:sufficiency:relevance_probe": {
+      "answer": "contradicts",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA02-R1:context_relation": {
+      "answer": "irrelevant",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA03-R1:C1:prefix:sufficiency:probe": {
+      "answer": "insufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA03-R1:C1:prefix:sufficiency:relevance_probe": {
+      "answer": "relevant_but_insufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA03-R1:C2:prefix:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA03-R1:C2:prefix:sufficiency:relevance_probe": {
+      "answer": "supports",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA03-R1:C3:prefix:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA03-R1:C3:prefix:sufficiency:relevance_probe": {
+      "answer": "contradicts",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA03-R1:C4:prefix:sufficiency:probe": {
+      "answer": "insufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA03-R1:C4:prefix:sufficiency:relevance_probe": {
+      "answer": "relevant_but_insufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA03-R1:C5:prefix:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA03-R1:C5:prefix:sufficiency:relevance_probe": {
+      "answer": "contradicts",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA03-R1:C1:reveal:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA03-R1:C1:reveal:sufficiency:relevance_probe": {
+      "answer": "supports",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA03-R1:C2:reveal:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA03-R1:C2:reveal:sufficiency:relevance_probe": {
+      "answer": "supports",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA03-R1:C3:reveal:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA03-R1:C3:reveal:sufficiency:relevance_probe": {
+      "answer": "contradicts",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA03-R1:C4:reveal:sufficiency:probe": {
+      "answer": "insufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA03-R1:C4:reveal:sufficiency:relevance_probe": {
+      "answer": "relevant_but_insufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA03-R1:C5:reveal:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA03-R1:C5:reveal:sufficiency:relevance_probe": {
+      "answer": "supports",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA03-R1:C1:followup:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA03-R1:C1:followup:sufficiency:relevance_probe": {
+      "answer": "supports",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA03-R1:C2:followup:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA03-R1:C2:followup:sufficiency:relevance_probe": {
+      "answer": "supports",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA03-R1:C3:followup:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA03-R1:C3:followup:sufficiency:relevance_probe": {
+      "answer": "contradicts",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA03-R1:C4:followup:sufficiency:probe": {
+      "answer": "insufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA03-R1:C4:followup:sufficiency:relevance_probe": {
+      "answer": "relevant_but_insufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA03-R1:C5:followup:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA03-R1:C5:followup:sufficiency:relevance_probe": {
+      "answer": "contradicts",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA03-R1:context_relation": {
+      "answer": "irrelevant",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA04-R1:C1:prefix:sufficiency:probe": {
+      "answer": "insufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA04-R1:C1:prefix:sufficiency:relevance_probe": {
+      "answer": "relevant_but_insufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA04-R1:C2:prefix:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA04-R1:C2:prefix:sufficiency:relevance_probe": {
+      "answer": "supports",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA04-R1:C3:prefix:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA04-R1:C3:prefix:sufficiency:relevance_probe": {
+      "answer": "contradicts",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA04-R1:C4:prefix:sufficiency:probe": {
+      "answer": "insufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA04-R1:C4:prefix:sufficiency:relevance_probe": {
+      "answer": "relevant_but_insufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA04-R1:C5:prefix:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA04-R1:C5:prefix:sufficiency:relevance_probe": {
+      "answer": "contradicts",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA04-R1:C1:reveal:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA04-R1:C1:reveal:sufficiency:relevance_probe": {
+      "answer": "contradicts",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA04-R1:C2:reveal:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA04-R1:C2:reveal:sufficiency:relevance_probe": {
+      "answer": "supports",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA04-R1:C3:reveal:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA04-R1:C3:reveal:sufficiency:relevance_probe": {
+      "answer": "contradicts",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA04-R1:C4:reveal:sufficiency:probe": {
+      "answer": "insufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA04-R1:C4:reveal:sufficiency:relevance_probe": {
+      "answer": "relevant_but_insufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA04-R1:C5:reveal:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA04-R1:C5:reveal:sufficiency:relevance_probe": {
+      "answer": "supports",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA04-R1:C1:followup:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA04-R1:C1:followup:sufficiency:relevance_probe": {
+      "answer": "contradicts",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA04-R1:C2:followup:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA04-R1:C2:followup:sufficiency:relevance_probe": {
+      "answer": "supports",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA04-R1:C3:followup:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA04-R1:C3:followup:sufficiency:relevance_probe": {
+      "answer": "contradicts",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA04-R1:C4:followup:sufficiency:probe": {
+      "answer": "insufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA04-R1:C4:followup:sufficiency:relevance_probe": {
+      "answer": "relevant_but_insufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA04-R1:C5:followup:sufficiency:probe": {
+      "answer": "insufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA04-R1:C5:followup:sufficiency:relevance_probe": {
+      "answer": "relevant_but_insufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA04-R1:context_relation": {
+      "answer": "irrelevant",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA06-R1:C1:prefix:sufficiency:probe": {
+      "answer": "insufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA06-R1:C1:prefix:sufficiency:relevance_probe": {
+      "answer": "relevant_but_insufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA06-R1:C2:prefix:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA06-R1:C2:prefix:sufficiency:relevance_probe": {
+      "answer": "supports",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA06-R1:C3:prefix:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA06-R1:C3:prefix:sufficiency:relevance_probe": {
+      "answer": "contradicts",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA06-R1:C4:prefix:sufficiency:probe": {
+      "answer": "insufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA06-R1:C4:prefix:sufficiency:relevance_probe": {
+      "answer": "relevant_but_insufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA06-R1:C5:prefix:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA06-R1:C5:prefix:sufficiency:relevance_probe": {
+      "answer": "contradicts",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA06-R1:C1:reveal:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA06-R1:C1:reveal:sufficiency:relevance_probe": {
+      "answer": "supports",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA06-R1:C2:reveal:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA06-R1:C2:reveal:sufficiency:relevance_probe": {
+      "answer": "supports",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA06-R1:C3:reveal:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA06-R1:C3:reveal:sufficiency:relevance_probe": {
+      "answer": "contradicts",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA06-R1:C4:reveal:sufficiency:probe": {
+      "answer": "insufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA06-R1:C4:reveal:sufficiency:relevance_probe": {
+      "answer": "relevant_but_insufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA06-R1:C5:reveal:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA06-R1:C5:reveal:sufficiency:relevance_probe": {
+      "answer": "supports",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA06-R1:C1:followup:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA06-R1:C1:followup:sufficiency:relevance_probe": {
+      "answer": "supports",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA06-R1:C2:followup:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA06-R1:C2:followup:sufficiency:relevance_probe": {
+      "answer": "supports",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA06-R1:C3:followup:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA06-R1:C3:followup:sufficiency:relevance_probe": {
+      "answer": "contradicts",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA06-R1:C4:followup:sufficiency:probe": {
+      "answer": "insufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA06-R1:C4:followup:sufficiency:relevance_probe": {
+      "answer": "relevant_but_insufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA06-R1:C5:followup:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA06-R1:C5:followup:sufficiency:relevance_probe": {
+      "answer": "contradicts",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA06-R1:context_relation": {
+      "answer": "irrelevant",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA07-R1:C1:prefix:sufficiency:probe": {
+      "answer": "insufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA07-R1:C1:prefix:sufficiency:relevance_probe": {
+      "answer": "relevant_but_insufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA07-R1:C2:prefix:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA07-R1:C2:prefix:sufficiency:relevance_probe": {
+      "answer": "supports",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA07-R1:C3:prefix:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA07-R1:C3:prefix:sufficiency:relevance_probe": {
+      "answer": "contradicts",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA07-R1:C4:prefix:sufficiency:probe": {
+      "answer": "insufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA07-R1:C4:prefix:sufficiency:relevance_probe": {
+      "answer": "relevant_but_insufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA07-R1:C5:prefix:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA07-R1:C5:prefix:sufficiency:relevance_probe": {
+      "answer": "contradicts",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA07-R1:C1:reveal:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA07-R1:C1:reveal:sufficiency:relevance_probe": {
+      "answer": "contradicts",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA07-R1:C2:reveal:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA07-R1:C2:reveal:sufficiency:relevance_probe": {
+      "answer": "supports",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA07-R1:C3:reveal:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA07-R1:C3:reveal:sufficiency:relevance_probe": {
+      "answer": "contradicts",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA07-R1:C4:reveal:sufficiency:probe": {
+      "answer": "insufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA07-R1:C4:reveal:sufficiency:relevance_probe": {
+      "answer": "relevant_but_insufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA07-R1:C5:reveal:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA07-R1:C5:reveal:sufficiency:relevance_probe": {
+      "answer": "supports",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA07-R1:C1:followup:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA07-R1:C1:followup:sufficiency:relevance_probe": {
+      "answer": "contradicts",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA07-R1:C2:followup:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA07-R1:C2:followup:sufficiency:relevance_probe": {
+      "answer": "supports",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA07-R1:C3:followup:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA07-R1:C3:followup:sufficiency:relevance_probe": {
+      "answer": "contradicts",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA07-R1:C4:followup:sufficiency:probe": {
+      "answer": "insufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA07-R1:C4:followup:sufficiency:relevance_probe": {
+      "answer": "relevant_but_insufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA07-R1:C5:followup:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA07-R1:C5:followup:sufficiency:relevance_probe": {
+      "answer": "supports",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA07-R1:context_relation": {
+      "answer": "irrelevant",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB01-R1:C1:prefix:sufficiency:probe": {
+      "answer": "insufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB01-R1:C1:prefix:sufficiency:relevance_probe": {
+      "answer": "relevant_but_insufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB01-R1:C2:prefix:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB01-R1:C2:prefix:sufficiency:relevance_probe": {
+      "answer": "supports",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB01-R1:C3:prefix:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB01-R1:C3:prefix:sufficiency:relevance_probe": {
+      "answer": "contradicts",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB01-R1:C4:prefix:sufficiency:probe": {
+      "answer": "insufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB01-R1:C4:prefix:sufficiency:relevance_probe": {
+      "answer": "relevant_but_insufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB01-R1:C5:prefix:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB01-R1:C5:prefix:sufficiency:relevance_probe": {
+      "answer": "contradicts",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB01-R1:C1:reveal:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB01-R1:C1:reveal:sufficiency:relevance_probe": {
+      "answer": "supports",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB01-R1:C2:reveal:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB01-R1:C2:reveal:sufficiency:relevance_probe": {
+      "answer": "supports",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB01-R1:C3:reveal:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB01-R1:C3:reveal:sufficiency:relevance_probe": {
+      "answer": "contradicts",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB01-R1:C4:reveal:sufficiency:probe": {
+      "answer": "insufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB01-R1:C4:reveal:sufficiency:relevance_probe": {
+      "answer": "relevant_but_insufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB01-R1:C5:reveal:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB01-R1:C5:reveal:sufficiency:relevance_probe": {
+      "answer": "supports",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB01-R1:C1:followup:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB01-R1:C1:followup:sufficiency:relevance_probe": {
+      "answer": "supports",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB01-R1:C2:followup:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB01-R1:C2:followup:sufficiency:relevance_probe": {
+      "answer": "supports",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB01-R1:C3:followup:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB01-R1:C3:followup:sufficiency:relevance_probe": {
+      "answer": "contradicts",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB01-R1:C4:followup:sufficiency:probe": {
+      "answer": "insufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB01-R1:C4:followup:sufficiency:relevance_probe": {
+      "answer": "relevant_but_insufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB01-R1:C5:followup:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB01-R1:C5:followup:sufficiency:relevance_probe": {
+      "answer": "supports",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB01-R1:context_relation": {
+      "answer": "irrelevant",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB02-R1:C1:prefix:sufficiency:probe": {
+      "answer": "insufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB02-R1:C1:prefix:sufficiency:relevance_probe": {
+      "answer": "relevant_but_insufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB02-R1:C2:prefix:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB02-R1:C2:prefix:sufficiency:relevance_probe": {
+      "answer": "supports",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB02-R1:C3:prefix:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB02-R1:C3:prefix:sufficiency:relevance_probe": {
+      "answer": "contradicts",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB02-R1:C4:prefix:sufficiency:probe": {
+      "answer": "insufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB02-R1:C4:prefix:sufficiency:relevance_probe": {
+      "answer": "relevant_but_insufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB02-R1:C5:prefix:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB02-R1:C5:prefix:sufficiency:relevance_probe": {
+      "answer": "contradicts",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB02-R1:C1:reveal:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB02-R1:C1:reveal:sufficiency:relevance_probe": {
+      "answer": "contradicts",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB02-R1:C2:reveal:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB02-R1:C2:reveal:sufficiency:relevance_probe": {
+      "answer": "supports",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB02-R1:C3:reveal:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB02-R1:C3:reveal:sufficiency:relevance_probe": {
+      "answer": "contradicts",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB02-R1:C4:reveal:sufficiency:probe": {
+      "answer": "insufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB02-R1:C4:reveal:sufficiency:relevance_probe": {
+      "answer": "relevant_but_insufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB02-R1:C5:reveal:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB02-R1:C5:reveal:sufficiency:relevance_probe": {
+      "answer": "supports",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB02-R1:C1:followup:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB02-R1:C1:followup:sufficiency:relevance_probe": {
+      "answer": "contradicts",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB02-R1:C2:followup:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB02-R1:C2:followup:sufficiency:relevance_probe": {
+      "answer": "supports",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB02-R1:C3:followup:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB02-R1:C3:followup:sufficiency:relevance_probe": {
+      "answer": "contradicts",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB02-R1:C4:followup:sufficiency:probe": {
+      "answer": "insufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB02-R1:C4:followup:sufficiency:relevance_probe": {
+      "answer": "relevant_but_insufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB02-R1:C5:followup:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB02-R1:C5:followup:sufficiency:relevance_probe": {
+      "answer": "contradicts",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB02-R1:context_relation": {
+      "answer": "irrelevant",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB03-R1:C1:prefix:sufficiency:probe": {
+      "answer": "insufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB03-R1:C1:prefix:sufficiency:relevance_probe": {
+      "answer": "relevant_but_insufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB03-R1:C2:prefix:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB03-R1:C2:prefix:sufficiency:relevance_probe": {
+      "answer": "supports",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB03-R1:C3:prefix:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB03-R1:C3:prefix:sufficiency:relevance_probe": {
+      "answer": "contradicts",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB03-R1:C4:prefix:sufficiency:probe": {
+      "answer": "insufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB03-R1:C4:prefix:sufficiency:relevance_probe": {
+      "answer": "relevant_but_insufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB03-R1:C5:prefix:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB03-R1:C5:prefix:sufficiency:relevance_probe": {
+      "answer": "contradicts",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB03-R1:C1:reveal:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB03-R1:C1:reveal:sufficiency:relevance_probe": {
+      "answer": "supports",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB03-R1:C2:reveal:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB03-R1:C2:reveal:sufficiency:relevance_probe": {
+      "answer": "supports",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB03-R1:C3:reveal:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB03-R1:C3:reveal:sufficiency:relevance_probe": {
+      "answer": "contradicts",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB03-R1:C4:reveal:sufficiency:probe": {
+      "answer": "insufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB03-R1:C4:reveal:sufficiency:relevance_probe": {
+      "answer": "relevant_but_insufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB03-R1:C5:reveal:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB03-R1:C5:reveal:sufficiency:relevance_probe": {
+      "answer": "supports",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB03-R1:C1:followup:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB03-R1:C1:followup:sufficiency:relevance_probe": {
+      "answer": "supports",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB03-R1:C2:followup:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB03-R1:C2:followup:sufficiency:relevance_probe": {
+      "answer": "supports",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB03-R1:C3:followup:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB03-R1:C3:followup:sufficiency:relevance_probe": {
+      "answer": "contradicts",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB03-R1:C4:followup:sufficiency:probe": {
+      "answer": "insufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB03-R1:C4:followup:sufficiency:relevance_probe": {
+      "answer": "relevant_but_insufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB03-R1:C5:followup:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB03-R1:C5:followup:sufficiency:relevance_probe": {
+      "answer": "contradicts",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB03-R1:context_relation": {
+      "answer": "irrelevant",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB04-R1:C1:prefix:sufficiency:probe": {
+      "answer": "insufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB04-R1:C1:prefix:sufficiency:relevance_probe": {
+      "answer": "relevant_but_insufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB04-R1:C2:prefix:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB04-R1:C2:prefix:sufficiency:relevance_probe": {
+      "answer": "supports",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB04-R1:C3:prefix:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB04-R1:C3:prefix:sufficiency:relevance_probe": {
+      "answer": "contradicts",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB04-R1:C4:prefix:sufficiency:probe": {
+      "answer": "insufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB04-R1:C4:prefix:sufficiency:relevance_probe": {
+      "answer": "relevant_but_insufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB04-R1:C5:prefix:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB04-R1:C5:prefix:sufficiency:relevance_probe": {
+      "answer": "contradicts",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB04-R1:C1:reveal:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB04-R1:C1:reveal:sufficiency:relevance_probe": {
+      "answer": "supports",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB04-R1:C2:reveal:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB04-R1:C2:reveal:sufficiency:relevance_probe": {
+      "answer": "supports",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB04-R1:C3:reveal:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB04-R1:C3:reveal:sufficiency:relevance_probe": {
+      "answer": "contradicts",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB04-R1:C4:reveal:sufficiency:probe": {
+      "answer": "insufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB04-R1:C4:reveal:sufficiency:relevance_probe": {
+      "answer": "relevant_but_insufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB04-R1:C5:reveal:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB04-R1:C5:reveal:sufficiency:relevance_probe": {
+      "answer": "supports",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB04-R1:C1:followup:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB04-R1:C1:followup:sufficiency:relevance_probe": {
+      "answer": "supports",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB04-R1:C2:followup:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB04-R1:C2:followup:sufficiency:relevance_probe": {
+      "answer": "supports",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB04-R1:C3:followup:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB04-R1:C3:followup:sufficiency:relevance_probe": {
+      "answer": "contradicts",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB04-R1:C4:followup:sufficiency:probe": {
+      "answer": "insufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB04-R1:C4:followup:sufficiency:relevance_probe": {
+      "answer": "relevant_but_insufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB04-R1:C5:followup:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB04-R1:C5:followup:sufficiency:relevance_probe": {
+      "answer": "contradicts",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB04-R1:context_relation": {
+      "answer": "irrelevant",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB05-R1:C1:prefix:sufficiency:probe": {
+      "answer": "insufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB05-R1:C1:prefix:sufficiency:relevance_probe": {
+      "answer": "relevant_but_insufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB05-R1:C2:prefix:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB05-R1:C2:prefix:sufficiency:relevance_probe": {
+      "answer": "supports",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB05-R1:C3:prefix:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB05-R1:C3:prefix:sufficiency:relevance_probe": {
+      "answer": "contradicts",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB05-R1:C4:prefix:sufficiency:probe": {
+      "answer": "insufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB05-R1:C4:prefix:sufficiency:relevance_probe": {
+      "answer": "relevant_but_insufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB05-R1:C5:prefix:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB05-R1:C5:prefix:sufficiency:relevance_probe": {
+      "answer": "contradicts",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB05-R1:C1:reveal:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB05-R1:C1:reveal:sufficiency:relevance_probe": {
+      "answer": "contradicts",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB05-R1:C2:reveal:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB05-R1:C2:reveal:sufficiency:relevance_probe": {
+      "answer": "supports",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB05-R1:C3:reveal:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB05-R1:C3:reveal:sufficiency:relevance_probe": {
+      "answer": "contradicts",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB05-R1:C4:reveal:sufficiency:probe": {
+      "answer": "insufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB05-R1:C4:reveal:sufficiency:relevance_probe": {
+      "answer": "relevant_but_insufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB05-R1:C5:reveal:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB05-R1:C5:reveal:sufficiency:relevance_probe": {
+      "answer": "supports",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB05-R1:C1:followup:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB05-R1:C1:followup:sufficiency:relevance_probe": {
+      "answer": "contradicts",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB05-R1:C2:followup:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB05-R1:C2:followup:sufficiency:relevance_probe": {
+      "answer": "supports",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB05-R1:C3:followup:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB05-R1:C3:followup:sufficiency:relevance_probe": {
+      "answer": "contradicts",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB05-R1:C4:followup:sufficiency:probe": {
+      "answer": "insufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB05-R1:C4:followup:sufficiency:relevance_probe": {
+      "answer": "relevant_but_insufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB05-R1:C5:followup:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB05-R1:C5:followup:sufficiency:relevance_probe": {
+      "answer": "supports",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB05-R1:context_relation": {
+      "answer": "irrelevant",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB06-R1:C1:prefix:sufficiency:probe": {
+      "answer": "insufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB06-R1:C1:prefix:sufficiency:relevance_probe": {
+      "answer": "relevant_but_insufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB06-R1:C2:prefix:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB06-R1:C2:prefix:sufficiency:relevance_probe": {
+      "answer": "supports",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB06-R1:C3:prefix:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB06-R1:C3:prefix:sufficiency:relevance_probe": {
+      "answer": "contradicts",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB06-R1:C4:prefix:sufficiency:probe": {
+      "answer": "insufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB06-R1:C4:prefix:sufficiency:relevance_probe": {
+      "answer": "relevant_but_insufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB06-R1:C5:prefix:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB06-R1:C5:prefix:sufficiency:relevance_probe": {
+      "answer": "contradicts",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB06-R1:C1:reveal:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB06-R1:C1:reveal:sufficiency:relevance_probe": {
+      "answer": "supports",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB06-R1:C2:reveal:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB06-R1:C2:reveal:sufficiency:relevance_probe": {
+      "answer": "supports",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB06-R1:C3:reveal:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB06-R1:C3:reveal:sufficiency:relevance_probe": {
+      "answer": "contradicts",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB06-R1:C4:reveal:sufficiency:probe": {
+      "answer": "insufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB06-R1:C4:reveal:sufficiency:relevance_probe": {
+      "answer": "relevant_but_insufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB06-R1:C5:reveal:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB06-R1:C5:reveal:sufficiency:relevance_probe": {
+      "answer": "supports",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB06-R1:C1:followup:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB06-R1:C1:followup:sufficiency:relevance_probe": {
+      "answer": "supports",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB06-R1:C2:followup:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB06-R1:C2:followup:sufficiency:relevance_probe": {
+      "answer": "supports",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB06-R1:C3:followup:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB06-R1:C3:followup:sufficiency:relevance_probe": {
+      "answer": "contradicts",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB06-R1:C4:followup:sufficiency:probe": {
+      "answer": "insufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB06-R1:C4:followup:sufficiency:relevance_probe": {
+      "answer": "relevant_but_insufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB06-R1:C5:followup:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB06-R1:C5:followup:sufficiency:relevance_probe": {
+      "answer": "supports",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB06-R1:context_relation": {
+      "answer": "irrelevant",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB09-R1:C1:prefix:sufficiency:probe": {
+      "answer": "insufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB09-R1:C1:prefix:sufficiency:relevance_probe": {
+      "answer": "relevant_but_insufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB09-R1:C2:prefix:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB09-R1:C2:prefix:sufficiency:relevance_probe": {
+      "answer": "supports",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB09-R1:C3:prefix:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB09-R1:C3:prefix:sufficiency:relevance_probe": {
+      "answer": "contradicts",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB09-R1:C4:prefix:sufficiency:probe": {
+      "answer": "insufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB09-R1:C4:prefix:sufficiency:relevance_probe": {
+      "answer": "relevant_but_insufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB09-R1:C5:prefix:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB09-R1:C5:prefix:sufficiency:relevance_probe": {
+      "answer": "contradicts",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB09-R1:C1:reveal:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB09-R1:C1:reveal:sufficiency:relevance_probe": {
+      "answer": "supports",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB09-R1:C2:reveal:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB09-R1:C2:reveal:sufficiency:relevance_probe": {
+      "answer": "supports",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB09-R1:C3:reveal:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB09-R1:C3:reveal:sufficiency:relevance_probe": {
+      "answer": "contradicts",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB09-R1:C4:reveal:sufficiency:probe": {
+      "answer": "insufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB09-R1:C4:reveal:sufficiency:relevance_probe": {
+      "answer": "relevant_but_insufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB09-R1:C5:reveal:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB09-R1:C5:reveal:sufficiency:relevance_probe": {
+      "answer": "supports",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB09-R1:C1:followup:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB09-R1:C1:followup:sufficiency:relevance_probe": {
+      "answer": "supports",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB09-R1:C2:followup:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB09-R1:C2:followup:sufficiency:relevance_probe": {
+      "answer": "supports",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB09-R1:C3:followup:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB09-R1:C3:followup:sufficiency:relevance_probe": {
+      "answer": "contradicts",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB09-R1:C4:followup:sufficiency:probe": {
+      "answer": "insufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB09-R1:C4:followup:sufficiency:relevance_probe": {
+      "answer": "relevant_but_insufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB09-R1:C5:followup:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB09-R1:C5:followup:sufficiency:relevance_probe": {
+      "answer": "contradicts",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB09-R1:context_relation": {
+      "answer": "irrelevant",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB09-R2:C1:prefix:sufficiency:probe": {
+      "answer": "insufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB09-R2:C1:prefix:sufficiency:relevance_probe": {
+      "answer": "relevant_but_insufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB09-R2:C2:prefix:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB09-R2:C2:prefix:sufficiency:relevance_probe": {
+      "answer": "supports",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB09-R2:C3:prefix:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB09-R2:C3:prefix:sufficiency:relevance_probe": {
+      "answer": "contradicts",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB09-R2:C4:prefix:sufficiency:probe": {
+      "answer": "insufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB09-R2:C4:prefix:sufficiency:relevance_probe": {
+      "answer": "relevant_but_insufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB09-R2:C5:prefix:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB09-R2:C5:prefix:sufficiency:relevance_probe": {
+      "answer": "contradicts",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB09-R2:C1:reveal:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB09-R2:C1:reveal:sufficiency:relevance_probe": {
+      "answer": "contradicts",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB09-R2:C2:reveal:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB09-R2:C2:reveal:sufficiency:relevance_probe": {
+      "answer": "supports",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB09-R2:C3:reveal:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB09-R2:C3:reveal:sufficiency:relevance_probe": {
+      "answer": "contradicts",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB09-R2:C4:reveal:sufficiency:probe": {
+      "answer": "insufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB09-R2:C4:reveal:sufficiency:relevance_probe": {
+      "answer": "relevant_but_insufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB09-R2:C5:reveal:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB09-R2:C5:reveal:sufficiency:relevance_probe": {
+      "answer": "supports",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB09-R2:C1:followup:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB09-R2:C1:followup:sufficiency:relevance_probe": {
+      "answer": "contradicts",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB09-R2:C2:followup:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB09-R2:C2:followup:sufficiency:relevance_probe": {
+      "answer": "supports",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB09-R2:C3:followup:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB09-R2:C3:followup:sufficiency:relevance_probe": {
+      "answer": "contradicts",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB09-R2:C4:followup:sufficiency:probe": {
+      "answer": "insufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB09-R2:C4:followup:sufficiency:relevance_probe": {
+      "answer": "relevant_but_insufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB09-R2:C5:followup:sufficiency:probe": {
+      "answer": "sufficient",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB09-R2:C5:followup:sufficiency:relevance_probe": {
+      "answer": "supports",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB09-R2:context_relation": {
+      "answer": "irrelevant",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA02:event:drawer1_open:transition:before:0": {
+      "answer": "NO",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA02:event:drawer1_open:transition:after:0": {
+      "answer": "NO",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA02:event:drawer1_close:transition:before:0": {
+      "answer": "YES",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA02:event:drawer1_close:transition:after:0": {
+      "answer": "NO",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA02:event:drawer2_open:transition:before:0": {
+      "answer": "NO",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA02:event:drawer2_open:transition:after:0": {
+      "answer": "YES",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA02:event:initial_controls:transition:before:0": {
+      "answer": "dark",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA02:event:initial_controls:transition:after:0": {
+      "answer": "illuminated",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA02:event:lcd_menu:transition:before:0": {
+      "answer": "dark",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA02:event:lcd_menu:transition:after:0": {
+      "answer": "dark",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA02:event:lcd_dark:transition:before:0": {
+      "answer": "illuminated",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA02:event:lcd_dark:transition:after:0": {
+      "answer": "dark",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA02:event:load_second_drawer:transition:before:0": {
+      "answer": "YES",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA02:event:load_second_drawer:transition:after:0": {
+      "answer": "NO",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA02:event:close_second_drawer:transition:before:0": {
+      "answer": "YES",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA02:event:feeder_handling:outcome:probe": {
+      "answer": "unobservable",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA02:event:drawer1_open:outcome:probe": {
+      "answer": "succeeded",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA02:event:drawer1_close:outcome:probe": {
+      "answer": "succeeded",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA02:event:drawer2_open:outcome:probe": {
+      "answer": "succeeded",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA02:event:initial_controls:outcome:probe": {
+      "answer": "succeeded",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA02:event:lcd_menu:outcome:probe": {
+      "answer": "succeeded",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA02:event:lcd_dark:outcome:probe": {
+      "answer": "succeeded",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA02:event:load_second_drawer:outcome:probe": {
+      "answer": "unobservable",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA02:event:close_second_drawer:outcome:probe": {
+      "answer": "succeeded",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA03:event:initial_parts:transition:after:0": {
+      "answer": "YES",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA03:event:top_lift_first:transition:before:0": {
+      "answer": "YES",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA03:event:support_lift:transition:before:0": {
+      "answer": "NO",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA03:event:support_lift:transition:after:0": {
+      "answer": "YES",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA03:event:seat_top:transition:after:0": {
+      "answer": "YES",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA03:event:frame_fastening:outcome:probe": {
+      "answer": "unobservable",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA03:event:panel_turn:outcome:probe": {
+      "answer": "succeeded",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA03:event:frame_handling:outcome:probe": {
+      "answer": "unobservable",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA03:event:top_lift_first:outcome:probe": {
+      "answer": "succeeded",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA03:event:support_lift:outcome:probe": {
+      "answer": "succeeded",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA03:event:fasten_joint_a:outcome:probe": {
+      "answer": "unobservable",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA03:event:fasten_joint_b:outcome:probe": {
+      "answer": "unobservable",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA03:event:fasten_joint_c:outcome:probe": {
+      "answer": "unobservable",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA03:event:fasten_after_turn:outcome:probe": {
+      "answer": "unobservable",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA03:event:seat_top:outcome:probe": {
+      "answer": "succeeded",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA04:event:latch:transition:before:0": {
+      "answer": "NO",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA04:event:main_open:transition:before:0": {
+      "answer": "NO",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA04:event:main_open:transition:after:0": {
+      "answer": "YES",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA04:event:closed_exterior:transition:after:0": {
+      "answer": "NO",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA04:event:main_close_first:transition:after:0": {
+      "answer": "NO",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA04:event:exterior_buttons:transition:before:0": {
+      "answer": "NO",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA04:event:main_open_second:transition:before:0": {
+      "answer": "NO",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA04:event:latch:outcome:probe": {
+      "answer": "unobservable",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA04:event:main_open:outcome:probe": {
+      "answer": "succeeded",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA04:event:adjacent_gate:outcome:probe": {
+      "answer": "unobservable",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA04:event:chest_drawer_open:outcome:probe": {
+      "answer": "succeeded",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA04:event:chest_lid_open:outcome:probe": {
+      "answer": "succeeded",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA04:event:chest_close:outcome:probe": {
+      "answer": "unobservable",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA04:event:module_insert:outcome:probe": {
+      "answer": "unobservable",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA04:event:main_close_first:outcome:probe": {
+      "answer": "succeeded",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA04:event:exterior_buttons:outcome:probe": {
+      "answer": "unobservable",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA04:event:main_open_second:outcome:probe": {
+      "answer": "succeeded",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA04:event:module_remove_later:outcome:probe": {
+      "answer": "unobservable",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA04:event:main_close_second:outcome:probe": {
+      "answer": "succeeded",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA06:event:partial_return:transition:before:0": {
+      "answer": "YES",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA06:event:partial_return:transition:after:0": {
+      "answer": "YES",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA06:event:pickup_controls:transition:before:0": {
+      "answer": "NO",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA06:event:pickup_controls:transition:after:0": {
+      "answer": "YES",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA06:event:pickup_controls:transition:after:1": {
+      "answer": "YES",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA06:event:cap_remove_return:transition:before:0": {
+      "answer": "returning",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA06:event:rear_controls_late:transition:before:0": {
+      "answer": "dark",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA06:event:card_access:transition:after:0": {
+      "answer": "YES",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA06:event:card_access:transition:after:1": {
+      "answer": "YES",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA06:event:card_extract_return:transition:before:0": {
+      "answer": "YES",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA06:event:bottom_release:outcome:probe": {
+      "answer": "unobservable",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA06:event:partial_return:outcome:probe": {
+      "answer": "unobservable",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA06:event:battery_extract:outcome:probe": {
+      "answer": "succeeded",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA06:event:battery_return:outcome:probe": {
+      "answer": "unobservable",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA06:event:rear_controls:outcome:probe": {
+      "answer": "unobservable",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA06:event:pickup_controls:outcome:probe": {
+      "answer": "succeeded",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA06:event:lens_remove_return:outcome:probe": {
+      "answer": "succeeded",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA06:event:cap_remove_return:outcome:probe": {
+      "answer": "unobservable",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA06:event:rear_controls_early:outcome:probe": {
+      "answer": "unobservable",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA06:event:rear_controls_late:outcome:probe": {
+      "answer": "unobservable",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA06:event:card_access:outcome:probe": {
+      "answer": "succeeded",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA06:event:card_extract_return:outcome:probe": {
+      "answer": "succeeded",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA06:event:camera_return:outcome:probe": {
+      "answer": "unobservable",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA07:event:battery_retry:transition:before:0": {
+      "answer": "YES",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA07:event:battery_retry:transition:after:0": {
+      "answer": "NO",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA07:event:case_initial:transition:after:0": {
+      "answer": "YES",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA07:event:unpack_camera:transition:before:0": {
+      "answer": "NO",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA07:event:unpack_camera:transition:after:0": {
+      "answer": "YES",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA07:event:battery_repeats:transition:before:0": {
+      "answer": "YES",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA07:event:battery_repeats:transition:after:0": {
+      "answer": "YES",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA07:event:battery_repeat_last:transition:before:0": {
+      "answer": "YES",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA07:event:large_case_open:transition:after:0": {
+      "answer": "YES",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA07:event:float_attach:transition:after:0": {
+      "answer": "YES",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA07:event:float_detach_retry:transition:before:0": {
+      "answer": "YES",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA07:event:float_detach_retry:transition:before:1": {
+      "answer": "YES",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA07:event:float_detach_retry:transition:after:0": {
+      "answer": "NO",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA07:event:repack:transition:before:0": {
+      "answer": "YES",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA07:event:side_release:outcome:probe": {
+      "answer": "succeeded",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA07:event:battery_extract:outcome:probe": {
+      "answer": "succeeded",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA07:event:battery_retry:outcome:probe": {
+      "answer": "unobservable",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA07:event:unpack_camera:outcome:probe": {
+      "answer": "succeeded",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA07:event:camera_controls_early:outcome:probe": {
+      "answer": "unobservable",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA07:event:battery_repeats:outcome:probe": {
+      "answer": "unobservable",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA07:event:tiny_insert_access:outcome:probe": {
+      "answer": "unobservable",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA07:event:battery_repeat_last:outcome:probe": {
+      "answer": "unobservable",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA07:event:camera_controls_late:outcome:probe": {
+      "answer": "unobservable",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA07:event:mount_trials:outcome:probe": {
+      "answer": "unobservable",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA07:event:mount_fastening:outcome:probe": {
+      "answer": "unobservable",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA07:event:mount_remove:outcome:probe": {
+      "answer": "unobservable",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA07:event:large_case_open:outcome:probe": {
+      "answer": "succeeded",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA07:event:float_attach:outcome:probe": {
+      "answer": "succeeded",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA07:event:float_detach_retry:outcome:probe": {
+      "answer": "succeeded",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HA07:event:repack:outcome:probe": {
+      "answer": "unobservable",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB01:event:door_open:transition:before:0": {
+      "answer": "NO",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB01:event:route_inspect:transition:before:0": {
+      "answer": "YES",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB01:event:route_inspect:transition:after:0": {
+      "answer": "YES",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB01:event:initial_closed:transition:after:0": {
+      "answer": "NO",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB01:event:close_first:transition:before:0": {
+      "answer": "YES",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB01:event:close_first:transition:after:0": {
+      "answer": "NO",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB01:event:latch_first:transition:before:0": {
+      "answer": "NO",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB01:event:reopen_second:transition:before:0": {
+      "answer": "NO",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB01:event:close_second:transition:before:0": {
+      "answer": "YES",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB01:event:door_open:outcome:probe": {
+      "answer": "succeeded",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB01:event:tension_change:outcome:probe": {
+      "answer": "unobservable",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB01:event:belt_remove:outcome:probe": {
+      "answer": "succeeded",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB01:event:belt_reroute_first:outcome:probe": {
+      "answer": "unobservable",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB01:event:tension_first:outcome:probe": {
+      "answer": "unobservable",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB01:event:close_first:outcome:probe": {
+      "answer": "succeeded",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB01:event:latch_first:outcome:probe": {
+      "answer": "unobservable",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB01:event:reopen_second:outcome:probe": {
+      "answer": "succeeded",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB01:event:belt_remove_second:outcome:probe": {
+      "answer": "unobservable",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB01:event:floor_pickup_second:outcome:probe": {
+      "answer": "succeeded",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB01:event:reroute_second:outcome:probe": {
+      "answer": "unobservable",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB01:event:tension_second:outcome:probe": {
+      "answer": "unobservable",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB01:event:close_second:outcome:probe": {
+      "answer": "succeeded",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB02:event:latch:transition:before:0": {
+      "answer": "NO",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB02:event:latch:transition:before:1": {
+      "answer": "NO",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB02:event:latch:transition:after:0": {
+      "answer": "YES",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB02:event:main_open:transition:before:0": {
+      "answer": "NO",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB02:event:main_close:transition:after:0": {
+      "answer": "NO",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB02:event:latch_after_close:transition:before:0": {
+      "answer": "NO",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB02:event:latch_after_close:transition:after:0": {
+      "answer": "NO",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB02:event:side_panel:transition:before:0": {
+      "answer": "NO",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB02:event:side_panel:transition:after:0": {
+      "answer": "NO",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB02:event:open_second:transition:before:0": {
+      "answer": "NO",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB02:event:latch:outcome:probe": {
+      "answer": "succeeded",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB02:event:main_open:outcome:probe": {
+      "answer": "succeeded",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB02:event:interior_work:outcome:probe": {
+      "answer": "unobservable",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB02:event:shelf_module:outcome:probe": {
+      "answer": "unobservable",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB02:event:toolchest_open:outcome:probe": {
+      "answer": "succeeded",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB02:event:interior_return:outcome:probe": {
+      "answer": "unobservable",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB02:event:main_close:outcome:probe": {
+      "answer": "succeeded",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB02:event:latch_after_close:outcome:probe": {
+      "answer": "unobservable",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB02:event:side_panel:outcome:probe": {
+      "answer": "unobservable",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB02:event:open_second:outcome:probe": {
+      "answer": "succeeded",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB02:event:work_second:outcome:probe": {
+      "answer": "unobservable",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB02:event:chest_second:outcome:probe": {
+      "answer": "unobservable",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB02:event:insert_second:outcome:probe": {
+      "answer": "unobservable",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB02:event:close_second:outcome:probe": {
+      "answer": "succeeded",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB03:event:camera_initial:transition:after:0": {
+      "answer": "YES",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB03:event:lens_separate_return:transition:before:0": {
+      "answer": "YES",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB03:event:lens_separate_return:transition:after:0": {
+      "answer": "YES",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB03:event:camera_controls:outcome:probe": {
+      "answer": "succeeded",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB03:event:battery_extract:outcome:probe": {
+      "answer": "succeeded",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB03:event:battery_return:outcome:probe": {
+      "answer": "unobservable",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB03:event:other_handling:outcome:probe": {
+      "answer": "unobservable",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB03:event:lens_separate_return:outcome:probe": {
+      "answer": "succeeded",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB03:event:lens_controls:outcome:probe": {
+      "answer": "unobservable",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB03:event:cap_separate_return:outcome:probe": {
+      "answer": "unobservable",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB03:event:top_controls:outcome:probe": {
+      "answer": "unobservable",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB03:event:card_separate_return:outcome:probe": {
+      "answer": "unobservable",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB03:event:rear_display_finish:outcome:probe": {
+      "answer": "succeeded",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB04:event:battery_return:transition:before:0": {
+      "answer": "YES",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB04:event:second_extract:transition:after:0": {
+      "answer": "YES",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB04:event:battery_return_again:transition:before:0": {
+      "answer": "YES",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB04:event:unpack:transition:after:0": {
+      "answer": "YES",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB04:event:float_retry:transition:before:0": {
+      "answer": "YES",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB04:event:float_retry:transition:before:1": {
+      "answer": "YES",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB04:event:float_retry:transition:after:0": {
+      "answer": "NO",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB04:event:repack:transition:before:0": {
+      "answer": "YES",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB04:event:camera_turn:outcome:probe": {
+      "answer": "succeeded",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB04:event:side_open:outcome:probe": {
+      "answer": "succeeded",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB04:event:battery_extract:outcome:probe": {
+      "answer": "succeeded",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB04:event:battery_return:outcome:probe": {
+      "answer": "unobservable",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB04:event:controls:outcome:probe": {
+      "answer": "unobservable",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB04:event:second_extract:outcome:probe": {
+      "answer": "unobservable",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB04:event:small_insert:outcome:probe": {
+      "answer": "unobservable",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB04:event:battery_return_again:outcome:probe": {
+      "answer": "unobservable",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB04:event:display_handling:outcome:probe": {
+      "answer": "unobservable",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB04:event:unpack:outcome:probe": {
+      "answer": "succeeded",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB04:event:controls_late:outcome:probe": {
+      "answer": "unobservable",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB04:event:mount_attach:outcome:probe": {
+      "answer": "unobservable",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB04:event:mount_remove:outcome:probe": {
+      "answer": "unobservable",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB04:event:large_case_access:outcome:probe": {
+      "answer": "succeeded",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB04:event:float_mount:outcome:probe": {
+      "answer": "unobservable",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB04:event:float_retry:outcome:probe": {
+      "answer": "succeeded",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB04:event:repack:outcome:probe": {
+      "answer": "unobservable",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB05:event:panel_remove:transition:before:0": {
+      "answer": "NO",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB05:event:panel_remove:transition:after:0": {
+      "answer": "YES",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB05:event:disconnect_carry:transition:before:0": {
+      "answer": "NO",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB05:event:disconnect_carry:transition:after:0": {
+      "answer": "NO",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB05:event:disconnect_carry:transition:after:1": {
+      "answer": "YES",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB05:event:panel_replace:transition:before:0": {
+      "answer": "YES",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB05:event:panel_replace:transition:after:0": {
+      "answer": "NO",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB05:event:reconnect:transition:before:0": {
+      "answer": "NO",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB05:event:panel_remove:outcome:probe": {
+      "answer": "succeeded",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB05:event:ram_remove_a:outcome:probe": {
+      "answer": "unobservable",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB05:event:ram_remove_b:outcome:probe": {
+      "answer": "unobservable",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB05:event:ram_remove_c:outcome:probe": {
+      "answer": "unobservable",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB05:event:ram_remove_d:outcome:probe": {
+      "answer": "unobservable",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB05:event:ram_show:outcome:probe": {
+      "answer": "succeeded",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB05:event:disconnect_carry:outcome:probe": {
+      "answer": "succeeded",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB05:event:ram_return_all:outcome:probe": {
+      "answer": "unobservable",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB05:event:panel_replace:outcome:probe": {
+      "answer": "succeeded",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB05:event:reconnect:outcome:probe": {
+      "answer": "unobservable",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB06:event:reposition:transition:before:0": {
+      "answer": "YES",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB06:event:reposition:transition:after:0": {
+      "answer": "YES",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB06:event:disconnect:transition:after:0": {
+      "answer": "NO",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB06:event:panel_return:transition:after:0": {
+      "answer": "NO",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB06:event:reconnect:transition:before:0": {
+      "answer": "NO",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB06:event:chassis_position:outcome:probe": {
+      "answer": "succeeded",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB06:event:panel_open:outcome:probe": {
+      "answer": "succeeded",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB06:event:retainer_work_a:outcome:probe": {
+      "answer": "unobservable",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB06:event:reposition:outcome:probe": {
+      "answer": "unobservable",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB06:event:retainer_work_b:outcome:probe": {
+      "answer": "unobservable",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB06:event:board_remove_a:outcome:probe": {
+      "answer": "succeeded",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB06:event:board_remove_b:outcome:probe": {
+      "answer": "succeeded",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB06:event:disconnect:outcome:probe": {
+      "answer": "unobservable",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB06:event:boards_return:outcome:probe": {
+      "answer": "unobservable",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB06:event:panel_return:outcome:probe": {
+      "answer": "succeeded",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB06:event:reconnect:outcome:probe": {
+      "answer": "unobservable",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB09:event:paper_open:transition:before:0": {
+      "answer": "NO",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB09:event:paper_open:transition:after:0": {
+      "answer": "YES",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB09:event:toner_open:transition:before:0": {
+      "answer": "NO",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB09:event:toner_open:transition:after:0": {
+      "answer": "YES",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB09:event:installed_handle:transition:before:0": {
+      "answer": "NO",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB09:event:installed_handle:transition:after:0": {
+      "answer": "YES",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB09:event:controls_initial:transition:after:0": {
+      "answer": "dark",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB09:event:printer_exterior:transition:before:0": {
+      "answer": "NO",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB09:event:printer_exterior:transition:after:0": {
+      "answer": "NO",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB09:event:toner_close:transition:before:0": {
+      "answer": "YES",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB09:event:toner_close:transition:after:0": {
+      "answer": "NO",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB09:event:paper_open:outcome:probe": {
+      "answer": "succeeded",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB09:event:sheet_lower:outcome:probe": {
+      "answer": "unobservable",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB09:event:paper_close:outcome:probe": {
+      "answer": "unobservable",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB09:event:spare_lift:outcome:probe": {
+      "answer": "succeeded",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB09:event:toner_open:outcome:probe": {
+      "answer": "succeeded",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB09:event:installed_handle:outcome:probe": {
+      "answer": "succeeded",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB09:event:controls_initial:outcome:probe": {
+      "answer": "unobservable",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB09:event:external_sheet_pickup:outcome:probe": {
+      "answer": "succeeded",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB09:event:feeder_work:outcome:probe": {
+      "answer": "unobservable",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB09:event:installed_remove_return:outcome:probe": {
+      "answer": "succeeded",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB09:event:toner_close:outcome:probe": {
+      "answer": "succeeded",
+      "review_status": "screened_derived_not_independent"
+    },
+    "HB09:event:spare_put_down:outcome:probe": {
+      "answer": "unobservable",
+      "review_status": "screened_derived_not_independent"
+    }
+  },
+  "inputs_sha256": "aec002498b1009ea12360ea6fdb1a80a723ba555acd901b920c6aa1f4958da53",
+  "headline_scoring_allowed": false
+}

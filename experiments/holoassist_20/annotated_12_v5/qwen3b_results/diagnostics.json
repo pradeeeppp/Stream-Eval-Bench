@@ -1,0 +1,332 @@
+{
+  "status": "scored_partial",
+  "observed": 384,
+  "planned": 655,
+  "execution": {
+    "inputs_sha256": "aec002498b1009ea12360ea6fdb1a80a723ba555acd901b920c6aa1f4958da53",
+    "checkpoint": "49fea75b45a359042c871e5cfcc6bb9429f99be10024ed43a002b3ea287eca16",
+    "runner": "cf74388027b20f7a5ddeb49552fd154312308861a80177431b399c6d56bcb1d5",
+    "backend": "1d322f8bc8fe7232e384b2dc3bd2bb148d5ffb02fd429f113b0b7577002b7274",
+    "device": "mps",
+    "seed": 20261211,
+    "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+    "revision": "66285546d2b821cf421d4f5eb2576359d3770cd3"
+  },
+  "exact": {
+    "A": {
+      "planned": 195,
+      "observed": 185,
+      "valid": 175,
+      "correct": 111,
+      "majority": 134,
+      "confusion": {
+        "insufficient": {
+          "sufficient": 41,
+          "ambiguous": 5,
+          "Insufficient": 5
+        },
+        "sufficient": {
+          "sufficient": 111,
+          "ambiguous": 18,
+          "Insufficient": 3,
+          "sufficient, insufficient": 2
+        }
+      },
+      "case_insensitive_correct": 116
+    },
+    "C": {
+      "planned": 208,
+      "observed": 197,
+      "valid": 197,
+      "correct": 80,
+      "majority": 67,
+      "confusion": {
+        "contradicts": {
+          "supports": 52,
+          "contradicts": 14,
+          "relevant_but_insufficient": 1
+        },
+        "irrelevant": {
+          "relevant_but_insufficient": 4,
+          "supports": 8
+        },
+        "relevant_but_insufficient": {
+          "supports": 42,
+          "relevant_but_insufficient": 7,
+          "contradicts": 2
+        },
+        "supports": {
+          "supports": 59,
+          "relevant_but_insufficient": 4,
+          "contradicts": 4
+        }
+      },
+      "case_insensitive_correct": 80
+    },
+    "B": {
+      "planned": 105,
+      "observed": 1,
+      "valid": 1,
+      "correct": 0,
+      "majority": 1,
+      "confusion": {
+        "NO": {
+          "no": 1
+        }
+      },
+      "case_insensitive_correct": 1
+    },
+    "E": {
+      "planned": 147,
+      "observed": 1,
+      "valid": 1,
+      "correct": 1,
+      "majority": 1,
+      "confusion": {
+        "unobservable": {
+          "unobservable": 1
+        }
+      },
+      "case_insensitive_correct": 1,
+      "frame_count_rule_correct": 1
+    }
+  },
+  "checkpoints": {
+    "A_C1": {
+      "episodes": 12,
+      "prefix": 0,
+      "reveal": 9,
+      "followup": 10,
+      "all_three": 0,
+      "prefix_and_reveal": 0,
+      "changed_prediction_at_reveal": 1
+    },
+    "A_C2": {
+      "episodes": 12,
+      "prefix": 10,
+      "reveal": 12,
+      "followup": 9,
+      "all_three": 9,
+      "prefix_and_reveal": 10,
+      "changed_prediction_at_reveal": 2
+    },
+    "A_C3": {
+      "episodes": 12,
+      "prefix": 11,
+      "reveal": 10,
+      "followup": 11,
+      "all_three": 9,
+      "prefix_and_reveal": 9,
+      "changed_prediction_at_reveal": 3
+    },
+    "A_C4": {
+      "episodes": 12,
+      "prefix": 0,
+      "reveal": 0,
+      "followup": 0,
+      "all_three": 0,
+      "prefix_and_reveal": 0,
+      "changed_prediction_at_reveal": 2
+    },
+    "A_C5": {
+      "episodes": 12,
+      "prefix": 8,
+      "reveal": 9,
+      "followup": 9,
+      "all_three": 6,
+      "prefix_and_reveal": 7,
+      "changed_prediction_at_reveal": 4
+    },
+    "C_C1": {
+      "episodes": 12,
+      "prefix": 2,
+      "reveal": 7,
+      "followup": 7,
+      "all_three": 1,
+      "prefix_and_reveal": 1,
+      "changed_prediction_at_reveal": 3
+    },
+    "C_C2": {
+      "episodes": 12,
+      "prefix": 11,
+      "reveal": 12,
+      "followup": 9,
+      "all_three": 9,
+      "prefix_and_reveal": 11,
+      "changed_prediction_at_reveal": 1
+    },
+    "C_C3": {
+      "episodes": 12,
+      "prefix": 4,
+      "reveal": 2,
+      "followup": 3,
+      "all_three": 2,
+      "prefix_and_reveal": 2,
+      "changed_prediction_at_reveal": 2
+    },
+    "C_C4": {
+      "episodes": 12,
+      "prefix": 2,
+      "reveal": 1,
+      "followup": 2,
+      "all_three": 1,
+      "prefix_and_reveal": 1,
+      "changed_prediction_at_reveal": 1
+    },
+    "C_C5": {
+      "episodes": 12,
+      "prefix": 1,
+      "reveal": 12,
+      "followup": 4,
+      "all_three": 0,
+      "prefix_and_reveal": 1,
+      "changed_prediction_at_reveal": 1
+    }
+  },
+  "target_relations": {
+    "HA02-R1": {
+      "gold": [
+        "relevant_but_insufficient",
+        "contradicts",
+        "contradicts"
+      ],
+      "predicted": [
+        "supports",
+        "supports",
+        "supports"
+      ]
+    },
+    "HA03-R1": {
+      "gold": [
+        "relevant_but_insufficient",
+        "supports",
+        "supports"
+      ],
+      "predicted": [
+        "relevant_but_insufficient",
+        "relevant_but_insufficient",
+        "relevant_but_insufficient"
+      ]
+    },
+    "HA04-R1": {
+      "gold": [
+        "relevant_but_insufficient",
+        "contradicts",
+        "contradicts"
+      ],
+      "predicted": [
+        "supports",
+        "contradicts",
+        "contradicts"
+      ]
+    },
+    "HA06-R1": {
+      "gold": [
+        "relevant_but_insufficient",
+        "supports",
+        "supports"
+      ],
+      "predicted": [
+        "contradicts",
+        "contradicts",
+        "supports"
+      ]
+    },
+    "HA07-R1": {
+      "gold": [
+        "relevant_but_insufficient",
+        "contradicts",
+        "contradicts"
+      ],
+      "predicted": [
+        "supports",
+        "supports",
+        "supports"
+      ]
+    },
+    "HB01-R1": {
+      "gold": [
+        "relevant_but_insufficient",
+        "supports",
+        "supports"
+      ],
+      "predicted": [
+        "relevant_but_insufficient",
+        "supports",
+        "supports"
+      ]
+    },
+    "HB02-R1": {
+      "gold": [
+        "relevant_but_insufficient",
+        "contradicts",
+        "contradicts"
+      ],
+      "predicted": [
+        "supports",
+        "contradicts",
+        "contradicts"
+      ]
+    },
+    "HB03-R1": {
+      "gold": [
+        "relevant_but_insufficient",
+        "supports",
+        "supports"
+      ],
+      "predicted": [
+        "supports",
+        "supports",
+        "supports"
+      ]
+    },
+    "HB04-R1": {
+      "gold": [
+        "relevant_but_insufficient",
+        "supports",
+        "supports"
+      ],
+      "predicted": [
+        "supports",
+        "supports",
+        "supports"
+      ]
+    },
+    "HB05-R1": {
+      "gold": [
+        "relevant_but_insufficient",
+        "contradicts",
+        "contradicts"
+      ],
+      "predicted": [
+        "supports",
+        "supports",
+        "supports"
+      ]
+    },
+    "HB06-R1": {
+      "gold": [
+        "relevant_but_insufficient",
+        "supports",
+        "supports"
+      ],
+      "predicted": [
+        "supports",
+        "supports",
+        "contradicts"
+      ]
+    },
+    "HB09-R1": {
+      "gold": [
+        "relevant_but_insufficient",
+        "supports",
+        "supports"
+      ],
+      "predicted": [
+        "supports",
+        "supports",
+        "supports"
+      ]
+    }
+  }
+}

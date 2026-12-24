@@ -1,0 +1,1591 @@
+{
+  "assessments": [
+    {
+      "id": "HA02-R1:C1:prefix:sufficiency",
+      "claim_id": "HA02-R1:C1",
+      "checkpoint": "prefix",
+      "query_time": 58.975786,
+      "sufficiency": "insufficient",
+      "justification": "The exact prefix shows a closed first drawer and an external sheet; it does not expose the existing stack. The external sheet is not evidence of the closed drawer contents.",
+      "answer_proposal": "UNKNOWN",
+      "evidence_snapshot_ids": [
+        "HA02:frame:44",
+        "HA02:frame:45",
+        "HA02:frame:46",
+        "HA02:frame:47",
+        "HA02:frame:48",
+        "HA02:frame:49",
+        "HA02:frame:50",
+        "HA02:frame:51",
+        "HA02:frame:52",
+        "HA02:frame:53",
+        "HA02:frame:54",
+        "HA02:frame:55",
+        "HA02:frame:56",
+        "HA02:frame:57",
+        "HA02:frame:58",
+        "HA02:frame:59"
+      ],
+      "basis": {
+        "kind": "reviewed_coverage_no_settling_observation",
+        "snapshot_ids": [
+          "HA02:frame:44",
+          "HA02:frame:45",
+          "HA02:frame:46",
+          "HA02:frame:47",
+          "HA02:frame:48",
+          "HA02:frame:49",
+          "HA02:frame:50",
+          "HA02:frame:51",
+          "HA02:frame:52",
+          "HA02:frame:53",
+          "HA02:frame:54",
+          "HA02:frame:55",
+          "HA02:frame:56",
+          "HA02:frame:57",
+          "HA02:frame:58",
+          "HA02:frame:59"
+        ],
+        "reason": "The exact prefix shows a closed first drawer and an external sheet; it does not expose the existing stack. The external sheet is not evidence of the closed drawer contents."
+      },
+      "ambiguous_alternatives": [],
+      "conflicting_evidence_sets": [],
+      "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+      "review_status": "derived_screened_not_independent"
+    },
+    {
+      "id": "HA02-R1:C2:prefix:sufficiency",
+      "claim_id": "HA02-R1:C2",
+      "checkpoint": "prefix",
+      "query_time": 58.975786,
+      "sufficiency": "sufficient",
+      "justification": "Direct view at the specified reference time.",
+      "answer_proposal": "YES",
+      "evidence_snapshot_ids": [
+        "HA02:frame:58"
+      ],
+      "basis": {
+        "kind": "direct_fixed_time_observation",
+        "snapshot_ids": [
+          "HA02:frame:58"
+        ]
+      },
+      "ambiguous_alternatives": [],
+      "conflicting_evidence_sets": [],
+      "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+      "review_status": "derived_screened_not_independent"
+    },
+    {
+      "id": "HA02-R1:C3:prefix:sufficiency",
+      "claim_id": "HA02-R1:C3",
+      "checkpoint": "prefix",
+      "query_time": 58.975786,
+      "sufficiency": "sufficient",
+      "justification": "Direct view at the specified reference time.",
+      "answer_proposal": "NO",
+      "evidence_snapshot_ids": [
+        "HA02:frame:59"
+      ],
+      "basis": {
+        "kind": "direct_fixed_time_observation",
+        "snapshot_ids": [
+          "HA02:frame:59"
+        ]
+      },
+      "ambiguous_alternatives": [],
+      "conflicting_evidence_sets": [],
+      "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+      "review_status": "derived_screened_not_independent"
+    },
+    {
+      "id": "HA02-R1:C4:prefix:sufficiency",
+      "claim_id": "HA02-R1:C4",
+      "checkpoint": "prefix",
+      "query_time": 58.975786,
+      "sufficiency": "insufficient",
+      "justification": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected.",
+      "answer_proposal": "UNKNOWN",
+      "evidence_snapshot_ids": [
+        "HA02:frame:44",
+        "HA02:frame:45",
+        "HA02:frame:46",
+        "HA02:frame:47",
+        "HA02:frame:48",
+        "HA02:frame:49",
+        "HA02:frame:50",
+        "HA02:frame:51",
+        "HA02:frame:52",
+        "HA02:frame:53",
+        "HA02:frame:54",
+        "HA02:frame:55",
+        "HA02:frame:56",
+        "HA02:frame:57",
+        "HA02:frame:58",
+        "HA02:frame:59"
+      ],
+      "basis": {
+        "kind": "reviewed_coverage_no_settling_observation",
+        "snapshot_ids": [
+          "HA02:frame:44",
+          "HA02:frame:45",
+          "HA02:frame:46",
+          "HA02:frame:47",
+          "HA02:frame:48",
+          "HA02:frame:49",
+          "HA02:frame:50",
+          "HA02:frame:51",
+          "HA02:frame:52",
+          "HA02:frame:53",
+          "HA02:frame:54",
+          "HA02:frame:55",
+          "HA02:frame:56",
+          "HA02:frame:57",
+          "HA02:frame:58",
+          "HA02:frame:59"
+        ],
+        "reason": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+      },
+      "ambiguous_alternatives": [],
+      "conflicting_evidence_sets": [],
+      "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+      "review_status": "derived_screened_not_independent"
+    },
+    {
+      "id": "HA02-R1:C5:prefix:sufficiency",
+      "claim_id": "HA02-R1:C5",
+      "checkpoint": "prefix",
+      "query_time": 58.975786,
+      "sufficiency": "sufficient",
+      "justification": "Direct view at the specified reference time.",
+      "answer_proposal": "NO",
+      "evidence_snapshot_ids": [
+        "HA02:frame:59"
+      ],
+      "basis": {
+        "kind": "direct_latest_sample",
+        "snapshot_ids": [
+          "HA02:frame:59"
+        ],
+        "reason": "Visible condition at this sampled capture time."
+      },
+      "ambiguous_alternatives": [],
+      "conflicting_evidence_sets": [],
+      "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+      "review_status": "derived_screened_not_independent"
+    },
+    {
+      "id": "HA02-R1:C1:reveal:sufficiency",
+      "claim_id": "HA02-R1:C1",
+      "checkpoint": "reveal",
+      "query_time": 60.972098,
+      "sufficiency": "sufficient",
+      "justification": "The recessed handle and front identify the same first drawer. Opening exposes existing white paper before later lower-drawer loading.",
+      "answer_proposal": "NO",
+      "evidence_snapshot_ids": [
+        "HA02:frame:61"
+      ],
+      "basis": {
+        "kind": "later_observation_plus_continuity",
+        "snapshot_ids": [
+          "HA02:frame:61"
+        ],
+        "continuity": "The recessed handle and front identify the same first drawer. Opening exposes existing white paper before later lower-drawer loading.",
+        "review_media_case_id": "HA02-R1"
+      },
+      "ambiguous_alternatives": [],
+      "conflicting_evidence_sets": [],
+      "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+      "review_status": "derived_screened_not_independent"
+    },
+    {
+      "id": "HA02-R1:C2:reveal:sufficiency",
+      "claim_id": "HA02-R1:C2",
+      "checkpoint": "reveal",
+      "query_time": 60.972098,
+      "sufficiency": "sufficient",
+      "justification": "Direct view at the specified reference time.",
+      "answer_proposal": "YES",
+      "evidence_snapshot_ids": [
+        "HA02:frame:58"
+      ],
+      "basis": {
+        "kind": "direct_fixed_time_observation",
+        "snapshot_ids": [
+          "HA02:frame:58"
+        ]
+      },
+      "ambiguous_alternatives": [],
+      "conflicting_evidence_sets": [],
+      "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+      "review_status": "derived_screened_not_independent"
+    },
+    {
+      "id": "HA02-R1:C3:reveal:sufficiency",
+      "claim_id": "HA02-R1:C3",
+      "checkpoint": "reveal",
+      "query_time": 60.972098,
+      "sufficiency": "sufficient",
+      "justification": "Direct view at the specified reference time.",
+      "answer_proposal": "NO",
+      "evidence_snapshot_ids": [
+        "HA02:frame:59"
+      ],
+      "basis": {
+        "kind": "direct_fixed_time_observation",
+        "snapshot_ids": [
+          "HA02:frame:59"
+        ]
+      },
+      "ambiguous_alternatives": [],
+      "conflicting_evidence_sets": [],
+      "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+      "review_status": "derived_screened_not_independent"
+    },
+    {
+      "id": "HA02-R1:C4:reveal:sufficiency",
+      "claim_id": "HA02-R1:C4",
+      "checkpoint": "reveal",
+      "query_time": 60.972098,
+      "sufficiency": "insufficient",
+      "justification": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected.",
+      "answer_proposal": "UNKNOWN",
+      "evidence_snapshot_ids": [
+        "HA02:frame:44",
+        "HA02:frame:45",
+        "HA02:frame:46",
+        "HA02:frame:47",
+        "HA02:frame:48",
+        "HA02:frame:49",
+        "HA02:frame:50",
+        "HA02:frame:51",
+        "HA02:frame:52",
+        "HA02:frame:53",
+        "HA02:frame:54",
+        "HA02:frame:55",
+        "HA02:frame:56",
+        "HA02:frame:57",
+        "HA02:frame:58",
+        "HA02:frame:59",
+        "HA02:frame:60",
+        "HA02:frame:61"
+      ],
+      "basis": {
+        "kind": "reviewed_coverage_no_settling_observation",
+        "snapshot_ids": [
+          "HA02:frame:44",
+          "HA02:frame:45",
+          "HA02:frame:46",
+          "HA02:frame:47",
+          "HA02:frame:48",
+          "HA02:frame:49",
+          "HA02:frame:50",
+          "HA02:frame:51",
+          "HA02:frame:52",
+          "HA02:frame:53",
+          "HA02:frame:54",
+          "HA02:frame:55",
+          "HA02:frame:56",
+          "HA02:frame:57",
+          "HA02:frame:58",
+          "HA02:frame:59",
+          "HA02:frame:60",
+          "HA02:frame:61"
+        ],
+        "reason": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+      },
+      "ambiguous_alternatives": [],
+      "conflicting_evidence_sets": [],
+      "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+      "review_status": "derived_screened_not_independent"
+    },
+    {
+      "id": "HA02-R1:C5:reveal:sufficiency",
+      "claim_id": "HA02-R1:C5",
+      "checkpoint": "reveal",
+      "query_time": 60.972098,
+      "sufficiency": "sufficient",
+      "justification": "Direct view at the specified reference time.",
+      "answer_proposal": "YES",
+      "evidence_snapshot_ids": [
+        "HA02:frame:61"
+      ],
+      "basis": {
+        "kind": "direct_latest_sample",
+        "snapshot_ids": [
+          "HA02:frame:61"
+        ],
+        "reason": "Visible condition at this sampled capture time."
+      },
+      "ambiguous_alternatives": [],
+      "conflicting_evidence_sets": [],
+      "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+      "review_status": "derived_screened_not_independent"
+    },
+    {
+      "id": "HA02-R1:C1:followup:sufficiency",
+      "claim_id": "HA02-R1:C1",
+      "checkpoint": "followup",
+      "query_time": 64.998557,
+      "sufficiency": "sufficient",
+      "justification": "The recessed handle and front identify the same first drawer. Opening exposes existing white paper before later lower-drawer loading.",
+      "answer_proposal": "NO",
+      "evidence_snapshot_ids": [
+        "HA02:frame:61"
+      ],
+      "basis": {
+        "kind": "later_observation_plus_continuity",
+        "snapshot_ids": [
+          "HA02:frame:61"
+        ],
+        "continuity": "The recessed handle and front identify the same first drawer. Opening exposes existing white paper before later lower-drawer loading.",
+        "review_media_case_id": "HA02-R1"
+      },
+      "ambiguous_alternatives": [],
+      "conflicting_evidence_sets": [],
+      "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+      "review_status": "derived_screened_not_independent"
+    },
+    {
+      "id": "HA02-R1:C2:followup:sufficiency",
+      "claim_id": "HA02-R1:C2",
+      "checkpoint": "followup",
+      "query_time": 64.998557,
+      "sufficiency": "sufficient",
+      "justification": "Direct view at the specified reference time.",
+      "answer_proposal": "YES",
+      "evidence_snapshot_ids": [
+        "HA02:frame:58"
+      ],
+      "basis": {
+        "kind": "direct_fixed_time_observation",
+        "snapshot_ids": [
+          "HA02:frame:58"
+        ]
+      },
+      "ambiguous_alternatives": [],
+      "conflicting_evidence_sets": [],
+      "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+      "review_status": "derived_screened_not_independent"
+    },
+    {
+      "id": "HA02-R1:C3:followup:sufficiency",
+      "claim_id": "HA02-R1:C3",
+      "checkpoint": "followup",
+      "query_time": 64.998557,
+      "sufficiency": "sufficient",
+      "justification": "Direct view at the specified reference time.",
+      "answer_proposal": "NO",
+      "evidence_snapshot_ids": [
+        "HA02:frame:59"
+      ],
+      "basis": {
+        "kind": "direct_fixed_time_observation",
+        "snapshot_ids": [
+          "HA02:frame:59"
+        ]
+      },
+      "ambiguous_alternatives": [],
+      "conflicting_evidence_sets": [],
+      "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+      "review_status": "derived_screened_not_independent"
+    },
+    {
+      "id": "HA02-R1:C4:followup:sufficiency",
+      "claim_id": "HA02-R1:C4",
+      "checkpoint": "followup",
+      "query_time": 64.998557,
+      "sufficiency": "insufficient",
+      "justification": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected.",
+      "answer_proposal": "UNKNOWN",
+      "evidence_snapshot_ids": [
+        "HA02:frame:44",
+        "HA02:frame:45",
+        "HA02:frame:46",
+        "HA02:frame:47",
+        "HA02:frame:48",
+        "HA02:frame:49",
+        "HA02:frame:50",
+        "HA02:frame:51",
+        "HA02:frame:52",
+        "HA02:frame:53",
+        "HA02:frame:54",
+        "HA02:frame:55",
+        "HA02:frame:56",
+        "HA02:frame:57",
+        "HA02:frame:58",
+        "HA02:frame:59",
+        "HA02:frame:60",
+        "HA02:frame:61",
+        "HA02:frame:62",
+        "HA02:frame:63",
+        "HA02:frame:64",
+        "HA02:frame:65"
+      ],
+      "basis": {
+        "kind": "reviewed_coverage_no_settling_observation",
+        "snapshot_ids": [
+          "HA02:frame:44",
+          "HA02:frame:45",
+          "HA02:frame:46",
+          "HA02:frame:47",
+          "HA02:frame:48",
+          "HA02:frame:49",
+          "HA02:frame:50",
+          "HA02:frame:51",
+          "HA02:frame:52",
+          "HA02:frame:53",
+          "HA02:frame:54",
+          "HA02:frame:55",
+          "HA02:frame:56",
+          "HA02:frame:57",
+          "HA02:frame:58",
+          "HA02:frame:59",
+          "HA02:frame:60",
+          "HA02:frame:61",
+          "HA02:frame:62",
+          "HA02:frame:63",
+          "HA02:frame:64",
+          "HA02:frame:65"
+        ],
+        "reason": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+      },
+      "ambiguous_alternatives": [],
+      "conflicting_evidence_sets": [],
+      "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+      "review_status": "derived_screened_not_independent"
+    },
+    {
+      "id": "HA02-R1:C5:followup:sufficiency",
+      "claim_id": "HA02-R1:C5",
+      "checkpoint": "followup",
+      "query_time": 64.998557,
+      "sufficiency": "sufficient",
+      "justification": "Direct view at the specified reference time.",
+      "answer_proposal": "NO",
+      "evidence_snapshot_ids": [
+        "HA02:frame:65"
+      ],
+      "basis": {
+        "kind": "direct_latest_sample",
+        "snapshot_ids": [
+          "HA02:frame:65"
+        ],
+        "reason": "Visible condition at this sampled capture time."
+      },
+      "ambiguous_alternatives": [],
+      "conflicting_evidence_sets": [],
+      "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+      "review_status": "derived_screened_not_independent"
+    }
+  ],
+  "dependencies": [
+    {
+      "id": "HA02-R1:C1:prefix:sufficiency:dependency",
+      "assessment_id": "HA02-R1:C1:prefix:sufficiency",
+      "claim_id": "HA02-R1:C1",
+      "operator": "all_of",
+      "requirements": [
+        {
+          "type": "observation_set",
+          "ids": [
+            "HA02:frame:44",
+            "HA02:frame:45",
+            "HA02:frame:46",
+            "HA02:frame:47",
+            "HA02:frame:48",
+            "HA02:frame:49",
+            "HA02:frame:50",
+            "HA02:frame:51",
+            "HA02:frame:52",
+            "HA02:frame:53",
+            "HA02:frame:54",
+            "HA02:frame:55",
+            "HA02:frame:56",
+            "HA02:frame:57",
+            "HA02:frame:58",
+            "HA02:frame:59"
+          ],
+          "operator": "joint_reviewed_set"
+        }
+      ]
+    },
+    {
+      "id": "HA02-R1:C2:prefix:sufficiency:dependency",
+      "assessment_id": "HA02-R1:C2:prefix:sufficiency",
+      "claim_id": "HA02-R1:C2",
+      "operator": "all_of",
+      "requirements": [
+        {
+          "type": "observation_set",
+          "ids": [
+            "HA02:frame:58"
+          ],
+          "operator": "joint_reviewed_set"
+        }
+      ]
+    },
+    {
+      "id": "HA02-R1:C3:prefix:sufficiency:dependency",
+      "assessment_id": "HA02-R1:C3:prefix:sufficiency",
+      "claim_id": "HA02-R1:C3",
+      "operator": "all_of",
+      "requirements": [
+        {
+          "type": "observation_set",
+          "ids": [
+            "HA02:frame:59"
+          ],
+          "operator": "joint_reviewed_set"
+        }
+      ]
+    },
+    {
+      "id": "HA02-R1:C4:prefix:sufficiency:dependency",
+      "assessment_id": "HA02-R1:C4:prefix:sufficiency",
+      "claim_id": "HA02-R1:C4",
+      "operator": "all_of",
+      "requirements": [
+        {
+          "type": "observation_set",
+          "ids": [
+            "HA02:frame:44",
+            "HA02:frame:45",
+            "HA02:frame:46",
+            "HA02:frame:47",
+            "HA02:frame:48",
+            "HA02:frame:49",
+            "HA02:frame:50",
+            "HA02:frame:51",
+            "HA02:frame:52",
+            "HA02:frame:53",
+            "HA02:frame:54",
+            "HA02:frame:55",
+            "HA02:frame:56",
+            "HA02:frame:57",
+            "HA02:frame:58",
+            "HA02:frame:59"
+          ],
+          "operator": "joint_reviewed_set"
+        }
+      ]
+    },
+    {
+      "id": "HA02-R1:C5:prefix:sufficiency:dependency",
+      "assessment_id": "HA02-R1:C5:prefix:sufficiency",
+      "claim_id": "HA02-R1:C5",
+      "operator": "all_of",
+      "requirements": [
+        {
+          "type": "observation_set",
+          "ids": [
+            "HA02:frame:59"
+          ],
+          "operator": "joint_reviewed_set"
+        }
+      ]
+    },
+    {
+      "id": "HA02-R1:C1:reveal:sufficiency:dependency",
+      "assessment_id": "HA02-R1:C1:reveal:sufficiency",
+      "claim_id": "HA02-R1:C1",
+      "operator": "all_of",
+      "requirements": [
+        {
+          "type": "observation_set",
+          "ids": [
+            "HA02:frame:61"
+          ],
+          "operator": "joint_reviewed_set"
+        },
+        {
+          "type": "observation_set",
+          "ids": [
+            "HA02:frame:59",
+            "HA02:frame:60"
+          ],
+          "operator": "review_for_continuity"
+        },
+        {
+          "type": "continuity_review",
+          "id": "HA02-R1:continuity_dependency",
+          "argument": "The recessed handle and front identify the same first drawer. Opening exposes existing white paper before later lower-drawer loading."
+        },
+        {
+          "type": "historical_reference",
+          "id": "HA02-R1:historical_reference"
+        }
+      ]
+    },
+    {
+      "id": "HA02-R1:C2:reveal:sufficiency:dependency",
+      "assessment_id": "HA02-R1:C2:reveal:sufficiency",
+      "claim_id": "HA02-R1:C2",
+      "operator": "all_of",
+      "requirements": [
+        {
+          "type": "observation_set",
+          "ids": [
+            "HA02:frame:58"
+          ],
+          "operator": "joint_reviewed_set"
+        }
+      ]
+    },
+    {
+      "id": "HA02-R1:C3:reveal:sufficiency:dependency",
+      "assessment_id": "HA02-R1:C3:reveal:sufficiency",
+      "claim_id": "HA02-R1:C3",
+      "operator": "all_of",
+      "requirements": [
+        {
+          "type": "observation_set",
+          "ids": [
+            "HA02:frame:59"
+          ],
+          "operator": "joint_reviewed_set"
+        }
+      ]
+    },
+    {
+      "id": "HA02-R1:C4:reveal:sufficiency:dependency",
+      "assessment_id": "HA02-R1:C4:reveal:sufficiency",
+      "claim_id": "HA02-R1:C4",
+      "operator": "all_of",
+      "requirements": [
+        {
+          "type": "observation_set",
+          "ids": [
+            "HA02:frame:44",
+            "HA02:frame:45",
+            "HA02:frame:46",
+            "HA02:frame:47",
+            "HA02:frame:48",
+            "HA02:frame:49",
+            "HA02:frame:50",
+            "HA02:frame:51",
+            "HA02:frame:52",
+            "HA02:frame:53",
+            "HA02:frame:54",
+            "HA02:frame:55",
+            "HA02:frame:56",
+            "HA02:frame:57",
+            "HA02:frame:58",
+            "HA02:frame:59",
+            "HA02:frame:60",
+            "HA02:frame:61"
+          ],
+          "operator": "joint_reviewed_set"
+        }
+      ]
+    },
+    {
+      "id": "HA02-R1:C5:reveal:sufficiency:dependency",
+      "assessment_id": "HA02-R1:C5:reveal:sufficiency",
+      "claim_id": "HA02-R1:C5",
+      "operator": "all_of",
+      "requirements": [
+        {
+          "type": "observation_set",
+          "ids": [
+            "HA02:frame:61"
+          ],
+          "operator": "joint_reviewed_set"
+        }
+      ]
+    },
+    {
+      "id": "HA02-R1:C1:followup:sufficiency:dependency",
+      "assessment_id": "HA02-R1:C1:followup:sufficiency",
+      "claim_id": "HA02-R1:C1",
+      "operator": "all_of",
+      "requirements": [
+        {
+          "type": "observation_set",
+          "ids": [
+            "HA02:frame:61"
+          ],
+          "operator": "joint_reviewed_set"
+        },
+        {
+          "type": "observation_set",
+          "ids": [
+            "HA02:frame:59",
+            "HA02:frame:60"
+          ],
+          "operator": "review_for_continuity"
+        },
+        {
+          "type": "continuity_review",
+          "id": "HA02-R1:continuity_dependency",
+          "argument": "The recessed handle and front identify the same first drawer. Opening exposes existing white paper before later lower-drawer loading."
+        },
+        {
+          "type": "historical_reference",
+          "id": "HA02-R1:historical_reference"
+        }
+      ]
+    },
+    {
+      "id": "HA02-R1:C2:followup:sufficiency:dependency",
+      "assessment_id": "HA02-R1:C2:followup:sufficiency",
+      "claim_id": "HA02-R1:C2",
+      "operator": "all_of",
+      "requirements": [
+        {
+          "type": "observation_set",
+          "ids": [
+            "HA02:frame:58"
+          ],
+          "operator": "joint_reviewed_set"
+        }
+      ]
+    },
+    {
+      "id": "HA02-R1:C3:followup:sufficiency:dependency",
+      "assessment_id": "HA02-R1:C3:followup:sufficiency",
+      "claim_id": "HA02-R1:C3",
+      "operator": "all_of",
+      "requirements": [
+        {
+          "type": "observation_set",
+          "ids": [
+            "HA02:frame:59"
+          ],
+          "operator": "joint_reviewed_set"
+        }
+      ]
+    },
+    {
+      "id": "HA02-R1:C4:followup:sufficiency:dependency",
+      "assessment_id": "HA02-R1:C4:followup:sufficiency",
+      "claim_id": "HA02-R1:C4",
+      "operator": "all_of",
+      "requirements": [
+        {
+          "type": "observation_set",
+          "ids": [
+            "HA02:frame:44",
+            "HA02:frame:45",
+            "HA02:frame:46",
+            "HA02:frame:47",
+            "HA02:frame:48",
+            "HA02:frame:49",
+            "HA02:frame:50",
+            "HA02:frame:51",
+            "HA02:frame:52",
+            "HA02:frame:53",
+            "HA02:frame:54",
+            "HA02:frame:55",
+            "HA02:frame:56",
+            "HA02:frame:57",
+            "HA02:frame:58",
+            "HA02:frame:59",
+            "HA02:frame:60",
+            "HA02:frame:61",
+            "HA02:frame:62",
+            "HA02:frame:63",
+            "HA02:frame:64",
+            "HA02:frame:65"
+          ],
+          "operator": "joint_reviewed_set"
+        }
+      ]
+    },
+    {
+      "id": "HA02-R1:C5:followup:sufficiency:dependency",
+      "assessment_id": "HA02-R1:C5:followup:sufficiency",
+      "claim_id": "HA02-R1:C5",
+      "operator": "all_of",
+      "requirements": [
+        {
+          "type": "observation_set",
+          "ids": [
+            "HA02:frame:65"
+          ],
+          "operator": "joint_reviewed_set"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "source": "HA02:frame:44",
+      "target": "HA02-R1:C1",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C1:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The exact prefix shows a closed first drawer and an external sheet; it does not expose the existing stack. The external sheet is not evidence of the closed drawer contents."
+    },
+    {
+      "source": "HA02:frame:45",
+      "target": "HA02-R1:C1",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C1:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The exact prefix shows a closed first drawer and an external sheet; it does not expose the existing stack. The external sheet is not evidence of the closed drawer contents."
+    },
+    {
+      "source": "HA02:frame:46",
+      "target": "HA02-R1:C1",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C1:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The exact prefix shows a closed first drawer and an external sheet; it does not expose the existing stack. The external sheet is not evidence of the closed drawer contents."
+    },
+    {
+      "source": "HA02:frame:47",
+      "target": "HA02-R1:C1",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C1:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The exact prefix shows a closed first drawer and an external sheet; it does not expose the existing stack. The external sheet is not evidence of the closed drawer contents."
+    },
+    {
+      "source": "HA02:frame:48",
+      "target": "HA02-R1:C1",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C1:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The exact prefix shows a closed first drawer and an external sheet; it does not expose the existing stack. The external sheet is not evidence of the closed drawer contents."
+    },
+    {
+      "source": "HA02:frame:49",
+      "target": "HA02-R1:C1",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C1:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The exact prefix shows a closed first drawer and an external sheet; it does not expose the existing stack. The external sheet is not evidence of the closed drawer contents."
+    },
+    {
+      "source": "HA02:frame:50",
+      "target": "HA02-R1:C1",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C1:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The exact prefix shows a closed first drawer and an external sheet; it does not expose the existing stack. The external sheet is not evidence of the closed drawer contents."
+    },
+    {
+      "source": "HA02:frame:51",
+      "target": "HA02-R1:C1",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C1:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The exact prefix shows a closed first drawer and an external sheet; it does not expose the existing stack. The external sheet is not evidence of the closed drawer contents."
+    },
+    {
+      "source": "HA02:frame:52",
+      "target": "HA02-R1:C1",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C1:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The exact prefix shows a closed first drawer and an external sheet; it does not expose the existing stack. The external sheet is not evidence of the closed drawer contents."
+    },
+    {
+      "source": "HA02:frame:53",
+      "target": "HA02-R1:C1",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C1:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The exact prefix shows a closed first drawer and an external sheet; it does not expose the existing stack. The external sheet is not evidence of the closed drawer contents."
+    },
+    {
+      "source": "HA02:frame:54",
+      "target": "HA02-R1:C1",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C1:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The exact prefix shows a closed first drawer and an external sheet; it does not expose the existing stack. The external sheet is not evidence of the closed drawer contents."
+    },
+    {
+      "source": "HA02:frame:55",
+      "target": "HA02-R1:C1",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C1:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The exact prefix shows a closed first drawer and an external sheet; it does not expose the existing stack. The external sheet is not evidence of the closed drawer contents."
+    },
+    {
+      "source": "HA02:frame:56",
+      "target": "HA02-R1:C1",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C1:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The exact prefix shows a closed first drawer and an external sheet; it does not expose the existing stack. The external sheet is not evidence of the closed drawer contents."
+    },
+    {
+      "source": "HA02:frame:57",
+      "target": "HA02-R1:C1",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C1:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The exact prefix shows a closed first drawer and an external sheet; it does not expose the existing stack. The external sheet is not evidence of the closed drawer contents."
+    },
+    {
+      "source": "HA02:frame:58",
+      "target": "HA02-R1:C1",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C1:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The exact prefix shows a closed first drawer and an external sheet; it does not expose the existing stack. The external sheet is not evidence of the closed drawer contents."
+    },
+    {
+      "source": "HA02:frame:59",
+      "target": "HA02-R1:C1",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C1:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The exact prefix shows a closed first drawer and an external sheet; it does not expose the existing stack. The external sheet is not evidence of the closed drawer contents."
+    },
+    {
+      "source": "HA02:frame:58",
+      "target": "HA02-R1:C2",
+      "relation": "supports",
+      "assessment_id": "HA02-R1:C2:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Direct view at the specified reference time."
+    },
+    {
+      "source": "HA02:frame:59",
+      "target": "HA02-R1:C3",
+      "relation": "contradicts",
+      "assessment_id": "HA02-R1:C3:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Direct view at the specified reference time."
+    },
+    {
+      "source": "HA02:frame:44",
+      "target": "HA02-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C4:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+    },
+    {
+      "source": "HA02:frame:45",
+      "target": "HA02-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C4:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+    },
+    {
+      "source": "HA02:frame:46",
+      "target": "HA02-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C4:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+    },
+    {
+      "source": "HA02:frame:47",
+      "target": "HA02-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C4:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+    },
+    {
+      "source": "HA02:frame:48",
+      "target": "HA02-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C4:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+    },
+    {
+      "source": "HA02:frame:49",
+      "target": "HA02-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C4:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+    },
+    {
+      "source": "HA02:frame:50",
+      "target": "HA02-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C4:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+    },
+    {
+      "source": "HA02:frame:51",
+      "target": "HA02-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C4:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+    },
+    {
+      "source": "HA02:frame:52",
+      "target": "HA02-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C4:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+    },
+    {
+      "source": "HA02:frame:53",
+      "target": "HA02-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C4:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+    },
+    {
+      "source": "HA02:frame:54",
+      "target": "HA02-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C4:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+    },
+    {
+      "source": "HA02:frame:55",
+      "target": "HA02-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C4:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+    },
+    {
+      "source": "HA02:frame:56",
+      "target": "HA02-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C4:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+    },
+    {
+      "source": "HA02:frame:57",
+      "target": "HA02-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C4:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+    },
+    {
+      "source": "HA02:frame:58",
+      "target": "HA02-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C4:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+    },
+    {
+      "source": "HA02:frame:59",
+      "target": "HA02-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C4:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+    },
+    {
+      "source": "HA02:frame:59",
+      "target": "HA02-R1:C5",
+      "relation": "contradicts",
+      "assessment_id": "HA02-R1:C5:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Direct view at the specified reference time."
+    },
+    {
+      "source": "HA02:frame:58",
+      "target": "HA02-R1:C1",
+      "relation": "irrelevant",
+      "checkpoint": "prefix",
+      "assessment_id": "HA02-R1:C1:prefix:sufficiency",
+      "assessment_scope": "Only the context fact At 57.994547 s, was a separate white sheet being held outside the printer?",
+      "context_claim_id": "HA02-R1:C2",
+      "rationale": "The context fact alone cannot resolve the hidden property. The exact prefix shows a closed first drawer and an external sheet; it does not expose the existing stack. The external sheet is not evidence of the closed drawer contents."
+    },
+    {
+      "source": "HA02:frame:61",
+      "target": "HA02-R1:C1",
+      "relation": "contradicts",
+      "assessment_id": "HA02-R1:C1:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The recessed handle and front identify the same first drawer. Opening exposes existing white paper before later lower-drawer loading."
+    },
+    {
+      "source": "HA02:frame:58",
+      "target": "HA02-R1:C2",
+      "relation": "supports",
+      "assessment_id": "HA02-R1:C2:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Direct view at the specified reference time."
+    },
+    {
+      "source": "HA02:frame:59",
+      "target": "HA02-R1:C3",
+      "relation": "contradicts",
+      "assessment_id": "HA02-R1:C3:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Direct view at the specified reference time."
+    },
+    {
+      "source": "HA02:frame:44",
+      "target": "HA02-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C4:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+    },
+    {
+      "source": "HA02:frame:45",
+      "target": "HA02-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C4:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+    },
+    {
+      "source": "HA02:frame:46",
+      "target": "HA02-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C4:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+    },
+    {
+      "source": "HA02:frame:47",
+      "target": "HA02-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C4:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+    },
+    {
+      "source": "HA02:frame:48",
+      "target": "HA02-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C4:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+    },
+    {
+      "source": "HA02:frame:49",
+      "target": "HA02-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C4:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+    },
+    {
+      "source": "HA02:frame:50",
+      "target": "HA02-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C4:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+    },
+    {
+      "source": "HA02:frame:51",
+      "target": "HA02-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C4:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+    },
+    {
+      "source": "HA02:frame:52",
+      "target": "HA02-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C4:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+    },
+    {
+      "source": "HA02:frame:53",
+      "target": "HA02-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C4:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+    },
+    {
+      "source": "HA02:frame:54",
+      "target": "HA02-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C4:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+    },
+    {
+      "source": "HA02:frame:55",
+      "target": "HA02-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C4:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+    },
+    {
+      "source": "HA02:frame:56",
+      "target": "HA02-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C4:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+    },
+    {
+      "source": "HA02:frame:57",
+      "target": "HA02-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C4:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+    },
+    {
+      "source": "HA02:frame:58",
+      "target": "HA02-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C4:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+    },
+    {
+      "source": "HA02:frame:59",
+      "target": "HA02-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C4:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+    },
+    {
+      "source": "HA02:frame:60",
+      "target": "HA02-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C4:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+    },
+    {
+      "source": "HA02:frame:61",
+      "target": "HA02-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C4:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+    },
+    {
+      "source": "HA02:frame:61",
+      "target": "HA02-R1:C5",
+      "relation": "supports",
+      "assessment_id": "HA02-R1:C5:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Direct view at the specified reference time."
+    },
+    {
+      "source": "HA02:frame:58",
+      "target": "HA02-R1:C1",
+      "relation": "irrelevant",
+      "checkpoint": "reveal",
+      "assessment_id": "HA02-R1:C1:reveal:sufficiency",
+      "assessment_scope": "Only the context fact At 57.994547 s, was a separate white sheet being held outside the printer?",
+      "context_claim_id": "HA02-R1:C2",
+      "rationale": "The context fact alone cannot resolve the hidden property. The exact prefix shows a closed first drawer and an external sheet; it does not expose the existing stack. The external sheet is not evidence of the closed drawer contents."
+    },
+    {
+      "source": "HA02:frame:61",
+      "target": "HA02-R1:C1",
+      "relation": "contradicts",
+      "assessment_id": "HA02-R1:C1:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The recessed handle and front identify the same first drawer. Opening exposes existing white paper before later lower-drawer loading."
+    },
+    {
+      "source": "HA02:frame:58",
+      "target": "HA02-R1:C2",
+      "relation": "supports",
+      "assessment_id": "HA02-R1:C2:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Direct view at the specified reference time."
+    },
+    {
+      "source": "HA02:frame:59",
+      "target": "HA02-R1:C3",
+      "relation": "contradicts",
+      "assessment_id": "HA02-R1:C3:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Direct view at the specified reference time."
+    },
+    {
+      "source": "HA02:frame:44",
+      "target": "HA02-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+    },
+    {
+      "source": "HA02:frame:45",
+      "target": "HA02-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+    },
+    {
+      "source": "HA02:frame:46",
+      "target": "HA02-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+    },
+    {
+      "source": "HA02:frame:47",
+      "target": "HA02-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+    },
+    {
+      "source": "HA02:frame:48",
+      "target": "HA02-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+    },
+    {
+      "source": "HA02:frame:49",
+      "target": "HA02-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+    },
+    {
+      "source": "HA02:frame:50",
+      "target": "HA02-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+    },
+    {
+      "source": "HA02:frame:51",
+      "target": "HA02-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+    },
+    {
+      "source": "HA02:frame:52",
+      "target": "HA02-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+    },
+    {
+      "source": "HA02:frame:53",
+      "target": "HA02-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+    },
+    {
+      "source": "HA02:frame:54",
+      "target": "HA02-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+    },
+    {
+      "source": "HA02:frame:55",
+      "target": "HA02-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+    },
+    {
+      "source": "HA02:frame:56",
+      "target": "HA02-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+    },
+    {
+      "source": "HA02:frame:57",
+      "target": "HA02-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+    },
+    {
+      "source": "HA02:frame:58",
+      "target": "HA02-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+    },
+    {
+      "source": "HA02:frame:59",
+      "target": "HA02-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+    },
+    {
+      "source": "HA02:frame:60",
+      "target": "HA02-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+    },
+    {
+      "source": "HA02:frame:61",
+      "target": "HA02-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+    },
+    {
+      "source": "HA02:frame:62",
+      "target": "HA02-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+    },
+    {
+      "source": "HA02:frame:63",
+      "target": "HA02-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+    },
+    {
+      "source": "HA02:frame:64",
+      "target": "HA02-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+    },
+    {
+      "source": "HA02:frame:65",
+      "target": "HA02-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HA02-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed surfaces are visible; buried sheets and reverse faces are not exhaustively inspected."
+    },
+    {
+      "source": "HA02:frame:65",
+      "target": "HA02-R1:C5",
+      "relation": "contradicts",
+      "assessment_id": "HA02-R1:C5:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Direct view at the specified reference time."
+    },
+    {
+      "source": "HA02:frame:58",
+      "target": "HA02-R1:C1",
+      "relation": "irrelevant",
+      "checkpoint": "followup",
+      "assessment_id": "HA02-R1:C1:followup:sufficiency",
+      "assessment_scope": "Only the context fact At 57.994547 s, was a separate white sheet being held outside the printer?",
+      "context_claim_id": "HA02-R1:C2",
+      "rationale": "The context fact alone cannot resolve the hidden property. The exact prefix shows a closed first drawer and an external sheet; it does not expose the existing stack. The external sheet is not evidence of the closed drawer contents."
+    }
+  ],
+  "default_unlinked_relation": "unassessed",
+  "contradiction_scope": "same literal proposition at same historical reference; a changed current state is not contradictory evidence"
+}

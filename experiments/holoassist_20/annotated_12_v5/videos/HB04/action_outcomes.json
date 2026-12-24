@@ -1,0 +1,276 @@
+{
+  "outcomes": [
+    {
+      "id": "HB04:event:camera_turn:outcome",
+      "event_id": "HB04:event:camera_turn",
+      "outcome": "succeeded",
+      "observable_goal": "present side of camera",
+      "evidence_snapshot_ids": [
+        "HB04:frame:21"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "Adjacent endpoint only. No attribution to a unique action.",
+      "review_status": "sampled_visual_review",
+      "reversed": null
+    },
+    {
+      "id": "HB04:event:side_open:outcome",
+      "event_id": "HB04:event:side_open",
+      "outcome": "succeeded",
+      "observable_goal": "expose battery",
+      "evidence_snapshot_ids": [
+        "HB04:frame:25"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "Adjacent endpoint only. No attribution to a unique action.",
+      "review_status": "sampled_visual_review",
+      "reversed": null
+    },
+    {
+      "id": "HB04:event:battery_extract:outcome",
+      "event_id": "HB04:event:battery_extract",
+      "outcome": "succeeded",
+      "observable_goal": "Show blue-ended battery separate from camera.",
+      "evidence_snapshot_ids": [
+        "HB04:frame:27"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "Only the stated visual-exposure goal is verified, not installation, electrical or mechanical function.",
+      "review_status": "derived_from_existing_screened_reveal",
+      "reversed": null,
+      "case_id": "HB04-R1"
+    },
+    {
+      "id": "HB04:event:battery_return:outcome",
+      "event_id": "HB04:event:battery_return",
+      "outcome": "unobservable",
+      "observable_goal": "seat battery",
+      "evidence_snapshot_ids": [
+        "HB04:frame:28",
+        "HB04:frame:33",
+        "HB04:frame:39"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "Goal cannot be verified from this sample set. No failure inferred.",
+      "review_status": "sampled_visual_review",
+      "reversed": null
+    },
+    {
+      "id": "HB04:event:controls:outcome",
+      "event_id": "HB04:event:controls",
+      "outcome": "unobservable",
+      "observable_goal": "change setting",
+      "evidence_snapshot_ids": [
+        "HB04:frame:38",
+        "HB04:frame:43",
+        "HB04:frame:48"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "Goal cannot be verified from this sample set. No failure inferred.",
+      "review_status": "sampled_visual_review",
+      "reversed": null
+    },
+    {
+      "id": "HB04:event:second_extract:outcome",
+      "event_id": "HB04:event:second_extract",
+      "outcome": "unobservable",
+      "observable_goal": "separate battery",
+      "evidence_snapshot_ids": [
+        "HB04:frame:47",
+        "HB04:frame:50",
+        "HB04:frame:53"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "Goal cannot be verified from this sample set. No failure inferred.",
+      "review_status": "sampled_visual_review",
+      "reversed": null
+    },
+    {
+      "id": "HB04:event:small_insert:outcome",
+      "event_id": "HB04:event:small_insert",
+      "outcome": "unobservable",
+      "observable_goal": "seat small insert",
+      "evidence_snapshot_ids": [
+        "HB04:frame:52",
+        "HB04:frame:55",
+        "HB04:frame:59"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "Goal cannot be verified from this sample set. No failure inferred.",
+      "review_status": "sampled_visual_review",
+      "reversed": null
+    },
+    {
+      "id": "HB04:event:battery_return_again:outcome",
+      "event_id": "HB04:event:battery_return_again",
+      "outcome": "unobservable",
+      "observable_goal": "seat battery fully",
+      "evidence_snapshot_ids": [
+        "HB04:frame:58",
+        "HB04:frame:63",
+        "HB04:frame:69"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "Goal cannot be verified from this sample set. No failure inferred.",
+      "review_status": "sampled_visual_review",
+      "reversed": null
+    },
+    {
+      "id": "HB04:event:display_handling:outcome",
+      "event_id": "HB04:event:display_handling",
+      "outcome": "unobservable",
+      "observable_goal": "change setting",
+      "evidence_snapshot_ids": [
+        "HB04:frame:68",
+        "HB04:frame:72",
+        "HB04:frame:77"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "Goal cannot be verified from this sample set. No failure inferred.",
+      "review_status": "sampled_visual_review",
+      "reversed": null
+    },
+    {
+      "id": "HB04:event:approach:outcome",
+      "event_id": "HB04:event:approach",
+      "outcome": "not_applicable",
+      "observable_goal": null,
+      "evidence_snapshot_ids": [
+        "HB04:frame:4",
+        "HB04:frame:10"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "No physical goal scored for this view or inspection.",
+      "review_status": "sampled_visual_review",
+      "reversed": null
+    },
+    {
+      "id": "HB04:event:unpack:outcome",
+      "event_id": "HB04:event:unpack",
+      "outcome": "succeeded",
+      "observable_goal": "lift camera out",
+      "evidence_snapshot_ids": [
+        "HB04:frame:17"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "Adjacent endpoint only. No attribution to a unique action.",
+      "review_status": "sampled_visual_review",
+      "reversed": null
+    },
+    {
+      "id": "HB04:event:controls_late:outcome",
+      "event_id": "HB04:event:controls_late",
+      "outcome": "unobservable",
+      "observable_goal": "change setting",
+      "evidence_snapshot_ids": [
+        "HB04:frame:76",
+        "HB04:frame:83",
+        "HB04:frame:91"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "Goal cannot be verified from this sample set. No failure inferred.",
+      "review_status": "sampled_visual_review",
+      "reversed": null
+    },
+    {
+      "id": "HB04:event:mount_attach:outcome",
+      "event_id": "HB04:event:mount_attach",
+      "outcome": "unobservable",
+      "observable_goal": "secure mount",
+      "evidence_snapshot_ids": [
+        "HB04:frame:90",
+        "HB04:frame:103",
+        "HB04:frame:117"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "Goal cannot be verified from this sample set. No failure inferred.",
+      "review_status": "sampled_visual_review",
+      "reversed": null
+    },
+    {
+      "id": "HB04:event:mount_remove:outcome",
+      "event_id": "HB04:event:mount_remove",
+      "outcome": "unobservable",
+      "observable_goal": "separate mount",
+      "evidence_snapshot_ids": [
+        "HB04:frame:116",
+        "HB04:frame:120",
+        "HB04:frame:124"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "Goal cannot be verified from this sample set. No failure inferred.",
+      "review_status": "sampled_visual_review",
+      "reversed": null
+    },
+    {
+      "id": "HB04:event:large_case_access:outcome",
+      "event_id": "HB04:event:large_case_access",
+      "outcome": "succeeded",
+      "observable_goal": "retrieve yellow grip",
+      "evidence_snapshot_ids": [
+        "HB04:frame:127"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "Adjacent endpoint only. No attribution to a unique action.",
+      "review_status": "sampled_visual_review",
+      "reversed": null
+    },
+    {
+      "id": "HB04:event:float_mount:outcome",
+      "event_id": "HB04:event:float_mount",
+      "outcome": "unobservable",
+      "observable_goal": "tighten connector",
+      "evidence_snapshot_ids": [
+        "HB04:frame:126",
+        "HB04:frame:134",
+        "HB04:frame:143"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "Goal cannot be verified from this sample set. No failure inferred.",
+      "review_status": "sampled_visual_review",
+      "reversed": null
+    },
+    {
+      "id": "HB04:event:float_retry:outcome",
+      "event_id": "HB04:event:float_retry",
+      "outcome": "succeeded",
+      "observable_goal": "separate grip",
+      "evidence_snapshot_ids": [
+        "HB04:frame:154"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "Adjacent endpoint only. No attribution to a unique action.",
+      "review_status": "sampled_visual_review",
+      "reversed": null
+    },
+    {
+      "id": "HB04:event:repack:outcome",
+      "event_id": "HB04:event:repack",
+      "outcome": "unobservable",
+      "observable_goal": "stow accessories",
+      "evidence_snapshot_ids": [
+        "HB04:frame:153",
+        "HB04:frame:155",
+        "HB04:frame:157"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "Goal cannot be verified from this sample set. No failure inferred.",
+      "review_status": "sampled_visual_review",
+      "reversed": null
+    },
+    {
+      "id": "HB04:event:finish:outcome",
+      "event_id": "HB04:event:finish",
+      "outcome": "not_applicable",
+      "observable_goal": null,
+      "evidence_snapshot_ids": [
+        "HB04:frame:156",
+        "HB04:frame:157"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "No physical goal scored for this view or inspection.",
+      "review_status": "sampled_visual_review",
+      "reversed": null
+    }
+  ]
+}

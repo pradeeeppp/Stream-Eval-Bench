@@ -1,0 +1,30 @@
+{
+  "status": "passed",
+  "model_id": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+  "model_weights_loaded": false,
+  "model_inference_performed": false,
+  "input_resolution": [
+    448,
+    252
+  ],
+  "processor_video_grid_thw": [
+    [
+      1,
+      18,
+      32
+    ]
+  ],
+  "spatial_resize_required": false,
+  "temporal_padding": "two identical copies of same capture for tubelet size2",
+  "size": {
+    "shortest_edge": 112896,
+    "longest_edge": 112896
+  },
+  "packages": {
+    "transformers": "4.57.6",
+    "torch": "2.15.0",
+    "Pillow": "13.0.0",
+    "numpy": "2.4.6"
+  }
+}

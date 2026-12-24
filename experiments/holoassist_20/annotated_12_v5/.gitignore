@@ -1,0 +1,14 @@
+media/
+__pycache__/
+runs/
+
+# Keep source media and model weights separate from annotation exports.
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+*.safetensors
+*.pt
+*.pth
+*.bin

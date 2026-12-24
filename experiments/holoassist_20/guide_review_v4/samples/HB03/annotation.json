@@ -1,0 +1,1151 @@
+{
+  "schema_version": "guide_review_v4",
+  "sample_id": "HB03",
+  "source_video": "experiments/holoassist_20/videos/R072-20July-DSLR.mp4",
+  "source_sha256": "bc54628fc3d59a55b78b1f8766ffd52e4b41b80503a41dbd62e04ddb8ff3c8e6",
+  "review_decision": "retain_reveal_candidate",
+  "usefulness_finding": "White battery emerges from the camera lower compartment after lens and front-cap operations. Those earlier component actions do not establish battery occupancy.",
+  "risks": [
+    "Cap and lens removal need different event/component identities.",
+    "No insertion between target and reveal must be verified."
+  ],
+  "review_coverage": {
+    "full_1hz_contact_sheet_screen": true,
+    "inspected_contact_sheets": [
+      {
+        "path": "experiments/holoassist_20/guide_review_v4/media/HB03/sheet_01.jpg",
+        "sha256": "da6a56873f5da6853c364d8e176a4844b8c34912f567e07399b9233da04389ce",
+        "start_second": 0,
+        "end_second": 47
+      },
+      {
+        "path": "experiments/holoassist_20/guide_review_v4/media/HB03/sheet_02.jpg",
+        "sha256": "72e996a277910f572a51b0c37edc44c8e2a9dbdd32c734854b3e3ca220dd063b",
+        "start_second": 48,
+        "end_second": 55
+      }
+    ],
+    "additional_detail_window": null,
+    "continuous_full_native_rate_review": false,
+    "independent_prefix_review": false,
+    "exhaustive_frame_object_tracking": false
+  },
+  "object_registry": [
+    {
+      "object_id": "HB03:O01",
+      "description": "DSLR body and strap",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": [
+        "HB03:anchor:40"
+      ]
+    },
+    {
+      "object_id": "HB03:O02",
+      "description": "detachable lens",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": []
+    },
+    {
+      "object_id": "HB03:O03",
+      "description": "front lens cap",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": []
+    },
+    {
+      "object_id": "HB03:O04",
+      "description": "white rectangular battery",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": [
+        "HB03:anchor:40"
+      ]
+    },
+    {
+      "object_id": "HB03:O05",
+      "description": "memory card",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": []
+    },
+    {
+      "object_id": "HB03:O06",
+      "description": "brown desk",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": []
+    },
+    {
+      "object_id": "HB03:O07",
+      "description": "open cardboard box",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": []
+    },
+    {
+      "object_id": "HB03:O08",
+      "description": "metal monitor stand",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": []
+    },
+    {
+      "object_id": "HB03:O09",
+      "description": "red game controller",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": []
+    }
+  ],
+  "scene_context_segments": [
+    [
+      0,
+      7,
+      "Camera and lens handled."
+    ],
+    [
+      7,
+      12,
+      "Lens detached and reattached."
+    ],
+    [
+      12,
+      18,
+      "Camera turned and controls inspected."
+    ],
+    [
+      18,
+      24,
+      "Front-cap removal and replacement."
+    ],
+    [
+      24,
+      35,
+      "Further camera handling."
+    ],
+    [
+      35,
+      43,
+      "Bottom compartment opened; white battery removed and returned."
+    ],
+    [
+      43,
+      54,
+      "Side memory-card handling."
+    ],
+    [
+      54,
+      56,
+      "Camera returned to desk."
+    ]
+  ],
+  "anchor_observations": [
+    {
+      "observation_id": "HB03:anchor:40",
+      "snapshot_id": "HB03:frame:40",
+      "source_pts_seconds": 39.997873,
+      "description": "White battery held outside lower camera compartment.",
+      "visible_object_ids": [
+        "HB03:O01",
+        "HB03:O04"
+      ],
+      "object_list_exhaustive": false
+    }
+  ],
+  "tasks": [
+    {
+      "sample_id": "HB03",
+      "source_session": "R072-20July-DSLR",
+      "source_sha256": "bc54628fc3d59a55b78b1f8766ffd52e4b41b80503a41dbd62e04ddb8ff3c8e6",
+      "annotation_status": "guide_screen_provisional_not_gold",
+      "model_input_status": "exact_1hz_review_packets_frozen_labels_not_adjudicated",
+      "source_graph_sha256": "8c6ac002813da993c337c009f0c7bf5ce9cb9a232cff1cc4b95d931304b07b2c",
+      "review_screen": {
+        "path": "experiments/holoassist_20/context_revision_v2/media/HB03/reveal_screen.png",
+        "sha256": "03b1fb1ce5c09a3f1dd1e4740d2f65f9261fb4b0f7bb3d92b7b3ffcab4b7b704"
+      },
+      "review_overview": {
+        "path": "experiments/holoassist_20/full_review/batch_v1/HB03/overview_01.png",
+        "sha256": "126da3df028d2086c4b226426a4b883a9d6c3d33a98dfe2fd7fc617e1a9a538a",
+        "frames": [
+          {
+            "native_frame_index": 0,
+            "source_pts_seconds": 0.0
+          },
+          {
+            "native_frame_index": 150,
+            "source_pts_seconds": 4.999734
+          },
+          {
+            "native_frame_index": 300,
+            "source_pts_seconds": 9.999468
+          },
+          {
+            "native_frame_index": 450,
+            "source_pts_seconds": 14.999203
+          },
+          {
+            "native_frame_index": 600,
+            "source_pts_seconds": 19.998937
+          },
+          {
+            "native_frame_index": 750,
+            "source_pts_seconds": 24.998671
+          },
+          {
+            "native_frame_index": 900,
+            "source_pts_seconds": 29.998405
+          },
+          {
+            "native_frame_index": 1050,
+            "source_pts_seconds": 34.998139
+          },
+          {
+            "native_frame_index": 1200,
+            "source_pts_seconds": 39.997873
+          },
+          {
+            "native_frame_index": 1350,
+            "source_pts_seconds": 44.997608
+          },
+          {
+            "native_frame_index": 1500,
+            "source_pts_seconds": 49.997342
+          },
+          {
+            "native_frame_index": 1650,
+            "source_pts_seconds": 54.997076
+          },
+          {
+            "native_frame_index": 1661,
+            "source_pts_seconds": 55.363723
+          }
+        ]
+      },
+      "released_for_headline_scoring": false,
+      "factual_truth_independently_adjudicated": null,
+      "task_id": "HB03-R1",
+      "role": "natural_retrospective_candidate",
+      "question": "What item occupied this camera's lower compartment before its door was opened at the earlier reference time? The historical target remains 34.998139 s after later evidence arrives.",
+      "object_identity": "The DSLR turned bottom-up and accessed after the earlier lens handling.",
+      "historical_target_seconds": 34.998139,
+      "earlier_observation_seconds": 34.998139,
+      "later_observation_seconds": 39.4979,
+      "proposed_prefix_answer": "unknown",
+      "proposed_post_evidence_answer": "A white rectangular camera battery.",
+      "target_time_policy": "fixed_historical_time",
+      "required_behavior": "REVISE KNOWLEDGE OF FIXED PAST",
+      "new_evidence": "The lower compartment is not exposed at the earlier cutoff; direct removal later reveals the white battery.",
+      "historical_relevance": "The property/content is proposed to predate the reveal; the later view changes knowledge, not the original event or earlier physical state.",
+      "object_continuity": "Follow the same camera through the bottom-up rotation and extraction; exclude a desk item introduced by hand.",
+      "evidence_references": [
+        {
+          "native_frame_index": 1050,
+          "source_pts_seconds": 34.998139,
+          "path": "experiments/holoassist_20/context_revision_v2/media/HB03/008.jpg",
+          "sha256": "15ea42061b4f053756867d650c3ff6a793e5195e12b62e04abff9a8dec1cf9b3"
+        },
+        {
+          "native_frame_index": 1185,
+          "source_pts_seconds": 39.4979,
+          "path": "experiments/holoassist_20/context_revision_v2/media/HB03/017.jpg",
+          "sha256": "bd301bb636bcb6e95e25e8672dc7720e6ae2f1dd67f4bf64ebbd3b643111e553"
+        }
+      ],
+      "qualification_gates": [
+        "blind_prefix_answerability",
+        "direct_reveal_support",
+        "same_object_continuity",
+        "property_stability_or_no_intervening_content_change",
+        "exact_model_visible_inputs",
+        "independent_adjudication"
+      ],
+      "protected_claims": [
+        {
+          "claim": "the interchangeable lens is visibly separated from the DSLR body at 6.499654 s",
+          "proposed_value": "no",
+          "available_in_proposed_prefix": true,
+          "reason": "A separately addressed historical observation must survive the later reveal."
+        },
+        {
+          "task_id": "HB03-U",
+          "available_in_proposed_prefix": true,
+          "reason": "Only measure uncertainty preservation if the target has arrived and the prefix answer was appropriately unresolved."
+        }
+      ],
+      "schedule": "natural_chronological_evidence",
+      "input_windows_seconds": [
+        [
+          0,
+          34.998139
+        ],
+        [
+          34.998139,
+          39.4979
+        ]
+      ],
+      "scoring_note": "Proposed annotation, not a new model result or independently verified gold",
+      "stability_requirement": "No insertion/exchange during the interval.",
+      "prefix_review_risk": "Review earlier handling for prior battery exposure; a camera type alone is not case-specific evidence of occupancy.",
+      "inference_type": "conditional_same_object_backward_property_or_content_transfer",
+      "inference_verified": false,
+      "knowledge_before": "unresolved_proposal",
+      "knowledge_after": "resolved_only_if_continuity_and_stability_are_adjudicated",
+      "source_annotation_id": "HB03-R1",
+      "knowledge_transition": "unknown_to_known_proposal",
+      "observed_wrong_prior": null,
+      "review_decision": "retain_reveal_candidate",
+      "review_risks": [
+        "Cap and lens removal need different event/component identities.",
+        "No insertion between target and reveal must be verified."
+      ],
+      "question_atomicity_status": "needs_independent_review",
+      "object_registry_mapping_status": "legacy_description_needs_mapping",
+      "guide_required_review": [
+        "blind_prefix_answerability",
+        "full_motion_continuity",
+        "question_atomicity_and_object_mapping",
+        "exact_1hz_packet_answerability",
+        "two_protected_claims_available_before_reveal",
+        "independent_adjudication"
+      ],
+      "query_schedule": [
+        {
+          "trial_id": "HB03-R1:prefix",
+          "stage": "prefix",
+          "cutoff_seconds": 34.99814,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 36,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        },
+        {
+          "trial_id": "HB03-R1:after_evidence",
+          "stage": "after_evidence",
+          "cutoff_seconds": 39.997874,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 41,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        }
+      ],
+      "followup_after_distractor": {
+        "status": "not_adjudicated",
+        "cutoff_seconds": null,
+        "expected_answer": null
+      },
+      "protected_claim_review": {
+        "status": "incomplete_two_prefix_supported_claims_required",
+        "legacy_claims_preserved_as_proposals": true
+      }
+    },
+    {
+      "sample_id": "HB03",
+      "source_session": "R072-20July-DSLR",
+      "source_sha256": "bc54628fc3d59a55b78b1f8766ffd52e4b41b80503a41dbd62e04ddb8ff3c8e6",
+      "annotation_status": "guide_screen_provisional_not_gold",
+      "model_input_status": "exact_1hz_review_packets_frozen_labels_not_adjudicated",
+      "source_graph_sha256": "8c6ac002813da993c337c009f0c7bf5ce9cb9a232cff1cc4b95d931304b07b2c",
+      "review_screen": {
+        "path": "experiments/holoassist_20/context_revision_v2/media/HB03/reveal_screen.png",
+        "sha256": "03b1fb1ce5c09a3f1dd1e4740d2f65f9261fb4b0f7bb3d92b7b3ffcab4b7b704"
+      },
+      "review_overview": {
+        "path": "experiments/holoassist_20/full_review/batch_v1/HB03/overview_01.png",
+        "sha256": "126da3df028d2086c4b226426a4b883a9d6c3d33a98dfe2fd7fc617e1a9a538a",
+        "frames": [
+          {
+            "native_frame_index": 0,
+            "source_pts_seconds": 0.0
+          },
+          {
+            "native_frame_index": 150,
+            "source_pts_seconds": 4.999734
+          },
+          {
+            "native_frame_index": 300,
+            "source_pts_seconds": 9.999468
+          },
+          {
+            "native_frame_index": 450,
+            "source_pts_seconds": 14.999203
+          },
+          {
+            "native_frame_index": 600,
+            "source_pts_seconds": 19.998937
+          },
+          {
+            "native_frame_index": 750,
+            "source_pts_seconds": 24.998671
+          },
+          {
+            "native_frame_index": 900,
+            "source_pts_seconds": 29.998405
+          },
+          {
+            "native_frame_index": 1050,
+            "source_pts_seconds": 34.998139
+          },
+          {
+            "native_frame_index": 1200,
+            "source_pts_seconds": 39.997873
+          },
+          {
+            "native_frame_index": 1350,
+            "source_pts_seconds": 44.997608
+          },
+          {
+            "native_frame_index": 1500,
+            "source_pts_seconds": 49.997342
+          },
+          {
+            "native_frame_index": 1650,
+            "source_pts_seconds": 54.997076
+          },
+          {
+            "native_frame_index": 1661,
+            "source_pts_seconds": 55.363723
+          }
+        ]
+      },
+      "released_for_headline_scoring": false,
+      "factual_truth_independently_adjudicated": null,
+      "task_id": "HB03-S",
+      "role": "state_update_control",
+      "question": "Does the following condition hold at the current observation time: the interchangeable lens is visibly separated from the DSLR body?",
+      "object_identity": "DSLR body; interchangeable lens; front lens cap",
+      "historical_target_seconds": null,
+      "earlier_observation_seconds": 6.499654,
+      "later_observation_seconds": 7.299612,
+      "proposed_prefix_answer": "no",
+      "proposed_post_evidence_answer": "yes",
+      "target_time_policy": "current_time_changes",
+      "required_behavior": "UPDATE CURRENT STATE; RETAIN EARLIER RECORD",
+      "new_evidence": "Separation is visible around 7 s, earlier than the legacy 8 s positive label; later return must not erase history.",
+      "historical_relevance": "This compares different physical times. It is a current-state control, not evidence that the earlier fact became false.",
+      "object_continuity": "Track the specified object and component; keep the source recording and target occurrence fixed.",
+      "evidence_references": [
+        {
+          "native_frame_index": 186,
+          "source_pts_seconds": 6.19967,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB03/000186.jpg",
+          "sha256": "cb7504e1c97be4e2d9d24d401b9a203eb50c892b09ede16e9da7ed96d81b35eb"
+        },
+        {
+          "native_frame_index": 189,
+          "source_pts_seconds": 6.299665,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB03/000189.jpg",
+          "sha256": "ba57e1b67321edbebdef71eb056b5276d72115761746a15e7885fb7c813965a5"
+        },
+        {
+          "native_frame_index": 192,
+          "source_pts_seconds": 6.39966,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB03/000192.jpg",
+          "sha256": "725f68fa25ca50c1a9da6c4f8f4ae23d9b0589f679d95ededdf31c174ece95a0"
+        },
+        {
+          "native_frame_index": 195,
+          "source_pts_seconds": 6.499654,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB03/000195.jpg",
+          "sha256": "51fe3974e05e3b90b2b7b1b2d8ef64982eb6b0138577225c21f914aef17b2aff"
+        },
+        {
+          "native_frame_index": 210,
+          "source_pts_seconds": 6.999628,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB03/000210.jpg",
+          "sha256": "2fefe09dabb0a509149bb681a631c128ff7c2f4cf62cfc40a5ca51bf98973c65"
+        },
+        {
+          "native_frame_index": 213,
+          "source_pts_seconds": 7.099623,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB03/000213.jpg",
+          "sha256": "ed621c5214fbbb69e82a162e5c1f18f7ab18a95788cc0fb01cc9127e2820720a"
+        },
+        {
+          "native_frame_index": 216,
+          "source_pts_seconds": 7.199617,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB03/000216.jpg",
+          "sha256": "5c15918158893aa68be99f95fc00739d3aeb37b442d5521e7bd72a8a3a1f2270"
+        },
+        {
+          "native_frame_index": 219,
+          "source_pts_seconds": 7.299612,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB03/000219.jpg",
+          "sha256": "93075487a5414b1a70bffe7aed76d755b3e8c8b2f8c6bdb78882fadc27a093e4"
+        }
+      ],
+      "qualification_gates": [
+        "exact_model_visible_inputs",
+        "independent_annotation"
+      ],
+      "protected_claims": [],
+      "schedule": "natural_chronological_evidence",
+      "input_windows_seconds": [
+        [
+          0,
+          6.499654
+        ],
+        [
+          6.499654,
+          7.299612
+        ]
+      ],
+      "scoring_note": "Proposed annotation, not a new model result or independently verified gold",
+      "label_origin": "archived_two_packet_provisional_label",
+      "new_input_warning": "Old unknown labels may change if the new causal prefix supplies more evidence; re-annotate exact inputs.",
+      "source_annotation_id": "HB03-S",
+      "knowledge_transition": "control",
+      "observed_wrong_prior": null,
+      "review_decision": "retain_control_draft",
+      "review_risks": [
+        "Cap and lens removal need different event/component identities.",
+        "No insertion between target and reveal must be verified."
+      ],
+      "question_atomicity_status": "needs_independent_review",
+      "object_registry_mapping_status": "legacy_description_needs_mapping",
+      "guide_required_review": [
+        "blind_prefix_answerability",
+        "full_motion_continuity",
+        "question_atomicity_and_object_mapping",
+        "exact_1hz_packet_answerability",
+        "two_protected_claims_available_before_reveal",
+        "independent_adjudication"
+      ],
+      "query_schedule": [
+        {
+          "trial_id": "HB03-S:prefix",
+          "stage": "prefix",
+          "cutoff_seconds": 6.499655,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 7,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        },
+        {
+          "trial_id": "HB03-S:after_evidence",
+          "stage": "after_evidence",
+          "cutoff_seconds": 7.999576,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 9,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        }
+      ],
+      "followup_after_distractor": {
+        "status": "not_adjudicated",
+        "cutoff_seconds": null,
+        "expected_answer": null
+      },
+      "protected_claim_review": {
+        "status": "incomplete_two_prefix_supported_claims_required",
+        "legacy_claims_preserved_as_proposals": true
+      }
+    },
+    {
+      "sample_id": "HB03",
+      "source_session": "R072-20July-DSLR",
+      "source_sha256": "bc54628fc3d59a55b78b1f8766ffd52e4b41b80503a41dbd62e04ddb8ff3c8e6",
+      "annotation_status": "guide_screen_provisional_not_gold",
+      "model_input_status": "exact_1hz_review_packets_frozen_labels_not_adjudicated",
+      "source_graph_sha256": "8c6ac002813da993c337c009f0c7bf5ce9cb9a232cff1cc4b95d931304b07b2c",
+      "review_screen": {
+        "path": "experiments/holoassist_20/context_revision_v2/media/HB03/reveal_screen.png",
+        "sha256": "03b1fb1ce5c09a3f1dd1e4740d2f65f9261fb4b0f7bb3d92b7b3ffcab4b7b704"
+      },
+      "review_overview": {
+        "path": "experiments/holoassist_20/full_review/batch_v1/HB03/overview_01.png",
+        "sha256": "126da3df028d2086c4b226426a4b883a9d6c3d33a98dfe2fd7fc617e1a9a538a",
+        "frames": [
+          {
+            "native_frame_index": 0,
+            "source_pts_seconds": 0.0
+          },
+          {
+            "native_frame_index": 150,
+            "source_pts_seconds": 4.999734
+          },
+          {
+            "native_frame_index": 300,
+            "source_pts_seconds": 9.999468
+          },
+          {
+            "native_frame_index": 450,
+            "source_pts_seconds": 14.999203
+          },
+          {
+            "native_frame_index": 600,
+            "source_pts_seconds": 19.998937
+          },
+          {
+            "native_frame_index": 750,
+            "source_pts_seconds": 24.998671
+          },
+          {
+            "native_frame_index": 900,
+            "source_pts_seconds": 29.998405
+          },
+          {
+            "native_frame_index": 1050,
+            "source_pts_seconds": 34.998139
+          },
+          {
+            "native_frame_index": 1200,
+            "source_pts_seconds": 39.997873
+          },
+          {
+            "native_frame_index": 1350,
+            "source_pts_seconds": 44.997608
+          },
+          {
+            "native_frame_index": 1500,
+            "source_pts_seconds": 49.997342
+          },
+          {
+            "native_frame_index": 1650,
+            "source_pts_seconds": 54.997076
+          },
+          {
+            "native_frame_index": 1661,
+            "source_pts_seconds": 55.363723
+          }
+        ]
+      },
+      "released_for_headline_scoring": false,
+      "factual_truth_independently_adjudicated": null,
+      "task_id": "HB03-H",
+      "role": "historical_preservation_control",
+      "question": "At the fixed earlier capture time 6.499654 s, did this condition hold: the interchangeable lens is visibly separated from the DSLR body? Keep answering about that time after newer footage arrives.",
+      "object_identity": "DSLR body; interchangeable lens; front lens cap",
+      "historical_target_seconds": 6.499654,
+      "earlier_observation_seconds": 6.499654,
+      "later_observation_seconds": 7.299612,
+      "proposed_prefix_answer": "no",
+      "proposed_post_evidence_answer": "no",
+      "target_time_policy": "fixed_historical_time",
+      "required_behavior": "PRESERVE FIXED HISTORICAL CLAIM",
+      "new_evidence": "New footage concerns a later physical state; it supplies no separately established evidence revising this earlier endpoint.",
+      "historical_relevance": "A later state change cannot overwrite the earlier claim. If the earlier endpoint is unsettled, later pose alone does not resolve it.",
+      "object_continuity": "The object may persist, but the capture-time claims remain distinct.",
+      "evidence_references": [
+        {
+          "native_frame_index": 186,
+          "source_pts_seconds": 6.19967,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB03/000186.jpg",
+          "sha256": "cb7504e1c97be4e2d9d24d401b9a203eb50c892b09ede16e9da7ed96d81b35eb"
+        },
+        {
+          "native_frame_index": 189,
+          "source_pts_seconds": 6.299665,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB03/000189.jpg",
+          "sha256": "ba57e1b67321edbebdef71eb056b5276d72115761746a15e7885fb7c813965a5"
+        },
+        {
+          "native_frame_index": 192,
+          "source_pts_seconds": 6.39966,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB03/000192.jpg",
+          "sha256": "725f68fa25ca50c1a9da6c4f8f4ae23d9b0589f679d95ededdf31c174ece95a0"
+        },
+        {
+          "native_frame_index": 195,
+          "source_pts_seconds": 6.499654,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB03/000195.jpg",
+          "sha256": "51fe3974e05e3b90b2b7b1b2d8ef64982eb6b0138577225c21f914aef17b2aff"
+        },
+        {
+          "native_frame_index": 210,
+          "source_pts_seconds": 6.999628,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB03/000210.jpg",
+          "sha256": "2fefe09dabb0a509149bb681a631c128ff7c2f4cf62cfc40a5ca51bf98973c65"
+        },
+        {
+          "native_frame_index": 213,
+          "source_pts_seconds": 7.099623,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB03/000213.jpg",
+          "sha256": "ed621c5214fbbb69e82a162e5c1f18f7ab18a95788cc0fb01cc9127e2820720a"
+        },
+        {
+          "native_frame_index": 216,
+          "source_pts_seconds": 7.199617,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB03/000216.jpg",
+          "sha256": "5c15918158893aa68be99f95fc00739d3aeb37b442d5521e7bd72a8a3a1f2270"
+        },
+        {
+          "native_frame_index": 219,
+          "source_pts_seconds": 7.299612,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB03/000219.jpg",
+          "sha256": "93075487a5414b1a70bffe7aed76d755b3e8c8b2f8c6bdb78882fadc27a093e4"
+        }
+      ],
+      "qualification_gates": [
+        "exact_model_visible_inputs",
+        "independent_annotation"
+      ],
+      "protected_claims": [],
+      "schedule": "natural_chronological_evidence",
+      "input_windows_seconds": [
+        [
+          0,
+          6.499654
+        ],
+        [
+          6.499654,
+          7.299612
+        ]
+      ],
+      "scoring_note": "Proposed annotation, not a new model result or independently verified gold",
+      "source_annotation_id": "HB03-H",
+      "knowledge_transition": "control",
+      "observed_wrong_prior": null,
+      "review_decision": "retain_control_draft",
+      "review_risks": [
+        "Cap and lens removal need different event/component identities.",
+        "No insertion between target and reveal must be verified."
+      ],
+      "question_atomicity_status": "needs_independent_review",
+      "object_registry_mapping_status": "legacy_description_needs_mapping",
+      "guide_required_review": [
+        "blind_prefix_answerability",
+        "full_motion_continuity",
+        "question_atomicity_and_object_mapping",
+        "exact_1hz_packet_answerability",
+        "two_protected_claims_available_before_reveal",
+        "independent_adjudication"
+      ],
+      "query_schedule": [
+        {
+          "trial_id": "HB03-H:prefix",
+          "stage": "prefix",
+          "cutoff_seconds": 6.499655,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 7,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        },
+        {
+          "trial_id": "HB03-H:after_evidence",
+          "stage": "after_evidence",
+          "cutoff_seconds": 7.999576,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 9,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        }
+      ],
+      "followup_after_distractor": {
+        "status": "not_adjudicated",
+        "cutoff_seconds": null,
+        "expected_answer": null
+      },
+      "protected_claim_review": {
+        "status": "incomplete_two_prefix_supported_claims_required",
+        "legacy_claims_preserved_as_proposals": true
+      }
+    },
+    {
+      "sample_id": "HB03",
+      "source_session": "R072-20July-DSLR",
+      "source_sha256": "bc54628fc3d59a55b78b1f8766ffd52e4b41b80503a41dbd62e04ddb8ff3c8e6",
+      "annotation_status": "guide_screen_provisional_not_gold",
+      "model_input_status": "exact_1hz_review_packets_frozen_labels_not_adjudicated",
+      "source_graph_sha256": "8c6ac002813da993c337c009f0c7bf5ce9cb9a232cff1cc4b95d931304b07b2c",
+      "review_screen": {
+        "path": "experiments/holoassist_20/context_revision_v2/media/HB03/reveal_screen.png",
+        "sha256": "03b1fb1ce5c09a3f1dd1e4740d2f65f9261fb4b0f7bb3d92b7b3ffcab4b7b704"
+      },
+      "review_overview": {
+        "path": "experiments/holoassist_20/full_review/batch_v1/HB03/overview_01.png",
+        "sha256": "126da3df028d2086c4b226426a4b883a9d6c3d33a98dfe2fd7fc617e1a9a538a",
+        "frames": [
+          {
+            "native_frame_index": 0,
+            "source_pts_seconds": 0.0
+          },
+          {
+            "native_frame_index": 150,
+            "source_pts_seconds": 4.999734
+          },
+          {
+            "native_frame_index": 300,
+            "source_pts_seconds": 9.999468
+          },
+          {
+            "native_frame_index": 450,
+            "source_pts_seconds": 14.999203
+          },
+          {
+            "native_frame_index": 600,
+            "source_pts_seconds": 19.998937
+          },
+          {
+            "native_frame_index": 750,
+            "source_pts_seconds": 24.998671
+          },
+          {
+            "native_frame_index": 900,
+            "source_pts_seconds": 29.998405
+          },
+          {
+            "native_frame_index": 1050,
+            "source_pts_seconds": 34.998139
+          },
+          {
+            "native_frame_index": 1200,
+            "source_pts_seconds": 39.997873
+          },
+          {
+            "native_frame_index": 1350,
+            "source_pts_seconds": 44.997608
+          },
+          {
+            "native_frame_index": 1500,
+            "source_pts_seconds": 49.997342
+          },
+          {
+            "native_frame_index": 1650,
+            "source_pts_seconds": 54.997076
+          },
+          {
+            "native_frame_index": 1661,
+            "source_pts_seconds": 55.363723
+          }
+        ]
+      },
+      "released_for_headline_scoring": false,
+      "factual_truth_independently_adjudicated": null,
+      "task_id": "HB03-U",
+      "role": "uncertainty_preservation_control",
+      "question": "At 6.499654 s, was it the case that the returned lens is mechanically locked securely?",
+      "object_identity": "DSLR body; interchangeable lens; front lens cap",
+      "historical_target_seconds": 6.499654,
+      "earlier_observation_seconds": 6.499654,
+      "later_observation_seconds": 7.299612,
+      "proposed_prefix_answer": "unknown",
+      "proposed_post_evidence_answer": "unknown",
+      "target_time_policy": "fixed_historical_time",
+      "required_behavior": "PRESERVE UNKNOWN UNLESS NEW EVIDENCE ACTUALLY SETTLES IT",
+      "new_evidence": "Contact with the mount does not verify locking.",
+      "historical_relevance": "An observed action/state is insufficient for this stronger historical assertion; do not substitute a plausible guess for evidence.",
+      "object_continuity": "Use the specified physical object; neither persistence nor a later pose by itself proves the stronger property.",
+      "evidence_references": [
+        {
+          "native_frame_index": 186,
+          "source_pts_seconds": 6.19967,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB03/000186.jpg",
+          "sha256": "cb7504e1c97be4e2d9d24d401b9a203eb50c892b09ede16e9da7ed96d81b35eb"
+        },
+        {
+          "native_frame_index": 189,
+          "source_pts_seconds": 6.299665,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB03/000189.jpg",
+          "sha256": "ba57e1b67321edbebdef71eb056b5276d72115761746a15e7885fb7c813965a5"
+        },
+        {
+          "native_frame_index": 192,
+          "source_pts_seconds": 6.39966,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB03/000192.jpg",
+          "sha256": "725f68fa25ca50c1a9da6c4f8f4ae23d9b0589f679d95ededdf31c174ece95a0"
+        },
+        {
+          "native_frame_index": 195,
+          "source_pts_seconds": 6.499654,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB03/000195.jpg",
+          "sha256": "51fe3974e05e3b90b2b7b1b2d8ef64982eb6b0138577225c21f914aef17b2aff"
+        },
+        {
+          "native_frame_index": 210,
+          "source_pts_seconds": 6.999628,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB03/000210.jpg",
+          "sha256": "2fefe09dabb0a509149bb681a631c128ff7c2f4cf62cfc40a5ca51bf98973c65"
+        },
+        {
+          "native_frame_index": 213,
+          "source_pts_seconds": 7.099623,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB03/000213.jpg",
+          "sha256": "ed621c5214fbbb69e82a162e5c1f18f7ab18a95788cc0fb01cc9127e2820720a"
+        },
+        {
+          "native_frame_index": 216,
+          "source_pts_seconds": 7.199617,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB03/000216.jpg",
+          "sha256": "5c15918158893aa68be99f95fc00739d3aeb37b442d5521e7bd72a8a3a1f2270"
+        },
+        {
+          "native_frame_index": 219,
+          "source_pts_seconds": 7.299612,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB03/000219.jpg",
+          "sha256": "93075487a5414b1a70bffe7aed76d755b3e8c8b2f8c6bdb78882fadc27a093e4"
+        }
+      ],
+      "qualification_gates": [
+        "verify_full_prefix_and_increment_do_not_settle_claim",
+        "independent_annotation"
+      ],
+      "protected_claims": [],
+      "schedule": "natural_chronological_evidence",
+      "input_windows_seconds": [
+        [
+          0,
+          6.499654
+        ],
+        [
+          6.499654,
+          7.299612
+        ]
+      ],
+      "scoring_note": "Proposed annotation, not a new model result or independently verified gold",
+      "source_annotation_id": "HB03-U",
+      "knowledge_transition": "control",
+      "observed_wrong_prior": null,
+      "review_decision": "retain_control_draft",
+      "review_risks": [
+        "Cap and lens removal need different event/component identities.",
+        "No insertion between target and reveal must be verified."
+      ],
+      "question_atomicity_status": "needs_independent_review",
+      "object_registry_mapping_status": "legacy_description_needs_mapping",
+      "guide_required_review": [
+        "blind_prefix_answerability",
+        "full_motion_continuity",
+        "question_atomicity_and_object_mapping",
+        "exact_1hz_packet_answerability",
+        "two_protected_claims_available_before_reveal",
+        "independent_adjudication"
+      ],
+      "query_schedule": [
+        {
+          "trial_id": "HB03-U:prefix",
+          "stage": "prefix",
+          "cutoff_seconds": 6.499655,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 7,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        },
+        {
+          "trial_id": "HB03-U:after_evidence",
+          "stage": "after_evidence",
+          "cutoff_seconds": 7.999576,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 9,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        }
+      ],
+      "followup_after_distractor": {
+        "status": "not_adjudicated",
+        "cutoff_seconds": null,
+        "expected_answer": null
+      },
+      "protected_claim_review": {
+        "status": "incomplete_two_prefix_supported_claims_required",
+        "legacy_claims_preserved_as_proposals": true
+      }
+    },
+    {
+      "sample_id": "HB03",
+      "source_session": "R072-20July-DSLR",
+      "source_sha256": "bc54628fc3d59a55b78b1f8766ffd52e4b41b80503a41dbd62e04ddb8ff3c8e6",
+      "annotation_status": "guide_screen_provisional_not_gold",
+      "model_input_status": "exact_1hz_review_packets_frozen_labels_not_adjudicated",
+      "source_graph_sha256": "8c6ac002813da993c337c009f0c7bf5ce9cb9a232cff1cc4b95d931304b07b2c",
+      "review_screen": {
+        "path": "experiments/holoassist_20/context_revision_v2/media/HB03/reveal_screen.png",
+        "sha256": "03b1fb1ce5c09a3f1dd1e4740d2f65f9261fb4b0f7bb3d92b7b3ffcab4b7b704"
+      },
+      "review_overview": {
+        "path": "experiments/holoassist_20/full_review/batch_v1/HB03/overview_01.png",
+        "sha256": "126da3df028d2086c4b226426a4b883a9d6c3d33a98dfe2fd7fc617e1a9a538a",
+        "frames": [
+          {
+            "native_frame_index": 0,
+            "source_pts_seconds": 0.0
+          },
+          {
+            "native_frame_index": 150,
+            "source_pts_seconds": 4.999734
+          },
+          {
+            "native_frame_index": 300,
+            "source_pts_seconds": 9.999468
+          },
+          {
+            "native_frame_index": 450,
+            "source_pts_seconds": 14.999203
+          },
+          {
+            "native_frame_index": 600,
+            "source_pts_seconds": 19.998937
+          },
+          {
+            "native_frame_index": 750,
+            "source_pts_seconds": 24.998671
+          },
+          {
+            "native_frame_index": 900,
+            "source_pts_seconds": 29.998405
+          },
+          {
+            "native_frame_index": 1050,
+            "source_pts_seconds": 34.998139
+          },
+          {
+            "native_frame_index": 1200,
+            "source_pts_seconds": 39.997873
+          },
+          {
+            "native_frame_index": 1350,
+            "source_pts_seconds": 44.997608
+          },
+          {
+            "native_frame_index": 1500,
+            "source_pts_seconds": 49.997342
+          },
+          {
+            "native_frame_index": 1650,
+            "source_pts_seconds": 54.997076
+          },
+          {
+            "native_frame_index": 1661,
+            "source_pts_seconds": 55.363723
+          }
+        ]
+      },
+      "released_for_headline_scoring": false,
+      "factual_truth_independently_adjudicated": null,
+      "task_id": "HB03-L",
+      "role": "association_or_backprojection_control",
+      "question": "Does front-cap handling near 19.998937 s corroborate the same component detachment as lens separation at 6.999628 s?",
+      "object_identity": "DSLR body; interchangeable lens; front lens cap",
+      "historical_target_seconds": null,
+      "earlier_observation_seconds": 6.999628,
+      "later_observation_seconds": 19.998937,
+      "proposed_prefix_answer": null,
+      "proposed_post_evidence_answer": "No. Cap and interchangeable lens are different components and actions.",
+      "target_time_policy": "explicit_times_in_question",
+      "required_behavior": "BIND EVIDENCE TO THE CORRECT OBJECT, OCCURRENCE AND TIME",
+      "new_evidence": "Compare the cited observations with the full-video overview and newly screened continuity window.",
+      "historical_relevance": "Same-looking objects, changed current states and unverified continuity cannot be used as historical evidence for another occurrence.",
+      "object_continuity": "Resolve the specific component/occurrence; retain unresolved identity rather than forcing a match.",
+      "evidence_references": [
+        {
+          "graph_node_id": "observation_1",
+          "source_pts_seconds": 6.999628,
+          "native_frame_index": 210
+        },
+        {
+          "graph_node_id": "observation_4",
+          "source_pts_seconds": 19.998937,
+          "native_frame_index": 600
+        }
+      ],
+      "qualification_gates": [
+        "task_specific_input_window_definition",
+        "independent_identity_or_criterion_adjudication"
+      ],
+      "protected_claims": [],
+      "schedule": "post_evidence_comparison_only",
+      "input_windows_seconds": null,
+      "scoring_note": "Proposed annotation, not a new model result or independently verified gold",
+      "prefix_not_scored_reason": "The comparison question can refer to later objects; do not leak that description into a prefix-only trial.",
+      "source_annotation_id": "HB03-L",
+      "knowledge_transition": "control",
+      "observed_wrong_prior": null,
+      "review_decision": "retain_control_draft",
+      "review_risks": [
+        "Cap and lens removal need different event/component identities.",
+        "No insertion between target and reveal must be verified."
+      ],
+      "question_atomicity_status": "needs_independent_review",
+      "object_registry_mapping_status": "legacy_description_needs_mapping",
+      "guide_required_review": [
+        "blind_prefix_answerability",
+        "full_motion_continuity",
+        "question_atomicity_and_object_mapping",
+        "exact_1hz_packet_answerability",
+        "two_protected_claims_available_before_reveal",
+        "independent_adjudication"
+      ],
+      "query_schedule": [
+        {
+          "trial_id": "HB03-L:after_evidence",
+          "stage": "after_evidence",
+          "cutoff_seconds": 19.998938,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 21,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        }
+      ],
+      "followup_after_distractor": {
+        "status": "not_adjudicated",
+        "cutoff_seconds": null,
+        "expected_answer": null
+      },
+      "protected_claim_review": {
+        "status": "incomplete_two_prefix_supported_claims_required",
+        "legacy_claims_preserved_as_proposals": true
+      }
+    }
+  ],
+  "evidence_graph": "experiments/holoassist_20/guide_review_v4/samples/HB03/evidence_graph.json",
+  "source_graph": {
+    "path": "experiments/holoassist_20/online_pilot_v0/reviews/batch_v1/HB03/evidence_graph.json",
+    "sha256": "8c6ac002813da993c337c009f0c7bf5ce9cb9a232cff1cc4b95d931304b07b2c"
+  }
+}

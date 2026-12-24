@@ -1,0 +1,239 @@
+{
+  "outcomes": [
+    {
+      "id": "HB02:event:latch:outcome",
+      "event_id": "HB02:event:latch",
+      "outcome": "succeeded",
+      "observable_goal": "move door away from frame",
+      "evidence_snapshot_ids": [
+        "HB02:frame:17"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "Adjacent endpoint only. No attribution to a unique action.",
+      "review_status": "sampled_visual_review",
+      "reversed": null
+    },
+    {
+      "id": "HB02:event:main_open:outcome",
+      "event_id": "HB02:event:main_open",
+      "outcome": "succeeded",
+      "observable_goal": {
+        "object_id": "HB02:door",
+        "predicate": "open",
+        "value": "YES"
+      },
+      "evidence_snapshot_ids": [
+        "HB02:frame:18"
+      ],
+      "later_reversal_event_ids": [
+        "HB02:event:main_close"
+      ],
+      "assessment_scope": "Only this observable state goal is established; functional success is not inferred.",
+      "review_status": "derived_from_screened_direct_state_witness",
+      "reversed": true,
+      "case_id": "HB02-R1"
+    },
+    {
+      "id": "HB02:event:interior_work:outcome",
+      "event_id": "HB02:event:interior_work",
+      "outcome": "unobservable",
+      "observable_goal": "detach module",
+      "evidence_snapshot_ids": [
+        "HB02:frame:20",
+        "HB02:frame:27",
+        "HB02:frame:35"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "Goal cannot be verified from this sample set. No failure inferred.",
+      "review_status": "sampled_visual_review",
+      "reversed": null
+    },
+    {
+      "id": "HB02:event:shelf_module:outcome",
+      "event_id": "HB02:event:shelf_module",
+      "outcome": "unobservable",
+      "observable_goal": "place module on shelf",
+      "evidence_snapshot_ids": [
+        "HB02:frame:34",
+        "HB02:frame:36",
+        "HB02:frame:39"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "Goal cannot be verified from this sample set. No failure inferred.",
+      "review_status": "sampled_visual_review",
+      "reversed": null
+    },
+    {
+      "id": "HB02:event:toolchest_open:outcome",
+      "event_id": "HB02:event:toolchest_open",
+      "outcome": "succeeded",
+      "observable_goal": "extend drawer",
+      "evidence_snapshot_ids": [
+        "HB02:frame:45"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "Adjacent endpoint only. No attribution to a unique action.",
+      "review_status": "sampled_visual_review",
+      "reversed": null
+    },
+    {
+      "id": "HB02:event:interior_return:outcome",
+      "event_id": "HB02:event:interior_return",
+      "outcome": "unobservable",
+      "observable_goal": "seat module",
+      "evidence_snapshot_ids": [
+        "HB02:frame:45",
+        "HB02:frame:49",
+        "HB02:frame:54"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "Goal cannot be verified from this sample set. No failure inferred.",
+      "review_status": "sampled_visual_review",
+      "reversed": null
+    },
+    {
+      "id": "HB02:event:main_close:outcome",
+      "event_id": "HB02:event:main_close",
+      "outcome": "succeeded",
+      "observable_goal": {
+        "object_id": "HB02:door",
+        "predicate": "open",
+        "value": "NO"
+      },
+      "evidence_snapshot_ids": [
+        "HB02:frame:57"
+      ],
+      "later_reversal_event_ids": [
+        "HB02:event:open_second"
+      ],
+      "assessment_scope": "Only this observable state goal is established; functional success is not inferred.",
+      "review_status": "derived_from_screened_direct_state_witness",
+      "reversed": true
+    },
+    {
+      "id": "HB02:event:latch_after_close:outcome",
+      "event_id": "HB02:event:latch_after_close",
+      "outcome": "unobservable",
+      "observable_goal": "secure latch",
+      "evidence_snapshot_ids": [
+        "HB02:frame:57",
+        "HB02:frame:60",
+        "HB02:frame:64"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "Goal cannot be verified from this sample set. No failure inferred.",
+      "review_status": "sampled_visual_review",
+      "reversed": null
+    },
+    {
+      "id": "HB02:event:approach:outcome",
+      "event_id": "HB02:event:approach",
+      "outcome": "not_applicable",
+      "observable_goal": null,
+      "evidence_snapshot_ids": [
+        "HB02:frame:4",
+        "HB02:frame:10"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "No physical goal scored for this view or inspection.",
+      "review_status": "sampled_visual_review",
+      "reversed": null
+    },
+    {
+      "id": "HB02:event:side_panel:outcome",
+      "event_id": "HB02:event:side_panel",
+      "outcome": "unobservable",
+      "observable_goal": "verify switch response",
+      "evidence_snapshot_ids": [
+        "HB02:frame:63",
+        "HB02:frame:71",
+        "HB02:frame:80"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "Goal cannot be verified from this sample set. No failure inferred.",
+      "review_status": "sampled_visual_review",
+      "reversed": null
+    },
+    {
+      "id": "HB02:event:open_second:outcome",
+      "event_id": "HB02:event:open_second",
+      "outcome": "succeeded",
+      "observable_goal": {
+        "object_id": "HB02:door",
+        "predicate": "open",
+        "value": "YES"
+      },
+      "evidence_snapshot_ids": [
+        "HB02:frame:85"
+      ],
+      "later_reversal_event_ids": [
+        "HB02:event:close_second"
+      ],
+      "assessment_scope": "Only this observable state goal is established; functional success is not inferred.",
+      "review_status": "derived_from_screened_direct_state_witness",
+      "reversed": true
+    },
+    {
+      "id": "HB02:event:work_second:outcome",
+      "event_id": "HB02:event:work_second",
+      "outcome": "unobservable",
+      "observable_goal": "detach module",
+      "evidence_snapshot_ids": [
+        "HB02:frame:85",
+        "HB02:frame:88",
+        "HB02:frame:92"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "Goal cannot be verified from this sample set. No failure inferred.",
+      "review_status": "sampled_visual_review",
+      "reversed": null
+    },
+    {
+      "id": "HB02:event:chest_second:outcome",
+      "event_id": "HB02:event:chest_second",
+      "outcome": "unobservable",
+      "observable_goal": "close drawer",
+      "evidence_snapshot_ids": [
+        "HB02:frame:91",
+        "HB02:frame:95",
+        "HB02:frame:99"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "Goal cannot be verified from this sample set. No failure inferred.",
+      "review_status": "sampled_visual_review",
+      "reversed": null
+    },
+    {
+      "id": "HB02:event:insert_second:outcome",
+      "event_id": "HB02:event:insert_second",
+      "outcome": "unobservable",
+      "observable_goal": "seat part",
+      "evidence_snapshot_ids": [
+        "HB02:frame:98",
+        "HB02:frame:102",
+        "HB02:frame:106"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "Goal cannot be verified from this sample set. No failure inferred.",
+      "review_status": "sampled_visual_review",
+      "reversed": null
+    },
+    {
+      "id": "HB02:event:close_second:outcome",
+      "event_id": "HB02:event:close_second",
+      "outcome": "succeeded",
+      "observable_goal": {
+        "object_id": "HB02:door",
+        "predicate": "open",
+        "value": "NO"
+      },
+      "evidence_snapshot_ids": [
+        "HB02:frame:113"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "Only this observable state goal is established; functional success is not inferred.",
+      "review_status": "derived_from_screened_direct_state_witness",
+      "reversed": null
+    }
+  ]
+}

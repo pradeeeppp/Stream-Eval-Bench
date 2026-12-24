@@ -1,0 +1,192 @@
+{
+  "outcomes": [
+    {
+      "id": "HB06:event:chassis_position:outcome",
+      "event_id": "HB06:event:chassis_position",
+      "outcome": "succeeded",
+      "observable_goal": "place chassis in cradle",
+      "evidence_snapshot_ids": [
+        "HB06:frame:14"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "Adjacent endpoint only. No attribution to a unique action.",
+      "review_status": "sampled_visual_review",
+      "reversed": null
+    },
+    {
+      "id": "HB06:event:panel_open:outcome",
+      "event_id": "HB06:event:panel_open",
+      "outcome": "succeeded",
+      "observable_goal": "Expose blue motherboard inside chassis.",
+      "evidence_snapshot_ids": [
+        "HB06:frame:16"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "Only the stated visual-exposure goal is verified, not installation, electrical or mechanical function.",
+      "review_status": "derived_from_existing_screened_reveal",
+      "reversed": null,
+      "case_id": "HB06-R1"
+    },
+    {
+      "id": "HB06:event:retainer_work_a:outcome",
+      "event_id": "HB06:event:retainer_work_a",
+      "outcome": "unobservable",
+      "observable_goal": "release retainer",
+      "evidence_snapshot_ids": [
+        "HB06:frame:16",
+        "HB06:frame:29",
+        "HB06:frame:43"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "Goal cannot be verified from this sample set. No failure inferred.",
+      "review_status": "sampled_visual_review",
+      "reversed": null
+    },
+    {
+      "id": "HB06:event:reposition:outcome",
+      "event_id": "HB06:event:reposition",
+      "outcome": "unobservable",
+      "observable_goal": "reposition retainer",
+      "evidence_snapshot_ids": [
+        "HB06:frame:42",
+        "HB06:frame:46",
+        "HB06:frame:51"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "Goal cannot be verified from this sample set. No failure inferred.",
+      "review_status": "sampled_visual_review",
+      "reversed": null
+    },
+    {
+      "id": "HB06:event:retainer_work_b:outcome",
+      "event_id": "HB06:event:retainer_work_b",
+      "outcome": "unobservable",
+      "observable_goal": "release retainer",
+      "evidence_snapshot_ids": [
+        "HB06:frame:50",
+        "HB06:frame:63",
+        "HB06:frame:77"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "Goal cannot be verified from this sample set. No failure inferred.",
+      "review_status": "sampled_visual_review",
+      "reversed": null
+    },
+    {
+      "id": "HB06:event:board_remove_a:outcome",
+      "event_id": "HB06:event:board_remove_a",
+      "outcome": "succeeded",
+      "observable_goal": "separate one board",
+      "evidence_snapshot_ids": [
+        "HB06:frame:80"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "Adjacent endpoint only. No attribution to a unique action.",
+      "review_status": "sampled_visual_review",
+      "reversed": null
+    },
+    {
+      "id": "HB06:event:board_remove_b:outcome",
+      "event_id": "HB06:event:board_remove_b",
+      "outcome": "succeeded",
+      "observable_goal": "separate second board",
+      "evidence_snapshot_ids": [
+        "HB06:frame:85"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "Adjacent endpoint only. No attribution to a unique action.",
+      "review_status": "sampled_visual_review",
+      "reversed": null
+    },
+    {
+      "id": "HB06:event:room_initial:outcome",
+      "event_id": "HB06:event:room_initial",
+      "outcome": "not_applicable",
+      "observable_goal": null,
+      "evidence_snapshot_ids": [
+        "HB06:frame:3",
+        "HB06:frame:7"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "No physical goal scored for this view or inspection.",
+      "review_status": "sampled_visual_review",
+      "reversed": null
+    },
+    {
+      "id": "HB06:event:disconnect:outcome",
+      "event_id": "HB06:event:disconnect",
+      "outcome": "unobservable",
+      "observable_goal": "disconnect all cables",
+      "evidence_snapshot_ids": [
+        "HB06:frame:6",
+        "HB06:frame:8",
+        "HB06:frame:11"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "Goal cannot be verified from this sample set. No failure inferred.",
+      "review_status": "sampled_visual_review",
+      "reversed": null
+    },
+    {
+      "id": "HB06:event:boards_return:outcome",
+      "event_id": "HB06:event:boards_return",
+      "outcome": "unobservable",
+      "observable_goal": "seat both boards",
+      "evidence_snapshot_ids": [
+        "HB06:frame:84",
+        "HB06:frame:93",
+        "HB06:frame:102"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "Goal cannot be verified from this sample set. No failure inferred.",
+      "review_status": "sampled_visual_review",
+      "reversed": null
+    },
+    {
+      "id": "HB06:event:panel_return:outcome",
+      "event_id": "HB06:event:panel_return",
+      "outcome": "succeeded",
+      "observable_goal": {
+        "object_id": "HB06:chassis",
+        "predicate": "interior_exposed",
+        "value": "NO"
+      },
+      "evidence_snapshot_ids": [
+        "HB06:frame:110"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "Only this observable state goal is established; functional success is not inferred.",
+      "review_status": "derived_from_screened_direct_state_witness",
+      "reversed": null
+    },
+    {
+      "id": "HB06:event:reconnect:outcome",
+      "event_id": "HB06:event:reconnect",
+      "outcome": "unobservable",
+      "observable_goal": "seat all plugs",
+      "evidence_snapshot_ids": [
+        "HB06:frame:110",
+        "HB06:frame:116",
+        "HB06:frame:122"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "Goal cannot be verified from this sample set. No failure inferred.",
+      "review_status": "sampled_visual_review",
+      "reversed": null
+    },
+    {
+      "id": "HB06:event:room_finish:outcome",
+      "event_id": "HB06:event:room_finish",
+      "outcome": "not_applicable",
+      "observable_goal": null,
+      "evidence_snapshot_ids": [
+        "HB06:frame:121",
+        "HB06:frame:123"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "No physical goal scored for this view or inspection.",
+      "review_status": "sampled_visual_review",
+      "reversed": null
+    }
+  ]
+}

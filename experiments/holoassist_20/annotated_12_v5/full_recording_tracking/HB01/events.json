@@ -1,0 +1,175 @@
+[
+  {
+    "key": "door_open",
+    "start": 15,
+    "end": 20,
+    "description": "Open opaque bay door.",
+    "objects": [
+      "door",
+      "belt"
+    ]
+  },
+  {
+    "key": "route_inspect",
+    "start": 21,
+    "end": 24,
+    "description": "Inspect belt route before manipulation.",
+    "objects": [
+      "belt",
+      "pulley_left",
+      "pulley_right",
+      "pulley_bottom"
+    ]
+  },
+  {
+    "key": "tension_change",
+    "start": 25,
+    "end": 30,
+    "description": "Operate red tensioner lever.",
+    "objects": [
+      "tensioner"
+    ]
+  },
+  {
+    "key": "belt_remove",
+    "start": 35,
+    "end": 41,
+    "description": "Handle belt off the pulleys.",
+    "objects": [
+      "belt",
+      "pulley_left",
+      "pulley_right"
+    ]
+  },
+  {
+    "key": "floor_view",
+    "start": 51,
+    "end": 54,
+    "description": "Camera shifts to loose belt on floor and back to bay. Exact instance link across view gap remains provisional.",
+    "objects": [
+      "floor_belt",
+      "floor"
+    ]
+  },
+  {
+    "key": "initial_closed",
+    "start": 0,
+    "end": 9,
+    "description": "Inspect closed labelled machine door.",
+    "objects": [
+      "machine",
+      "door",
+      "danger"
+    ]
+  },
+  {
+    "key": "belt_reroute_first",
+    "start": 55,
+    "end": 98,
+    "description": "Lift belt from lower bay, inspect and reroute over pulleys. Physical match to preceding floor-belt sighting remains provisional.",
+    "objects": [
+      "belt_refit",
+      "pulley_left",
+      "pulley_right",
+      "pulley_bottom"
+    ]
+  },
+  {
+    "key": "tension_first",
+    "start": 99,
+    "end": 108,
+    "description": "Manipulate upper tensioner and red lever after rerouting.",
+    "objects": [
+      "tensioner"
+    ]
+  },
+  {
+    "key": "route_check_first",
+    "start": 109,
+    "end": 114,
+    "description": "Inspect routed belt without assuming unseen seating/contact.",
+    "objects": [
+      "belt_refit",
+      "backplate"
+    ]
+  },
+  {
+    "key": "close_first",
+    "start": 115,
+    "end": 122,
+    "description": "Close main door after first belt work.",
+    "objects": [
+      "door"
+    ]
+  },
+  {
+    "key": "latch_first",
+    "start": 123,
+    "end": 131,
+    "description": "Closed exterior inspection and latch manipulation.",
+    "objects": [
+      "door",
+      "keys"
+    ]
+  },
+  {
+    "key": "reopen_second",
+    "start": 132,
+    "end": 134,
+    "description": "Open same door again: distinct opening occurrence.",
+    "objects": [
+      "door"
+    ]
+  },
+  {
+    "key": "belt_remove_second",
+    "start": 135,
+    "end": 149,
+    "description": "Operate tensioner then handle belt away from pulleys.",
+    "objects": [
+      "tensioner",
+      "belt_second"
+    ]
+  },
+  {
+    "key": "floor_pickup_second",
+    "start": 150,
+    "end": 152,
+    "description": "Pick up loose belt from floor; preserve provisional identity over viewpoint gap.",
+    "objects": [
+      "floor_belt_second",
+      "floor"
+    ]
+  },
+  {
+    "key": "reroute_second",
+    "start": 153,
+    "end": 162,
+    "description": "Reroute belt through pulley assembly in second episode.",
+    "objects": [
+      "belt_refit_second",
+      "pulley_left",
+      "pulley_right",
+      "pulley_bottom"
+    ]
+  },
+  {
+    "key": "tension_second",
+    "start": 163,
+    "end": 168,
+    "description": "Manipulate upper mechanism and red tensioner after second refit.",
+    "objects": [
+      "tensioner"
+    ]
+  },
+  {
+    "key": "close_second",
+    "start": 169,
+    "end": 175,
+    "description": "Close and latch main door again.",
+    "objects": [
+      "door",
+      "keys"
+    ]
+  }
+]

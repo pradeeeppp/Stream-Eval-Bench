@@ -1,0 +1,261 @@
+{
+  "outcomes": [
+    {
+      "id": "HA07:event:side_release:outcome",
+      "event_id": "HA07:event:side_release",
+      "outcome": "succeeded",
+      "observable_goal": "expose battery end",
+      "evidence_snapshot_ids": [
+        "HA07:frame:52"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "Adjacent endpoint only. No attribution to a unique action.",
+      "review_status": "sampled_visual_review",
+      "reversed": null
+    },
+    {
+      "id": "HA07:event:battery_extract:outcome",
+      "event_id": "HA07:event:battery_extract",
+      "outcome": "succeeded",
+      "observable_goal": "Expose blue-ended battery.",
+      "evidence_snapshot_ids": [
+        "HA07:frame:55"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "Only the stated visual-exposure goal is verified, not installation, electrical or mechanical function.",
+      "review_status": "derived_from_existing_screened_reveal",
+      "reversed": null,
+      "case_id": "HA07-R1"
+    },
+    {
+      "id": "HA07:event:battery_retry:outcome",
+      "event_id": "HA07:event:battery_retry",
+      "outcome": "unobservable",
+      "observable_goal": "seat battery",
+      "evidence_snapshot_ids": [
+        "HA07:frame:57",
+        "HA07:frame:62",
+        "HA07:frame:67"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "Goal cannot be verified from this sample set. No failure inferred.",
+      "review_status": "sampled_visual_review",
+      "reversed": null
+    },
+    {
+      "id": "HA07:event:case_initial:outcome",
+      "event_id": "HA07:event:case_initial",
+      "outcome": "not_applicable",
+      "observable_goal": null,
+      "evidence_snapshot_ids": [
+        "HA07:frame:5",
+        "HA07:frame:11"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "No physical goal scored for this view or inspection.",
+      "review_status": "sampled_visual_review",
+      "reversed": null
+    },
+    {
+      "id": "HA07:event:unpack_camera:outcome",
+      "event_id": "HA07:event:unpack_camera",
+      "outcome": "succeeded",
+      "observable_goal": "lift camera out",
+      "evidence_snapshot_ids": [
+        "HA07:frame:15"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "Adjacent endpoint only. No attribution to a unique action.",
+      "review_status": "sampled_visual_review",
+      "reversed": null
+    },
+    {
+      "id": "HA07:event:camera_controls_early:outcome",
+      "event_id": "HA07:event:camera_controls_early",
+      "outcome": "unobservable",
+      "observable_goal": "change camera setting",
+      "evidence_snapshot_ids": [
+        "HA07:frame:14",
+        "HA07:frame:28",
+        "HA07:frame:43"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "Goal cannot be verified from this sample set. No failure inferred.",
+      "review_status": "sampled_visual_review",
+      "reversed": null
+    },
+    {
+      "id": "HA07:event:battery_repeats:outcome",
+      "event_id": "HA07:event:battery_repeats",
+      "outcome": "unobservable",
+      "observable_goal": "seat battery",
+      "evidence_snapshot_ids": [
+        "HA07:frame:66",
+        "HA07:frame:85",
+        "HA07:frame:105"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "Goal cannot be verified from this sample set. No failure inferred.",
+      "review_status": "sampled_visual_review",
+      "reversed": null
+    },
+    {
+      "id": "HA07:event:tiny_insert_access:outcome",
+      "event_id": "HA07:event:tiny_insert_access",
+      "outcome": "unobservable",
+      "observable_goal": "seat small insert",
+      "evidence_snapshot_ids": [
+        "HA07:frame:104",
+        "HA07:frame:112",
+        "HA07:frame:120"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "Goal cannot be verified from this sample set. No failure inferred.",
+      "review_status": "sampled_visual_review",
+      "reversed": null
+    },
+    {
+      "id": "HA07:event:battery_repeat_last:outcome",
+      "event_id": "HA07:event:battery_repeat_last",
+      "outcome": "unobservable",
+      "observable_goal": "seat battery",
+      "evidence_snapshot_ids": [
+        "HA07:frame:119",
+        "HA07:frame:125",
+        "HA07:frame:131"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "Goal cannot be verified from this sample set. No failure inferred.",
+      "review_status": "sampled_visual_review",
+      "reversed": null
+    },
+    {
+      "id": "HA07:event:camera_controls_late:outcome",
+      "event_id": "HA07:event:camera_controls_late",
+      "outcome": "unobservable",
+      "observable_goal": "change setting",
+      "evidence_snapshot_ids": [
+        "HA07:frame:130",
+        "HA07:frame:139",
+        "HA07:frame:148"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "Goal cannot be verified from this sample set. No failure inferred.",
+      "review_status": "sampled_visual_review",
+      "reversed": null
+    },
+    {
+      "id": "HA07:event:mount_trials:outcome",
+      "event_id": "HA07:event:mount_trials",
+      "outcome": "unobservable",
+      "observable_goal": "secure mount",
+      "evidence_snapshot_ids": [
+        "HA07:frame:147",
+        "HA07:frame:170",
+        "HA07:frame:193"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "Goal cannot be verified from this sample set. No failure inferred.",
+      "review_status": "sampled_visual_review",
+      "reversed": null
+    },
+    {
+      "id": "HA07:event:mount_fastening:outcome",
+      "event_id": "HA07:event:mount_fastening",
+      "outcome": "unobservable",
+      "observable_goal": "tighten mount",
+      "evidence_snapshot_ids": [
+        "HA07:frame:192",
+        "HA07:frame:216",
+        "HA07:frame:240"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "Goal cannot be verified from this sample set. No failure inferred.",
+      "review_status": "sampled_visual_review",
+      "reversed": null
+    },
+    {
+      "id": "HA07:event:mount_remove:outcome",
+      "event_id": "HA07:event:mount_remove",
+      "outcome": "unobservable",
+      "observable_goal": "detach mount",
+      "evidence_snapshot_ids": [
+        "HA07:frame:239",
+        "HA07:frame:242",
+        "HA07:frame:246"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "Goal cannot be verified from this sample set. No failure inferred.",
+      "review_status": "sampled_visual_review",
+      "reversed": null
+    },
+    {
+      "id": "HA07:event:large_case_open:outcome",
+      "event_id": "HA07:event:large_case_open",
+      "outcome": "succeeded",
+      "observable_goal": "open large case",
+      "evidence_snapshot_ids": [
+        "HA07:frame:249"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "Intermediate visible milestone only.",
+      "review_status": "sampled_visual_review",
+      "reversed": null
+    },
+    {
+      "id": "HA07:event:float_attach:outcome",
+      "event_id": "HA07:event:float_attach",
+      "outcome": "succeeded",
+      "observable_goal": "bring grip and camera together",
+      "evidence_snapshot_ids": [
+        "HA07:frame:270"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "Adjacent endpoint only. No attribution to a unique action.",
+      "review_status": "sampled_visual_review",
+      "reversed": null
+    },
+    {
+      "id": "HA07:event:float_detach_retry:outcome",
+      "event_id": "HA07:event:float_detach_retry",
+      "outcome": "succeeded",
+      "observable_goal": "separate grip",
+      "evidence_snapshot_ids": [
+        "HA07:frame:281"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "Adjacent endpoint only. No attribution to a unique action.",
+      "review_status": "sampled_visual_review",
+      "reversed": null
+    },
+    {
+      "id": "HA07:event:repack:outcome",
+      "event_id": "HA07:event:repack",
+      "outcome": "unobservable",
+      "observable_goal": "stow camera",
+      "evidence_snapshot_ids": [
+        "HA07:frame:280",
+        "HA07:frame:284",
+        "HA07:frame:288"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "Goal cannot be verified from this sample set. No failure inferred.",
+      "review_status": "sampled_visual_review",
+      "reversed": null
+    },
+    {
+      "id": "HA07:event:wall_finish:outcome",
+      "event_id": "HA07:event:wall_finish",
+      "outcome": "not_applicable",
+      "observable_goal": null,
+      "evidence_snapshot_ids": [
+        "HA07:frame:287",
+        "HA07:frame:288"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "No physical goal scored for this view or inspection.",
+      "review_status": "sampled_visual_review",
+      "reversed": null
+    }
+  ]
+}

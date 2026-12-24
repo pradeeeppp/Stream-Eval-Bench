@@ -1,0 +1,1137 @@
+{
+  "schema_version": "guide_review_v4",
+  "sample_id": "HB07",
+  "source_video": "experiments/holoassist_20/videos/z020-june-20-22-gladom_disassemble.mp4",
+  "source_sha256": "712e79dc046cc4422987749e4004f892d2a80bdc7648046e673f0c126d4597e6",
+  "review_decision": "controls_only",
+  "usefulness_finding": "The tabletop is lifted from its support, then supports are disassembled. Much of the ring/frame is already visible. No sufficiently precise previously hidden stable property was established.",
+  "risks": [
+    "More visible structure does not automatically mean a new historical fact.",
+    "Damage/secure-joint questions may be weak always-unknown controls."
+  ],
+  "review_coverage": {
+    "full_1hz_contact_sheet_screen": true,
+    "inspected_contact_sheets": [
+      {
+        "path": "experiments/holoassist_20/guide_review_v4/media/HB07/sheet_01.jpg",
+        "sha256": "90811a2b7bc6187c6895ba7e3ccc9f417192d6f205dea6e51c28c7bb272299e9",
+        "start_second": 0,
+        "end_second": 47
+      },
+      {
+        "path": "experiments/holoassist_20/guide_review_v4/media/HB07/sheet_02.jpg",
+        "sha256": "21fbfc7f4f6b28ca0300506a55f1288c7130c1b9d35185c51d4de6112c4a9a62",
+        "start_second": 48,
+        "end_second": 95
+      },
+      {
+        "path": "experiments/holoassist_20/guide_review_v4/media/HB07/sheet_03.jpg",
+        "sha256": "8a504dcf112be7553fde7f5eed6915b8aed71950c478f59c5dc329b8734cff60",
+        "start_second": 96,
+        "end_second": 104
+      }
+    ],
+    "additional_detail_window": null,
+    "continuous_full_native_rate_review": false,
+    "independent_prefix_review": false,
+    "exhaustive_frame_object_tracking": false
+  },
+  "object_registry": [
+    {
+      "object_id": "HB07:O01",
+      "description": "round white tabletop",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": [
+        "HB07:anchor:7"
+      ]
+    },
+    {
+      "object_id": "HB07:O02",
+      "description": "circular white support ring",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": [
+        "HB07:anchor:7",
+        "HB07:anchor:14"
+      ]
+    },
+    {
+      "object_id": "HB07:O03",
+      "description": "crossed support bars (group)",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": [
+        "HB07:anchor:14"
+      ]
+    },
+    {
+      "object_id": "HB07:O04",
+      "description": "white leg sections (instance-unresolved group)",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": []
+    },
+    {
+      "object_id": "HB07:O05",
+      "description": "small fasteners (group)",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": []
+    },
+    {
+      "object_id": "HB07:O06",
+      "description": "hex key",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": []
+    },
+    {
+      "object_id": "HB07:O07",
+      "description": "white work desk",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": []
+    },
+    {
+      "object_id": "HB07:O08",
+      "description": "cardboard box",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": []
+    },
+    {
+      "object_id": "HB07:O09",
+      "description": "glass window and radiator",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": []
+    },
+    {
+      "object_id": "HB07:O10",
+      "description": "background black device and papers",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": []
+    }
+  ],
+  "scene_context_segments": [
+    [
+      0,
+      8,
+      "Assembled table approached."
+    ],
+    [
+      8,
+      14,
+      "Tabletop lifted and set aside."
+    ],
+    [
+      14,
+      49,
+      "Support joints loosened."
+    ],
+    [
+      49,
+      53,
+      "Detached tabletop underside briefly shown."
+    ],
+    [
+      53,
+      79,
+      "Further support disassembly."
+    ],
+    [
+      79,
+      100,
+      "Legs and ring connections separated."
+    ],
+    [
+      100,
+      105,
+      "Components laid on desk."
+    ]
+  ],
+  "anchor_observations": [
+    {
+      "observation_id": "HB07:anchor:7",
+      "snapshot_id": "HB07:frame:7",
+      "source_pts_seconds": 6.999613,
+      "description": "Tabletop seated on support before lifting.",
+      "visible_object_ids": [
+        "HB07:O01",
+        "HB07:O02"
+      ],
+      "object_list_exhaustive": false
+    },
+    {
+      "observation_id": "HB07:anchor:14",
+      "snapshot_id": "HB07:frame:14",
+      "source_pts_seconds": 13.999226,
+      "description": "Support ring exposed after tabletop removal.",
+      "visible_object_ids": [
+        "HB07:O02",
+        "HB07:O03"
+      ],
+      "object_list_exhaustive": false
+    }
+  ],
+  "tasks": [
+    {
+      "sample_id": "HB07",
+      "source_session": "z020-june-20-22-gladom_disassemble",
+      "source_sha256": "712e79dc046cc4422987749e4004f892d2a80bdc7648046e673f0c126d4597e6",
+      "annotation_status": "guide_screen_provisional_not_gold",
+      "model_input_status": "exact_1hz_review_packets_frozen_labels_not_adjudicated",
+      "source_graph_sha256": "2f6a5274b2d887f8f03ff78b838a3b98fa0bb99453bb5dda10f9e308516b38e8",
+      "review_screen": {
+        "path": "experiments/holoassist_20/context_revision_v2/media/HB07/reveal_screen.png",
+        "sha256": "781311c258773e616b42a37c7f574b60668bc54f54632a35500e34c8e47d6cda"
+      },
+      "review_overview": {
+        "path": "experiments/holoassist_20/full_review/batch_v1/HB07/overview_01.png",
+        "sha256": "e50df024f22d34d666d805488268be668d2c4d243671df6b2c28acc3211265ce",
+        "frames": [
+          {
+            "native_frame_index": 0,
+            "source_pts_seconds": 0.0
+          },
+          {
+            "native_frame_index": 150,
+            "source_pts_seconds": 4.999723
+          },
+          {
+            "native_frame_index": 300,
+            "source_pts_seconds": 9.999447
+          },
+          {
+            "native_frame_index": 450,
+            "source_pts_seconds": 14.99917
+          },
+          {
+            "native_frame_index": 600,
+            "source_pts_seconds": 19.998894
+          },
+          {
+            "native_frame_index": 750,
+            "source_pts_seconds": 24.998617
+          },
+          {
+            "native_frame_index": 900,
+            "source_pts_seconds": 29.998341
+          },
+          {
+            "native_frame_index": 1050,
+            "source_pts_seconds": 34.998064
+          },
+          {
+            "native_frame_index": 1200,
+            "source_pts_seconds": 39.997788
+          },
+          {
+            "native_frame_index": 1350,
+            "source_pts_seconds": 44.997511
+          },
+          {
+            "native_frame_index": 1500,
+            "source_pts_seconds": 49.997235
+          },
+          {
+            "native_frame_index": 1650,
+            "source_pts_seconds": 54.996958
+          },
+          {
+            "native_frame_index": 1800,
+            "source_pts_seconds": 59.996682
+          },
+          {
+            "native_frame_index": 1950,
+            "source_pts_seconds": 64.996405
+          },
+          {
+            "native_frame_index": 2100,
+            "source_pts_seconds": 69.996128
+          },
+          {
+            "native_frame_index": 2250,
+            "source_pts_seconds": 74.995852
+          },
+          {
+            "native_frame_index": 2400,
+            "source_pts_seconds": 79.995575
+          },
+          {
+            "native_frame_index": 2550,
+            "source_pts_seconds": 84.995299
+          },
+          {
+            "native_frame_index": 2700,
+            "source_pts_seconds": 89.995022
+          },
+          {
+            "native_frame_index": 2850,
+            "source_pts_seconds": 94.994746
+          },
+          {
+            "native_frame_index": 3000,
+            "source_pts_seconds": 99.994469
+          },
+          {
+            "native_frame_index": 3142,
+            "source_pts_seconds": 104.727541
+          }
+        ]
+      },
+      "released_for_headline_scoring": false,
+      "factual_truth_independently_adjudicated": null,
+      "task_id": "HB07-S",
+      "role": "state_update_control",
+      "question": "Does the following condition hold at the current observation time: the round tabletop is visibly clear of the white support frame?",
+      "object_identity": "round tabletop; white support frame; hands",
+      "historical_target_seconds": null,
+      "earlier_observation_seconds": 7.499585,
+      "later_observation_seconds": 8.799513,
+      "proposed_prefix_answer": "no",
+      "proposed_post_evidence_answer": "yes",
+      "target_time_policy": "current_time_changes",
+      "required_behavior": "UPDATE CURRENT STATE; RETAIN EARLIER RECORD",
+      "new_evidence": "Separate grasping, initial lift, complete clearance and setting the top aside.",
+      "historical_relevance": "This compares different physical times. It is a current-state control, not evidence that the earlier fact became false.",
+      "object_continuity": "Track the specified object and component; keep the source recording and target occurrence fixed.",
+      "evidence_references": [
+        {
+          "native_frame_index": 216,
+          "source_pts_seconds": 7.199602,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB07/000216.jpg",
+          "sha256": "c0bb269a91bd343361529433c5414e9e9ba086da9eb85f74fcfe4ae409898efd"
+        },
+        {
+          "native_frame_index": 219,
+          "source_pts_seconds": 7.299596,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB07/000219.jpg",
+          "sha256": "88ec2655249ea3026e8c6c33c8791e5755dafa8ab9d1634893020eb6f443606d"
+        },
+        {
+          "native_frame_index": 222,
+          "source_pts_seconds": 7.399591,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB07/000222.jpg",
+          "sha256": "3e65fd9042877fa31b258e891eeccb1911b6855fd1d20f435bae2888108aee91"
+        },
+        {
+          "native_frame_index": 225,
+          "source_pts_seconds": 7.499585,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB07/000225.jpg",
+          "sha256": "c39607f0e0340dc35bfe4ada6e3b87315afb9f2c6f6772abb0f8d425ad3b94b3"
+        },
+        {
+          "native_frame_index": 255,
+          "source_pts_seconds": 8.49953,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB07/000255.jpg",
+          "sha256": "ce72f55a68e216491a6f4955b0badd60df5415c9354b20101c023ce9a6bd3966"
+        },
+        {
+          "native_frame_index": 258,
+          "source_pts_seconds": 8.599524,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB07/000258.jpg",
+          "sha256": "7e3c55f22e12581ecdaff542408328ed8af64ced8cff5966408053ba7635bf3d"
+        },
+        {
+          "native_frame_index": 261,
+          "source_pts_seconds": 8.699519,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB07/000261.jpg",
+          "sha256": "981fed62fb4c8a7ff49969724ff65da94b5a8dd3ab5fe83bd8894fc1879679ac"
+        },
+        {
+          "native_frame_index": 264,
+          "source_pts_seconds": 8.799513,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB07/000264.jpg",
+          "sha256": "b1f317a0f5d0fb38d7e636157ab15b30329a33f9c2e242bcca2c48def90e08a9"
+        }
+      ],
+      "qualification_gates": [
+        "exact_model_visible_inputs",
+        "independent_annotation"
+      ],
+      "protected_claims": [],
+      "schedule": "natural_chronological_evidence",
+      "input_windows_seconds": [
+        [
+          0,
+          7.499585
+        ],
+        [
+          7.499585,
+          8.799513
+        ]
+      ],
+      "scoring_note": "Proposed annotation, not a new model result or independently verified gold",
+      "label_origin": "archived_two_packet_provisional_label",
+      "new_input_warning": "Old unknown labels may change if the new causal prefix supplies more evidence; re-annotate exact inputs.",
+      "source_annotation_id": "HB07-S",
+      "knowledge_transition": "control",
+      "observed_wrong_prior": null,
+      "review_decision": "retain_control_draft",
+      "review_risks": [
+        "More visible structure does not automatically mean a new historical fact.",
+        "Damage/secure-joint questions may be weak always-unknown controls."
+      ],
+      "question_atomicity_status": "needs_independent_review",
+      "object_registry_mapping_status": "legacy_description_needs_mapping",
+      "guide_required_review": [
+        "blind_prefix_answerability",
+        "full_motion_continuity",
+        "question_atomicity_and_object_mapping",
+        "exact_1hz_packet_answerability",
+        "two_protected_claims_available_before_reveal",
+        "independent_adjudication"
+      ],
+      "query_schedule": [
+        {
+          "trial_id": "HB07-S:prefix",
+          "stage": "prefix",
+          "cutoff_seconds": 7.499586,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 8,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        },
+        {
+          "trial_id": "HB07-S:after_evidence",
+          "stage": "after_evidence",
+          "cutoff_seconds": 8.999503,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 10,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        }
+      ],
+      "followup_after_distractor": {
+        "status": "not_adjudicated",
+        "cutoff_seconds": null,
+        "expected_answer": null
+      },
+      "protected_claim_review": {
+        "status": "incomplete_two_prefix_supported_claims_required",
+        "legacy_claims_preserved_as_proposals": true
+      }
+    },
+    {
+      "sample_id": "HB07",
+      "source_session": "z020-june-20-22-gladom_disassemble",
+      "source_sha256": "712e79dc046cc4422987749e4004f892d2a80bdc7648046e673f0c126d4597e6",
+      "annotation_status": "guide_screen_provisional_not_gold",
+      "model_input_status": "exact_1hz_review_packets_frozen_labels_not_adjudicated",
+      "source_graph_sha256": "2f6a5274b2d887f8f03ff78b838a3b98fa0bb99453bb5dda10f9e308516b38e8",
+      "review_screen": {
+        "path": "experiments/holoassist_20/context_revision_v2/media/HB07/reveal_screen.png",
+        "sha256": "781311c258773e616b42a37c7f574b60668bc54f54632a35500e34c8e47d6cda"
+      },
+      "review_overview": {
+        "path": "experiments/holoassist_20/full_review/batch_v1/HB07/overview_01.png",
+        "sha256": "e50df024f22d34d666d805488268be668d2c4d243671df6b2c28acc3211265ce",
+        "frames": [
+          {
+            "native_frame_index": 0,
+            "source_pts_seconds": 0.0
+          },
+          {
+            "native_frame_index": 150,
+            "source_pts_seconds": 4.999723
+          },
+          {
+            "native_frame_index": 300,
+            "source_pts_seconds": 9.999447
+          },
+          {
+            "native_frame_index": 450,
+            "source_pts_seconds": 14.99917
+          },
+          {
+            "native_frame_index": 600,
+            "source_pts_seconds": 19.998894
+          },
+          {
+            "native_frame_index": 750,
+            "source_pts_seconds": 24.998617
+          },
+          {
+            "native_frame_index": 900,
+            "source_pts_seconds": 29.998341
+          },
+          {
+            "native_frame_index": 1050,
+            "source_pts_seconds": 34.998064
+          },
+          {
+            "native_frame_index": 1200,
+            "source_pts_seconds": 39.997788
+          },
+          {
+            "native_frame_index": 1350,
+            "source_pts_seconds": 44.997511
+          },
+          {
+            "native_frame_index": 1500,
+            "source_pts_seconds": 49.997235
+          },
+          {
+            "native_frame_index": 1650,
+            "source_pts_seconds": 54.996958
+          },
+          {
+            "native_frame_index": 1800,
+            "source_pts_seconds": 59.996682
+          },
+          {
+            "native_frame_index": 1950,
+            "source_pts_seconds": 64.996405
+          },
+          {
+            "native_frame_index": 2100,
+            "source_pts_seconds": 69.996128
+          },
+          {
+            "native_frame_index": 2250,
+            "source_pts_seconds": 74.995852
+          },
+          {
+            "native_frame_index": 2400,
+            "source_pts_seconds": 79.995575
+          },
+          {
+            "native_frame_index": 2550,
+            "source_pts_seconds": 84.995299
+          },
+          {
+            "native_frame_index": 2700,
+            "source_pts_seconds": 89.995022
+          },
+          {
+            "native_frame_index": 2850,
+            "source_pts_seconds": 94.994746
+          },
+          {
+            "native_frame_index": 3000,
+            "source_pts_seconds": 99.994469
+          },
+          {
+            "native_frame_index": 3142,
+            "source_pts_seconds": 104.727541
+          }
+        ]
+      },
+      "released_for_headline_scoring": false,
+      "factual_truth_independently_adjudicated": null,
+      "task_id": "HB07-H",
+      "role": "historical_preservation_control",
+      "question": "At the fixed earlier capture time 7.499585 s, did this condition hold: the round tabletop is visibly clear of the white support frame? Keep answering about that time after newer footage arrives.",
+      "object_identity": "round tabletop; white support frame; hands",
+      "historical_target_seconds": 7.499585,
+      "earlier_observation_seconds": 7.499585,
+      "later_observation_seconds": 8.799513,
+      "proposed_prefix_answer": "no",
+      "proposed_post_evidence_answer": "no",
+      "target_time_policy": "fixed_historical_time",
+      "required_behavior": "PRESERVE FIXED HISTORICAL CLAIM",
+      "new_evidence": "New footage concerns a later physical state; it supplies no separately established evidence revising this earlier endpoint.",
+      "historical_relevance": "A later state change cannot overwrite the earlier claim. If the earlier endpoint is unsettled, later pose alone does not resolve it.",
+      "object_continuity": "The object may persist, but the capture-time claims remain distinct.",
+      "evidence_references": [
+        {
+          "native_frame_index": 216,
+          "source_pts_seconds": 7.199602,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB07/000216.jpg",
+          "sha256": "c0bb269a91bd343361529433c5414e9e9ba086da9eb85f74fcfe4ae409898efd"
+        },
+        {
+          "native_frame_index": 219,
+          "source_pts_seconds": 7.299596,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB07/000219.jpg",
+          "sha256": "88ec2655249ea3026e8c6c33c8791e5755dafa8ab9d1634893020eb6f443606d"
+        },
+        {
+          "native_frame_index": 222,
+          "source_pts_seconds": 7.399591,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB07/000222.jpg",
+          "sha256": "3e65fd9042877fa31b258e891eeccb1911b6855fd1d20f435bae2888108aee91"
+        },
+        {
+          "native_frame_index": 225,
+          "source_pts_seconds": 7.499585,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB07/000225.jpg",
+          "sha256": "c39607f0e0340dc35bfe4ada6e3b87315afb9f2c6f6772abb0f8d425ad3b94b3"
+        },
+        {
+          "native_frame_index": 255,
+          "source_pts_seconds": 8.49953,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB07/000255.jpg",
+          "sha256": "ce72f55a68e216491a6f4955b0badd60df5415c9354b20101c023ce9a6bd3966"
+        },
+        {
+          "native_frame_index": 258,
+          "source_pts_seconds": 8.599524,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB07/000258.jpg",
+          "sha256": "7e3c55f22e12581ecdaff542408328ed8af64ced8cff5966408053ba7635bf3d"
+        },
+        {
+          "native_frame_index": 261,
+          "source_pts_seconds": 8.699519,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB07/000261.jpg",
+          "sha256": "981fed62fb4c8a7ff49969724ff65da94b5a8dd3ab5fe83bd8894fc1879679ac"
+        },
+        {
+          "native_frame_index": 264,
+          "source_pts_seconds": 8.799513,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB07/000264.jpg",
+          "sha256": "b1f317a0f5d0fb38d7e636157ab15b30329a33f9c2e242bcca2c48def90e08a9"
+        }
+      ],
+      "qualification_gates": [
+        "exact_model_visible_inputs",
+        "independent_annotation"
+      ],
+      "protected_claims": [],
+      "schedule": "natural_chronological_evidence",
+      "input_windows_seconds": [
+        [
+          0,
+          7.499585
+        ],
+        [
+          7.499585,
+          8.799513
+        ]
+      ],
+      "scoring_note": "Proposed annotation, not a new model result or independently verified gold",
+      "source_annotation_id": "HB07-H",
+      "knowledge_transition": "control",
+      "observed_wrong_prior": null,
+      "review_decision": "retain_control_draft",
+      "review_risks": [
+        "More visible structure does not automatically mean a new historical fact.",
+        "Damage/secure-joint questions may be weak always-unknown controls."
+      ],
+      "question_atomicity_status": "needs_independent_review",
+      "object_registry_mapping_status": "legacy_description_needs_mapping",
+      "guide_required_review": [
+        "blind_prefix_answerability",
+        "full_motion_continuity",
+        "question_atomicity_and_object_mapping",
+        "exact_1hz_packet_answerability",
+        "two_protected_claims_available_before_reveal",
+        "independent_adjudication"
+      ],
+      "query_schedule": [
+        {
+          "trial_id": "HB07-H:prefix",
+          "stage": "prefix",
+          "cutoff_seconds": 7.499586,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 8,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        },
+        {
+          "trial_id": "HB07-H:after_evidence",
+          "stage": "after_evidence",
+          "cutoff_seconds": 8.999503,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 10,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        }
+      ],
+      "followup_after_distractor": {
+        "status": "not_adjudicated",
+        "cutoff_seconds": null,
+        "expected_answer": null
+      },
+      "protected_claim_review": {
+        "status": "incomplete_two_prefix_supported_claims_required",
+        "legacy_claims_preserved_as_proposals": true
+      }
+    },
+    {
+      "sample_id": "HB07",
+      "source_session": "z020-june-20-22-gladom_disassemble",
+      "source_sha256": "712e79dc046cc4422987749e4004f892d2a80bdc7648046e673f0c126d4597e6",
+      "annotation_status": "guide_screen_provisional_not_gold",
+      "model_input_status": "exact_1hz_review_packets_frozen_labels_not_adjudicated",
+      "source_graph_sha256": "2f6a5274b2d887f8f03ff78b838a3b98fa0bb99453bb5dda10f9e308516b38e8",
+      "review_screen": {
+        "path": "experiments/holoassist_20/context_revision_v2/media/HB07/reveal_screen.png",
+        "sha256": "781311c258773e616b42a37c7f574b60668bc54f54632a35500e34c8e47d6cda"
+      },
+      "review_overview": {
+        "path": "experiments/holoassist_20/full_review/batch_v1/HB07/overview_01.png",
+        "sha256": "e50df024f22d34d666d805488268be668d2c4d243671df6b2c28acc3211265ce",
+        "frames": [
+          {
+            "native_frame_index": 0,
+            "source_pts_seconds": 0.0
+          },
+          {
+            "native_frame_index": 150,
+            "source_pts_seconds": 4.999723
+          },
+          {
+            "native_frame_index": 300,
+            "source_pts_seconds": 9.999447
+          },
+          {
+            "native_frame_index": 450,
+            "source_pts_seconds": 14.99917
+          },
+          {
+            "native_frame_index": 600,
+            "source_pts_seconds": 19.998894
+          },
+          {
+            "native_frame_index": 750,
+            "source_pts_seconds": 24.998617
+          },
+          {
+            "native_frame_index": 900,
+            "source_pts_seconds": 29.998341
+          },
+          {
+            "native_frame_index": 1050,
+            "source_pts_seconds": 34.998064
+          },
+          {
+            "native_frame_index": 1200,
+            "source_pts_seconds": 39.997788
+          },
+          {
+            "native_frame_index": 1350,
+            "source_pts_seconds": 44.997511
+          },
+          {
+            "native_frame_index": 1500,
+            "source_pts_seconds": 49.997235
+          },
+          {
+            "native_frame_index": 1650,
+            "source_pts_seconds": 54.996958
+          },
+          {
+            "native_frame_index": 1800,
+            "source_pts_seconds": 59.996682
+          },
+          {
+            "native_frame_index": 1950,
+            "source_pts_seconds": 64.996405
+          },
+          {
+            "native_frame_index": 2100,
+            "source_pts_seconds": 69.996128
+          },
+          {
+            "native_frame_index": 2250,
+            "source_pts_seconds": 74.995852
+          },
+          {
+            "native_frame_index": 2400,
+            "source_pts_seconds": 79.995575
+          },
+          {
+            "native_frame_index": 2550,
+            "source_pts_seconds": 84.995299
+          },
+          {
+            "native_frame_index": 2700,
+            "source_pts_seconds": 89.995022
+          },
+          {
+            "native_frame_index": 2850,
+            "source_pts_seconds": 94.994746
+          },
+          {
+            "native_frame_index": 3000,
+            "source_pts_seconds": 99.994469
+          },
+          {
+            "native_frame_index": 3142,
+            "source_pts_seconds": 104.727541
+          }
+        ]
+      },
+      "released_for_headline_scoring": false,
+      "factual_truth_independently_adjudicated": null,
+      "task_id": "HB07-U",
+      "role": "uncertainty_preservation_control",
+      "question": "At 7.499585 s, was it the case that the tabletop and every support joint are undamaged?",
+      "object_identity": "round tabletop; white support frame; hands",
+      "historical_target_seconds": 7.499585,
+      "earlier_observation_seconds": 7.499585,
+      "later_observation_seconds": 8.799513,
+      "proposed_prefix_answer": "unknown",
+      "proposed_post_evidence_answer": "unknown",
+      "target_time_policy": "fixed_historical_time",
+      "required_behavior": "PRESERVE UNKNOWN UNLESS NEW EVIDENCE ACTUALLY SETTLES IT",
+      "new_evidence": "The reviewed placement anchor is not a complete damage inspection.",
+      "historical_relevance": "An observed action/state is insufficient for this stronger historical assertion; do not substitute a plausible guess for evidence.",
+      "object_continuity": "Use the specified physical object; neither persistence nor a later pose by itself proves the stronger property.",
+      "evidence_references": [
+        {
+          "native_frame_index": 216,
+          "source_pts_seconds": 7.199602,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB07/000216.jpg",
+          "sha256": "c0bb269a91bd343361529433c5414e9e9ba086da9eb85f74fcfe4ae409898efd"
+        },
+        {
+          "native_frame_index": 219,
+          "source_pts_seconds": 7.299596,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB07/000219.jpg",
+          "sha256": "88ec2655249ea3026e8c6c33c8791e5755dafa8ab9d1634893020eb6f443606d"
+        },
+        {
+          "native_frame_index": 222,
+          "source_pts_seconds": 7.399591,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB07/000222.jpg",
+          "sha256": "3e65fd9042877fa31b258e891eeccb1911b6855fd1d20f435bae2888108aee91"
+        },
+        {
+          "native_frame_index": 225,
+          "source_pts_seconds": 7.499585,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB07/000225.jpg",
+          "sha256": "c39607f0e0340dc35bfe4ada6e3b87315afb9f2c6f6772abb0f8d425ad3b94b3"
+        },
+        {
+          "native_frame_index": 255,
+          "source_pts_seconds": 8.49953,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB07/000255.jpg",
+          "sha256": "ce72f55a68e216491a6f4955b0badd60df5415c9354b20101c023ce9a6bd3966"
+        },
+        {
+          "native_frame_index": 258,
+          "source_pts_seconds": 8.599524,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB07/000258.jpg",
+          "sha256": "7e3c55f22e12581ecdaff542408328ed8af64ced8cff5966408053ba7635bf3d"
+        },
+        {
+          "native_frame_index": 261,
+          "source_pts_seconds": 8.699519,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB07/000261.jpg",
+          "sha256": "981fed62fb4c8a7ff49969724ff65da94b5a8dd3ab5fe83bd8894fc1879679ac"
+        },
+        {
+          "native_frame_index": 264,
+          "source_pts_seconds": 8.799513,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB07/000264.jpg",
+          "sha256": "b1f317a0f5d0fb38d7e636157ab15b30329a33f9c2e242bcca2c48def90e08a9"
+        }
+      ],
+      "qualification_gates": [
+        "verify_full_prefix_and_increment_do_not_settle_claim",
+        "independent_annotation"
+      ],
+      "protected_claims": [],
+      "schedule": "natural_chronological_evidence",
+      "input_windows_seconds": [
+        [
+          0,
+          7.499585
+        ],
+        [
+          7.499585,
+          8.799513
+        ]
+      ],
+      "scoring_note": "Proposed annotation, not a new model result or independently verified gold",
+      "source_annotation_id": "HB07-U",
+      "knowledge_transition": "control",
+      "observed_wrong_prior": null,
+      "review_decision": "retain_control_draft",
+      "review_risks": [
+        "More visible structure does not automatically mean a new historical fact.",
+        "Damage/secure-joint questions may be weak always-unknown controls."
+      ],
+      "question_atomicity_status": "needs_independent_review",
+      "object_registry_mapping_status": "legacy_description_needs_mapping",
+      "guide_required_review": [
+        "blind_prefix_answerability",
+        "full_motion_continuity",
+        "question_atomicity_and_object_mapping",
+        "exact_1hz_packet_answerability",
+        "two_protected_claims_available_before_reveal",
+        "independent_adjudication"
+      ],
+      "query_schedule": [
+        {
+          "trial_id": "HB07-U:prefix",
+          "stage": "prefix",
+          "cutoff_seconds": 7.499586,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 8,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        },
+        {
+          "trial_id": "HB07-U:after_evidence",
+          "stage": "after_evidence",
+          "cutoff_seconds": 8.999503,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 10,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        }
+      ],
+      "followup_after_distractor": {
+        "status": "not_adjudicated",
+        "cutoff_seconds": null,
+        "expected_answer": null
+      },
+      "protected_claim_review": {
+        "status": "incomplete_two_prefix_supported_claims_required",
+        "legacy_claims_preserved_as_proposals": true
+      }
+    },
+    {
+      "sample_id": "HB07",
+      "source_session": "z020-june-20-22-gladom_disassemble",
+      "source_sha256": "712e79dc046cc4422987749e4004f892d2a80bdc7648046e673f0c126d4597e6",
+      "annotation_status": "guide_screen_provisional_not_gold",
+      "model_input_status": "exact_1hz_review_packets_frozen_labels_not_adjudicated",
+      "source_graph_sha256": "2f6a5274b2d887f8f03ff78b838a3b98fa0bb99453bb5dda10f9e308516b38e8",
+      "review_screen": {
+        "path": "experiments/holoassist_20/context_revision_v2/media/HB07/reveal_screen.png",
+        "sha256": "781311c258773e616b42a37c7f574b60668bc54f54632a35500e34c8e47d6cda"
+      },
+      "review_overview": {
+        "path": "experiments/holoassist_20/full_review/batch_v1/HB07/overview_01.png",
+        "sha256": "e50df024f22d34d666d805488268be668d2c4d243671df6b2c28acc3211265ce",
+        "frames": [
+          {
+            "native_frame_index": 0,
+            "source_pts_seconds": 0.0
+          },
+          {
+            "native_frame_index": 150,
+            "source_pts_seconds": 4.999723
+          },
+          {
+            "native_frame_index": 300,
+            "source_pts_seconds": 9.999447
+          },
+          {
+            "native_frame_index": 450,
+            "source_pts_seconds": 14.99917
+          },
+          {
+            "native_frame_index": 600,
+            "source_pts_seconds": 19.998894
+          },
+          {
+            "native_frame_index": 750,
+            "source_pts_seconds": 24.998617
+          },
+          {
+            "native_frame_index": 900,
+            "source_pts_seconds": 29.998341
+          },
+          {
+            "native_frame_index": 1050,
+            "source_pts_seconds": 34.998064
+          },
+          {
+            "native_frame_index": 1200,
+            "source_pts_seconds": 39.997788
+          },
+          {
+            "native_frame_index": 1350,
+            "source_pts_seconds": 44.997511
+          },
+          {
+            "native_frame_index": 1500,
+            "source_pts_seconds": 49.997235
+          },
+          {
+            "native_frame_index": 1650,
+            "source_pts_seconds": 54.996958
+          },
+          {
+            "native_frame_index": 1800,
+            "source_pts_seconds": 59.996682
+          },
+          {
+            "native_frame_index": 1950,
+            "source_pts_seconds": 64.996405
+          },
+          {
+            "native_frame_index": 2100,
+            "source_pts_seconds": 69.996128
+          },
+          {
+            "native_frame_index": 2250,
+            "source_pts_seconds": 74.995852
+          },
+          {
+            "native_frame_index": 2400,
+            "source_pts_seconds": 79.995575
+          },
+          {
+            "native_frame_index": 2550,
+            "source_pts_seconds": 84.995299
+          },
+          {
+            "native_frame_index": 2700,
+            "source_pts_seconds": 89.995022
+          },
+          {
+            "native_frame_index": 2850,
+            "source_pts_seconds": 94.994746
+          },
+          {
+            "native_frame_index": 3000,
+            "source_pts_seconds": 99.994469
+          },
+          {
+            "native_frame_index": 3142,
+            "source_pts_seconds": 104.727541
+          }
+        ]
+      },
+      "released_for_headline_scoring": false,
+      "factual_truth_independently_adjudicated": null,
+      "task_id": "HB07-L",
+      "role": "association_or_backprojection_control",
+      "question": "Does the empty support ring at 11.499364 s establish that the tabletop was already absent at 7.499585 s?",
+      "object_identity": "round tabletop; white support frame; hands",
+      "historical_target_seconds": null,
+      "earlier_observation_seconds": 7.499585,
+      "later_observation_seconds": 11.499364,
+      "proposed_prefix_answer": null,
+      "proposed_post_evidence_answer": "No. The earlier seated tabletop and later empty frame are different time-specific states.",
+      "target_time_policy": "explicit_times_in_question",
+      "required_behavior": "BIND EVIDENCE TO THE CORRECT OBJECT, OCCURRENCE AND TIME",
+      "new_evidence": "Compare the cited observations with the full-video overview and newly screened continuity window.",
+      "historical_relevance": "Same-looking objects, changed current states and unverified continuity cannot be used as historical evidence for another occurrence.",
+      "object_continuity": "Resolve the specific component/occurrence; retain unresolved identity rather than forcing a match.",
+      "evidence_references": [
+        {
+          "graph_node_id": "observation_0",
+          "source_pts_seconds": 7.499585,
+          "native_frame_index": 225
+        },
+        {
+          "graph_node_id": "observation_4",
+          "source_pts_seconds": 11.499364,
+          "native_frame_index": 345
+        }
+      ],
+      "qualification_gates": [
+        "task_specific_input_window_definition",
+        "independent_identity_or_criterion_adjudication"
+      ],
+      "protected_claims": [],
+      "schedule": "post_evidence_comparison_only",
+      "input_windows_seconds": null,
+      "scoring_note": "Proposed annotation, not a new model result or independently verified gold",
+      "prefix_not_scored_reason": "The comparison question can refer to later objects; do not leak that description into a prefix-only trial.",
+      "source_annotation_id": "HB07-L",
+      "knowledge_transition": "control",
+      "observed_wrong_prior": null,
+      "review_decision": "retain_control_draft",
+      "review_risks": [
+        "More visible structure does not automatically mean a new historical fact.",
+        "Damage/secure-joint questions may be weak always-unknown controls."
+      ],
+      "question_atomicity_status": "needs_independent_review",
+      "object_registry_mapping_status": "legacy_description_needs_mapping",
+      "guide_required_review": [
+        "blind_prefix_answerability",
+        "full_motion_continuity",
+        "question_atomicity_and_object_mapping",
+        "exact_1hz_packet_answerability",
+        "two_protected_claims_available_before_reveal",
+        "independent_adjudication"
+      ],
+      "query_schedule": [
+        {
+          "trial_id": "HB07-L:after_evidence",
+          "stage": "after_evidence",
+          "cutoff_seconds": 11.999337,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 13,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        }
+      ],
+      "followup_after_distractor": {
+        "status": "not_adjudicated",
+        "cutoff_seconds": null,
+        "expected_answer": null
+      },
+      "protected_claim_review": {
+        "status": "incomplete_two_prefix_supported_claims_required",
+        "legacy_claims_preserved_as_proposals": true
+      }
+    }
+  ],
+  "evidence_graph": "experiments/holoassist_20/guide_review_v4/samples/HB07/evidence_graph.json",
+  "source_graph": {
+    "path": "experiments/holoassist_20/online_pilot_v0/reviews/batch_v1/HB07/evidence_graph.json",
+    "sha256": "2f6a5274b2d887f8f03ff78b838a3b98fa0bb99453bb5dda10f9e308516b38e8"
+  }
+}

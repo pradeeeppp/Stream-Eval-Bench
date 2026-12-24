@@ -1,0 +1,388 @@
+{
+  "requested_scope": "12 entire recordings, 1616 snapshots",
+  "complete": true,
+  "sources": [
+    {
+      "sample_id": "HA02",
+      "status": "screened_full_recording_tracks",
+      "snapshots": 77,
+      "object_ids": 22,
+      "events": 11
+    },
+    {
+      "sample_id": "HA03",
+      "status": "screened_full_recording_tracks",
+      "snapshots": 122,
+      "object_ids": 21,
+      "events": 12
+    },
+    {
+      "sample_id": "HA04",
+      "status": "screened_full_recording_tracks",
+      "snapshots": 144,
+      "object_ids": 47,
+      "events": 19
+    },
+    {
+      "sample_id": "HA06",
+      "status": "screened_full_recording_tracks",
+      "snapshots": 117,
+      "object_ids": 25,
+      "events": 15
+    },
+    {
+      "sample_id": "HA07",
+      "status": "screened_full_recording_tracks",
+      "snapshots": 289,
+      "object_ids": 33,
+      "events": 18
+    },
+    {
+      "sample_id": "HB01",
+      "status": "screened_full_recording_tracks",
+      "snapshots": 176,
+      "object_ids": 26,
+      "events": 17
+    },
+    {
+      "sample_id": "HB02",
+      "status": "screened_full_recording_tracks",
+      "snapshots": 115,
+      "object_ids": 31,
+      "events": 15
+    },
+    {
+      "sample_id": "HB03",
+      "status": "screened_full_recording_tracks",
+      "snapshots": 56,
+      "object_ids": 22,
+      "events": 12
+    },
+    {
+      "sample_id": "HB04",
+      "status": "screened_full_recording_tracks",
+      "snapshots": 159,
+      "object_ids": 28,
+      "events": 19
+    },
+    {
+      "sample_id": "HB05",
+      "status": "screened_full_recording_tracks",
+      "snapshots": 122,
+      "object_ids": 32,
+      "events": 13
+    },
+    {
+      "sample_id": "HB06",
+      "status": "screened_full_recording_tracks",
+      "snapshots": 125,
+      "object_ids": 27,
+      "events": 13
+    },
+    {
+      "sample_id": "HB09",
+      "status": "screened_full_recording_tracks",
+      "snapshots": 114,
+      "object_ids": 29,
+      "events": 15
+    }
+  ],
+  "screened_snapshots": 1616,
+  "pending_snapshots": 0,
+  "independent_review": false,
+  "evaluation_inputs_unchanged": true,
+  "annotation_source_sha256": "d8c5874fbe8e4fe09c5ad57c66d10e524677021af12ec2ba549252d9d63e0cf2",
+  "generated_sha256": {
+    "full_recording_tracking/HA02/events.json": "03ed0189ab05fca6b9fea8255afd742db4ad296848dbd0a62c29c21ff3c01bcb",
+    "full_recording_tracking/HA02/evidence_graph.json": "4106d3121cc1da1258fa0b2b419bc2b3c1f9ff5300ed2a99872742ba131435cd",
+    "full_recording_tracking/HA02/object_registry.json": "22660be549d2856344d1e1877ee6b5a7c2f9a16027a6f5de281fb0a292bcc1ac",
+    "full_recording_tracking/HA02/observations.jsonl": "4d5a894a841cd821f27a0453464492a5eb61f3a8c2f8577765a1f0b0996b3ad2",
+    "full_recording_tracking/HA03/events.json": "707886afdcdd78acfef948333eb04385697d21d34c75983bd3f6ab32392ba638",
+    "full_recording_tracking/HA03/evidence_graph.json": "faaffc313c5f4cac6a5ac437dcc93dd398ad6c4113e91d06cfa9472d914ce25a",
+    "full_recording_tracking/HA03/object_registry.json": "f7657d12847b470b54abe9ce33ea33b0fcd1815af33b34c733b48564643a8708",
+    "full_recording_tracking/HA03/observations.jsonl": "2770ced0e3e66feb39898316fed6bbb6815de3146193eeadd8b59ef082e8cdb6",
+    "full_recording_tracking/HA04/events.json": "914d362709028e08a8d8dc4427ae9163a8d827296ed5574a3f6b252df491f974",
+    "full_recording_tracking/HA04/evidence_graph.json": "a49854122aa69e6e8e1a6a48af9c6bc1f07abb0ccff5a175af0dd24b3ef8eda2",
+    "full_recording_tracking/HA04/object_registry.json": "e982bfc8c42d94b0ed046b94ec2aeaaa3793bacc9bc558ed212ba75ba2417d23",
+    "full_recording_tracking/HA04/observations.jsonl": "ce2691a6e55f737df2e076f2372a1b82bda4b3326622c1ba797ad8c32a5f6333",
+    "full_recording_tracking/HA06/events.json": "f412b45eee71ca34e5d4459bd5ebc6f4a3ac2fb8843ee391150b8600f489a800",
+    "full_recording_tracking/HA06/evidence_graph.json": "935ef1656ccb7c74242d6a4344ccf2d8a3b21f5b7a8bd67adc1b23cc4b2da4e3",
+    "full_recording_tracking/HA06/object_registry.json": "ab892a9179482c6e40adfb9576c8bed950ee4fca152070ff3972c6e231d7a0f5",
+    "full_recording_tracking/HA06/observations.jsonl": "d99e08300e64b8472fbbd00fcce2a6b97b707df3202b7a5c1137c0e3b54b4fa9",
+    "full_recording_tracking/HA07/events.json": "fdb94b218380cc539b4ffaa2085ff716a76f70154e151e3a4f50def825b9ed69",
+    "full_recording_tracking/HA07/evidence_graph.json": "7d6fd9593915a2cbed9b7d5a537612488724e2345145fa851e778802852d4123",
+    "full_recording_tracking/HA07/object_registry.json": "ed231d00bd8c12d9c3fef8b1e03227a98806f8a81032a9aff0508ed9ca0b4c03",
+    "full_recording_tracking/HA07/observations.jsonl": "6423106da1b85885f16502bca28940ffa81f114d1499241eb9fdde372f0352f5",
+    "full_recording_tracking/HB01/events.json": "8891469dc22104369f34e784ccc605b173fd836de169a62eb57471b322413ed0",
+    "full_recording_tracking/HB01/evidence_graph.json": "56e0ba569dd115ccfe6fc7727fab8512667c58923bcd23bd3ecdaec9346bea57",
+    "full_recording_tracking/HB01/object_registry.json": "103322ccb8a7ecea9432b9fdf43ccb0573a42f35172b74c6fdef90b7356bd20b",
+    "full_recording_tracking/HB01/observations.jsonl": "9d8a2100560c771128d24f6446bda0237cf5151b53cf44a2d795595147d5190a",
+    "full_recording_tracking/HB02/events.json": "c10b9100a67159a519985526d6ded7e1416a0c7f6ec6da27df507cd0ff92311b",
+    "full_recording_tracking/HB02/evidence_graph.json": "488d7b2731b8424bae9fe89b8276d27ebe4c63eecb2e28ae2e501c4f710ee5dd",
+    "full_recording_tracking/HB02/object_registry.json": "6b610d932d79b1aa4dec96469756b3a8faeb3f16a25c4849cc97bd5bbc20e6e8",
+    "full_recording_tracking/HB02/observations.jsonl": "322657f66e97267311b13643abb47555f340f8045adccc64b2fc95254bfc8ed0",
+    "full_recording_tracking/HB03/events.json": "9c42349c827cb568de8baff1751ec7107ccc638dedb9ad49f905007f5c898a0e",
+    "full_recording_tracking/HB03/evidence_graph.json": "574656fc14a28f31945e7ea250df806b51a15729ca57820609c7e3434fdead92",
+    "full_recording_tracking/HB03/object_registry.json": "dd29eb5332c04455aec713cf5662d178ccdf2c90916c9fdb008bc7fa5df7ce1a",
+    "full_recording_tracking/HB03/observations.jsonl": "11fb0ccf8073837b825c5c87ade21361ca64094bab45722492e4a8657dc708fc",
+    "full_recording_tracking/HB04/events.json": "7aaaf2ad51a4fc25e241d70a02f50940c5bce01fcf141d8fa6ac481669dccec5",
+    "full_recording_tracking/HB04/evidence_graph.json": "4043a81ab66f40d638d2f3e2bf67f636e3f1b9ba74805f3756b7ecffd3c4a9bf",
+    "full_recording_tracking/HB04/object_registry.json": "6576889333aeaebd0f35433c793b1cbb9a889afb4ececf80deb34bbbef3fa4a8",
+    "full_recording_tracking/HB04/observations.jsonl": "750eda9b016ed7e710c87bef7e0f39aaebd7599f45636523d64653a0281e28fe",
+    "full_recording_tracking/HB05/events.json": "6a7bfcdb3b9a3feb1db5346f9ebc85ea5badbb9a4b4a370eca87c1c530684567",
+    "full_recording_tracking/HB05/evidence_graph.json": "47900c53063b22bf471d52f5dfaa187709f991ffb71363ad4f351c06f3364673",
+    "full_recording_tracking/HB05/object_registry.json": "e99eae2a43f3788b0d77448d0fc8112842dfcc963aabd93ae93c54b7dd40f3f3",
+    "full_recording_tracking/HB05/observations.jsonl": "e354e605e9775937a81ae050a065780b83c0850984371133a5ee0f99f718dba4",
+    "full_recording_tracking/HB06/events.json": "22a3678dc6d3ac2d61b5565332a3f07f0d771e9baa2b56d07908efcd110dec6a",
+    "full_recording_tracking/HB06/evidence_graph.json": "b33b3ca1f27d3350ce5db06dfeb773a2c29f114afc70c22904e521097d777b62",
+    "full_recording_tracking/HB06/object_registry.json": "ef0b4707511a6ab75122f4fb3ac47a39cc39ee926628dfe993bb7cec693b0040",
+    "full_recording_tracking/HB06/observations.jsonl": "adf1356d6283c0ab9342cb7cd93d8f0a04e278b18a868c36a2f4fc546f6b25c9",
+    "full_recording_tracking/HB09/events.json": "d28af3e91ca5797e2de345e38e775e80d9c5b2b7570f2308aea823649c9f69f7",
+    "full_recording_tracking/HB09/evidence_graph.json": "829060973e0f940b62c9cad0a3d73937a4c9219f07d89a5d8ab771a0da7cae5c",
+    "full_recording_tracking/HB09/object_registry.json": "8decc16732fe07e9141f52064388a3ef5aea03d31c5a327306111aa05eba7806",
+    "full_recording_tracking/HB09/observations.jsonl": "864ea87ae5916dcb189d05b67f64e987229e4e0f6cd11d6b0ec9ddcade37057a"
+  },
+  "builder_sha256": "204a67d10d55582e4cb32db51ef083c03bf1329c4a42b7b22b5a881394a2be0f",
+  "reviewed_source_contact_sheets": [
+    {
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA02/sheet_01.jpg",
+      "sha256": "4ca99707c086654f47c291252edab0ae18536eb5c6f0116a856b38f3e2920589",
+      "start_second": 0,
+      "end_second": 47
+    },
+    {
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA02/sheet_02.jpg",
+      "sha256": "5e0694029a7d931e58e279a2b66413abce418edbd4c6ec84d335a662766a4331",
+      "start_second": 48,
+      "end_second": 76
+    },
+    {
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA03/sheet_01.jpg",
+      "sha256": "480a69003279ffb3874e5809406483378c0c620ac5cb29aec0d0140578b4fc31",
+      "start_second": 0,
+      "end_second": 47
+    },
+    {
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA03/sheet_02.jpg",
+      "sha256": "29ad539d51f925cbeafb8ac9459fa04b8560588d5b324a23998a0e67e7b07cb9",
+      "start_second": 48,
+      "end_second": 95
+    },
+    {
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA03/sheet_03.jpg",
+      "sha256": "ced0d79803ab488c5e98e7fd4d9090c5c6ee070c62f6c3c8b0431aeb74bed5bf",
+      "start_second": 96,
+      "end_second": 121
+    },
+    {
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA04/sheet_01.jpg",
+      "sha256": "6e07238d4b94beb0d5b99bbc4ad5f3a6634f3c298ae223ce488b0ff9d338ad62",
+      "start_second": 0,
+      "end_second": 47
+    },
+    {
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA04/sheet_02.jpg",
+      "sha256": "f3e56150ca8016119411f3b719a3b32cbee914dca9e5ccd6599be7378536450b",
+      "start_second": 48,
+      "end_second": 95
+    },
+    {
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA04/sheet_03.jpg",
+      "sha256": "d51bf5ee62913150df5be3df7338c036b80092109153a7f19e05d2ff35a3a026",
+      "start_second": 96,
+      "end_second": 143
+    },
+    {
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA06/sheet_01.jpg",
+      "sha256": "37c092c474f71530d87e0fc0a9db10a5db93a5961aff25a3f72f41df30480000",
+      "start_second": 0,
+      "end_second": 47
+    },
+    {
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA06/sheet_02.jpg",
+      "sha256": "970425439696703567cbda8997f056e0e8c1cb3874a6af993b00ecfbe325c1cf",
+      "start_second": 48,
+      "end_second": 95
+    },
+    {
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA06/sheet_03.jpg",
+      "sha256": "ec5afb362649f7abf313040e43b49abdffbbcd3b4e440207b0c77f4f7840ae9d",
+      "start_second": 96,
+      "end_second": 116
+    },
+    {
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/sheet_01.jpg",
+      "sha256": "eb6f04edebc8f6e020c1fa52579799a99f368c0222a98274b0d2d24d7dc9d232",
+      "start_second": 0,
+      "end_second": 47
+    },
+    {
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/sheet_02.jpg",
+      "sha256": "c8ffa155035638cac787017a11026b5888b9122ac3b5e8282c31517d0e039f18",
+      "start_second": 48,
+      "end_second": 95
+    },
+    {
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/sheet_03.jpg",
+      "sha256": "eb78dff2384a762701082c43f2cedaf6d2d571cab6251f74d71021c426c5a42b",
+      "start_second": 96,
+      "end_second": 143
+    },
+    {
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/sheet_04.jpg",
+      "sha256": "700b75fdfe0e2fcb3d78ae107a7c6a03a8b976ee10fd5aaaedc24c52e8703400",
+      "start_second": 144,
+      "end_second": 191
+    },
+    {
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/sheet_05.jpg",
+      "sha256": "2d34430e55fcaa6ff7747f66bd40d354410add30bdf73d34a5b5b8a4da0f2d23",
+      "start_second": 192,
+      "end_second": 239
+    },
+    {
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/sheet_06.jpg",
+      "sha256": "e2f47e1eabfdd3ca5e92b058ba9e872add302aed9b7ed4786cdc34cc00cf90b8",
+      "start_second": 240,
+      "end_second": 287
+    },
+    {
+      "path": "experiments/holoassist_20/guide_review_v4/media/HA07/sheet_07.jpg",
+      "sha256": "adc9313b34659f9e29a302f0a1670dfaa61f975b814877063dc2c9366e24a2d9",
+      "start_second": 288,
+      "end_second": 288
+    },
+    {
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB01/sheet_01.jpg",
+      "sha256": "46cba14dc1a2085ccd86ee3d0fda4232e3d52147ad6fb597239649a927e28c9f",
+      "start_second": 0,
+      "end_second": 47
+    },
+    {
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB01/sheet_02.jpg",
+      "sha256": "ac58244d5bf3415986c46f8fe9969715c6b54672a80fd07633a9a9857d331206",
+      "start_second": 48,
+      "end_second": 95
+    },
+    {
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB01/sheet_03.jpg",
+      "sha256": "978447c19c3eb8ea27b32ddfe7c7b9ee9fcd88706b34f480bd0fa812545e81db",
+      "start_second": 96,
+      "end_second": 143
+    },
+    {
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB01/sheet_04.jpg",
+      "sha256": "0f1f7cf8cc44aacbbcf50c4bf23148519eba297d80c0438538119cf2fe7bc00b",
+      "start_second": 144,
+      "end_second": 175
+    },
+    {
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB02/sheet_01.jpg",
+      "sha256": "a273fc5fa6cd551f4a41ad1d90f490c240c563aeae92790ebfe800c0323a0af2",
+      "start_second": 0,
+      "end_second": 47
+    },
+    {
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB02/sheet_02.jpg",
+      "sha256": "3e521a94635292252cfffb77bd2866514fdae3fdad603e2ba94aded281773774",
+      "start_second": 48,
+      "end_second": 95
+    },
+    {
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB02/sheet_03.jpg",
+      "sha256": "3724fa2554986f241ca386b780a8eda972a0890b7cfd055a5583385b8cca6228",
+      "start_second": 96,
+      "end_second": 114
+    },
+    {
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB03/sheet_01.jpg",
+      "sha256": "da6a56873f5da6853c364d8e176a4844b8c34912f567e07399b9233da04389ce",
+      "start_second": 0,
+      "end_second": 47
+    },
+    {
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB03/sheet_02.jpg",
+      "sha256": "72e996a277910f572a51b0c37edc44c8e2a9dbdd32c734854b3e3ca220dd063b",
+      "start_second": 48,
+      "end_second": 55
+    },
+    {
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB04/sheet_01.jpg",
+      "sha256": "6b922df34779890790aeb2ae6e02f1d4b1fcb9983a97541354e78d29acf2364f",
+      "start_second": 0,
+      "end_second": 47
+    },
+    {
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB04/sheet_02.jpg",
+      "sha256": "c6659a6f5044a6be05d3213158e77041117f600d71ea0a072c87529b0de95d89",
+      "start_second": 48,
+      "end_second": 95
+    },
+    {
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB04/sheet_03.jpg",
+      "sha256": "b2f2e01348922e78a1287d782598ad9f08f2508f38c6ca0f95aca1b37c319660",
+      "start_second": 96,
+      "end_second": 143
+    },
+    {
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB04/sheet_04.jpg",
+      "sha256": "d85846d4ff34e609bec8b4f1804487612aa77ffcbbc4baecc62ddd90be498cd3",
+      "start_second": 144,
+      "end_second": 158
+    },
+    {
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/sheet_01.jpg",
+      "sha256": "4bc07de4b45d4209e6eea9842a3131a89d3720d2c8d68bd95dd46f395c62fc8b",
+      "start_second": 0,
+      "end_second": 47
+    },
+    {
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/sheet_02.jpg",
+      "sha256": "f9dcbe760f9868bbf5a016f5e1c952e76d68eb6275472c2ceb0fa91acb8b2792",
+      "start_second": 48,
+      "end_second": 95
+    },
+    {
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/sheet_03.jpg",
+      "sha256": "4220b11e11d2209556933c3c45e9a8d03ea3a2163afeaec507a42d0ea32970be",
+      "start_second": 96,
+      "end_second": 121
+    },
+    {
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB06/sheet_01.jpg",
+      "sha256": "d0f185bee3f1208623e67bd3c4a63f796e4269538eb7dbd6786c79156fc4c5f6",
+      "start_second": 0,
+      "end_second": 47
+    },
+    {
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB06/sheet_02.jpg",
+      "sha256": "daacb2c0072fd799ca0d7825dbccc74844bd32356f2e14087420eba2c823f952",
+      "start_second": 48,
+      "end_second": 95
+    },
+    {
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB06/sheet_03.jpg",
+      "sha256": "784fb327261b949a93a7b473cf1349b9d76bad6d686df6458c582599dfac37bb",
+      "start_second": 96,
+      "end_second": 124
+    },
+    {
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB09/sheet_01.jpg",
+      "sha256": "e1aaabe8363353de99aaf095ee1a3ae1d28b17830ebc3b84fc7e797f65ebf517",
+      "start_second": 0,
+      "end_second": 47
+    },
+    {
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB09/sheet_02.jpg",
+      "sha256": "ee7b502dbc2166cd0f2876b63af2a555afdb964091f9ff97bc369dc7072d67f4",
+      "start_second": 48,
+      "end_second": 95
+    },
+    {
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB09/sheet_03.jpg",
+      "sha256": "f4c78284013d46a926dd356d6f060b6e17976e053447e0ad55206f3e919c4314",
+      "start_second": 96,
+      "end_second": 113
+    }
+  ]
+}

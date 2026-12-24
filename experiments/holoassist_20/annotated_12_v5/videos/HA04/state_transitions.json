@@ -1,0 +1,647 @@
+{
+  "transitions": [
+    {
+      "id": "HA04:event:latch:transition",
+      "event_id": "HA04:event:latch",
+      "object_ids": [
+        "HA04:door",
+        "HA04:handle"
+      ],
+      "before": {
+        "observation_id": "HA04:frame:11",
+        "states": [
+          {
+            "object_id": "HA04:door",
+            "predicate": "open",
+            "value": "NO"
+          }
+        ],
+        "status": "direct_state_annotations_available",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "door closed",
+        "view": "scene_visible"
+      },
+      "after": {
+        "observation_id": "HA04:frame:18",
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "door moving",
+        "view": "scene_visible"
+      },
+      "event_sample_bounds": [
+        12,
+        17
+      ],
+      "review_status": "sampled_visual_review",
+      "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+      "observed_changes": []
+    },
+    {
+      "id": "HA04:event:main_open:transition",
+      "event_id": "HA04:event:main_open",
+      "object_ids": [
+        "HA04:door",
+        "HA04:copper",
+        "HA04:wiring"
+      ],
+      "before": {
+        "observation_id": "HA04:frame:17",
+        "states": [
+          {
+            "object_id": "HA04:door",
+            "predicate": "open",
+            "value": "NO"
+          }
+        ],
+        "status": "direct_state_annotations_available",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "door closed",
+        "view": "scene_visible"
+      },
+      "after": {
+        "observation_id": "HA04:frame:22",
+        "states": [
+          {
+            "object_id": "HA04:door",
+            "predicate": "open",
+            "value": "YES"
+          }
+        ],
+        "status": "direct_state_annotations_available",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "bay exposed",
+        "view": "scene_visible"
+      },
+      "event_sample_bounds": [
+        18,
+        21
+      ],
+      "review_status": "sampled_visual_review",
+      "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+      "observed_changes": [
+        {
+          "object_id": "HA04:door",
+          "predicate": "open",
+          "before": "NO",
+          "after": "YES"
+        }
+      ]
+    },
+    {
+      "id": "HA04:event:interior_inspect:transition",
+      "event_id": "HA04:event:interior_inspect",
+      "object_ids": [
+        "HA04:copper",
+        "HA04:breaker_left",
+        "HA04:breaker_right",
+        "HA04:contactor"
+      ],
+      "before": {
+        "observation_id": "HA04:frame:21",
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "bay exposed",
+        "view": "scene_visible"
+      },
+      "after": {
+        "observation_id": "HA04:frame:35",
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "shelf in view",
+        "view": "scene_visible"
+      },
+      "event_sample_bounds": [
+        22,
+        34
+      ],
+      "review_status": "sampled_visual_review",
+      "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+      "observed_changes": []
+    },
+    {
+      "id": "HA04:event:adjacent_gate:transition",
+      "event_id": "HA04:event:adjacent_gate",
+      "object_ids": [
+        "HA04:white_gate",
+        "HA04:worktop",
+        "HA04:held_module"
+      ],
+      "before": {
+        "observation_id": "HA04:frame:34",
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "bay exposed",
+        "view": "scene_visible"
+      },
+      "after": {
+        "observation_id": "HA04:frame:41",
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "shelf in view",
+        "view": "limited"
+      },
+      "event_sample_bounds": [
+        35,
+        40
+      ],
+      "review_status": "sampled_visual_review",
+      "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+      "observed_changes": []
+    },
+    {
+      "id": "HA04:event:closed_exterior:transition",
+      "event_id": "HA04:event:closed_exterior",
+      "object_ids": [
+        "HA04:cabinet",
+        "HA04:door",
+        "HA04:caution"
+      ],
+      "before": {
+        "observation_id": null,
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": null,
+        "view": "outside_recording"
+      },
+      "after": {
+        "observation_id": "HA04:frame:12",
+        "states": [
+          {
+            "object_id": "HA04:door",
+            "predicate": "open",
+            "value": "NO"
+          }
+        ],
+        "status": "direct_state_annotations_available",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "door closed",
+        "view": "scene_visible"
+      },
+      "event_sample_bounds": [
+        0,
+        11
+      ],
+      "review_status": "sampled_visual_review",
+      "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+      "observed_changes": []
+    },
+    {
+      "id": "HA04:event:shelf_inspect:transition",
+      "event_id": "HA04:event:shelf_inspect",
+      "object_ids": [
+        "HA04:shelf_module",
+        "HA04:worktop"
+      ],
+      "before": {
+        "observation_id": "HA04:frame:40",
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "shelf visible",
+        "view": "scene_visible"
+      },
+      "after": {
+        "observation_id": "HA04:frame:44",
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "bay exposed",
+        "view": "scene_visible"
+      },
+      "event_sample_bounds": [
+        41,
+        43
+      ],
+      "review_status": "sampled_visual_review",
+      "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+      "observed_changes": []
+    },
+    {
+      "id": "HA04:event:chest_approach:transition",
+      "event_id": "HA04:event:chest_approach",
+      "object_ids": [
+        "HA04:red_chest"
+      ],
+      "before": {
+        "observation_id": "HA04:frame:47",
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "shelf visible",
+        "view": "scene_visible"
+      },
+      "after": {
+        "observation_id": "HA04:frame:54",
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "drawer visible",
+        "view": "scene_visible"
+      },
+      "event_sample_bounds": [
+        48,
+        53
+      ],
+      "review_status": "sampled_visual_review",
+      "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+      "observed_changes": []
+    },
+    {
+      "id": "HA04:event:chest_drawer_open:transition",
+      "event_id": "HA04:event:chest_drawer_open",
+      "object_ids": [
+        "HA04:chest_drawer",
+        "HA04:drawer_papers"
+      ],
+      "before": {
+        "observation_id": "HA04:frame:53",
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "drawer flush",
+        "view": "scene_visible"
+      },
+      "after": {
+        "observation_id": "HA04:frame:55",
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "drawer cropped",
+        "view": "limited"
+      },
+      "event_sample_bounds": [
+        54,
+        54
+      ],
+      "review_status": "sampled_visual_review",
+      "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+      "observed_changes": []
+    },
+    {
+      "id": "HA04:event:chest_lid_open:transition",
+      "event_id": "HA04:event:chest_lid_open",
+      "object_ids": [
+        "HA04:chest_lid",
+        "HA04:spare_module",
+        "HA04:yellow_tool",
+        "HA04:metal_tool"
+      ],
+      "before": {
+        "observation_id": "HA04:frame:54",
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "drawer visible",
+        "view": "scene_visible"
+      },
+      "after": {
+        "observation_id": "HA04:frame:59",
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "part held and lid down",
+        "view": "scene_visible"
+      },
+      "event_sample_bounds": [
+        55,
+        58
+      ],
+      "review_status": "sampled_visual_review",
+      "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+      "observed_changes": []
+    },
+    {
+      "id": "HA04:event:chest_close:transition",
+      "event_id": "HA04:event:chest_close",
+      "object_ids": [
+        "HA04:red_chest",
+        "HA04:spare_module"
+      ],
+      "before": {
+        "observation_id": "HA04:frame:58",
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "lid up and part held",
+        "view": "scene_visible"
+      },
+      "after": {
+        "observation_id": "HA04:frame:61",
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "cabinet in view",
+        "view": "limited"
+      },
+      "event_sample_bounds": [
+        59,
+        60
+      ],
+      "review_status": "sampled_visual_review",
+      "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+      "observed_changes": []
+    },
+    {
+      "id": "HA04:event:module_insert:transition",
+      "event_id": "HA04:event:module_insert",
+      "object_ids": [
+        "HA04:spare_module",
+        "HA04:copper"
+      ],
+      "before": {
+        "observation_id": "HA04:frame:62",
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "door edge",
+        "view": "limited"
+      },
+      "after": {
+        "observation_id": "HA04:frame:74",
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "bay exposed but seating unclear",
+        "view": "scene_visible"
+      },
+      "event_sample_bounds": [
+        63,
+        73
+      ],
+      "review_status": "sampled_visual_review",
+      "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+      "observed_changes": []
+    },
+    {
+      "id": "HA04:event:main_close_first:transition",
+      "event_id": "HA04:event:main_close_first",
+      "object_ids": [
+        "HA04:door"
+      ],
+      "before": {
+        "observation_id": "HA04:frame:73",
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "bay exposed",
+        "view": "scene_visible"
+      },
+      "after": {
+        "observation_id": "HA04:frame:79",
+        "states": [
+          {
+            "object_id": "HA04:door",
+            "predicate": "open",
+            "value": "NO"
+          }
+        ],
+        "status": "direct_state_annotations_available",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "door closed",
+        "view": "scene_visible"
+      },
+      "event_sample_bounds": [
+        74,
+        78
+      ],
+      "review_status": "sampled_visual_review",
+      "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+      "pair_exclusion": "Target absent from at least one adjacent object track",
+      "observed_changes": []
+    },
+    {
+      "id": "HA04:event:exterior_buttons:transition",
+      "event_id": "HA04:event:exterior_buttons",
+      "object_ids": [
+        "HA04:door",
+        "HA04:panel_buttons"
+      ],
+      "before": {
+        "observation_id": "HA04:frame:78",
+        "states": [
+          {
+            "object_id": "HA04:door",
+            "predicate": "open",
+            "value": "NO"
+          }
+        ],
+        "status": "direct_state_annotations_available",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "door closed",
+        "view": "scene_visible"
+      },
+      "after": {
+        "observation_id": "HA04:frame:89",
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "motion blur",
+        "view": "limited"
+      },
+      "event_sample_bounds": [
+        79,
+        88
+      ],
+      "review_status": "sampled_visual_review",
+      "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+      "observed_changes": []
+    },
+    {
+      "id": "HA04:event:beacon_view:transition",
+      "event_id": "HA04:event:beacon_view",
+      "object_ids": [
+        "HA04:beacon",
+        "HA04:cabinet"
+      ],
+      "before": {
+        "observation_id": "HA04:frame:89",
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "closed cabinet",
+        "view": "scene_visible"
+      },
+      "after": {
+        "observation_id": "HA04:frame:108",
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "switch in view",
+        "view": "scene_visible"
+      },
+      "event_sample_bounds": [
+        90,
+        107
+      ],
+      "review_status": "sampled_visual_review",
+      "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+      "observed_changes": []
+    },
+    {
+      "id": "HA04:event:main_open_second:transition",
+      "event_id": "HA04:event:main_open_second",
+      "object_ids": [
+        "HA04:door"
+      ],
+      "before": {
+        "observation_id": "HA04:frame:107",
+        "states": [
+          {
+            "object_id": "HA04:door",
+            "predicate": "open",
+            "value": "NO"
+          }
+        ],
+        "status": "direct_state_annotations_available",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "beacon in view",
+        "view": "limited"
+      },
+      "after": {
+        "observation_id": "HA04:frame:114",
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "bay exposed",
+        "view": "scene_visible"
+      },
+      "event_sample_bounds": [
+        108,
+        113
+      ],
+      "review_status": "sampled_visual_review",
+      "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+      "observed_changes": []
+    },
+    {
+      "id": "HA04:event:module_remove_later:transition",
+      "event_id": "HA04:event:module_remove_later",
+      "object_ids": [
+        "HA04:copper",
+        "HA04:return_module"
+      ],
+      "before": {
+        "observation_id": "HA04:frame:113",
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "bay exposed",
+        "view": "scene_visible"
+      },
+      "after": {
+        "observation_id": "HA04:frame:123",
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "hand over module",
+        "view": "limited"
+      },
+      "event_sample_bounds": [
+        114,
+        122
+      ],
+      "review_status": "sampled_visual_review",
+      "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+      "observed_changes": []
+    },
+    {
+      "id": "HA04:event:main_close_second:transition",
+      "event_id": "HA04:event:main_close_second",
+      "object_ids": [
+        "HA04:door"
+      ],
+      "before": {
+        "observation_id": "HA04:frame:122",
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "bay exposed",
+        "view": "scene_visible"
+      },
+      "after": {
+        "observation_id": "HA04:frame:129",
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "shelf in view",
+        "view": "limited"
+      },
+      "event_sample_bounds": [
+        123,
+        128
+      ],
+      "review_status": "sampled_visual_review",
+      "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+      "observed_changes": []
+    },
+    {
+      "id": "HA04:event:return_chest:transition",
+      "event_id": "HA04:event:return_chest",
+      "object_ids": [
+        "HA04:return_module",
+        "HA04:chest_lid"
+      ],
+      "before": {
+        "observation_id": "HA04:frame:128",
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "shelf visible",
+        "view": "scene_visible"
+      },
+      "after": {
+        "observation_id": "HA04:frame:138",
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "chest closed",
+        "view": "scene_visible"
+      },
+      "event_sample_bounds": [
+        129,
+        137
+      ],
+      "review_status": "sampled_visual_review",
+      "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+      "observed_changes": []
+    },
+    {
+      "id": "HA04:event:final_exterior:transition",
+      "event_id": "HA04:event:final_exterior",
+      "object_ids": [
+        "HA04:cabinet",
+        "HA04:door",
+        "HA04:beacon"
+      ],
+      "before": {
+        "observation_id": "HA04:frame:137",
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "chest visible",
+        "view": "scene_visible"
+      },
+      "after": {
+        "observation_id": null,
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": null,
+        "view": "outside_recording"
+      },
+      "event_sample_bounds": [
+        138,
+        143
+      ],
+      "review_status": "sampled_visual_review",
+      "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+      "observed_changes": []
+    }
+  ]
+}

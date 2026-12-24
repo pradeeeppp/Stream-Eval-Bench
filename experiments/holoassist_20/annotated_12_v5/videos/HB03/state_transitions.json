@@ -1,0 +1,396 @@
+{
+  "transitions": [
+    {
+      "id": "HB03:event:camera_controls:transition",
+      "event_id": "HB03:event:camera_controls",
+      "object_ids": [
+        "HB03:camera",
+        "HB03:lens"
+      ],
+      "before": {
+        "observation_id": "HB03:frame:29",
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "top visible",
+        "view": "scene_visible"
+      },
+      "after": {
+        "observation_id": "HB03:frame:36",
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "underside visible",
+        "view": "scene_visible"
+      },
+      "event_sample_bounds": [
+        30,
+        35
+      ],
+      "review_status": "sampled_visual_review",
+      "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+      "observed_changes": []
+    },
+    {
+      "id": "HB03:event:battery_extract:transition",
+      "event_id": "HB03:event:battery_extract",
+      "object_ids": [
+        "HB03:camera",
+        "HB03:battery_door",
+        "HB03:battery"
+      ],
+      "before": {
+        "observation_id": "HB03:frame:35",
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "bottom exposed",
+        "view": "scene_visible"
+      },
+      "after": {
+        "observation_id": "HB03:frame:40",
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "white end at slot",
+        "view": "scene_visible"
+      },
+      "event_sample_bounds": [
+        36,
+        39
+      ],
+      "review_status": "sampled_visual_review",
+      "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+      "observed_changes": []
+    },
+    {
+      "id": "HB03:event:battery_return:transition",
+      "event_id": "HB03:event:battery_return",
+      "object_ids": [
+        "HB03:camera",
+        "HB03:battery"
+      ],
+      "before": {
+        "observation_id": "HB03:frame:39",
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "battery protrudes",
+        "view": "scene_visible"
+      },
+      "after": {
+        "observation_id": "HB03:frame:43",
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "bottom covers slot",
+        "view": "limited"
+      },
+      "event_sample_bounds": [
+        40,
+        42
+      ],
+      "review_status": "sampled_visual_review",
+      "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+      "observed_changes": []
+    },
+    {
+      "id": "HB03:event:other_handling:transition",
+      "event_id": "HB03:event:other_handling",
+      "object_ids": [
+        "HB03:camera"
+      ],
+      "before": {
+        "observation_id": "HB03:frame:42",
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "camera held",
+        "view": "scene_visible"
+      },
+      "after": {
+        "observation_id": "HB03:frame:47",
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "hand at side",
+        "view": "limited"
+      },
+      "event_sample_bounds": [
+        43,
+        46
+      ],
+      "review_status": "sampled_visual_review",
+      "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+      "observed_changes": []
+    },
+    {
+      "id": "HB03:event:camera_initial:transition",
+      "event_id": "HB03:event:camera_initial",
+      "object_ids": [
+        "HB03:camera",
+        "HB03:lens"
+      ],
+      "before": {
+        "observation_id": null,
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": null,
+        "view": "outside_recording"
+      },
+      "after": {
+        "observation_id": "HB03:frame:7",
+        "states": [
+          {
+            "object_id": "HB03:lens",
+            "predicate": "separate_from_camera",
+            "value": "YES"
+          }
+        ],
+        "status": "direct_state_annotations_available",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "lens separated",
+        "view": "scene_visible"
+      },
+      "event_sample_bounds": [
+        0,
+        6
+      ],
+      "review_status": "sampled_visual_review",
+      "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+      "observed_changes": []
+    },
+    {
+      "id": "HB03:event:lens_separate_return:transition",
+      "event_id": "HB03:event:lens_separate_return",
+      "object_ids": [
+        "HB03:camera",
+        "HB03:lens"
+      ],
+      "before": {
+        "observation_id": "HB03:frame:6",
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "reviewed_states": [
+          {
+            "object_id": "HB03:lens",
+            "predicate": "on_body",
+            "value": "YES"
+          }
+        ],
+        "visual_context": "lens on body",
+        "view": "scene_visible"
+      },
+      "after": {
+        "observation_id": "HB03:frame:12",
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "reviewed_states": [
+          {
+            "object_id": "HB03:lens",
+            "predicate": "on_body",
+            "value": "YES"
+          }
+        ],
+        "visual_context": "lens on body",
+        "view": "scene_visible"
+      },
+      "event_sample_bounds": [
+        7,
+        11
+      ],
+      "review_status": "sampled_visual_review",
+      "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+      "observed_changes": []
+    },
+    {
+      "id": "HB03:event:lens_controls:transition",
+      "event_id": "HB03:event:lens_controls",
+      "object_ids": [
+        "HB03:camera",
+        "HB03:lens"
+      ],
+      "before": {
+        "observation_id": "HB03:frame:11",
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "lens held",
+        "view": "scene_visible"
+      },
+      "after": {
+        "observation_id": "HB03:frame:18",
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "lens front exposed",
+        "view": "scene_visible"
+      },
+      "event_sample_bounds": [
+        12,
+        17
+      ],
+      "review_status": "sampled_visual_review",
+      "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+      "observed_changes": []
+    },
+    {
+      "id": "HB03:event:cap_separate_return:transition",
+      "event_id": "HB03:event:cap_separate_return",
+      "object_ids": [
+        "HB03:lens_cap",
+        "HB03:lens"
+      ],
+      "before": {
+        "observation_id": "HB03:frame:17",
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "front exposed",
+        "view": "scene_visible"
+      },
+      "after": {
+        "observation_id": "HB03:frame:24",
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "camera turned away",
+        "view": "limited"
+      },
+      "event_sample_bounds": [
+        18,
+        23
+      ],
+      "review_status": "sampled_visual_review",
+      "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+      "observed_changes": []
+    },
+    {
+      "id": "HB03:event:top_controls:transition",
+      "event_id": "HB03:event:top_controls",
+      "object_ids": [
+        "HB03:camera"
+      ],
+      "before": {
+        "observation_id": "HB03:frame:23",
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "front visible",
+        "view": "scene_visible"
+      },
+      "after": {
+        "observation_id": "HB03:frame:30",
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "top visible",
+        "view": "scene_visible"
+      },
+      "event_sample_bounds": [
+        24,
+        29
+      ],
+      "review_status": "sampled_visual_review",
+      "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+      "observed_changes": []
+    },
+    {
+      "id": "HB03:event:card_separate_return:transition",
+      "event_id": "HB03:event:card_separate_return",
+      "object_ids": [
+        "HB03:camera",
+        "HB03:memory_card",
+        "HB03:card_door"
+      ],
+      "before": {
+        "observation_id": "HB03:frame:46",
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "hand at side",
+        "view": "scene_visible"
+      },
+      "after": {
+        "observation_id": "HB03:frame:53",
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "rear display visible",
+        "view": "limited"
+      },
+      "event_sample_bounds": [
+        47,
+        52
+      ],
+      "review_status": "sampled_visual_review",
+      "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+      "observed_changes": []
+    },
+    {
+      "id": "HB03:event:rear_display_finish:transition",
+      "event_id": "HB03:event:rear_display_finish",
+      "object_ids": [
+        "HB03:camera",
+        "HB03:rear_display"
+      ],
+      "before": {
+        "observation_id": "HB03:frame:52",
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "rear dark",
+        "view": "scene_visible"
+      },
+      "after": {
+        "observation_id": "HB03:frame:55",
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "box in view",
+        "view": "limited"
+      },
+      "event_sample_bounds": [
+        53,
+        54
+      ],
+      "review_status": "sampled_visual_review",
+      "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+      "observed_changes": []
+    },
+    {
+      "id": "HB03:event:wall_finish:transition",
+      "event_id": "HB03:event:wall_finish",
+      "object_ids": [
+        "HB03:wall_board",
+        "HB03:carton"
+      ],
+      "before": {
+        "observation_id": "HB03:frame:54",
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "rear display visible",
+        "view": "scene_visible"
+      },
+      "after": {
+        "observation_id": null,
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": null,
+        "view": "outside_recording"
+      },
+      "event_sample_bounds": [
+        55,
+        55
+      ],
+      "review_status": "sampled_visual_review",
+      "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+      "observed_changes": []
+    }
+  ]
+}

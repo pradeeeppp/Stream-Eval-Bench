@@ -1,0 +1,571 @@
+{
+  "transitions": [
+    {
+      "id": "HB09:event:paper_open:transition",
+      "event_id": "HB09:event:paper_open",
+      "object_ids": [
+        "HB09:paper_drawer",
+        "HB09:stack"
+      ],
+      "before": {
+        "observation_id": "HB09:frame:49",
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "reviewed_states": [
+          {
+            "object_id": "HB09:paper_drawer",
+            "predicate": "open",
+            "value": "NO"
+          }
+        ],
+        "visual_context": "drawer flush",
+        "view": "scene_visible"
+      },
+      "after": {
+        "observation_id": "HB09:frame:55",
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "reviewed_states": [
+          {
+            "object_id": "HB09:paper_drawer",
+            "predicate": "open",
+            "value": "YES"
+          }
+        ],
+        "visual_context": "drawer extended",
+        "view": "scene_visible"
+      },
+      "event_sample_bounds": [
+        50,
+        54
+      ],
+      "review_status": "sampled_visual_review",
+      "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+      "observed_changes": [
+        {
+          "object_id": "HB09:paper_drawer",
+          "predicate": "open",
+          "before": "NO",
+          "after": "YES"
+        }
+      ]
+    },
+    {
+      "id": "HB09:event:sheet_lower:transition",
+      "event_id": "HB09:event:sheet_lower",
+      "object_ids": [
+        "HB09:sheet",
+        "HB09:paper_drawer"
+      ],
+      "before": {
+        "observation_id": "HB09:frame:54",
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "sheet above tray",
+        "view": "scene_visible"
+      },
+      "after": {
+        "observation_id": "HB09:frame:62",
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "drawer closing",
+        "view": "limited"
+      },
+      "event_sample_bounds": [
+        55,
+        61
+      ],
+      "review_status": "sampled_visual_review",
+      "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+      "observed_changes": []
+    },
+    {
+      "id": "HB09:event:paper_close:transition",
+      "event_id": "HB09:event:paper_close",
+      "object_ids": [
+        "HB09:paper_drawer"
+      ],
+      "before": {
+        "observation_id": "HB09:frame:61",
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "drawer extended",
+        "view": "scene_visible"
+      },
+      "after": {
+        "observation_id": "HB09:frame:64",
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "printer top in view",
+        "view": "limited"
+      },
+      "event_sample_bounds": [
+        62,
+        63
+      ],
+      "review_status": "sampled_visual_review",
+      "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+      "observed_changes": []
+    },
+    {
+      "id": "HB09:event:spare_lift:transition",
+      "event_id": "HB09:event:spare_lift",
+      "object_ids": [
+        "HB09:spare_handled",
+        "HB09:side_surface"
+      ],
+      "before": {
+        "observation_id": "HB09:frame:69",
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "printer front",
+        "view": "limited"
+      },
+      "after": {
+        "observation_id": "HB09:frame:78",
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "hand at cover",
+        "view": "limited"
+      },
+      "event_sample_bounds": [
+        70,
+        77
+      ],
+      "review_status": "sampled_visual_review",
+      "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+      "observed_changes": []
+    },
+    {
+      "id": "HB09:event:toner_open:transition",
+      "event_id": "HB09:event:toner_open",
+      "object_ids": [
+        "HB09:toner_cover",
+        "HB09:installed_black",
+        "HB09:installed_cyan",
+        "HB09:installed_magenta",
+        "HB09:installed_yellow"
+      ],
+      "before": {
+        "observation_id": "HB09:frame:77",
+        "states": [
+          {
+            "object_id": "HB09:toner_cover",
+            "predicate": "open",
+            "value": "NO"
+          }
+        ],
+        "status": "direct_state_annotations_available",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "cover shut",
+        "view": "scene_visible"
+      },
+      "after": {
+        "observation_id": "HB09:frame:81",
+        "states": [
+          {
+            "object_id": "HB09:toner_cover",
+            "predicate": "open",
+            "value": "YES"
+          }
+        ],
+        "status": "direct_state_annotations_available",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "positions exposed",
+        "view": "scene_visible"
+      },
+      "event_sample_bounds": [
+        78,
+        80
+      ],
+      "review_status": "sampled_visual_review",
+      "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+      "observed_changes": [
+        {
+          "object_id": "HB09:toner_cover",
+          "predicate": "open",
+          "before": "NO",
+          "after": "YES"
+        }
+      ]
+    },
+    {
+      "id": "HB09:event:toner_inspect:transition",
+      "event_id": "HB09:event:toner_inspect",
+      "object_ids": [
+        "HB09:spare_handled",
+        "HB09:installed_black",
+        "HB09:installed_cyan",
+        "HB09:installed_magenta",
+        "HB09:installed_yellow"
+      ],
+      "before": {
+        "observation_id": "HB09:frame:80",
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "positions exposed",
+        "view": "scene_visible"
+      },
+      "after": {
+        "observation_id": "HB09:frame:87",
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "four ends visible",
+        "view": "scene_visible"
+      },
+      "event_sample_bounds": [
+        81,
+        86
+      ],
+      "review_status": "sampled_visual_review",
+      "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+      "observed_changes": []
+    },
+    {
+      "id": "HB09:event:installed_handle:transition",
+      "event_id": "HB09:event:installed_handle",
+      "object_ids": [
+        "HB09:installed_black"
+      ],
+      "before": {
+        "observation_id": "HB09:frame:86",
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "reviewed_states": [
+          {
+            "object_id": "HB09:installed_black",
+            "predicate": "protruding",
+            "value": "NO"
+          }
+        ],
+        "visual_context": "cartridge in rack",
+        "view": "scene_visible"
+      },
+      "after": {
+        "observation_id": "HB09:frame:91",
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "reviewed_states": [
+          {
+            "object_id": "HB09:installed_black",
+            "predicate": "protruding",
+            "value": "YES"
+          }
+        ],
+        "visual_context": "cylinder protrudes",
+        "view": "scene_visible"
+      },
+      "event_sample_bounds": [
+        87,
+        90
+      ],
+      "review_status": "sampled_visual_review",
+      "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+      "observed_changes": [
+        {
+          "object_id": "HB09:installed_black",
+          "predicate": "protruding",
+          "before": "NO",
+          "after": "YES"
+        }
+      ]
+    },
+    {
+      "id": "HB09:event:controls_initial:transition",
+      "event_id": "HB09:event:controls_initial",
+      "object_ids": [
+        "HB09:printer",
+        "HB09:lcd"
+      ],
+      "before": {
+        "observation_id": null,
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": null,
+        "view": "outside_recording"
+      },
+      "after": {
+        "observation_id": "HB09:frame:30",
+        "states": [
+          {
+            "object_id": "HB09:lcd",
+            "predicate": "illumination",
+            "value": "dark"
+          }
+        ],
+        "status": "direct_state_annotations_available",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "spares in view",
+        "view": "limited"
+      },
+      "event_sample_bounds": [
+        0,
+        29
+      ],
+      "review_status": "sampled_visual_review",
+      "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+      "observed_changes": []
+    },
+    {
+      "id": "HB09:event:external_sheet_pickup:transition",
+      "event_id": "HB09:event:external_sheet_pickup",
+      "object_ids": [
+        "HB09:sheet",
+        "HB09:side_surface",
+        "HB09:spare_handled"
+      ],
+      "before": {
+        "observation_id": "HB09:frame:29",
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "control panel visible",
+        "view": "limited"
+      },
+      "after": {
+        "observation_id": "HB09:frame:35",
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "sheet lifted",
+        "view": "scene_visible"
+      },
+      "event_sample_bounds": [
+        30,
+        34
+      ],
+      "review_status": "sampled_visual_review",
+      "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+      "observed_changes": []
+    },
+    {
+      "id": "HB09:event:feeder_work:transition",
+      "event_id": "HB09:event:feeder_work",
+      "object_ids": [
+        "HB09:sheet",
+        "HB09:feeder_lid"
+      ],
+      "before": {
+        "observation_id": "HB09:frame:34",
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "sheet held",
+        "view": "scene_visible"
+      },
+      "after": {
+        "observation_id": "HB09:frame:48",
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "sheet at feeder",
+        "view": "scene_visible"
+      },
+      "event_sample_bounds": [
+        35,
+        47
+      ],
+      "review_status": "sampled_visual_review",
+      "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+      "observed_changes": []
+    },
+    {
+      "id": "HB09:event:printer_exterior:transition",
+      "event_id": "HB09:event:printer_exterior",
+      "object_ids": [
+        "HB09:printer",
+        "HB09:toner_cover"
+      ],
+      "before": {
+        "observation_id": "HB09:frame:63",
+        "states": [
+          {
+            "object_id": "HB09:toner_cover",
+            "predicate": "open",
+            "value": "NO"
+          }
+        ],
+        "status": "direct_state_annotations_available",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "printer front",
+        "view": "scene_visible"
+      },
+      "after": {
+        "observation_id": "HB09:frame:70",
+        "states": [
+          {
+            "object_id": "HB09:toner_cover",
+            "predicate": "open",
+            "value": "NO"
+          }
+        ],
+        "status": "direct_state_annotations_available",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "spares visible",
+        "view": "scene_visible"
+      },
+      "event_sample_bounds": [
+        64,
+        69
+      ],
+      "review_status": "sampled_visual_review",
+      "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+      "observed_changes": []
+    },
+    {
+      "id": "HB09:event:installed_remove_return:transition",
+      "event_id": "HB09:event:installed_remove_return",
+      "object_ids": [
+        "HB09:installed_cartridge_extracted",
+        "HB09:installed_black"
+      ],
+      "before": {
+        "observation_id": "HB09:frame:90",
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "hand at rack",
+        "view": "scene_visible"
+      },
+      "after": {
+        "observation_id": "HB09:frame:105",
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "four ends aligned",
+        "view": "scene_visible"
+      },
+      "event_sample_bounds": [
+        91,
+        104
+      ],
+      "review_status": "sampled_visual_review",
+      "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+      "observed_changes": []
+    },
+    {
+      "id": "HB09:event:toner_close:transition",
+      "event_id": "HB09:event:toner_close",
+      "object_ids": [
+        "HB09:toner_cover"
+      ],
+      "before": {
+        "observation_id": "HB09:frame:104",
+        "states": [
+          {
+            "object_id": "HB09:toner_cover",
+            "predicate": "open",
+            "value": "YES"
+          }
+        ],
+        "status": "direct_state_annotations_available",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "positions exposed",
+        "view": "scene_visible"
+      },
+      "after": {
+        "observation_id": "HB09:frame:108",
+        "states": [
+          {
+            "object_id": "HB09:toner_cover",
+            "predicate": "open",
+            "value": "NO"
+          }
+        ],
+        "status": "direct_state_annotations_available",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "front covered",
+        "view": "scene_visible"
+      },
+      "event_sample_bounds": [
+        105,
+        107
+      ],
+      "review_status": "sampled_visual_review",
+      "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+      "observed_changes": [
+        {
+          "object_id": "HB09:toner_cover",
+          "predicate": "open",
+          "before": "YES",
+          "after": "NO"
+        }
+      ]
+    },
+    {
+      "id": "HB09:event:spare_put_down:transition",
+      "event_id": "HB09:event:spare_put_down",
+      "object_ids": [
+        "HB09:spare_handled",
+        "HB09:side_surface"
+      ],
+      "before": {
+        "observation_id": "HB09:frame:107",
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "hand at cover",
+        "view": "limited"
+      },
+      "after": {
+        "observation_id": "HB09:frame:111",
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "printer front visible",
+        "view": "limited"
+      },
+      "event_sample_bounds": [
+        108,
+        110
+      ],
+      "review_status": "sampled_visual_review",
+      "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+      "observed_changes": []
+    },
+    {
+      "id": "HB09:event:printer_finish:transition",
+      "event_id": "HB09:event:printer_finish",
+      "object_ids": [
+        "HB09:printer",
+        "HB09:wall"
+      ],
+      "before": {
+        "observation_id": "HB09:frame:110",
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": "printer edge",
+        "view": "scene_visible"
+      },
+      "after": {
+        "observation_id": null,
+        "states": [],
+        "status": "unobservable_from_existing_state_annotations",
+        "policy": "Immediate adjacent sampled capture only; no state is carried across occlusion.",
+        "visual_context": null,
+        "view": "outside_recording"
+      },
+      "event_sample_bounds": [
+        111,
+        113
+      ],
+      "review_status": "sampled_visual_review",
+      "limitation": "Sampled before/after states do not prove the action caused a change; missing annotations do not prove video invisibility.",
+      "observed_changes": []
+    }
+  ]
+}

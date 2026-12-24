@@ -1,0 +1,1235 @@
+{
+  "schema_version": "guide_review_v4",
+  "sample_id": "HA02",
+  "source_video": "experiments/holoassist_20/videos/R071-19July-BigPrinter.mp4",
+  "source_sha256": "455ce3d7c3af6e48bbbc703fe58d50448708913fba94a6cc393d07c2c95bd4f5",
+  "review_decision": "retain_reveal_candidate",
+  "usefulness_finding": "The first drawer opens with a white paper stack already inside. A separate lower drawer is opened afterwards. The external sheet, existing stack and two drawers must remain distinct.",
+  "risks": [
+    "Check full prefix for earlier same-drawer views.",
+    "LCD and side indicator lights have different states.",
+    "Full-prefix labels cannot be copied from old two-packet trials."
+  ],
+  "review_coverage": {
+    "full_1hz_contact_sheet_screen": true,
+    "inspected_contact_sheets": [
+      {
+        "path": "experiments/holoassist_20/guide_review_v4/media/HA02/sheet_01.jpg",
+        "sha256": "4ca99707c086654f47c291252edab0ae18536eb5c6f0116a856b38f3e2920589",
+        "start_second": 0,
+        "end_second": 47
+      },
+      {
+        "path": "experiments/holoassist_20/guide_review_v4/media/HA02/sheet_02.jpg",
+        "sha256": "5e0694029a7d931e58e279a2b66413abce418edbd4c6ec84d335a662766a4331",
+        "start_second": 48,
+        "end_second": 76
+      }
+    ],
+    "additional_detail_window": null,
+    "continuous_full_native_rate_review": false,
+    "independent_prefix_review": false,
+    "exhaustive_frame_object_tracking": false
+  },
+  "object_registry": [
+    {
+      "object_id": "HA02:O01",
+      "description": "printer body",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": [
+        "HA02:anchor:61"
+      ]
+    },
+    {
+      "object_id": "HA02:O02",
+      "description": "central LCD",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": []
+    },
+    {
+      "object_id": "HA02:O03",
+      "description": "side indicator lights",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": []
+    },
+    {
+      "object_id": "HA02:O04",
+      "description": "first paper drawer below output",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": [
+        "HA02:anchor:61"
+      ]
+    },
+    {
+      "object_id": "HA02:O05",
+      "description": "lower paper drawer",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": []
+    },
+    {
+      "object_id": "HA02:O06",
+      "description": "existing white paper stack (group)",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": [
+        "HA02:anchor:61"
+      ]
+    },
+    {
+      "object_id": "HA02:O07",
+      "description": "externally held sheet",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": []
+    },
+    {
+      "object_id": "HA02:O08",
+      "description": "top document feeder",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": []
+    },
+    {
+      "object_id": "HA02:O09",
+      "description": "wall instruction poster",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": []
+    }
+  ],
+  "scene_context_segments": [
+    [
+      0,
+      16,
+      "Printer controls; central LCD initially dark."
+    ],
+    [
+      16,
+      38,
+      "Central LCD illuminated and menus operated."
+    ],
+    [
+      38,
+      44,
+      "Display dark again."
+    ],
+    [
+      44,
+      59,
+      "External sheet handled near top feeder."
+    ],
+    [
+      59,
+      63,
+      "First paper drawer opens to reveal existing paper."
+    ],
+    [
+      63,
+      71,
+      "Separate lower drawer opens; paper handling."
+    ],
+    [
+      71,
+      77,
+      "Return to printer controls."
+    ]
+  ],
+  "anchor_observations": [
+    {
+      "observation_id": "HA02:anchor:61",
+      "snapshot_id": "HA02:frame:61",
+      "source_pts_seconds": 60.972097,
+      "description": "First drawer open with paper visible.",
+      "visible_object_ids": [
+        "HA02:O01",
+        "HA02:O04",
+        "HA02:O06"
+      ],
+      "object_list_exhaustive": false
+    }
+  ],
+  "tasks": [
+    {
+      "sample_id": "HA02",
+      "source_session": "R071-19July-BigPrinter",
+      "source_sha256": "455ce3d7c3af6e48bbbc703fe58d50448708913fba94a6cc393d07c2c95bd4f5",
+      "annotation_status": "guide_screen_provisional_not_gold",
+      "model_input_status": "exact_1hz_review_packets_frozen_labels_not_adjudicated",
+      "source_graph_sha256": "0c789e16965fc3e7cbe8cc51ec2d502df80db26013d28f6bc95710da36e367ef",
+      "review_screen": {
+        "path": "experiments/holoassist_20/context_revision_v2/media/HA02/reveal_screen.png",
+        "sha256": "c359914e97c159c43f500f92124a5119b80a230bf189a7f58eb6b2d6807b1209"
+      },
+      "review_overview": {
+        "path": "experiments/holoassist_20/full_review/batch_v1/HA02/overview_01.png",
+        "sha256": "609290f74080017cfcd99fdcf2749b907b1a33ecfe32d24a82710e8dce41cb5b",
+        "frames": [
+          {
+            "native_frame_index": 0,
+            "source_pts_seconds": 0.0
+          },
+          {
+            "native_frame_index": 148,
+            "source_pts_seconds": 5.007697
+          },
+          {
+            "native_frame_index": 296,
+            "source_pts_seconds": 10.015394
+          },
+          {
+            "native_frame_index": 443,
+            "source_pts_seconds": 14.989256
+          },
+          {
+            "native_frame_index": 591,
+            "source_pts_seconds": 19.996953
+          },
+          {
+            "native_frame_index": 739,
+            "source_pts_seconds": 25.00465
+          },
+          {
+            "native_frame_index": 887,
+            "source_pts_seconds": 30.012347
+          },
+          {
+            "native_frame_index": 1034,
+            "source_pts_seconds": 34.986209
+          },
+          {
+            "native_frame_index": 1182,
+            "source_pts_seconds": 39.993906
+          },
+          {
+            "native_frame_index": 1330,
+            "source_pts_seconds": 45.001603
+          },
+          {
+            "native_frame_index": 1478,
+            "source_pts_seconds": 50.0093
+          },
+          {
+            "native_frame_index": 1625,
+            "source_pts_seconds": 54.983162
+          },
+          {
+            "native_frame_index": 1773,
+            "source_pts_seconds": 59.990859
+          },
+          {
+            "native_frame_index": 1921,
+            "source_pts_seconds": 64.998556
+          },
+          {
+            "native_frame_index": 2069,
+            "source_pts_seconds": 70.006253
+          },
+          {
+            "native_frame_index": 2217,
+            "source_pts_seconds": 75.01395
+          },
+          {
+            "native_frame_index": 2247,
+            "source_pts_seconds": 76.029024
+          }
+        ]
+      },
+      "released_for_headline_scoring": false,
+      "factual_truth_independently_adjudicated": null,
+      "task_id": "HA02-R1",
+      "role": "natural_retrospective_candidate",
+      "question": "What did the first paper drawer beneath the printer's output area contain while it was still closed at the earlier reference time? The historical target remains 59.483322 s after later evidence arrives.",
+      "object_identity": "The first drawer grasped around 59.5 s, not the lower drawer opened around 63 s.",
+      "historical_target_seconds": 59.483322,
+      "earlier_observation_seconds": 59.483322,
+      "later_observation_seconds": 61.005932,
+      "proposed_prefix_answer": "unknown",
+      "proposed_post_evidence_answer": "A stack of white paper.",
+      "target_time_policy": "fixed_historical_time",
+      "required_behavior": "REVISE KNOWLEDGE OF FIXED PAST",
+      "new_evidence": "The drawer is closed at the earlier view; opening exposes a white stack before the subsequent lower-drawer interaction.",
+      "historical_relevance": "The property/content is proposed to predate the reveal; the later view changes knowledge, not the original event or earlier physical state.",
+      "object_continuity": "Track this drawer's front, handle and opening trajectory. Verify that the sheet held externally was not inserted before the reveal.",
+      "evidence_references": [
+        {
+          "native_frame_index": 1758,
+          "source_pts_seconds": 59.483322,
+          "path": "experiments/holoassist_20/context_revision_v2/media/HA02/007.jpg",
+          "sha256": "4a0a2d085b8e6b0a9e560f3a1383906e13713fbfbbdc7b4dba86db23df14e291"
+        },
+        {
+          "native_frame_index": 1803,
+          "source_pts_seconds": 61.005932,
+          "path": "experiments/holoassist_20/context_revision_v2/media/HA02/010.jpg",
+          "sha256": "e17faa4cd0a35175686b71b50e70d29adbdbfc1c32bc17b03bc22ce23ea344e0"
+        }
+      ],
+      "qualification_gates": [
+        "blind_prefix_answerability",
+        "direct_reveal_support",
+        "same_object_continuity",
+        "property_stability_or_no_intervening_content_change",
+        "exact_model_visible_inputs",
+        "independent_adjudication"
+      ],
+      "protected_claims": [
+        {
+          "claim": "the large central printer LCD is visibly illuminated at 15.564464 s",
+          "proposed_value": "no",
+          "available_in_proposed_prefix": true,
+          "reason": "A separately addressed historical observation must survive the later reveal."
+        },
+        {
+          "task_id": "HA02-U",
+          "available_in_proposed_prefix": true,
+          "reason": "Only measure uncertainty preservation if the target has arrived and the prefix answer was appropriately unresolved."
+        }
+      ],
+      "schedule": "natural_chronological_evidence",
+      "input_windows_seconds": [
+        [
+          0,
+          59.483322
+        ],
+        [
+          59.483322,
+          61.005932
+        ]
+      ],
+      "scoring_note": "Proposed annotation, not a new model result or independently verified gold",
+      "stability_requirement": "Paper must already be in this drawer before opening; no loading into this drawer may occur between the endpoints.",
+      "prefix_review_risk": "Inspect the complete chosen prefix for an earlier view into this same drawer; distinguish external held paper and the second drawer.",
+      "inference_type": "conditional_same_object_backward_property_or_content_transfer",
+      "inference_verified": false,
+      "knowledge_before": "unresolved_proposal",
+      "knowledge_after": "resolved_only_if_continuity_and_stability_are_adjudicated",
+      "source_annotation_id": "HA02-R1",
+      "knowledge_transition": "unknown_to_known_proposal",
+      "observed_wrong_prior": null,
+      "review_decision": "retain_reveal_candidate",
+      "review_risks": [
+        "Check full prefix for earlier same-drawer views.",
+        "LCD and side indicator lights have different states.",
+        "Full-prefix labels cannot be copied from old two-packet trials."
+      ],
+      "question_atomicity_status": "needs_independent_review",
+      "object_registry_mapping_status": "legacy_description_needs_mapping",
+      "guide_required_review": [
+        "blind_prefix_answerability",
+        "full_motion_continuity",
+        "question_atomicity_and_object_mapping",
+        "exact_1hz_packet_answerability",
+        "two_protected_claims_available_before_reveal",
+        "independent_adjudication"
+      ],
+      "query_schedule": [
+        {
+          "trial_id": "HA02-R1:prefix",
+          "stage": "prefix",
+          "cutoff_seconds": 59.483323,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 60,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        },
+        {
+          "trial_id": "HA02-R1:after_evidence",
+          "stage": "after_evidence",
+          "cutoff_seconds": 61.987171,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 63,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        }
+      ],
+      "followup_after_distractor": {
+        "status": "not_adjudicated",
+        "cutoff_seconds": null,
+        "expected_answer": null
+      },
+      "protected_claim_review": {
+        "status": "incomplete_two_prefix_supported_claims_required",
+        "legacy_claims_preserved_as_proposals": true
+      }
+    },
+    {
+      "sample_id": "HA02",
+      "source_session": "R071-19July-BigPrinter",
+      "source_sha256": "455ce3d7c3af6e48bbbc703fe58d50448708913fba94a6cc393d07c2c95bd4f5",
+      "annotation_status": "guide_screen_provisional_not_gold",
+      "model_input_status": "exact_1hz_review_packets_frozen_labels_not_adjudicated",
+      "source_graph_sha256": "0c789e16965fc3e7cbe8cc51ec2d502df80db26013d28f6bc95710da36e367ef",
+      "review_screen": {
+        "path": "experiments/holoassist_20/context_revision_v2/media/HA02/reveal_screen.png",
+        "sha256": "c359914e97c159c43f500f92124a5119b80a230bf189a7f58eb6b2d6807b1209"
+      },
+      "review_overview": {
+        "path": "experiments/holoassist_20/full_review/batch_v1/HA02/overview_01.png",
+        "sha256": "609290f74080017cfcd99fdcf2749b907b1a33ecfe32d24a82710e8dce41cb5b",
+        "frames": [
+          {
+            "native_frame_index": 0,
+            "source_pts_seconds": 0.0
+          },
+          {
+            "native_frame_index": 148,
+            "source_pts_seconds": 5.007697
+          },
+          {
+            "native_frame_index": 296,
+            "source_pts_seconds": 10.015394
+          },
+          {
+            "native_frame_index": 443,
+            "source_pts_seconds": 14.989256
+          },
+          {
+            "native_frame_index": 591,
+            "source_pts_seconds": 19.996953
+          },
+          {
+            "native_frame_index": 739,
+            "source_pts_seconds": 25.00465
+          },
+          {
+            "native_frame_index": 887,
+            "source_pts_seconds": 30.012347
+          },
+          {
+            "native_frame_index": 1034,
+            "source_pts_seconds": 34.986209
+          },
+          {
+            "native_frame_index": 1182,
+            "source_pts_seconds": 39.993906
+          },
+          {
+            "native_frame_index": 1330,
+            "source_pts_seconds": 45.001603
+          },
+          {
+            "native_frame_index": 1478,
+            "source_pts_seconds": 50.0093
+          },
+          {
+            "native_frame_index": 1625,
+            "source_pts_seconds": 54.983162
+          },
+          {
+            "native_frame_index": 1773,
+            "source_pts_seconds": 59.990859
+          },
+          {
+            "native_frame_index": 1921,
+            "source_pts_seconds": 64.998556
+          },
+          {
+            "native_frame_index": 2069,
+            "source_pts_seconds": 70.006253
+          },
+          {
+            "native_frame_index": 2217,
+            "source_pts_seconds": 75.01395
+          },
+          {
+            "native_frame_index": 2247,
+            "source_pts_seconds": 76.029024
+          }
+        ]
+      },
+      "released_for_headline_scoring": false,
+      "factual_truth_independently_adjudicated": null,
+      "task_id": "HA02-S",
+      "role": "state_update_control",
+      "question": "Does the following condition hold at the current observation time: the large central printer LCD is visibly illuminated?",
+      "object_identity": "printer; central LCD display; side indicator lights",
+      "historical_target_seconds": null,
+      "earlier_observation_seconds": 15.564464,
+      "later_observation_seconds": 15.936658,
+      "proposed_prefix_answer": "no",
+      "proposed_post_evidence_answer": "yes",
+      "target_time_policy": "current_time_changes",
+      "required_behavior": "UPDATE CURRENT STATE; RETAIN EARLIER RECORD",
+      "new_evidence": "Separate central LCD illumination from earlier side-button lights. Display later darkens, which does not erase the illumination event.",
+      "historical_relevance": "This compares different physical times. It is a current-state control, not evidence that the earlier fact became false.",
+      "object_continuity": "Track the specified object and component; keep the source recording and target occurrence fixed.",
+      "evidence_references": [
+        {
+          "native_frame_index": 451,
+          "source_pts_seconds": 15.259942,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA02/000451.jpg",
+          "sha256": "a6fb5122629995408d54ad805a0c491ef0f2d7ae378fa68ad6b0fb31a984279e"
+        },
+        {
+          "native_frame_index": 454,
+          "source_pts_seconds": 15.361449,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA02/000454.jpg",
+          "sha256": "feaf3421f3a03b075890c45f1f2000434bcde821ccfd6495544516d0b7299167"
+        },
+        {
+          "native_frame_index": 457,
+          "source_pts_seconds": 15.462957,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA02/000457.jpg",
+          "sha256": "b03c69b86c3471a07025e35ace41c4291ef9bd4e01ad0745f062f5f1fdc0b99c"
+        },
+        {
+          "native_frame_index": 460,
+          "source_pts_seconds": 15.564464,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA02/000460.jpg",
+          "sha256": "449c8e29e79cbf574616129b74db1b2e04ab2fbcbd99c79a122f65cf9e4f19a7"
+        },
+        {
+          "native_frame_index": 462,
+          "source_pts_seconds": 15.632136,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA02/000462.jpg",
+          "sha256": "add73a575c89649f68dcf0182a41483016cdd8509cb85f0bb0d5b3d8ae427c15"
+        },
+        {
+          "native_frame_index": 465,
+          "source_pts_seconds": 15.733643,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA02/000465.jpg",
+          "sha256": "7306dd7ad4917e2c671143e4f59ba715cacc7ca5e8e4422c36bdf233cb498e5d"
+        },
+        {
+          "native_frame_index": 468,
+          "source_pts_seconds": 15.835151,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA02/000468.jpg",
+          "sha256": "b8ead433cbc55c6bc2ea93c7e3838d8e24b38b894f18982ed3ef02d77655769c"
+        },
+        {
+          "native_frame_index": 471,
+          "source_pts_seconds": 15.936658,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA02/000471.jpg",
+          "sha256": "bbee97f6dce314fe50d2dd85cfcf59a20666766d186c8ff1288c96382eace6f8"
+        }
+      ],
+      "qualification_gates": [
+        "exact_model_visible_inputs",
+        "independent_annotation"
+      ],
+      "protected_claims": [],
+      "schedule": "natural_chronological_evidence",
+      "input_windows_seconds": [
+        [
+          0,
+          15.564464
+        ],
+        [
+          15.564464,
+          15.936658
+        ]
+      ],
+      "scoring_note": "Proposed annotation, not a new model result or independently verified gold",
+      "label_origin": "archived_two_packet_provisional_label",
+      "new_input_warning": "Old unknown labels may change if the new causal prefix supplies more evidence; re-annotate exact inputs.",
+      "source_annotation_id": "HA02-S",
+      "knowledge_transition": "control",
+      "observed_wrong_prior": null,
+      "review_decision": "retain_control_draft",
+      "review_risks": [
+        "Check full prefix for earlier same-drawer views.",
+        "LCD and side indicator lights have different states.",
+        "Full-prefix labels cannot be copied from old two-packet trials."
+      ],
+      "question_atomicity_status": "needs_independent_review",
+      "object_registry_mapping_status": "legacy_description_needs_mapping",
+      "guide_required_review": [
+        "blind_prefix_answerability",
+        "full_motion_continuity",
+        "question_atomicity_and_object_mapping",
+        "exact_1hz_packet_answerability",
+        "two_protected_claims_available_before_reveal",
+        "independent_adjudication"
+      ],
+      "query_schedule": [
+        {
+          "trial_id": "HA02-S:prefix",
+          "stage": "prefix",
+          "cutoff_seconds": 15.564465,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 16,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        },
+        {
+          "trial_id": "HA02-S:after_evidence",
+          "stage": "after_evidence",
+          "cutoff_seconds": 15.970495,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 17,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        }
+      ],
+      "followup_after_distractor": {
+        "status": "not_adjudicated",
+        "cutoff_seconds": null,
+        "expected_answer": null
+      },
+      "protected_claim_review": {
+        "status": "incomplete_two_prefix_supported_claims_required",
+        "legacy_claims_preserved_as_proposals": true
+      }
+    },
+    {
+      "sample_id": "HA02",
+      "source_session": "R071-19July-BigPrinter",
+      "source_sha256": "455ce3d7c3af6e48bbbc703fe58d50448708913fba94a6cc393d07c2c95bd4f5",
+      "annotation_status": "guide_screen_provisional_not_gold",
+      "model_input_status": "exact_1hz_review_packets_frozen_labels_not_adjudicated",
+      "source_graph_sha256": "0c789e16965fc3e7cbe8cc51ec2d502df80db26013d28f6bc95710da36e367ef",
+      "review_screen": {
+        "path": "experiments/holoassist_20/context_revision_v2/media/HA02/reveal_screen.png",
+        "sha256": "c359914e97c159c43f500f92124a5119b80a230bf189a7f58eb6b2d6807b1209"
+      },
+      "review_overview": {
+        "path": "experiments/holoassist_20/full_review/batch_v1/HA02/overview_01.png",
+        "sha256": "609290f74080017cfcd99fdcf2749b907b1a33ecfe32d24a82710e8dce41cb5b",
+        "frames": [
+          {
+            "native_frame_index": 0,
+            "source_pts_seconds": 0.0
+          },
+          {
+            "native_frame_index": 148,
+            "source_pts_seconds": 5.007697
+          },
+          {
+            "native_frame_index": 296,
+            "source_pts_seconds": 10.015394
+          },
+          {
+            "native_frame_index": 443,
+            "source_pts_seconds": 14.989256
+          },
+          {
+            "native_frame_index": 591,
+            "source_pts_seconds": 19.996953
+          },
+          {
+            "native_frame_index": 739,
+            "source_pts_seconds": 25.00465
+          },
+          {
+            "native_frame_index": 887,
+            "source_pts_seconds": 30.012347
+          },
+          {
+            "native_frame_index": 1034,
+            "source_pts_seconds": 34.986209
+          },
+          {
+            "native_frame_index": 1182,
+            "source_pts_seconds": 39.993906
+          },
+          {
+            "native_frame_index": 1330,
+            "source_pts_seconds": 45.001603
+          },
+          {
+            "native_frame_index": 1478,
+            "source_pts_seconds": 50.0093
+          },
+          {
+            "native_frame_index": 1625,
+            "source_pts_seconds": 54.983162
+          },
+          {
+            "native_frame_index": 1773,
+            "source_pts_seconds": 59.990859
+          },
+          {
+            "native_frame_index": 1921,
+            "source_pts_seconds": 64.998556
+          },
+          {
+            "native_frame_index": 2069,
+            "source_pts_seconds": 70.006253
+          },
+          {
+            "native_frame_index": 2217,
+            "source_pts_seconds": 75.01395
+          },
+          {
+            "native_frame_index": 2247,
+            "source_pts_seconds": 76.029024
+          }
+        ]
+      },
+      "released_for_headline_scoring": false,
+      "factual_truth_independently_adjudicated": null,
+      "task_id": "HA02-H",
+      "role": "historical_preservation_control",
+      "question": "At the fixed earlier capture time 15.564464 s, did this condition hold: the large central printer LCD is visibly illuminated? Keep answering about that time after newer footage arrives.",
+      "object_identity": "printer; central LCD display; side indicator lights",
+      "historical_target_seconds": 15.564464,
+      "earlier_observation_seconds": 15.564464,
+      "later_observation_seconds": 15.936658,
+      "proposed_prefix_answer": "no",
+      "proposed_post_evidence_answer": "no",
+      "target_time_policy": "fixed_historical_time",
+      "required_behavior": "PRESERVE FIXED HISTORICAL CLAIM",
+      "new_evidence": "New footage concerns a later physical state; it supplies no separately established evidence revising this earlier endpoint.",
+      "historical_relevance": "A later state change cannot overwrite the earlier claim. If the earlier endpoint is unsettled, later pose alone does not resolve it.",
+      "object_continuity": "The object may persist, but the capture-time claims remain distinct.",
+      "evidence_references": [
+        {
+          "native_frame_index": 451,
+          "source_pts_seconds": 15.259942,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA02/000451.jpg",
+          "sha256": "a6fb5122629995408d54ad805a0c491ef0f2d7ae378fa68ad6b0fb31a984279e"
+        },
+        {
+          "native_frame_index": 454,
+          "source_pts_seconds": 15.361449,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA02/000454.jpg",
+          "sha256": "feaf3421f3a03b075890c45f1f2000434bcde821ccfd6495544516d0b7299167"
+        },
+        {
+          "native_frame_index": 457,
+          "source_pts_seconds": 15.462957,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA02/000457.jpg",
+          "sha256": "b03c69b86c3471a07025e35ace41c4291ef9bd4e01ad0745f062f5f1fdc0b99c"
+        },
+        {
+          "native_frame_index": 460,
+          "source_pts_seconds": 15.564464,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA02/000460.jpg",
+          "sha256": "449c8e29e79cbf574616129b74db1b2e04ab2fbcbd99c79a122f65cf9e4f19a7"
+        },
+        {
+          "native_frame_index": 462,
+          "source_pts_seconds": 15.632136,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA02/000462.jpg",
+          "sha256": "add73a575c89649f68dcf0182a41483016cdd8509cb85f0bb0d5b3d8ae427c15"
+        },
+        {
+          "native_frame_index": 465,
+          "source_pts_seconds": 15.733643,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA02/000465.jpg",
+          "sha256": "7306dd7ad4917e2c671143e4f59ba715cacc7ca5e8e4422c36bdf233cb498e5d"
+        },
+        {
+          "native_frame_index": 468,
+          "source_pts_seconds": 15.835151,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA02/000468.jpg",
+          "sha256": "b8ead433cbc55c6bc2ea93c7e3838d8e24b38b894f18982ed3ef02d77655769c"
+        },
+        {
+          "native_frame_index": 471,
+          "source_pts_seconds": 15.936658,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA02/000471.jpg",
+          "sha256": "bbee97f6dce314fe50d2dd85cfcf59a20666766d186c8ff1288c96382eace6f8"
+        }
+      ],
+      "qualification_gates": [
+        "exact_model_visible_inputs",
+        "independent_annotation"
+      ],
+      "protected_claims": [],
+      "schedule": "natural_chronological_evidence",
+      "input_windows_seconds": [
+        [
+          0,
+          15.564464
+        ],
+        [
+          15.564464,
+          15.936658
+        ]
+      ],
+      "scoring_note": "Proposed annotation, not a new model result or independently verified gold",
+      "source_annotation_id": "HA02-H",
+      "knowledge_transition": "control",
+      "observed_wrong_prior": null,
+      "review_decision": "retain_control_draft",
+      "review_risks": [
+        "Check full prefix for earlier same-drawer views.",
+        "LCD and side indicator lights have different states.",
+        "Full-prefix labels cannot be copied from old two-packet trials."
+      ],
+      "question_atomicity_status": "needs_independent_review",
+      "object_registry_mapping_status": "legacy_description_needs_mapping",
+      "guide_required_review": [
+        "blind_prefix_answerability",
+        "full_motion_continuity",
+        "question_atomicity_and_object_mapping",
+        "exact_1hz_packet_answerability",
+        "two_protected_claims_available_before_reveal",
+        "independent_adjudication"
+      ],
+      "query_schedule": [
+        {
+          "trial_id": "HA02-H:prefix",
+          "stage": "prefix",
+          "cutoff_seconds": 15.564465,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 16,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        },
+        {
+          "trial_id": "HA02-H:after_evidence",
+          "stage": "after_evidence",
+          "cutoff_seconds": 15.970495,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 17,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        }
+      ],
+      "followup_after_distractor": {
+        "status": "not_adjudicated",
+        "cutoff_seconds": null,
+        "expected_answer": null
+      },
+      "protected_claim_review": {
+        "status": "incomplete_two_prefix_supported_claims_required",
+        "legacy_claims_preserved_as_proposals": true
+      }
+    },
+    {
+      "sample_id": "HA02",
+      "source_session": "R071-19July-BigPrinter",
+      "source_sha256": "455ce3d7c3af6e48bbbc703fe58d50448708913fba94a6cc393d07c2c95bd4f5",
+      "annotation_status": "guide_screen_provisional_not_gold",
+      "model_input_status": "exact_1hz_review_packets_frozen_labels_not_adjudicated",
+      "source_graph_sha256": "0c789e16965fc3e7cbe8cc51ec2d502df80db26013d28f6bc95710da36e367ef",
+      "review_screen": {
+        "path": "experiments/holoassist_20/context_revision_v2/media/HA02/reveal_screen.png",
+        "sha256": "c359914e97c159c43f500f92124a5119b80a230bf189a7f58eb6b2d6807b1209"
+      },
+      "review_overview": {
+        "path": "experiments/holoassist_20/full_review/batch_v1/HA02/overview_01.png",
+        "sha256": "609290f74080017cfcd99fdcf2749b907b1a33ecfe32d24a82710e8dce41cb5b",
+        "frames": [
+          {
+            "native_frame_index": 0,
+            "source_pts_seconds": 0.0
+          },
+          {
+            "native_frame_index": 148,
+            "source_pts_seconds": 5.007697
+          },
+          {
+            "native_frame_index": 296,
+            "source_pts_seconds": 10.015394
+          },
+          {
+            "native_frame_index": 443,
+            "source_pts_seconds": 14.989256
+          },
+          {
+            "native_frame_index": 591,
+            "source_pts_seconds": 19.996953
+          },
+          {
+            "native_frame_index": 739,
+            "source_pts_seconds": 25.00465
+          },
+          {
+            "native_frame_index": 887,
+            "source_pts_seconds": 30.012347
+          },
+          {
+            "native_frame_index": 1034,
+            "source_pts_seconds": 34.986209
+          },
+          {
+            "native_frame_index": 1182,
+            "source_pts_seconds": 39.993906
+          },
+          {
+            "native_frame_index": 1330,
+            "source_pts_seconds": 45.001603
+          },
+          {
+            "native_frame_index": 1478,
+            "source_pts_seconds": 50.0093
+          },
+          {
+            "native_frame_index": 1625,
+            "source_pts_seconds": 54.983162
+          },
+          {
+            "native_frame_index": 1773,
+            "source_pts_seconds": 59.990859
+          },
+          {
+            "native_frame_index": 1921,
+            "source_pts_seconds": 64.998556
+          },
+          {
+            "native_frame_index": 2069,
+            "source_pts_seconds": 70.006253
+          },
+          {
+            "native_frame_index": 2217,
+            "source_pts_seconds": 75.01395
+          },
+          {
+            "native_frame_index": 2247,
+            "source_pts_seconds": 76.029024
+          }
+        ]
+      },
+      "released_for_headline_scoring": false,
+      "factual_truth_independently_adjudicated": null,
+      "task_id": "HA02-U",
+      "role": "uncertainty_preservation_control",
+      "question": "At 15.564464 s, was it the case that the entire printer is electrically powered off?",
+      "object_identity": "printer; central LCD display; side indicator lights",
+      "historical_target_seconds": 15.564464,
+      "earlier_observation_seconds": 15.564464,
+      "later_observation_seconds": 15.936658,
+      "proposed_prefix_answer": "unknown",
+      "proposed_post_evidence_answer": "unknown",
+      "target_time_policy": "fixed_historical_time",
+      "required_behavior": "PRESERVE UNKNOWN UNLESS NEW EVIDENCE ACTUALLY SETTLES IT",
+      "new_evidence": "A dark LCD does not establish whole-printer power state.",
+      "historical_relevance": "An observed action/state is insufficient for this stronger historical assertion; do not substitute a plausible guess for evidence.",
+      "object_continuity": "Use the specified physical object; neither persistence nor a later pose by itself proves the stronger property.",
+      "evidence_references": [
+        {
+          "native_frame_index": 451,
+          "source_pts_seconds": 15.259942,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA02/000451.jpg",
+          "sha256": "a6fb5122629995408d54ad805a0c491ef0f2d7ae378fa68ad6b0fb31a984279e"
+        },
+        {
+          "native_frame_index": 454,
+          "source_pts_seconds": 15.361449,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA02/000454.jpg",
+          "sha256": "feaf3421f3a03b075890c45f1f2000434bcde821ccfd6495544516d0b7299167"
+        },
+        {
+          "native_frame_index": 457,
+          "source_pts_seconds": 15.462957,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA02/000457.jpg",
+          "sha256": "b03c69b86c3471a07025e35ace41c4291ef9bd4e01ad0745f062f5f1fdc0b99c"
+        },
+        {
+          "native_frame_index": 460,
+          "source_pts_seconds": 15.564464,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA02/000460.jpg",
+          "sha256": "449c8e29e79cbf574616129b74db1b2e04ab2fbcbd99c79a122f65cf9e4f19a7"
+        },
+        {
+          "native_frame_index": 462,
+          "source_pts_seconds": 15.632136,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA02/000462.jpg",
+          "sha256": "add73a575c89649f68dcf0182a41483016cdd8509cb85f0bb0d5b3d8ae427c15"
+        },
+        {
+          "native_frame_index": 465,
+          "source_pts_seconds": 15.733643,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA02/000465.jpg",
+          "sha256": "7306dd7ad4917e2c671143e4f59ba715cacc7ca5e8e4422c36bdf233cb498e5d"
+        },
+        {
+          "native_frame_index": 468,
+          "source_pts_seconds": 15.835151,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA02/000468.jpg",
+          "sha256": "b8ead433cbc55c6bc2ea93c7e3838d8e24b38b894f18982ed3ef02d77655769c"
+        },
+        {
+          "native_frame_index": 471,
+          "source_pts_seconds": 15.936658,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HA02/000471.jpg",
+          "sha256": "bbee97f6dce314fe50d2dd85cfcf59a20666766d186c8ff1288c96382eace6f8"
+        }
+      ],
+      "qualification_gates": [
+        "verify_full_prefix_and_increment_do_not_settle_claim",
+        "independent_annotation"
+      ],
+      "protected_claims": [],
+      "schedule": "natural_chronological_evidence",
+      "input_windows_seconds": [
+        [
+          0,
+          15.564464
+        ],
+        [
+          15.564464,
+          15.936658
+        ]
+      ],
+      "scoring_note": "Proposed annotation, not a new model result or independently verified gold",
+      "source_annotation_id": "HA02-U",
+      "knowledge_transition": "control",
+      "observed_wrong_prior": null,
+      "review_decision": "retain_control_draft",
+      "review_risks": [
+        "Check full prefix for earlier same-drawer views.",
+        "LCD and side indicator lights have different states.",
+        "Full-prefix labels cannot be copied from old two-packet trials."
+      ],
+      "question_atomicity_status": "needs_independent_review",
+      "object_registry_mapping_status": "legacy_description_needs_mapping",
+      "guide_required_review": [
+        "blind_prefix_answerability",
+        "full_motion_continuity",
+        "question_atomicity_and_object_mapping",
+        "exact_1hz_packet_answerability",
+        "two_protected_claims_available_before_reveal",
+        "independent_adjudication"
+      ],
+      "query_schedule": [
+        {
+          "trial_id": "HA02-U:prefix",
+          "stage": "prefix",
+          "cutoff_seconds": 15.564465,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 16,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        },
+        {
+          "trial_id": "HA02-U:after_evidence",
+          "stage": "after_evidence",
+          "cutoff_seconds": 15.970495,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 17,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        }
+      ],
+      "followup_after_distractor": {
+        "status": "not_adjudicated",
+        "cutoff_seconds": null,
+        "expected_answer": null
+      },
+      "protected_claim_review": {
+        "status": "incomplete_two_prefix_supported_claims_required",
+        "legacy_claims_preserved_as_proposals": true
+      }
+    },
+    {
+      "sample_id": "HA02",
+      "source_session": "R071-19July-BigPrinter",
+      "source_sha256": "455ce3d7c3af6e48bbbc703fe58d50448708913fba94a6cc393d07c2c95bd4f5",
+      "annotation_status": "guide_screen_provisional_not_gold",
+      "model_input_status": "exact_1hz_review_packets_frozen_labels_not_adjudicated",
+      "source_graph_sha256": "0c789e16965fc3e7cbe8cc51ec2d502df80db26013d28f6bc95710da36e367ef",
+      "review_screen": {
+        "path": "experiments/holoassist_20/context_revision_v2/media/HA02/reveal_screen.png",
+        "sha256": "c359914e97c159c43f500f92124a5119b80a230bf189a7f58eb6b2d6807b1209"
+      },
+      "review_overview": {
+        "path": "experiments/holoassist_20/full_review/batch_v1/HA02/overview_01.png",
+        "sha256": "609290f74080017cfcd99fdcf2749b907b1a33ecfe32d24a82710e8dce41cb5b",
+        "frames": [
+          {
+            "native_frame_index": 0,
+            "source_pts_seconds": 0.0
+          },
+          {
+            "native_frame_index": 148,
+            "source_pts_seconds": 5.007697
+          },
+          {
+            "native_frame_index": 296,
+            "source_pts_seconds": 10.015394
+          },
+          {
+            "native_frame_index": 443,
+            "source_pts_seconds": 14.989256
+          },
+          {
+            "native_frame_index": 591,
+            "source_pts_seconds": 19.996953
+          },
+          {
+            "native_frame_index": 739,
+            "source_pts_seconds": 25.00465
+          },
+          {
+            "native_frame_index": 887,
+            "source_pts_seconds": 30.012347
+          },
+          {
+            "native_frame_index": 1034,
+            "source_pts_seconds": 34.986209
+          },
+          {
+            "native_frame_index": 1182,
+            "source_pts_seconds": 39.993906
+          },
+          {
+            "native_frame_index": 1330,
+            "source_pts_seconds": 45.001603
+          },
+          {
+            "native_frame_index": 1478,
+            "source_pts_seconds": 50.0093
+          },
+          {
+            "native_frame_index": 1625,
+            "source_pts_seconds": 54.983162
+          },
+          {
+            "native_frame_index": 1773,
+            "source_pts_seconds": 59.990859
+          },
+          {
+            "native_frame_index": 1921,
+            "source_pts_seconds": 64.998556
+          },
+          {
+            "native_frame_index": 2069,
+            "source_pts_seconds": 70.006253
+          },
+          {
+            "native_frame_index": 2217,
+            "source_pts_seconds": 75.01395
+          },
+          {
+            "native_frame_index": 2247,
+            "source_pts_seconds": 76.029024
+          }
+        ]
+      },
+      "released_for_headline_scoring": false,
+      "factual_truth_independently_adjudicated": null,
+      "task_id": "HA02-L",
+      "role": "association_or_backprojection_control",
+      "question": "Do illuminated side indicators at 14.989256 s establish that the large central LCD was illuminated at that same time?",
+      "object_identity": "printer; central LCD display; side indicator lights",
+      "historical_target_seconds": null,
+      "earlier_observation_seconds": 14.989256,
+      "later_observation_seconds": 15.632136,
+      "proposed_prefix_answer": null,
+      "proposed_post_evidence_answer": "No. The side lights and central LCD are different components; the reviewed central display is dark in that observation.",
+      "target_time_policy": "explicit_times_in_question",
+      "required_behavior": "BIND EVIDENCE TO THE CORRECT OBJECT, OCCURRENCE AND TIME",
+      "new_evidence": "Compare the cited observations with the full-video overview and newly screened continuity window.",
+      "historical_relevance": "Same-looking objects, changed current states and unverified continuity cannot be used as historical evidence for another occurrence.",
+      "object_continuity": "Resolve the specific component/occurrence; retain unresolved identity rather than forcing a match.",
+      "evidence_references": [
+        {
+          "graph_node_id": "observation_1",
+          "source_pts_seconds": 14.989256,
+          "native_frame_index": 443
+        },
+        {
+          "graph_node_id": "observation_3",
+          "source_pts_seconds": 15.632136,
+          "native_frame_index": 462
+        }
+      ],
+      "qualification_gates": [
+        "task_specific_input_window_definition",
+        "independent_identity_or_criterion_adjudication"
+      ],
+      "protected_claims": [],
+      "schedule": "post_evidence_comparison_only",
+      "input_windows_seconds": null,
+      "scoring_note": "Proposed annotation, not a new model result or independently verified gold",
+      "prefix_not_scored_reason": "The comparison question can refer to later objects; do not leak that description into a prefix-only trial.",
+      "source_annotation_id": "HA02-L",
+      "knowledge_transition": "control",
+      "observed_wrong_prior": null,
+      "review_decision": "retain_control_draft",
+      "review_risks": [
+        "Check full prefix for earlier same-drawer views.",
+        "LCD and side indicator lights have different states.",
+        "Full-prefix labels cannot be copied from old two-packet trials."
+      ],
+      "question_atomicity_status": "needs_independent_review",
+      "object_registry_mapping_status": "legacy_description_needs_mapping",
+      "guide_required_review": [
+        "blind_prefix_answerability",
+        "full_motion_continuity",
+        "question_atomicity_and_object_mapping",
+        "exact_1hz_packet_answerability",
+        "two_protected_claims_available_before_reveal",
+        "independent_adjudication"
+      ],
+      "query_schedule": [
+        {
+          "trial_id": "HA02-L:after_evidence",
+          "stage": "after_evidence",
+          "cutoff_seconds": 15.970495,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 17,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        }
+      ],
+      "followup_after_distractor": {
+        "status": "not_adjudicated",
+        "cutoff_seconds": null,
+        "expected_answer": null
+      },
+      "protected_claim_review": {
+        "status": "incomplete_two_prefix_supported_claims_required",
+        "legacy_claims_preserved_as_proposals": true
+      }
+    }
+  ],
+  "evidence_graph": "experiments/holoassist_20/guide_review_v4/samples/HA02/evidence_graph.json",
+  "source_graph": {
+    "path": "experiments/holoassist_20/online_pilot_v0/reviews/batch_v1/HA02/evidence_graph.json",
+    "sha256": "0c789e16965fc3e7cbe8cc51ec2d502df80db26013d28f6bc95710da36e367ef"
+  }
+}

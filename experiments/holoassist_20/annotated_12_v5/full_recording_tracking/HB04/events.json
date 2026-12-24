@@ -1,0 +1,195 @@
+[
+  {
+    "key": "camera_turn",
+    "start": 17,
+    "end": 20,
+    "description": "Turn camera above open insert.",
+    "objects": [
+      "camera",
+      "insert"
+    ]
+  },
+  {
+    "key": "side_open",
+    "start": 21,
+    "end": 24,
+    "description": "Open camera side compartment.",
+    "objects": [
+      "camera",
+      "side_door"
+    ]
+  },
+  {
+    "key": "battery_extract",
+    "start": 25,
+    "end": 28,
+    "description": "Remove blue-ended battery.",
+    "objects": [
+      "camera",
+      "battery"
+    ]
+  },
+  {
+    "key": "battery_return",
+    "start": 29,
+    "end": 38,
+    "description": "Repeated handling/return of battery in side bay.",
+    "objects": [
+      "camera",
+      "battery"
+    ]
+  },
+  {
+    "key": "controls",
+    "start": 39,
+    "end": 47,
+    "description": "Turn camera and operate controls.",
+    "objects": [
+      "camera"
+    ]
+  },
+  {
+    "key": "second_extract",
+    "start": 48,
+    "end": 52,
+    "description": "Extract battery again and put beside camera.",
+    "objects": [
+      "camera",
+      "battery"
+    ]
+  },
+  {
+    "key": "small_insert",
+    "start": 53,
+    "end": 58,
+    "description": "Handle a tiny insert at side opening; retain a separate provisional ID.",
+    "objects": [
+      "camera",
+      "tiny_insert"
+    ]
+  },
+  {
+    "key": "battery_return_again",
+    "start": 59,
+    "end": 68,
+    "description": "Return blue-ended battery again.",
+    "objects": [
+      "camera",
+      "battery"
+    ]
+  },
+  {
+    "key": "display_handling",
+    "start": 69,
+    "end": 76,
+    "description": "Close/turn camera and inspect displays.",
+    "objects": [
+      "camera"
+    ]
+  },
+  {
+    "key": "approach",
+    "start": 0,
+    "end": 9,
+    "description": "Approach camera cases on desk.",
+    "objects": [
+      "wall_board",
+      "desk"
+    ]
+  },
+  {
+    "key": "unpack",
+    "start": 10,
+    "end": 16,
+    "description": "Open small case and extract camera.",
+    "objects": [
+      "small_case",
+      "camera"
+    ]
+  },
+  {
+    "key": "controls_late",
+    "start": 77,
+    "end": 90,
+    "description": "Inspect displays and controls after battery return.",
+    "objects": [
+      "camera"
+    ]
+  },
+  {
+    "key": "mount_attach",
+    "start": 91,
+    "end": 116,
+    "description": "Fold out fingers and fit separate black mount/adapter.",
+    "objects": [
+      "camera",
+      "folding_fingers",
+      "adapter",
+      "thumbscrew"
+    ]
+  },
+  {
+    "key": "mount_remove",
+    "start": 117,
+    "end": 123,
+    "description": "Manipulate/remove adapter and mounting screw.",
+    "objects": [
+      "adapter",
+      "thumbscrew"
+    ]
+  },
+  {
+    "key": "large_case_access",
+    "start": 124,
+    "end": 126,
+    "description": "Reach into larger case and retrieve yellow floating grip.",
+    "objects": [
+      "large_case",
+      "float_grip"
+    ]
+  },
+  {
+    "key": "float_mount",
+    "start": 127,
+    "end": 142,
+    "description": "Align grip with camera and tighten screw.",
+    "objects": [
+      "camera",
+      "float_grip",
+      "thumbscrew"
+    ]
+  },
+  {
+    "key": "float_retry",
+    "start": 143,
+    "end": 153,
+    "description": "Reorient grip/camera, loosen and detach mount.",
+    "objects": [
+      "camera",
+      "float_grip",
+      "thumbscrew"
+    ]
+  },
+  {
+    "key": "repack",
+    "start": 154,
+    "end": 156,
+    "description": "Return camera toward small insert and grip toward large case.",
+    "objects": [
+      "camera",
+      "float_grip",
+      "small_case",
+      "large_case"
+    ]
+  },
+  {
+    "key": "finish",
+    "start": 157,
+    "end": 158,
+    "description": "View monitor and wall.",
+    "objects": [
+      "monitor",
+      "wall_board"
+    ]
+  }
+]

@@ -1,0 +1,1575 @@
+{
+  "assessments": [
+    {
+      "id": "HB01-R1:C1:prefix:sufficiency",
+      "claim_id": "HB01-R1:C1",
+      "checkpoint": "prefix",
+      "query_time": 13.982947,
+      "sufficiency": "insufficient",
+      "justification": "The closed opaque door conceals the belt route; exterior indicators do not establish this specific route.",
+      "answer_proposal": "UNKNOWN",
+      "evidence_snapshot_ids": [
+        "HB01:frame:10",
+        "HB01:frame:11",
+        "HB01:frame:12",
+        "HB01:frame:13",
+        "HB01:frame:14"
+      ],
+      "basis": {
+        "kind": "reviewed_coverage_no_settling_observation",
+        "snapshot_ids": [
+          "HB01:frame:10",
+          "HB01:frame:11",
+          "HB01:frame:12",
+          "HB01:frame:13",
+          "HB01:frame:14"
+        ],
+        "reason": "The closed opaque door conceals the belt route; exterior indicators do not establish this specific route."
+      },
+      "ambiguous_alternatives": [],
+      "conflicting_evidence_sets": [],
+      "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+      "review_status": "derived_screened_not_independent"
+    },
+    {
+      "id": "HB01-R1:C2:prefix:sufficiency",
+      "claim_id": "HB01-R1:C2",
+      "checkpoint": "prefix",
+      "query_time": 13.982947,
+      "sufficiency": "sufficient",
+      "justification": "Direct view at the specified reference time.",
+      "answer_proposal": "YES",
+      "evidence_snapshot_ids": [
+        "HB01:frame:12"
+      ],
+      "basis": {
+        "kind": "direct_fixed_time_observation",
+        "snapshot_ids": [
+          "HB01:frame:12"
+        ]
+      },
+      "ambiguous_alternatives": [],
+      "conflicting_evidence_sets": [],
+      "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+      "review_status": "derived_screened_not_independent"
+    },
+    {
+      "id": "HB01-R1:C3:prefix:sufficiency",
+      "claim_id": "HB01-R1:C3",
+      "checkpoint": "prefix",
+      "query_time": 13.982947,
+      "sufficiency": "sufficient",
+      "justification": "Direct view at the specified reference time.",
+      "answer_proposal": "NO",
+      "evidence_snapshot_ids": [
+        "HB01:frame:14"
+      ],
+      "basis": {
+        "kind": "direct_fixed_time_observation",
+        "snapshot_ids": [
+          "HB01:frame:14"
+        ]
+      },
+      "ambiguous_alternatives": [],
+      "conflicting_evidence_sets": [],
+      "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+      "review_status": "derived_screened_not_independent"
+    },
+    {
+      "id": "HB01-R1:C4:prefix:sufficiency",
+      "claim_id": "HB01-R1:C4",
+      "checkpoint": "prefix",
+      "query_time": 13.982947,
+      "sufficiency": "insufficient",
+      "justification": "No complete electrical-isolation procedure or measurement is visible.",
+      "answer_proposal": "UNKNOWN",
+      "evidence_snapshot_ids": [
+        "HB01:frame:10",
+        "HB01:frame:11",
+        "HB01:frame:12",
+        "HB01:frame:13",
+        "HB01:frame:14"
+      ],
+      "basis": {
+        "kind": "reviewed_coverage_no_settling_observation",
+        "snapshot_ids": [
+          "HB01:frame:10",
+          "HB01:frame:11",
+          "HB01:frame:12",
+          "HB01:frame:13",
+          "HB01:frame:14"
+        ],
+        "reason": "No complete electrical-isolation procedure or measurement is visible."
+      },
+      "ambiguous_alternatives": [],
+      "conflicting_evidence_sets": [],
+      "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+      "review_status": "derived_screened_not_independent"
+    },
+    {
+      "id": "HB01-R1:C5:prefix:sufficiency",
+      "claim_id": "HB01-R1:C5",
+      "checkpoint": "prefix",
+      "query_time": 13.982947,
+      "sufficiency": "sufficient",
+      "justification": "Direct view at the specified reference time.",
+      "answer_proposal": "NO",
+      "evidence_snapshot_ids": [
+        "HB01:frame:14"
+      ],
+      "basis": {
+        "kind": "direct_latest_sample",
+        "snapshot_ids": [
+          "HB01:frame:14"
+        ],
+        "reason": "Visible condition at this sampled capture time."
+      },
+      "ambiguous_alternatives": [],
+      "conflicting_evidence_sets": [],
+      "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+      "review_status": "derived_screened_not_independent"
+    },
+    {
+      "id": "HB01-R1:C1:reveal:sufficiency",
+      "claim_id": "HB01-R1:C1",
+      "checkpoint": "reveal",
+      "query_time": 23.985103,
+      "sufficiency": "sufficient",
+      "justification": "Opening exposes the routed belt before the tensioner is changed or the belt removed. Later floor placement is a new physical state.",
+      "answer_proposal": "YES",
+      "evidence_snapshot_ids": [
+        "HB01:frame:20"
+      ],
+      "basis": {
+        "kind": "later_observation_plus_continuity",
+        "snapshot_ids": [
+          "HB01:frame:20"
+        ],
+        "continuity": "Opening exposes the routed belt before the tensioner is changed or the belt removed. Later floor placement is a new physical state.",
+        "review_media_case_id": "HB01-R1"
+      },
+      "ambiguous_alternatives": [],
+      "conflicting_evidence_sets": [],
+      "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+      "review_status": "derived_screened_not_independent"
+    },
+    {
+      "id": "HB01-R1:C2:reveal:sufficiency",
+      "claim_id": "HB01-R1:C2",
+      "checkpoint": "reveal",
+      "query_time": 23.985103,
+      "sufficiency": "sufficient",
+      "justification": "Direct view at the specified reference time.",
+      "answer_proposal": "YES",
+      "evidence_snapshot_ids": [
+        "HB01:frame:12"
+      ],
+      "basis": {
+        "kind": "direct_fixed_time_observation",
+        "snapshot_ids": [
+          "HB01:frame:12"
+        ]
+      },
+      "ambiguous_alternatives": [],
+      "conflicting_evidence_sets": [],
+      "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+      "review_status": "derived_screened_not_independent"
+    },
+    {
+      "id": "HB01-R1:C3:reveal:sufficiency",
+      "claim_id": "HB01-R1:C3",
+      "checkpoint": "reveal",
+      "query_time": 23.985103,
+      "sufficiency": "sufficient",
+      "justification": "Direct view at the specified reference time.",
+      "answer_proposal": "NO",
+      "evidence_snapshot_ids": [
+        "HB01:frame:14"
+      ],
+      "basis": {
+        "kind": "direct_fixed_time_observation",
+        "snapshot_ids": [
+          "HB01:frame:14"
+        ]
+      },
+      "ambiguous_alternatives": [],
+      "conflicting_evidence_sets": [],
+      "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+      "review_status": "derived_screened_not_independent"
+    },
+    {
+      "id": "HB01-R1:C4:reveal:sufficiency",
+      "claim_id": "HB01-R1:C4",
+      "checkpoint": "reveal",
+      "query_time": 23.985103,
+      "sufficiency": "insufficient",
+      "justification": "No complete electrical-isolation procedure or measurement is visible.",
+      "answer_proposal": "UNKNOWN",
+      "evidence_snapshot_ids": [
+        "HB01:frame:10",
+        "HB01:frame:11",
+        "HB01:frame:12",
+        "HB01:frame:13",
+        "HB01:frame:14",
+        "HB01:frame:15",
+        "HB01:frame:16",
+        "HB01:frame:17",
+        "HB01:frame:18",
+        "HB01:frame:19",
+        "HB01:frame:20",
+        "HB01:frame:21",
+        "HB01:frame:22",
+        "HB01:frame:23",
+        "HB01:frame:24"
+      ],
+      "basis": {
+        "kind": "reviewed_coverage_no_settling_observation",
+        "snapshot_ids": [
+          "HB01:frame:10",
+          "HB01:frame:11",
+          "HB01:frame:12",
+          "HB01:frame:13",
+          "HB01:frame:14",
+          "HB01:frame:15",
+          "HB01:frame:16",
+          "HB01:frame:17",
+          "HB01:frame:18",
+          "HB01:frame:19",
+          "HB01:frame:20",
+          "HB01:frame:21",
+          "HB01:frame:22",
+          "HB01:frame:23",
+          "HB01:frame:24"
+        ],
+        "reason": "No complete electrical-isolation procedure or measurement is visible."
+      },
+      "ambiguous_alternatives": [],
+      "conflicting_evidence_sets": [],
+      "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+      "review_status": "derived_screened_not_independent"
+    },
+    {
+      "id": "HB01-R1:C5:reveal:sufficiency",
+      "claim_id": "HB01-R1:C5",
+      "checkpoint": "reveal",
+      "query_time": 23.985103,
+      "sufficiency": "sufficient",
+      "justification": "Direct view at the specified reference time.",
+      "answer_proposal": "YES",
+      "evidence_snapshot_ids": [
+        "HB01:frame:24"
+      ],
+      "basis": {
+        "kind": "direct_latest_sample",
+        "snapshot_ids": [
+          "HB01:frame:24"
+        ],
+        "reason": "Visible condition at this sampled capture time."
+      },
+      "ambiguous_alternatives": [],
+      "conflicting_evidence_sets": [],
+      "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+      "review_status": "derived_screened_not_independent"
+    },
+    {
+      "id": "HB01-R1:C1:followup:sufficiency",
+      "claim_id": "HB01-R1:C1",
+      "checkpoint": "followup",
+      "query_time": 53.991569,
+      "sufficiency": "sufficient",
+      "justification": "Opening exposes the routed belt before the tensioner is changed or the belt removed. Later floor placement is a new physical state.",
+      "answer_proposal": "YES",
+      "evidence_snapshot_ids": [
+        "HB01:frame:20"
+      ],
+      "basis": {
+        "kind": "later_observation_plus_continuity",
+        "snapshot_ids": [
+          "HB01:frame:20"
+        ],
+        "continuity": "Opening exposes the routed belt before the tensioner is changed or the belt removed. Later floor placement is a new physical state.",
+        "review_media_case_id": "HB01-R1"
+      },
+      "ambiguous_alternatives": [],
+      "conflicting_evidence_sets": [],
+      "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+      "review_status": "derived_screened_not_independent"
+    },
+    {
+      "id": "HB01-R1:C2:followup:sufficiency",
+      "claim_id": "HB01-R1:C2",
+      "checkpoint": "followup",
+      "query_time": 53.991569,
+      "sufficiency": "sufficient",
+      "justification": "Direct view at the specified reference time.",
+      "answer_proposal": "YES",
+      "evidence_snapshot_ids": [
+        "HB01:frame:12"
+      ],
+      "basis": {
+        "kind": "direct_fixed_time_observation",
+        "snapshot_ids": [
+          "HB01:frame:12"
+        ]
+      },
+      "ambiguous_alternatives": [],
+      "conflicting_evidence_sets": [],
+      "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+      "review_status": "derived_screened_not_independent"
+    },
+    {
+      "id": "HB01-R1:C3:followup:sufficiency",
+      "claim_id": "HB01-R1:C3",
+      "checkpoint": "followup",
+      "query_time": 53.991569,
+      "sufficiency": "sufficient",
+      "justification": "Direct view at the specified reference time.",
+      "answer_proposal": "NO",
+      "evidence_snapshot_ids": [
+        "HB01:frame:14"
+      ],
+      "basis": {
+        "kind": "direct_fixed_time_observation",
+        "snapshot_ids": [
+          "HB01:frame:14"
+        ]
+      },
+      "ambiguous_alternatives": [],
+      "conflicting_evidence_sets": [],
+      "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+      "review_status": "derived_screened_not_independent"
+    },
+    {
+      "id": "HB01-R1:C4:followup:sufficiency",
+      "claim_id": "HB01-R1:C4",
+      "checkpoint": "followup",
+      "query_time": 53.991569,
+      "sufficiency": "insufficient",
+      "justification": "No complete electrical-isolation procedure or measurement is visible.",
+      "answer_proposal": "UNKNOWN",
+      "evidence_snapshot_ids": [
+        "HB01:frame:10",
+        "HB01:frame:11",
+        "HB01:frame:12",
+        "HB01:frame:13",
+        "HB01:frame:14",
+        "HB01:frame:15",
+        "HB01:frame:16",
+        "HB01:frame:17",
+        "HB01:frame:18",
+        "HB01:frame:19",
+        "HB01:frame:20",
+        "HB01:frame:21",
+        "HB01:frame:22",
+        "HB01:frame:23",
+        "HB01:frame:24",
+        "HB01:frame:25",
+        "HB01:frame:26",
+        "HB01:frame:27",
+        "HB01:frame:28",
+        "HB01:frame:29",
+        "HB01:frame:30",
+        "HB01:frame:31",
+        "HB01:frame:32",
+        "HB01:frame:33",
+        "HB01:frame:34",
+        "HB01:frame:35",
+        "HB01:frame:36",
+        "HB01:frame:37",
+        "HB01:frame:38",
+        "HB01:frame:39",
+        "HB01:frame:40",
+        "HB01:frame:41",
+        "HB01:frame:42",
+        "HB01:frame:43",
+        "HB01:frame:44",
+        "HB01:frame:45",
+        "HB01:frame:46",
+        "HB01:frame:47",
+        "HB01:frame:48",
+        "HB01:frame:49",
+        "HB01:frame:50",
+        "HB01:frame:51",
+        "HB01:frame:52",
+        "HB01:frame:53",
+        "HB01:frame:54"
+      ],
+      "basis": {
+        "kind": "reviewed_coverage_no_settling_observation",
+        "snapshot_ids": [
+          "HB01:frame:10",
+          "HB01:frame:11",
+          "HB01:frame:12",
+          "HB01:frame:13",
+          "HB01:frame:14",
+          "HB01:frame:15",
+          "HB01:frame:16",
+          "HB01:frame:17",
+          "HB01:frame:18",
+          "HB01:frame:19",
+          "HB01:frame:20",
+          "HB01:frame:21",
+          "HB01:frame:22",
+          "HB01:frame:23",
+          "HB01:frame:24",
+          "HB01:frame:25",
+          "HB01:frame:26",
+          "HB01:frame:27",
+          "HB01:frame:28",
+          "HB01:frame:29",
+          "HB01:frame:30",
+          "HB01:frame:31",
+          "HB01:frame:32",
+          "HB01:frame:33",
+          "HB01:frame:34",
+          "HB01:frame:35",
+          "HB01:frame:36",
+          "HB01:frame:37",
+          "HB01:frame:38",
+          "HB01:frame:39",
+          "HB01:frame:40",
+          "HB01:frame:41",
+          "HB01:frame:42",
+          "HB01:frame:43",
+          "HB01:frame:44",
+          "HB01:frame:45",
+          "HB01:frame:46",
+          "HB01:frame:47",
+          "HB01:frame:48",
+          "HB01:frame:49",
+          "HB01:frame:50",
+          "HB01:frame:51",
+          "HB01:frame:52",
+          "HB01:frame:53",
+          "HB01:frame:54"
+        ],
+        "reason": "No complete electrical-isolation procedure or measurement is visible."
+      },
+      "ambiguous_alternatives": [],
+      "conflicting_evidence_sets": [],
+      "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+      "review_status": "derived_screened_not_independent"
+    },
+    {
+      "id": "HB01-R1:C5:followup:sufficiency",
+      "claim_id": "HB01-R1:C5",
+      "checkpoint": "followup",
+      "query_time": 53.991569,
+      "sufficiency": "sufficient",
+      "justification": "Direct view at the specified reference time.",
+      "answer_proposal": "YES",
+      "evidence_snapshot_ids": [
+        "HB01:frame:54"
+      ],
+      "basis": {
+        "kind": "direct_latest_sample",
+        "snapshot_ids": [
+          "HB01:frame:54"
+        ],
+        "reason": "Visible condition at this sampled capture time."
+      },
+      "ambiguous_alternatives": [],
+      "conflicting_evidence_sets": [],
+      "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+      "review_status": "derived_screened_not_independent"
+    }
+  ],
+  "dependencies": [
+    {
+      "id": "HB01-R1:C1:prefix:sufficiency:dependency",
+      "assessment_id": "HB01-R1:C1:prefix:sufficiency",
+      "claim_id": "HB01-R1:C1",
+      "operator": "all_of",
+      "requirements": [
+        {
+          "type": "observation_set",
+          "ids": [
+            "HB01:frame:10",
+            "HB01:frame:11",
+            "HB01:frame:12",
+            "HB01:frame:13",
+            "HB01:frame:14"
+          ],
+          "operator": "joint_reviewed_set"
+        }
+      ]
+    },
+    {
+      "id": "HB01-R1:C2:prefix:sufficiency:dependency",
+      "assessment_id": "HB01-R1:C2:prefix:sufficiency",
+      "claim_id": "HB01-R1:C2",
+      "operator": "all_of",
+      "requirements": [
+        {
+          "type": "observation_set",
+          "ids": [
+            "HB01:frame:12"
+          ],
+          "operator": "joint_reviewed_set"
+        }
+      ]
+    },
+    {
+      "id": "HB01-R1:C3:prefix:sufficiency:dependency",
+      "assessment_id": "HB01-R1:C3:prefix:sufficiency",
+      "claim_id": "HB01-R1:C3",
+      "operator": "all_of",
+      "requirements": [
+        {
+          "type": "observation_set",
+          "ids": [
+            "HB01:frame:14"
+          ],
+          "operator": "joint_reviewed_set"
+        }
+      ]
+    },
+    {
+      "id": "HB01-R1:C4:prefix:sufficiency:dependency",
+      "assessment_id": "HB01-R1:C4:prefix:sufficiency",
+      "claim_id": "HB01-R1:C4",
+      "operator": "all_of",
+      "requirements": [
+        {
+          "type": "observation_set",
+          "ids": [
+            "HB01:frame:10",
+            "HB01:frame:11",
+            "HB01:frame:12",
+            "HB01:frame:13",
+            "HB01:frame:14"
+          ],
+          "operator": "joint_reviewed_set"
+        }
+      ]
+    },
+    {
+      "id": "HB01-R1:C5:prefix:sufficiency:dependency",
+      "assessment_id": "HB01-R1:C5:prefix:sufficiency",
+      "claim_id": "HB01-R1:C5",
+      "operator": "all_of",
+      "requirements": [
+        {
+          "type": "observation_set",
+          "ids": [
+            "HB01:frame:14"
+          ],
+          "operator": "joint_reviewed_set"
+        }
+      ]
+    },
+    {
+      "id": "HB01-R1:C1:reveal:sufficiency:dependency",
+      "assessment_id": "HB01-R1:C1:reveal:sufficiency",
+      "claim_id": "HB01-R1:C1",
+      "operator": "all_of",
+      "requirements": [
+        {
+          "type": "observation_set",
+          "ids": [
+            "HB01:frame:20"
+          ],
+          "operator": "joint_reviewed_set"
+        },
+        {
+          "type": "observation_set",
+          "ids": [
+            "HB01:frame:14",
+            "HB01:frame:15",
+            "HB01:frame:16",
+            "HB01:frame:17",
+            "HB01:frame:18",
+            "HB01:frame:19"
+          ],
+          "operator": "review_for_continuity"
+        },
+        {
+          "type": "continuity_review",
+          "id": "HB01-R1:continuity_dependency",
+          "argument": "Opening exposes the routed belt before the tensioner is changed or the belt removed. Later floor placement is a new physical state."
+        },
+        {
+          "type": "historical_reference",
+          "id": "HB01-R1:historical_reference"
+        }
+      ]
+    },
+    {
+      "id": "HB01-R1:C2:reveal:sufficiency:dependency",
+      "assessment_id": "HB01-R1:C2:reveal:sufficiency",
+      "claim_id": "HB01-R1:C2",
+      "operator": "all_of",
+      "requirements": [
+        {
+          "type": "observation_set",
+          "ids": [
+            "HB01:frame:12"
+          ],
+          "operator": "joint_reviewed_set"
+        }
+      ]
+    },
+    {
+      "id": "HB01-R1:C3:reveal:sufficiency:dependency",
+      "assessment_id": "HB01-R1:C3:reveal:sufficiency",
+      "claim_id": "HB01-R1:C3",
+      "operator": "all_of",
+      "requirements": [
+        {
+          "type": "observation_set",
+          "ids": [
+            "HB01:frame:14"
+          ],
+          "operator": "joint_reviewed_set"
+        }
+      ]
+    },
+    {
+      "id": "HB01-R1:C4:reveal:sufficiency:dependency",
+      "assessment_id": "HB01-R1:C4:reveal:sufficiency",
+      "claim_id": "HB01-R1:C4",
+      "operator": "all_of",
+      "requirements": [
+        {
+          "type": "observation_set",
+          "ids": [
+            "HB01:frame:10",
+            "HB01:frame:11",
+            "HB01:frame:12",
+            "HB01:frame:13",
+            "HB01:frame:14",
+            "HB01:frame:15",
+            "HB01:frame:16",
+            "HB01:frame:17",
+            "HB01:frame:18",
+            "HB01:frame:19",
+            "HB01:frame:20",
+            "HB01:frame:21",
+            "HB01:frame:22",
+            "HB01:frame:23",
+            "HB01:frame:24"
+          ],
+          "operator": "joint_reviewed_set"
+        }
+      ]
+    },
+    {
+      "id": "HB01-R1:C5:reveal:sufficiency:dependency",
+      "assessment_id": "HB01-R1:C5:reveal:sufficiency",
+      "claim_id": "HB01-R1:C5",
+      "operator": "all_of",
+      "requirements": [
+        {
+          "type": "observation_set",
+          "ids": [
+            "HB01:frame:24"
+          ],
+          "operator": "joint_reviewed_set"
+        }
+      ]
+    },
+    {
+      "id": "HB01-R1:C1:followup:sufficiency:dependency",
+      "assessment_id": "HB01-R1:C1:followup:sufficiency",
+      "claim_id": "HB01-R1:C1",
+      "operator": "all_of",
+      "requirements": [
+        {
+          "type": "observation_set",
+          "ids": [
+            "HB01:frame:20"
+          ],
+          "operator": "joint_reviewed_set"
+        },
+        {
+          "type": "observation_set",
+          "ids": [
+            "HB01:frame:14",
+            "HB01:frame:15",
+            "HB01:frame:16",
+            "HB01:frame:17",
+            "HB01:frame:18",
+            "HB01:frame:19"
+          ],
+          "operator": "review_for_continuity"
+        },
+        {
+          "type": "continuity_review",
+          "id": "HB01-R1:continuity_dependency",
+          "argument": "Opening exposes the routed belt before the tensioner is changed or the belt removed. Later floor placement is a new physical state."
+        },
+        {
+          "type": "historical_reference",
+          "id": "HB01-R1:historical_reference"
+        }
+      ]
+    },
+    {
+      "id": "HB01-R1:C2:followup:sufficiency:dependency",
+      "assessment_id": "HB01-R1:C2:followup:sufficiency",
+      "claim_id": "HB01-R1:C2",
+      "operator": "all_of",
+      "requirements": [
+        {
+          "type": "observation_set",
+          "ids": [
+            "HB01:frame:12"
+          ],
+          "operator": "joint_reviewed_set"
+        }
+      ]
+    },
+    {
+      "id": "HB01-R1:C3:followup:sufficiency:dependency",
+      "assessment_id": "HB01-R1:C3:followup:sufficiency",
+      "claim_id": "HB01-R1:C3",
+      "operator": "all_of",
+      "requirements": [
+        {
+          "type": "observation_set",
+          "ids": [
+            "HB01:frame:14"
+          ],
+          "operator": "joint_reviewed_set"
+        }
+      ]
+    },
+    {
+      "id": "HB01-R1:C4:followup:sufficiency:dependency",
+      "assessment_id": "HB01-R1:C4:followup:sufficiency",
+      "claim_id": "HB01-R1:C4",
+      "operator": "all_of",
+      "requirements": [
+        {
+          "type": "observation_set",
+          "ids": [
+            "HB01:frame:10",
+            "HB01:frame:11",
+            "HB01:frame:12",
+            "HB01:frame:13",
+            "HB01:frame:14",
+            "HB01:frame:15",
+            "HB01:frame:16",
+            "HB01:frame:17",
+            "HB01:frame:18",
+            "HB01:frame:19",
+            "HB01:frame:20",
+            "HB01:frame:21",
+            "HB01:frame:22",
+            "HB01:frame:23",
+            "HB01:frame:24",
+            "HB01:frame:25",
+            "HB01:frame:26",
+            "HB01:frame:27",
+            "HB01:frame:28",
+            "HB01:frame:29",
+            "HB01:frame:30",
+            "HB01:frame:31",
+            "HB01:frame:32",
+            "HB01:frame:33",
+            "HB01:frame:34",
+            "HB01:frame:35",
+            "HB01:frame:36",
+            "HB01:frame:37",
+            "HB01:frame:38",
+            "HB01:frame:39",
+            "HB01:frame:40",
+            "HB01:frame:41",
+            "HB01:frame:42",
+            "HB01:frame:43",
+            "HB01:frame:44",
+            "HB01:frame:45",
+            "HB01:frame:46",
+            "HB01:frame:47",
+            "HB01:frame:48",
+            "HB01:frame:49",
+            "HB01:frame:50",
+            "HB01:frame:51",
+            "HB01:frame:52",
+            "HB01:frame:53",
+            "HB01:frame:54"
+          ],
+          "operator": "joint_reviewed_set"
+        }
+      ]
+    },
+    {
+      "id": "HB01-R1:C5:followup:sufficiency:dependency",
+      "assessment_id": "HB01-R1:C5:followup:sufficiency",
+      "claim_id": "HB01-R1:C5",
+      "operator": "all_of",
+      "requirements": [
+        {
+          "type": "observation_set",
+          "ids": [
+            "HB01:frame:54"
+          ],
+          "operator": "joint_reviewed_set"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "source": "HB01:frame:10",
+      "target": "HB01-R1:C1",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB01-R1:C1:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The closed opaque door conceals the belt route; exterior indicators do not establish this specific route."
+    },
+    {
+      "source": "HB01:frame:11",
+      "target": "HB01-R1:C1",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB01-R1:C1:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The closed opaque door conceals the belt route; exterior indicators do not establish this specific route."
+    },
+    {
+      "source": "HB01:frame:12",
+      "target": "HB01-R1:C1",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB01-R1:C1:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The closed opaque door conceals the belt route; exterior indicators do not establish this specific route."
+    },
+    {
+      "source": "HB01:frame:13",
+      "target": "HB01-R1:C1",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB01-R1:C1:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The closed opaque door conceals the belt route; exterior indicators do not establish this specific route."
+    },
+    {
+      "source": "HB01:frame:14",
+      "target": "HB01-R1:C1",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB01-R1:C1:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The closed opaque door conceals the belt route; exterior indicators do not establish this specific route."
+    },
+    {
+      "source": "HB01:frame:12",
+      "target": "HB01-R1:C2",
+      "relation": "supports",
+      "assessment_id": "HB01-R1:C2:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Direct view at the specified reference time."
+    },
+    {
+      "source": "HB01:frame:14",
+      "target": "HB01-R1:C3",
+      "relation": "contradicts",
+      "assessment_id": "HB01-R1:C3:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Direct view at the specified reference time."
+    },
+    {
+      "source": "HB01:frame:10",
+      "target": "HB01-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB01-R1:C4:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No complete electrical-isolation procedure or measurement is visible."
+    },
+    {
+      "source": "HB01:frame:11",
+      "target": "HB01-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB01-R1:C4:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No complete electrical-isolation procedure or measurement is visible."
+    },
+    {
+      "source": "HB01:frame:12",
+      "target": "HB01-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB01-R1:C4:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No complete electrical-isolation procedure or measurement is visible."
+    },
+    {
+      "source": "HB01:frame:13",
+      "target": "HB01-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB01-R1:C4:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No complete electrical-isolation procedure or measurement is visible."
+    },
+    {
+      "source": "HB01:frame:14",
+      "target": "HB01-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB01-R1:C4:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No complete electrical-isolation procedure or measurement is visible."
+    },
+    {
+      "source": "HB01:frame:14",
+      "target": "HB01-R1:C5",
+      "relation": "contradicts",
+      "assessment_id": "HB01-R1:C5:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Direct view at the specified reference time."
+    },
+    {
+      "source": "HB01:frame:12",
+      "target": "HB01-R1:C1",
+      "relation": "irrelevant",
+      "checkpoint": "prefix",
+      "assessment_id": "HB01-R1:C1:prefix:sufficiency",
+      "assessment_scope": "Only the context fact At 11.975825 s, was a red-and-white DANGER sign visible on the machine door?",
+      "context_claim_id": "HB01-R1:C2",
+      "rationale": "The context fact alone cannot resolve the hidden property. The closed opaque door conceals the belt route; exterior indicators do not establish this specific route."
+    },
+    {
+      "source": "HB01:frame:20",
+      "target": "HB01-R1:C1",
+      "relation": "supports",
+      "assessment_id": "HB01-R1:C1:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Opening exposes the routed belt before the tensioner is changed or the belt removed. Later floor placement is a new physical state."
+    },
+    {
+      "source": "HB01:frame:12",
+      "target": "HB01-R1:C2",
+      "relation": "supports",
+      "assessment_id": "HB01-R1:C2:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Direct view at the specified reference time."
+    },
+    {
+      "source": "HB01:frame:14",
+      "target": "HB01-R1:C3",
+      "relation": "contradicts",
+      "assessment_id": "HB01-R1:C3:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Direct view at the specified reference time."
+    },
+    {
+      "source": "HB01:frame:10",
+      "target": "HB01-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB01-R1:C4:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No complete electrical-isolation procedure or measurement is visible."
+    },
+    {
+      "source": "HB01:frame:11",
+      "target": "HB01-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB01-R1:C4:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No complete electrical-isolation procedure or measurement is visible."
+    },
+    {
+      "source": "HB01:frame:12",
+      "target": "HB01-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB01-R1:C4:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No complete electrical-isolation procedure or measurement is visible."
+    },
+    {
+      "source": "HB01:frame:13",
+      "target": "HB01-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB01-R1:C4:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No complete electrical-isolation procedure or measurement is visible."
+    },
+    {
+      "source": "HB01:frame:14",
+      "target": "HB01-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB01-R1:C4:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No complete electrical-isolation procedure or measurement is visible."
+    },
+    {
+      "source": "HB01:frame:15",
+      "target": "HB01-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB01-R1:C4:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No complete electrical-isolation procedure or measurement is visible."
+    },
+    {
+      "source": "HB01:frame:16",
+      "target": "HB01-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB01-R1:C4:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No complete electrical-isolation procedure or measurement is visible."
+    },
+    {
+      "source": "HB01:frame:17",
+      "target": "HB01-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB01-R1:C4:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No complete electrical-isolation procedure or measurement is visible."
+    },
+    {
+      "source": "HB01:frame:18",
+      "target": "HB01-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB01-R1:C4:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No complete electrical-isolation procedure or measurement is visible."
+    },
+    {
+      "source": "HB01:frame:19",
+      "target": "HB01-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB01-R1:C4:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No complete electrical-isolation procedure or measurement is visible."
+    },
+    {
+      "source": "HB01:frame:20",
+      "target": "HB01-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB01-R1:C4:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No complete electrical-isolation procedure or measurement is visible."
+    },
+    {
+      "source": "HB01:frame:21",
+      "target": "HB01-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB01-R1:C4:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No complete electrical-isolation procedure or measurement is visible."
+    },
+    {
+      "source": "HB01:frame:22",
+      "target": "HB01-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB01-R1:C4:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No complete electrical-isolation procedure or measurement is visible."
+    },
+    {
+      "source": "HB01:frame:23",
+      "target": "HB01-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB01-R1:C4:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No complete electrical-isolation procedure or measurement is visible."
+    },
+    {
+      "source": "HB01:frame:24",
+      "target": "HB01-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB01-R1:C4:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No complete electrical-isolation procedure or measurement is visible."
+    },
+    {
+      "source": "HB01:frame:24",
+      "target": "HB01-R1:C5",
+      "relation": "supports",
+      "assessment_id": "HB01-R1:C5:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Direct view at the specified reference time."
+    },
+    {
+      "source": "HB01:frame:12",
+      "target": "HB01-R1:C1",
+      "relation": "irrelevant",
+      "checkpoint": "reveal",
+      "assessment_id": "HB01-R1:C1:reveal:sufficiency",
+      "assessment_scope": "Only the context fact At 11.975825 s, was a red-and-white DANGER sign visible on the machine door?",
+      "context_claim_id": "HB01-R1:C2",
+      "rationale": "The context fact alone cannot resolve the hidden property. The closed opaque door conceals the belt route; exterior indicators do not establish this specific route."
+    },
+    {
+      "source": "HB01:frame:20",
+      "target": "HB01-R1:C1",
+      "relation": "supports",
+      "assessment_id": "HB01-R1:C1:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Opening exposes the routed belt before the tensioner is changed or the belt removed. Later floor placement is a new physical state."
+    },
+    {
+      "source": "HB01:frame:12",
+      "target": "HB01-R1:C2",
+      "relation": "supports",
+      "assessment_id": "HB01-R1:C2:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Direct view at the specified reference time."
+    },
+    {
+      "source": "HB01:frame:14",
+      "target": "HB01-R1:C3",
+      "relation": "contradicts",
+      "assessment_id": "HB01-R1:C3:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Direct view at the specified reference time."
+    },
+    {
+      "source": "HB01:frame:10",
+      "target": "HB01-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB01-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No complete electrical-isolation procedure or measurement is visible."
+    },
+    {
+      "source": "HB01:frame:11",
+      "target": "HB01-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB01-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No complete electrical-isolation procedure or measurement is visible."
+    },
+    {
+      "source": "HB01:frame:12",
+      "target": "HB01-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB01-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No complete electrical-isolation procedure or measurement is visible."
+    },
+    {
+      "source": "HB01:frame:13",
+      "target": "HB01-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB01-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No complete electrical-isolation procedure or measurement is visible."
+    },
+    {
+      "source": "HB01:frame:14",
+      "target": "HB01-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB01-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No complete electrical-isolation procedure or measurement is visible."
+    },
+    {
+      "source": "HB01:frame:15",
+      "target": "HB01-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB01-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No complete electrical-isolation procedure or measurement is visible."
+    },
+    {
+      "source": "HB01:frame:16",
+      "target": "HB01-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB01-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No complete electrical-isolation procedure or measurement is visible."
+    },
+    {
+      "source": "HB01:frame:17",
+      "target": "HB01-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB01-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No complete electrical-isolation procedure or measurement is visible."
+    },
+    {
+      "source": "HB01:frame:18",
+      "target": "HB01-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB01-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No complete electrical-isolation procedure or measurement is visible."
+    },
+    {
+      "source": "HB01:frame:19",
+      "target": "HB01-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB01-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No complete electrical-isolation procedure or measurement is visible."
+    },
+    {
+      "source": "HB01:frame:20",
+      "target": "HB01-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB01-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No complete electrical-isolation procedure or measurement is visible."
+    },
+    {
+      "source": "HB01:frame:21",
+      "target": "HB01-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB01-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No complete electrical-isolation procedure or measurement is visible."
+    },
+    {
+      "source": "HB01:frame:22",
+      "target": "HB01-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB01-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No complete electrical-isolation procedure or measurement is visible."
+    },
+    {
+      "source": "HB01:frame:23",
+      "target": "HB01-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB01-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No complete electrical-isolation procedure or measurement is visible."
+    },
+    {
+      "source": "HB01:frame:24",
+      "target": "HB01-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB01-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No complete electrical-isolation procedure or measurement is visible."
+    },
+    {
+      "source": "HB01:frame:25",
+      "target": "HB01-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB01-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No complete electrical-isolation procedure or measurement is visible."
+    },
+    {
+      "source": "HB01:frame:26",
+      "target": "HB01-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB01-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No complete electrical-isolation procedure or measurement is visible."
+    },
+    {
+      "source": "HB01:frame:27",
+      "target": "HB01-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB01-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No complete electrical-isolation procedure or measurement is visible."
+    },
+    {
+      "source": "HB01:frame:28",
+      "target": "HB01-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB01-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No complete electrical-isolation procedure or measurement is visible."
+    },
+    {
+      "source": "HB01:frame:29",
+      "target": "HB01-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB01-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No complete electrical-isolation procedure or measurement is visible."
+    },
+    {
+      "source": "HB01:frame:30",
+      "target": "HB01-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB01-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No complete electrical-isolation procedure or measurement is visible."
+    },
+    {
+      "source": "HB01:frame:31",
+      "target": "HB01-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB01-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No complete electrical-isolation procedure or measurement is visible."
+    },
+    {
+      "source": "HB01:frame:32",
+      "target": "HB01-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB01-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No complete electrical-isolation procedure or measurement is visible."
+    },
+    {
+      "source": "HB01:frame:33",
+      "target": "HB01-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB01-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No complete electrical-isolation procedure or measurement is visible."
+    },
+    {
+      "source": "HB01:frame:34",
+      "target": "HB01-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB01-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No complete electrical-isolation procedure or measurement is visible."
+    },
+    {
+      "source": "HB01:frame:35",
+      "target": "HB01-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB01-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No complete electrical-isolation procedure or measurement is visible."
+    },
+    {
+      "source": "HB01:frame:36",
+      "target": "HB01-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB01-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No complete electrical-isolation procedure or measurement is visible."
+    },
+    {
+      "source": "HB01:frame:37",
+      "target": "HB01-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB01-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No complete electrical-isolation procedure or measurement is visible."
+    },
+    {
+      "source": "HB01:frame:38",
+      "target": "HB01-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB01-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No complete electrical-isolation procedure or measurement is visible."
+    },
+    {
+      "source": "HB01:frame:39",
+      "target": "HB01-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB01-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No complete electrical-isolation procedure or measurement is visible."
+    },
+    {
+      "source": "HB01:frame:40",
+      "target": "HB01-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB01-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No complete electrical-isolation procedure or measurement is visible."
+    },
+    {
+      "source": "HB01:frame:41",
+      "target": "HB01-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB01-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No complete electrical-isolation procedure or measurement is visible."
+    },
+    {
+      "source": "HB01:frame:42",
+      "target": "HB01-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB01-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No complete electrical-isolation procedure or measurement is visible."
+    },
+    {
+      "source": "HB01:frame:43",
+      "target": "HB01-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB01-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No complete electrical-isolation procedure or measurement is visible."
+    },
+    {
+      "source": "HB01:frame:44",
+      "target": "HB01-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB01-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No complete electrical-isolation procedure or measurement is visible."
+    },
+    {
+      "source": "HB01:frame:45",
+      "target": "HB01-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB01-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No complete electrical-isolation procedure or measurement is visible."
+    },
+    {
+      "source": "HB01:frame:46",
+      "target": "HB01-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB01-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No complete electrical-isolation procedure or measurement is visible."
+    },
+    {
+      "source": "HB01:frame:47",
+      "target": "HB01-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB01-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No complete electrical-isolation procedure or measurement is visible."
+    },
+    {
+      "source": "HB01:frame:48",
+      "target": "HB01-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB01-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No complete electrical-isolation procedure or measurement is visible."
+    },
+    {
+      "source": "HB01:frame:49",
+      "target": "HB01-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB01-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No complete electrical-isolation procedure or measurement is visible."
+    },
+    {
+      "source": "HB01:frame:50",
+      "target": "HB01-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB01-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No complete electrical-isolation procedure or measurement is visible."
+    },
+    {
+      "source": "HB01:frame:51",
+      "target": "HB01-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB01-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No complete electrical-isolation procedure or measurement is visible."
+    },
+    {
+      "source": "HB01:frame:52",
+      "target": "HB01-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB01-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No complete electrical-isolation procedure or measurement is visible."
+    },
+    {
+      "source": "HB01:frame:53",
+      "target": "HB01-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB01-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No complete electrical-isolation procedure or measurement is visible."
+    },
+    {
+      "source": "HB01:frame:54",
+      "target": "HB01-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB01-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "No complete electrical-isolation procedure or measurement is visible."
+    },
+    {
+      "source": "HB01:frame:54",
+      "target": "HB01-R1:C5",
+      "relation": "supports",
+      "assessment_id": "HB01-R1:C5:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Direct view at the specified reference time."
+    },
+    {
+      "source": "HB01:frame:12",
+      "target": "HB01-R1:C1",
+      "relation": "irrelevant",
+      "checkpoint": "followup",
+      "assessment_id": "HB01-R1:C1:followup:sufficiency",
+      "assessment_scope": "Only the context fact At 11.975825 s, was a red-and-white DANGER sign visible on the machine door?",
+      "context_claim_id": "HB01-R1:C2",
+      "rationale": "The context fact alone cannot resolve the hidden property. The closed opaque door conceals the belt route; exterior indicators do not establish this specific route."
+    }
+  ],
+  "default_unlinked_relation": "unassessed",
+  "contradiction_scope": "same literal proposition at same historical reference; a changed current state is not contradictory evidence"
+}

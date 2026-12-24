@@ -1,0 +1,38 @@
+{
+  "schema_version": "A-E-v1",
+  "videos": 12,
+  "claim_checkpoint_assessments": 195,
+  "sufficiency_counts": {
+    "insufficient": 53,
+    "sufficient": 142
+  },
+  "physical_action_assessments": 179,
+  "boundary_pair_coverage": 31,
+  "observed_attribute_changes": 21,
+  "outcome_counts": {
+    "unobservable": 81,
+    "succeeded": 66,
+    "not_applicable": 32
+  },
+  "relevance_counts": {
+    "reviewed_coverage": 742,
+    "supports": 71,
+    "contradicts": 71,
+    "irrelevant": 39
+  },
+  "model_recovery_status": "instrumented_not_measured_no_new_inference",
+  "independent_admission": false,
+  "sampled_boundary_reviews": 358,
+  "boundary_views": {
+    "limited": 82,
+    "scene_visible": 254,
+    "outside_recording": 22
+  },
+  "remaining_gaps": [
+    "Sampled milestones do not establish functional success or full action completion.",
+    "Sparse direct state labels do not fully cover every action boundary.",
+    "No independently adjudicated ambiguous/contradictory evidence examples; empty categories are not fabricated.",
+    "Evidence relations outside explicitly assessed sets remain unassessed.",
+    "Actual model errors and recovery require verified run logs."
+  ]
+}

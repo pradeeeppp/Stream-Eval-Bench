@@ -1,0 +1,82 @@
+{
+  "method": "Contact sheets from the built 512-px 15 fps HD-EPIC review windows: frames at the target, the last ~2 s before the prefix cutoff, and six evenly spaced arrival frames; plus 512-px close-ups for HD03, HD13 and HD17. Single reviewer (Claude), who had seen the draft labels. Not frame-by-frame, not blind, not at source resolution.",
+  "date": "2026-12-21",
+  "reviewer": "claude_opus_5_5_20261221",
+  "independent": false,
+  "scope": "hd_epic only; HoloAssist frames are not on this machine",
+  "statuses": {
+    "consistent": "Prefix and arrival frames agree with the draft labels",
+    "check": "Plausible, but a detail needs frame-level or source-resolution review",
+    "conflict": "Frames contradict the draft label; relabel or re-cut before use"
+  },
+  "episodes": {
+    "HD01": {
+      "status": "consistent",
+      "note": "Wrapped foil parcel carried from the fridge (29.6 s) stays closed through the prefix; a dark brown food item is exposed in the opened foil from ~47 s. Looks more like a slab than a roll; the broad 'brown sweet or dessert' label is safer than 'roll-shaped'."
+    },
+    "HD02": {
+      "status": "consistent",
+      "note": "Red/pink packet visible through the closed lunchbox lid in the prefix (84.9-85.9 s); lifted out at 87.6 s."
+    },
+    "HD03": {
+      "status": "consistent",
+      "note": "A red-labelled pack is pulled from the blue bag at 73.6-74.8 s. The count of two comes from the official HD-EPIC narration ('both packets of bacon medallions', 71.7 s), not from the pixels: at 512 px the packs look like one stack. Union-Jack packs beside the bag are look-alikes."
+    },
+    "HD04": {
+      "status": "consistent",
+      "note": "Small green wrapper over the saucepan throughout; no readable flavour in any frame, matching the unresolved control. The small white bowl in the preservation question is real, but it sits next to the larger banded bowl rather than directly beside the knife block."
+    },
+    "HD05": {
+      "status": "consistent",
+      "note": "Dry pasta visible in the open carton at 176.9 s before the pour."
+    },
+    "HD06": {
+      "status": "consistent",
+      "note": "Blue-and-white packet comes out of the white bag at ~107 s; similar blue-and-white packets already on the counter are the recorded competitor."
+    },
+    "HD07": {
+      "status": "consistent",
+      "note": "Lid on the tub on the scale at 165-165.5 s; removed by 168 s."
+    },
+    "HD08": {
+      "status": "consistent",
+      "note": "Red-lidded tin taken from the shelf (230-231.4 s) is closed; dark loose material visible once opened at ~235 s."
+    },
+    "HD09": {
+      "status": "consistent",
+      "note": "Carton held closed at 317 s; brown moulded cardboard insert visible from ~320.8 s."
+    },
+    "HD10": {
+      "status": "consistent",
+      "note": "Pink carton held shut beside the hob; small coloured tubs including a yellow one laid out by ~1745-1748 s. Pink and green tubs are look-alikes."
+    },
+    "HD11": {
+      "status": "consistent",
+      "note": "Folded tote on the counter in the prefix; a cylindrical can is the first item removed (~15 s)."
+    },
+    "HD12": {
+      "status": "consistent",
+      "note": "Cream lunch bag closed in the prefix; white package with a yellow-green graphic visible at ~2668.6 s."
+    },
+    "HD13": {
+      "status": "consistent",
+      "note": "Relabelled as a confirmation control. Two pale round portions are countable through the frosted lid at 1961.5-1962 s and 1966-1967 s, before the 1967.2 s cutoff, and lifting the lid confirms two. Prefix and post answer are both 'two'."
+    },
+    "HD14": {
+      "status": "consistent",
+      "note": "When the blue-lidded tub first comes out (447.5 s) the onion half is in the other hand, not in the tub; it is put in afterwards. Good state-change control."
+    },
+    "HD15": {
+      "status": "consistent",
+      "note": "Yellow corn kernels visible as the ring-pull lid lifts (1044.0-1044.3 s)."
+    },
+    "HD16": {
+      "status": "consistent",
+      "note": "Pale pink meat visible through the resealable bag on the scale at 396 s."
+    },
+    "HD17": {
+      "status": "consistent",
+      "note": "Cutoff moved from 26.4 s to 26.0 s. The last prefix frames show the foil parcel still closed in the hands, with no food visible. The foil opens and the film-wrapped piece appears in the arrival clip."
+    }
+  }
+}

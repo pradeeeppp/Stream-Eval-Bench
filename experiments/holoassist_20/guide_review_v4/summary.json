@@ -1,0 +1,247 @@
+{
+  "schema_version": "guide_review_v4",
+  "review_date": "2026-12-11",
+  "counts": {
+    "videos": 20,
+    "snapshots": 3245,
+    "contact_sheets": 78,
+    "additional_detail_frames": 57,
+    "tasks": 95,
+    "query_packets": 170,
+    "roles": {
+      "state_update_control": 20,
+      "historical_preservation_control": 19,
+      "uncertainty_preservation_control": 20,
+      "association_or_backprojection_control": 20,
+      "natural_retrospective_candidate": 16
+    },
+    "decisions": {
+      "controls_only": 5,
+      "retain_reveal_candidate": 12,
+      "defer_reveal": 3
+    },
+    "independently_admitted_revision_cases": 0
+  },
+  "guide_sha256": "e87f0db54ea72f2ddb3667a02c4581a64e88a3d3eacd016cb221837c24f4537f",
+  "source_annotations": {
+    "path": "experiments/holoassist_20/context_revision_v2/annotations.json",
+    "sha256": "2c7b3da0afa340cb266c188347c22a1c35fba23803fc51b3c282eeb09ea37930"
+  },
+  "manual_notes_sha256": "c321f8253d6829252f770b2ae98e0945a2f2c50efa47db9605e65d7f750d3c1e",
+  "sampling_manifest_sha256": "66ebcd1e504954366319120b620a1bbc256996f1f763f9720a5421ec6cc248cc",
+  "detail_manifest_sha256": "a2b0a1361686d22e97d6269bc1d94240963e24d463b90e326844d4963885b06b",
+  "samples": [
+    {
+      "sample_id": "HA01",
+      "decision": "controls_only",
+      "finding": "The loose battery is introduced from the desk before insertion. Its later exposure cannot establish occupancy before that insertion. Lens, cap and memory-card handling provide distinct state/attribution controls.",
+      "tasks": 4,
+      "snapshots": 69,
+      "object_inventory_entries": 8,
+      "revision_candidates": []
+    },
+    {
+      "sample_id": "HA02",
+      "decision": "retain_reveal_candidate",
+      "finding": "The first drawer opens with a white paper stack already inside. A separate lower drawer is opened afterwards. The external sheet, existing stack and two drawers must remain distinct.",
+      "tasks": 5,
+      "snapshots": 77,
+      "object_inventory_entries": 9,
+      "revision_candidates": [
+        "HA02-R1"
+      ]
+    },
+    {
+      "sample_id": "HA03",
+      "decision": "retain_reveal_candidate",
+      "finding": "New lead outside the old 10–38 s screen: the opposite face of the round tabletop shows dark printed marks around 79 s. Earlier views show the rimmed face; the markings themselves, not their unreadable text, are the candidate property.",
+      "tasks": 5,
+      "snapshots": 122,
+      "object_inventory_entries": 7,
+      "revision_candidates": [
+        "HA03-R1"
+      ]
+    },
+    {
+      "sample_id": "HA04",
+      "decision": "retain_reveal_candidate",
+      "finding": "The caution-marked main door opens onto installed wiring/modules and a copper-wound component before detailed manipulation. Later closure, reopening and module transfer are separate occurrences.",
+      "tasks": 5,
+      "snapshots": 144,
+      "object_inventory_entries": 10,
+      "revision_candidates": [
+        "HA04-R1"
+      ]
+    },
+    {
+      "sample_id": "HA05",
+      "decision": "controls_only",
+      "finding": "Washer contents are visible through the transparent bin before the reach. Later hand entry adds an action, not a first revelation of bin contents. ATV and lift operations support state/history controls.",
+      "tasks": 4,
+      "snapshots": 188,
+      "object_inventory_entries": 12,
+      "revision_candidates": []
+    },
+    {
+      "sample_id": "HA06",
+      "decision": "retain_reveal_candidate",
+      "finding": "The lower camera compartment is accessed after the chosen prefix, and a white battery emerges. Later side-card extraction is a separate component and episode.",
+      "tasks": 5,
+      "snapshots": 117,
+      "object_inventory_entries": 8,
+      "revision_candidates": [
+        "HA06-R1"
+      ]
+    },
+    {
+      "sample_id": "HA07",
+      "decision": "retain_reveal_candidate",
+      "finding": "Side-compartment access exposes/removes a blue-ended battery. Numerous subsequent battery and mount actions create useful occurrence distractors, provided they are individually tracked.",
+      "tasks": 5,
+      "snapshots": 289,
+      "object_inventory_entries": 12,
+      "revision_candidates": [
+        "HA07-R1"
+      ]
+    },
+    {
+      "sample_id": "HA08",
+      "decision": "defer_reveal",
+      "finding": "A used capsule becomes visible when the collector is removed, but the full prefix already includes insertion, brewing and lever activity. Occupancy may be inferable before direct exposure.",
+      "tasks": 5,
+      "snapshots": 147,
+      "object_inventory_entries": 10,
+      "revision_candidates": [
+        "HA08-R1"
+      ]
+    },
+    {
+      "sample_id": "HA09",
+      "decision": "defer_reveal",
+      "finding": "The seat panel is turned, but the proposed flat-versus-ringed reverse-face distinction needs a sharper face-specific predicate and native-resolution adjudication. Keep assembly-state controls.",
+      "tasks": 5,
+      "snapshots": 289,
+      "object_inventory_entries": 8,
+      "revision_candidates": [
+        "HA09-R1"
+      ]
+    },
+    {
+      "sample_id": "HA10",
+      "decision": "controls_only",
+      "finding": "The cart is disassembled through wheel, basket and rail detachments. No precise hidden stable property was established in this screen. Sequential physical changes are useful backprojection controls.",
+      "tasks": 4,
+      "snapshots": 331,
+      "object_inventory_entries": 12,
+      "revision_candidates": []
+    },
+    {
+      "sample_id": "HB01",
+      "decision": "retain_reveal_candidate",
+      "finding": "Opaque machine door opens onto a belt already routed over pulleys, before belt removal. Later floor placement, rerouting and reopening support history/occurrence controls.",
+      "tasks": 5,
+      "snapshots": 176,
+      "object_inventory_entries": 9,
+      "revision_candidates": [
+        "HB01-R1"
+      ]
+    },
+    {
+      "sample_id": "HB02",
+      "decision": "retain_reveal_candidate",
+      "finding": "First main-door opening reveals installed wiring and modules before manipulation. A second opening after an intervening closure must retain its own occurrence identity.",
+      "tasks": 5,
+      "snapshots": 115,
+      "object_inventory_entries": 9,
+      "revision_candidates": [
+        "HB02-R1"
+      ]
+    },
+    {
+      "sample_id": "HB03",
+      "decision": "retain_reveal_candidate",
+      "finding": "White battery emerges from the camera lower compartment after lens and front-cap operations. Those earlier component actions do not establish battery occupancy.",
+      "tasks": 5,
+      "snapshots": 56,
+      "object_inventory_entries": 9,
+      "revision_candidates": [
+        "HB03-R1"
+      ]
+    },
+    {
+      "sample_id": "HB04",
+      "decision": "retain_reveal_candidate",
+      "finding": "Camera removed from white insert, then its side door opens and blue-ended battery emerges. The selected prefix lies close to initial door manipulation and requires dense boundary review.",
+      "tasks": 5,
+      "snapshots": 159,
+      "object_inventory_entries": 11,
+      "revision_candidates": [
+        "HB04-R1"
+      ]
+    },
+    {
+      "sample_id": "HB05",
+      "decision": "retain_reveal_candidate",
+      "finding": "Opaque side cover is removed from the chassis in the foam cradle, exposing the board, wiring and cooler before RAM work. Replacing the cover later is a new physical event.",
+      "tasks": 5,
+      "snapshots": 122,
+      "object_inventory_entries": 9,
+      "revision_candidates": [
+        "HB05-R1"
+      ]
+    },
+    {
+      "sample_id": "HB06",
+      "decision": "retain_reveal_candidate",
+      "finding": "New lead before the old board-removal window: an opaque closed panel at 13 s is lifted at 15–16 s to reveal installed cabling, a blue board and a metal cooling assembly. This concerns interior layout; the later green-board identity ambiguity remains unresolved.",
+      "tasks": 5,
+      "snapshots": 125,
+      "object_inventory_entries": 10,
+      "revision_candidates": [
+        "HB06-R1"
+      ]
+    },
+    {
+      "sample_id": "HB07",
+      "decision": "controls_only",
+      "finding": "The tabletop is lifted from its support, then supports are disassembled. Much of the ring/frame is already visible. No sufficiently precise previously hidden stable property was established.",
+      "tasks": 4,
+      "snapshots": 105,
+      "object_inventory_entries": 10,
+      "revision_candidates": []
+    },
+    {
+      "sample_id": "HB08",
+      "decision": "controls_only",
+      "finding": "Long rail/frame disassembly supplies state changes and many similar-object distractors. A reliably visible hidden rail-end property and unique instance bridge were not established.",
+      "tasks": 4,
+      "snapshots": 278,
+      "object_inventory_entries": 9,
+      "revision_candidates": []
+    },
+    {
+      "sample_id": "HB09",
+      "decision": "retain_reveal_candidate",
+      "finding": "Two distinct conceal/reveal episodes: existing white paper inside the first drawer and four colour-marked cartridge positions behind the upper front cover. External paper and spare cartridges require separate identities.",
+      "tasks": 5,
+      "snapshots": 114,
+      "object_inventory_entries": 11,
+      "revision_candidates": [
+        "HB09-R1",
+        "HB09-R2"
+      ]
+    },
+    {
+      "sample_id": "HB10",
+      "decision": "defer_reveal",
+      "finding": "Collector removal reveals a used capsule, but capsule insertion, brewing and lever activity are already in the prefix. A valid hidden-occupancy task must rule out earlier inference, and cannot target a time before that brewing sequence.",
+      "tasks": 5,
+      "snapshots": 222,
+      "object_inventory_entries": 12,
+      "revision_candidates": [
+        "HB10-R1"
+      ]
+    }
+  ],
+  "status": "screening_and_structural_transformation_complete_full_guide_annotation_incomplete"
+}

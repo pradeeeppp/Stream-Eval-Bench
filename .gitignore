@@ -224,6 +224,8 @@ __marimo__/
 __pycache__/
 *.py[cod]
 .venv/
+.venv-qwen3b/
+.venv-cuda/
 venv/
 .env
 .env.*
@@ -231,3 +233,11 @@ venv/
 *.pt
 experiment_record.json
 streaming_video_experiment_record.json
+
+# Local scratch files and reversible recovery archives
+.local_archive/
+tmp/
+.DS_Store
+
+# Rebuildable task workbook
+/outputs/holoassist-context-v2-20261106/HoloAssist_Context_Revision_Tasks.xlsx

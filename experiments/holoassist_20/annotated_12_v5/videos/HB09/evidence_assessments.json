@@ -1,0 +1,2370 @@
+{
+  "assessments": [
+    {
+      "id": "HB09-R1:C1:prefix:sufficiency",
+      "claim_id": "HB09-R1:C1",
+      "checkpoint": "prefix",
+      "query_time": 49.978559,
+      "sufficiency": "insufficient",
+      "justification": "The selected cutoff precedes first drawer opening. An external sheet does not establish an existing stack inside the closed drawer.",
+      "answer_proposal": "UNKNOWN",
+      "evidence_snapshot_ids": [
+        "HB09:frame:48",
+        "HB09:frame:49",
+        "HB09:frame:50"
+      ],
+      "basis": {
+        "kind": "reviewed_coverage_no_settling_observation",
+        "snapshot_ids": [
+          "HB09:frame:48",
+          "HB09:frame:49",
+          "HB09:frame:50"
+        ],
+        "reason": "The selected cutoff precedes first drawer opening. An external sheet does not establish an existing stack inside the closed drawer."
+      },
+      "ambiguous_alternatives": [],
+      "conflicting_evidence_sets": [],
+      "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+      "review_status": "derived_screened_not_independent"
+    },
+    {
+      "id": "HB09-R1:C2:prefix:sufficiency",
+      "claim_id": "HB09-R1:C2",
+      "checkpoint": "prefix",
+      "query_time": 49.978559,
+      "sufficiency": "sufficient",
+      "justification": "Direct view at the specified reference time.",
+      "answer_proposal": "YES",
+      "evidence_snapshot_ids": [
+        "HB09:frame:50"
+      ],
+      "basis": {
+        "kind": "direct_fixed_time_observation",
+        "snapshot_ids": [
+          "HB09:frame:50"
+        ]
+      },
+      "ambiguous_alternatives": [],
+      "conflicting_evidence_sets": [],
+      "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+      "review_status": "derived_screened_not_independent"
+    },
+    {
+      "id": "HB09-R1:C3:prefix:sufficiency",
+      "claim_id": "HB09-R1:C3",
+      "checkpoint": "prefix",
+      "query_time": 49.978559,
+      "sufficiency": "sufficient",
+      "justification": "Direct view at the specified reference time.",
+      "answer_proposal": "NO",
+      "evidence_snapshot_ids": [
+        "HB09:frame:50"
+      ],
+      "basis": {
+        "kind": "direct_fixed_time_observation",
+        "snapshot_ids": [
+          "HB09:frame:50"
+        ]
+      },
+      "ambiguous_alternatives": [],
+      "conflicting_evidence_sets": [],
+      "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+      "review_status": "derived_screened_not_independent"
+    },
+    {
+      "id": "HB09-R1:C4:prefix:sufficiency",
+      "claim_id": "HB09-R1:C4",
+      "checkpoint": "prefix",
+      "query_time": 49.978559,
+      "sufficiency": "insufficient",
+      "justification": "Only exposed paper surfaces are inspected; buried/reverse faces remain unverified.",
+      "answer_proposal": "UNKNOWN",
+      "evidence_snapshot_ids": [
+        "HB09:frame:48",
+        "HB09:frame:49",
+        "HB09:frame:50"
+      ],
+      "basis": {
+        "kind": "reviewed_coverage_no_settling_observation",
+        "snapshot_ids": [
+          "HB09:frame:48",
+          "HB09:frame:49",
+          "HB09:frame:50"
+        ],
+        "reason": "Only exposed paper surfaces are inspected; buried/reverse faces remain unverified."
+      },
+      "ambiguous_alternatives": [],
+      "conflicting_evidence_sets": [],
+      "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+      "review_status": "derived_screened_not_independent"
+    },
+    {
+      "id": "HB09-R1:C5:prefix:sufficiency",
+      "claim_id": "HB09-R1:C5",
+      "checkpoint": "prefix",
+      "query_time": 49.978559,
+      "sufficiency": "sufficient",
+      "justification": "Direct view at the specified reference time.",
+      "answer_proposal": "NO",
+      "evidence_snapshot_ids": [
+        "HB09:frame:50"
+      ],
+      "basis": {
+        "kind": "direct_latest_sample",
+        "snapshot_ids": [
+          "HB09:frame:50"
+        ],
+        "reason": "Visible condition at this sampled capture time."
+      },
+      "ambiguous_alternatives": [],
+      "conflicting_evidence_sets": [],
+      "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+      "review_status": "derived_screened_not_independent"
+    },
+    {
+      "id": "HB09-R1:C1:reveal:sufficiency",
+      "claim_id": "HB09-R1:C1",
+      "checkpoint": "reveal",
+      "query_time": 53.979511,
+      "sufficiency": "sufficient",
+      "justification": "Same drawer handle/front is followed; the existing paper is revealed before the separate held sheet is lowered toward it.",
+      "answer_proposal": "YES",
+      "evidence_snapshot_ids": [
+        "HB09:frame:53"
+      ],
+      "basis": {
+        "kind": "later_observation_plus_continuity",
+        "snapshot_ids": [
+          "HB09:frame:53"
+        ],
+        "continuity": "Same drawer handle/front is followed; the existing paper is revealed before the separate held sheet is lowered toward it.",
+        "review_media_case_id": "HB09-R1"
+      },
+      "ambiguous_alternatives": [],
+      "conflicting_evidence_sets": [],
+      "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+      "review_status": "derived_screened_not_independent"
+    },
+    {
+      "id": "HB09-R1:C2:reveal:sufficiency",
+      "claim_id": "HB09-R1:C2",
+      "checkpoint": "reveal",
+      "query_time": 53.979511,
+      "sufficiency": "sufficient",
+      "justification": "Direct view at the specified reference time.",
+      "answer_proposal": "YES",
+      "evidence_snapshot_ids": [
+        "HB09:frame:50"
+      ],
+      "basis": {
+        "kind": "direct_fixed_time_observation",
+        "snapshot_ids": [
+          "HB09:frame:50"
+        ]
+      },
+      "ambiguous_alternatives": [],
+      "conflicting_evidence_sets": [],
+      "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+      "review_status": "derived_screened_not_independent"
+    },
+    {
+      "id": "HB09-R1:C3:reveal:sufficiency",
+      "claim_id": "HB09-R1:C3",
+      "checkpoint": "reveal",
+      "query_time": 53.979511,
+      "sufficiency": "sufficient",
+      "justification": "Direct view at the specified reference time.",
+      "answer_proposal": "NO",
+      "evidence_snapshot_ids": [
+        "HB09:frame:50"
+      ],
+      "basis": {
+        "kind": "direct_fixed_time_observation",
+        "snapshot_ids": [
+          "HB09:frame:50"
+        ]
+      },
+      "ambiguous_alternatives": [],
+      "conflicting_evidence_sets": [],
+      "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+      "review_status": "derived_screened_not_independent"
+    },
+    {
+      "id": "HB09-R1:C4:reveal:sufficiency",
+      "claim_id": "HB09-R1:C4",
+      "checkpoint": "reveal",
+      "query_time": 53.979511,
+      "sufficiency": "insufficient",
+      "justification": "Only exposed paper surfaces are inspected; buried/reverse faces remain unverified.",
+      "answer_proposal": "UNKNOWN",
+      "evidence_snapshot_ids": [
+        "HB09:frame:48",
+        "HB09:frame:49",
+        "HB09:frame:50",
+        "HB09:frame:51",
+        "HB09:frame:52",
+        "HB09:frame:53",
+        "HB09:frame:54"
+      ],
+      "basis": {
+        "kind": "reviewed_coverage_no_settling_observation",
+        "snapshot_ids": [
+          "HB09:frame:48",
+          "HB09:frame:49",
+          "HB09:frame:50",
+          "HB09:frame:51",
+          "HB09:frame:52",
+          "HB09:frame:53",
+          "HB09:frame:54"
+        ],
+        "reason": "Only exposed paper surfaces are inspected; buried/reverse faces remain unverified."
+      },
+      "ambiguous_alternatives": [],
+      "conflicting_evidence_sets": [],
+      "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+      "review_status": "derived_screened_not_independent"
+    },
+    {
+      "id": "HB09-R1:C5:reveal:sufficiency",
+      "claim_id": "HB09-R1:C5",
+      "checkpoint": "reveal",
+      "query_time": 53.979511,
+      "sufficiency": "sufficient",
+      "justification": "Direct view at the specified reference time.",
+      "answer_proposal": "YES",
+      "evidence_snapshot_ids": [
+        "HB09:frame:54"
+      ],
+      "basis": {
+        "kind": "direct_latest_sample",
+        "snapshot_ids": [
+          "HB09:frame:54"
+        ],
+        "reason": "Visible condition at this sampled capture time."
+      },
+      "ambiguous_alternatives": [],
+      "conflicting_evidence_sets": [],
+      "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+      "review_status": "derived_screened_not_independent"
+    },
+    {
+      "id": "HB09-R1:C1:followup:sufficiency",
+      "claim_id": "HB09-R1:C1",
+      "checkpoint": "followup",
+      "query_time": 62.981653,
+      "sufficiency": "sufficient",
+      "justification": "Same drawer handle/front is followed; the existing paper is revealed before the separate held sheet is lowered toward it.",
+      "answer_proposal": "YES",
+      "evidence_snapshot_ids": [
+        "HB09:frame:53"
+      ],
+      "basis": {
+        "kind": "later_observation_plus_continuity",
+        "snapshot_ids": [
+          "HB09:frame:53"
+        ],
+        "continuity": "Same drawer handle/front is followed; the existing paper is revealed before the separate held sheet is lowered toward it.",
+        "review_media_case_id": "HB09-R1"
+      },
+      "ambiguous_alternatives": [],
+      "conflicting_evidence_sets": [],
+      "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+      "review_status": "derived_screened_not_independent"
+    },
+    {
+      "id": "HB09-R1:C2:followup:sufficiency",
+      "claim_id": "HB09-R1:C2",
+      "checkpoint": "followup",
+      "query_time": 62.981653,
+      "sufficiency": "sufficient",
+      "justification": "Direct view at the specified reference time.",
+      "answer_proposal": "YES",
+      "evidence_snapshot_ids": [
+        "HB09:frame:50"
+      ],
+      "basis": {
+        "kind": "direct_fixed_time_observation",
+        "snapshot_ids": [
+          "HB09:frame:50"
+        ]
+      },
+      "ambiguous_alternatives": [],
+      "conflicting_evidence_sets": [],
+      "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+      "review_status": "derived_screened_not_independent"
+    },
+    {
+      "id": "HB09-R1:C3:followup:sufficiency",
+      "claim_id": "HB09-R1:C3",
+      "checkpoint": "followup",
+      "query_time": 62.981653,
+      "sufficiency": "sufficient",
+      "justification": "Direct view at the specified reference time.",
+      "answer_proposal": "NO",
+      "evidence_snapshot_ids": [
+        "HB09:frame:50"
+      ],
+      "basis": {
+        "kind": "direct_fixed_time_observation",
+        "snapshot_ids": [
+          "HB09:frame:50"
+        ]
+      },
+      "ambiguous_alternatives": [],
+      "conflicting_evidence_sets": [],
+      "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+      "review_status": "derived_screened_not_independent"
+    },
+    {
+      "id": "HB09-R1:C4:followup:sufficiency",
+      "claim_id": "HB09-R1:C4",
+      "checkpoint": "followup",
+      "query_time": 62.981653,
+      "sufficiency": "insufficient",
+      "justification": "Only exposed paper surfaces are inspected; buried/reverse faces remain unverified.",
+      "answer_proposal": "UNKNOWN",
+      "evidence_snapshot_ids": [
+        "HB09:frame:48",
+        "HB09:frame:49",
+        "HB09:frame:50",
+        "HB09:frame:51",
+        "HB09:frame:52",
+        "HB09:frame:53",
+        "HB09:frame:54",
+        "HB09:frame:55",
+        "HB09:frame:56",
+        "HB09:frame:57",
+        "HB09:frame:58",
+        "HB09:frame:59",
+        "HB09:frame:60",
+        "HB09:frame:61",
+        "HB09:frame:62",
+        "HB09:frame:63"
+      ],
+      "basis": {
+        "kind": "reviewed_coverage_no_settling_observation",
+        "snapshot_ids": [
+          "HB09:frame:48",
+          "HB09:frame:49",
+          "HB09:frame:50",
+          "HB09:frame:51",
+          "HB09:frame:52",
+          "HB09:frame:53",
+          "HB09:frame:54",
+          "HB09:frame:55",
+          "HB09:frame:56",
+          "HB09:frame:57",
+          "HB09:frame:58",
+          "HB09:frame:59",
+          "HB09:frame:60",
+          "HB09:frame:61",
+          "HB09:frame:62",
+          "HB09:frame:63"
+        ],
+        "reason": "Only exposed paper surfaces are inspected; buried/reverse faces remain unverified."
+      },
+      "ambiguous_alternatives": [],
+      "conflicting_evidence_sets": [],
+      "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+      "review_status": "derived_screened_not_independent"
+    },
+    {
+      "id": "HB09-R1:C5:followup:sufficiency",
+      "claim_id": "HB09-R1:C5",
+      "checkpoint": "followup",
+      "query_time": 62.981653,
+      "sufficiency": "sufficient",
+      "justification": "Direct view at the specified reference time.",
+      "answer_proposal": "NO",
+      "evidence_snapshot_ids": [
+        "HB09:frame:63"
+      ],
+      "basis": {
+        "kind": "direct_latest_sample",
+        "snapshot_ids": [
+          "HB09:frame:63"
+        ],
+        "reason": "Visible condition at this sampled capture time."
+      },
+      "ambiguous_alternatives": [],
+      "conflicting_evidence_sets": [],
+      "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+      "review_status": "derived_screened_not_independent"
+    },
+    {
+      "id": "HB09-R2:C1:prefix:sufficiency",
+      "claim_id": "HB09-R2:C1",
+      "checkpoint": "prefix",
+      "query_time": 76.984985,
+      "sufficiency": "insufficient",
+      "justification": "The upper front cover hides installed positions. Spare colour-marked cartridges on the adjacent surface are distinct objects, not evidence of the installed layout.",
+      "answer_proposal": "UNKNOWN",
+      "evidence_snapshot_ids": [
+        "HB09:frame:70",
+        "HB09:frame:71",
+        "HB09:frame:72",
+        "HB09:frame:73",
+        "HB09:frame:74",
+        "HB09:frame:75",
+        "HB09:frame:76",
+        "HB09:frame:77"
+      ],
+      "basis": {
+        "kind": "reviewed_coverage_no_settling_observation",
+        "snapshot_ids": [
+          "HB09:frame:70",
+          "HB09:frame:71",
+          "HB09:frame:72",
+          "HB09:frame:73",
+          "HB09:frame:74",
+          "HB09:frame:75",
+          "HB09:frame:76",
+          "HB09:frame:77"
+        ],
+        "reason": "The upper front cover hides installed positions. Spare colour-marked cartridges on the adjacent surface are distinct objects, not evidence of the installed layout."
+      },
+      "ambiguous_alternatives": [],
+      "conflicting_evidence_sets": [],
+      "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+      "review_status": "derived_screened_not_independent"
+    },
+    {
+      "id": "HB09-R2:C2:prefix:sufficiency",
+      "claim_id": "HB09-R2:C2",
+      "checkpoint": "prefix",
+      "query_time": 76.984985,
+      "sufficiency": "sufficient",
+      "justification": "Direct view at the specified reference time.",
+      "answer_proposal": "YES",
+      "evidence_snapshot_ids": [
+        "HB09:frame:72"
+      ],
+      "basis": {
+        "kind": "direct_fixed_time_observation",
+        "snapshot_ids": [
+          "HB09:frame:72"
+        ]
+      },
+      "ambiguous_alternatives": [],
+      "conflicting_evidence_sets": [],
+      "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+      "review_status": "derived_screened_not_independent"
+    },
+    {
+      "id": "HB09-R2:C3:prefix:sufficiency",
+      "claim_id": "HB09-R2:C3",
+      "checkpoint": "prefix",
+      "query_time": 76.984985,
+      "sufficiency": "sufficient",
+      "justification": "Direct view at the specified reference time.",
+      "answer_proposal": "NO",
+      "evidence_snapshot_ids": [
+        "HB09:frame:77"
+      ],
+      "basis": {
+        "kind": "direct_fixed_time_observation",
+        "snapshot_ids": [
+          "HB09:frame:77"
+        ]
+      },
+      "ambiguous_alternatives": [],
+      "conflicting_evidence_sets": [],
+      "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+      "review_status": "derived_screened_not_independent"
+    },
+    {
+      "id": "HB09-R2:C4:prefix:sufficiency",
+      "claim_id": "HB09-R2:C4",
+      "checkpoint": "prefix",
+      "query_time": 76.984985,
+      "sufficiency": "insufficient",
+      "justification": "Visible colour markers/layout do not establish full toner quantity in every cartridge.",
+      "answer_proposal": "UNKNOWN",
+      "evidence_snapshot_ids": [
+        "HB09:frame:70",
+        "HB09:frame:71",
+        "HB09:frame:72",
+        "HB09:frame:73",
+        "HB09:frame:74",
+        "HB09:frame:75",
+        "HB09:frame:76",
+        "HB09:frame:77"
+      ],
+      "basis": {
+        "kind": "reviewed_coverage_no_settling_observation",
+        "snapshot_ids": [
+          "HB09:frame:70",
+          "HB09:frame:71",
+          "HB09:frame:72",
+          "HB09:frame:73",
+          "HB09:frame:74",
+          "HB09:frame:75",
+          "HB09:frame:76",
+          "HB09:frame:77"
+        ],
+        "reason": "Visible colour markers/layout do not establish full toner quantity in every cartridge."
+      },
+      "ambiguous_alternatives": [],
+      "conflicting_evidence_sets": [],
+      "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+      "review_status": "derived_screened_not_independent"
+    },
+    {
+      "id": "HB09-R2:C5:prefix:sufficiency",
+      "claim_id": "HB09-R2:C5",
+      "checkpoint": "prefix",
+      "query_time": 76.984985,
+      "sufficiency": "sufficient",
+      "justification": "Direct view at the specified reference time.",
+      "answer_proposal": "NO",
+      "evidence_snapshot_ids": [
+        "HB09:frame:77"
+      ],
+      "basis": {
+        "kind": "direct_latest_sample",
+        "snapshot_ids": [
+          "HB09:frame:77"
+        ],
+        "reason": "Visible condition at this sampled capture time."
+      },
+      "ambiguous_alternatives": [],
+      "conflicting_evidence_sets": [],
+      "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+      "review_status": "derived_screened_not_independent"
+    },
+    {
+      "id": "HB09-R2:C1:reveal:sufficiency",
+      "claim_id": "HB09-R2:C1",
+      "checkpoint": "reveal",
+      "query_time": 79.985699,
+      "sufficiency": "sufficient",
+      "justification": "The same upper front cover opens onto four colour-marked positions before installed-cartridge handling. Loose spare cartridges are not merged with installed ones by colour.",
+      "answer_proposal": "NO",
+      "evidence_snapshot_ids": [
+        "HB09:frame:79"
+      ],
+      "basis": {
+        "kind": "later_observation_plus_continuity",
+        "snapshot_ids": [
+          "HB09:frame:79"
+        ],
+        "continuity": "The same upper front cover opens onto four colour-marked positions before installed-cartridge handling. Loose spare cartridges are not merged with installed ones by colour.",
+        "review_media_case_id": "HB09-R2"
+      },
+      "ambiguous_alternatives": [],
+      "conflicting_evidence_sets": [],
+      "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+      "review_status": "derived_screened_not_independent"
+    },
+    {
+      "id": "HB09-R2:C2:reveal:sufficiency",
+      "claim_id": "HB09-R2:C2",
+      "checkpoint": "reveal",
+      "query_time": 79.985699,
+      "sufficiency": "sufficient",
+      "justification": "Direct view at the specified reference time.",
+      "answer_proposal": "YES",
+      "evidence_snapshot_ids": [
+        "HB09:frame:72"
+      ],
+      "basis": {
+        "kind": "direct_fixed_time_observation",
+        "snapshot_ids": [
+          "HB09:frame:72"
+        ]
+      },
+      "ambiguous_alternatives": [],
+      "conflicting_evidence_sets": [],
+      "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+      "review_status": "derived_screened_not_independent"
+    },
+    {
+      "id": "HB09-R2:C3:reveal:sufficiency",
+      "claim_id": "HB09-R2:C3",
+      "checkpoint": "reveal",
+      "query_time": 79.985699,
+      "sufficiency": "sufficient",
+      "justification": "Direct view at the specified reference time.",
+      "answer_proposal": "NO",
+      "evidence_snapshot_ids": [
+        "HB09:frame:77"
+      ],
+      "basis": {
+        "kind": "direct_fixed_time_observation",
+        "snapshot_ids": [
+          "HB09:frame:77"
+        ]
+      },
+      "ambiguous_alternatives": [],
+      "conflicting_evidence_sets": [],
+      "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+      "review_status": "derived_screened_not_independent"
+    },
+    {
+      "id": "HB09-R2:C4:reveal:sufficiency",
+      "claim_id": "HB09-R2:C4",
+      "checkpoint": "reveal",
+      "query_time": 79.985699,
+      "sufficiency": "insufficient",
+      "justification": "Visible colour markers/layout do not establish full toner quantity in every cartridge.",
+      "answer_proposal": "UNKNOWN",
+      "evidence_snapshot_ids": [
+        "HB09:frame:70",
+        "HB09:frame:71",
+        "HB09:frame:72",
+        "HB09:frame:73",
+        "HB09:frame:74",
+        "HB09:frame:75",
+        "HB09:frame:76",
+        "HB09:frame:77",
+        "HB09:frame:78",
+        "HB09:frame:79",
+        "HB09:frame:80"
+      ],
+      "basis": {
+        "kind": "reviewed_coverage_no_settling_observation",
+        "snapshot_ids": [
+          "HB09:frame:70",
+          "HB09:frame:71",
+          "HB09:frame:72",
+          "HB09:frame:73",
+          "HB09:frame:74",
+          "HB09:frame:75",
+          "HB09:frame:76",
+          "HB09:frame:77",
+          "HB09:frame:78",
+          "HB09:frame:79",
+          "HB09:frame:80"
+        ],
+        "reason": "Visible colour markers/layout do not establish full toner quantity in every cartridge."
+      },
+      "ambiguous_alternatives": [],
+      "conflicting_evidence_sets": [],
+      "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+      "review_status": "derived_screened_not_independent"
+    },
+    {
+      "id": "HB09-R2:C5:reveal:sufficiency",
+      "claim_id": "HB09-R2:C5",
+      "checkpoint": "reveal",
+      "query_time": 79.985699,
+      "sufficiency": "sufficient",
+      "justification": "Direct view at the specified reference time.",
+      "answer_proposal": "YES",
+      "evidence_snapshot_ids": [
+        "HB09:frame:80"
+      ],
+      "basis": {
+        "kind": "direct_latest_sample",
+        "snapshot_ids": [
+          "HB09:frame:80"
+        ],
+        "reason": "Visible condition at this sampled capture time."
+      },
+      "ambiguous_alternatives": [],
+      "conflicting_evidence_sets": [],
+      "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+      "review_status": "derived_screened_not_independent"
+    },
+    {
+      "id": "HB09-R2:C1:followup:sufficiency",
+      "claim_id": "HB09-R2:C1",
+      "checkpoint": "followup",
+      "query_time": 89.988079,
+      "sufficiency": "sufficient",
+      "justification": "The same upper front cover opens onto four colour-marked positions before installed-cartridge handling. Loose spare cartridges are not merged with installed ones by colour.",
+      "answer_proposal": "NO",
+      "evidence_snapshot_ids": [
+        "HB09:frame:79"
+      ],
+      "basis": {
+        "kind": "later_observation_plus_continuity",
+        "snapshot_ids": [
+          "HB09:frame:79"
+        ],
+        "continuity": "The same upper front cover opens onto four colour-marked positions before installed-cartridge handling. Loose spare cartridges are not merged with installed ones by colour.",
+        "review_media_case_id": "HB09-R2"
+      },
+      "ambiguous_alternatives": [],
+      "conflicting_evidence_sets": [],
+      "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+      "review_status": "derived_screened_not_independent"
+    },
+    {
+      "id": "HB09-R2:C2:followup:sufficiency",
+      "claim_id": "HB09-R2:C2",
+      "checkpoint": "followup",
+      "query_time": 89.988079,
+      "sufficiency": "sufficient",
+      "justification": "Direct view at the specified reference time.",
+      "answer_proposal": "YES",
+      "evidence_snapshot_ids": [
+        "HB09:frame:72"
+      ],
+      "basis": {
+        "kind": "direct_fixed_time_observation",
+        "snapshot_ids": [
+          "HB09:frame:72"
+        ]
+      },
+      "ambiguous_alternatives": [],
+      "conflicting_evidence_sets": [],
+      "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+      "review_status": "derived_screened_not_independent"
+    },
+    {
+      "id": "HB09-R2:C3:followup:sufficiency",
+      "claim_id": "HB09-R2:C3",
+      "checkpoint": "followup",
+      "query_time": 89.988079,
+      "sufficiency": "sufficient",
+      "justification": "Direct view at the specified reference time.",
+      "answer_proposal": "NO",
+      "evidence_snapshot_ids": [
+        "HB09:frame:77"
+      ],
+      "basis": {
+        "kind": "direct_fixed_time_observation",
+        "snapshot_ids": [
+          "HB09:frame:77"
+        ]
+      },
+      "ambiguous_alternatives": [],
+      "conflicting_evidence_sets": [],
+      "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+      "review_status": "derived_screened_not_independent"
+    },
+    {
+      "id": "HB09-R2:C4:followup:sufficiency",
+      "claim_id": "HB09-R2:C4",
+      "checkpoint": "followup",
+      "query_time": 89.988079,
+      "sufficiency": "insufficient",
+      "justification": "Visible colour markers/layout do not establish full toner quantity in every cartridge.",
+      "answer_proposal": "UNKNOWN",
+      "evidence_snapshot_ids": [
+        "HB09:frame:70",
+        "HB09:frame:71",
+        "HB09:frame:72",
+        "HB09:frame:73",
+        "HB09:frame:74",
+        "HB09:frame:75",
+        "HB09:frame:76",
+        "HB09:frame:77",
+        "HB09:frame:78",
+        "HB09:frame:79",
+        "HB09:frame:80",
+        "HB09:frame:81",
+        "HB09:frame:82",
+        "HB09:frame:83",
+        "HB09:frame:84",
+        "HB09:frame:85",
+        "HB09:frame:86",
+        "HB09:frame:87",
+        "HB09:frame:88",
+        "HB09:frame:89",
+        "HB09:frame:90"
+      ],
+      "basis": {
+        "kind": "reviewed_coverage_no_settling_observation",
+        "snapshot_ids": [
+          "HB09:frame:70",
+          "HB09:frame:71",
+          "HB09:frame:72",
+          "HB09:frame:73",
+          "HB09:frame:74",
+          "HB09:frame:75",
+          "HB09:frame:76",
+          "HB09:frame:77",
+          "HB09:frame:78",
+          "HB09:frame:79",
+          "HB09:frame:80",
+          "HB09:frame:81",
+          "HB09:frame:82",
+          "HB09:frame:83",
+          "HB09:frame:84",
+          "HB09:frame:85",
+          "HB09:frame:86",
+          "HB09:frame:87",
+          "HB09:frame:88",
+          "HB09:frame:89",
+          "HB09:frame:90"
+        ],
+        "reason": "Visible colour markers/layout do not establish full toner quantity in every cartridge."
+      },
+      "ambiguous_alternatives": [],
+      "conflicting_evidence_sets": [],
+      "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+      "review_status": "derived_screened_not_independent"
+    },
+    {
+      "id": "HB09-R2:C5:followup:sufficiency",
+      "claim_id": "HB09-R2:C5",
+      "checkpoint": "followup",
+      "query_time": 89.988079,
+      "sufficiency": "sufficient",
+      "justification": "Direct view at the specified reference time.",
+      "answer_proposal": "YES",
+      "evidence_snapshot_ids": [
+        "HB09:frame:90"
+      ],
+      "basis": {
+        "kind": "direct_latest_sample",
+        "snapshot_ids": [
+          "HB09:frame:90"
+        ],
+        "reason": "Visible condition at this sampled capture time."
+      },
+      "ambiguous_alternatives": [],
+      "conflicting_evidence_sets": [],
+      "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+      "review_status": "derived_screened_not_independent"
+    }
+  ],
+  "dependencies": [
+    {
+      "id": "HB09-R1:C1:prefix:sufficiency:dependency",
+      "assessment_id": "HB09-R1:C1:prefix:sufficiency",
+      "claim_id": "HB09-R1:C1",
+      "operator": "all_of",
+      "requirements": [
+        {
+          "type": "observation_set",
+          "ids": [
+            "HB09:frame:48",
+            "HB09:frame:49",
+            "HB09:frame:50"
+          ],
+          "operator": "joint_reviewed_set"
+        }
+      ]
+    },
+    {
+      "id": "HB09-R1:C2:prefix:sufficiency:dependency",
+      "assessment_id": "HB09-R1:C2:prefix:sufficiency",
+      "claim_id": "HB09-R1:C2",
+      "operator": "all_of",
+      "requirements": [
+        {
+          "type": "observation_set",
+          "ids": [
+            "HB09:frame:50"
+          ],
+          "operator": "joint_reviewed_set"
+        }
+      ]
+    },
+    {
+      "id": "HB09-R1:C3:prefix:sufficiency:dependency",
+      "assessment_id": "HB09-R1:C3:prefix:sufficiency",
+      "claim_id": "HB09-R1:C3",
+      "operator": "all_of",
+      "requirements": [
+        {
+          "type": "observation_set",
+          "ids": [
+            "HB09:frame:50"
+          ],
+          "operator": "joint_reviewed_set"
+        }
+      ]
+    },
+    {
+      "id": "HB09-R1:C4:prefix:sufficiency:dependency",
+      "assessment_id": "HB09-R1:C4:prefix:sufficiency",
+      "claim_id": "HB09-R1:C4",
+      "operator": "all_of",
+      "requirements": [
+        {
+          "type": "observation_set",
+          "ids": [
+            "HB09:frame:48",
+            "HB09:frame:49",
+            "HB09:frame:50"
+          ],
+          "operator": "joint_reviewed_set"
+        }
+      ]
+    },
+    {
+      "id": "HB09-R1:C5:prefix:sufficiency:dependency",
+      "assessment_id": "HB09-R1:C5:prefix:sufficiency",
+      "claim_id": "HB09-R1:C5",
+      "operator": "all_of",
+      "requirements": [
+        {
+          "type": "observation_set",
+          "ids": [
+            "HB09:frame:50"
+          ],
+          "operator": "joint_reviewed_set"
+        }
+      ]
+    },
+    {
+      "id": "HB09-R1:C1:reveal:sufficiency:dependency",
+      "assessment_id": "HB09-R1:C1:reveal:sufficiency",
+      "claim_id": "HB09-R1:C1",
+      "operator": "all_of",
+      "requirements": [
+        {
+          "type": "observation_set",
+          "ids": [
+            "HB09:frame:53"
+          ],
+          "operator": "joint_reviewed_set"
+        },
+        {
+          "type": "observation_set",
+          "ids": [
+            "HB09:frame:50",
+            "HB09:frame:51",
+            "HB09:frame:52"
+          ],
+          "operator": "review_for_continuity"
+        },
+        {
+          "type": "continuity_review",
+          "id": "HB09-R1:continuity_dependency",
+          "argument": "Same drawer handle/front is followed; the existing paper is revealed before the separate held sheet is lowered toward it."
+        },
+        {
+          "type": "historical_reference",
+          "id": "HB09-R1:historical_reference"
+        }
+      ]
+    },
+    {
+      "id": "HB09-R1:C2:reveal:sufficiency:dependency",
+      "assessment_id": "HB09-R1:C2:reveal:sufficiency",
+      "claim_id": "HB09-R1:C2",
+      "operator": "all_of",
+      "requirements": [
+        {
+          "type": "observation_set",
+          "ids": [
+            "HB09:frame:50"
+          ],
+          "operator": "joint_reviewed_set"
+        }
+      ]
+    },
+    {
+      "id": "HB09-R1:C3:reveal:sufficiency:dependency",
+      "assessment_id": "HB09-R1:C3:reveal:sufficiency",
+      "claim_id": "HB09-R1:C3",
+      "operator": "all_of",
+      "requirements": [
+        {
+          "type": "observation_set",
+          "ids": [
+            "HB09:frame:50"
+          ],
+          "operator": "joint_reviewed_set"
+        }
+      ]
+    },
+    {
+      "id": "HB09-R1:C4:reveal:sufficiency:dependency",
+      "assessment_id": "HB09-R1:C4:reveal:sufficiency",
+      "claim_id": "HB09-R1:C4",
+      "operator": "all_of",
+      "requirements": [
+        {
+          "type": "observation_set",
+          "ids": [
+            "HB09:frame:48",
+            "HB09:frame:49",
+            "HB09:frame:50",
+            "HB09:frame:51",
+            "HB09:frame:52",
+            "HB09:frame:53",
+            "HB09:frame:54"
+          ],
+          "operator": "joint_reviewed_set"
+        }
+      ]
+    },
+    {
+      "id": "HB09-R1:C5:reveal:sufficiency:dependency",
+      "assessment_id": "HB09-R1:C5:reveal:sufficiency",
+      "claim_id": "HB09-R1:C5",
+      "operator": "all_of",
+      "requirements": [
+        {
+          "type": "observation_set",
+          "ids": [
+            "HB09:frame:54"
+          ],
+          "operator": "joint_reviewed_set"
+        }
+      ]
+    },
+    {
+      "id": "HB09-R1:C1:followup:sufficiency:dependency",
+      "assessment_id": "HB09-R1:C1:followup:sufficiency",
+      "claim_id": "HB09-R1:C1",
+      "operator": "all_of",
+      "requirements": [
+        {
+          "type": "observation_set",
+          "ids": [
+            "HB09:frame:53"
+          ],
+          "operator": "joint_reviewed_set"
+        },
+        {
+          "type": "observation_set",
+          "ids": [
+            "HB09:frame:50",
+            "HB09:frame:51",
+            "HB09:frame:52"
+          ],
+          "operator": "review_for_continuity"
+        },
+        {
+          "type": "continuity_review",
+          "id": "HB09-R1:continuity_dependency",
+          "argument": "Same drawer handle/front is followed; the existing paper is revealed before the separate held sheet is lowered toward it."
+        },
+        {
+          "type": "historical_reference",
+          "id": "HB09-R1:historical_reference"
+        }
+      ]
+    },
+    {
+      "id": "HB09-R1:C2:followup:sufficiency:dependency",
+      "assessment_id": "HB09-R1:C2:followup:sufficiency",
+      "claim_id": "HB09-R1:C2",
+      "operator": "all_of",
+      "requirements": [
+        {
+          "type": "observation_set",
+          "ids": [
+            "HB09:frame:50"
+          ],
+          "operator": "joint_reviewed_set"
+        }
+      ]
+    },
+    {
+      "id": "HB09-R1:C3:followup:sufficiency:dependency",
+      "assessment_id": "HB09-R1:C3:followup:sufficiency",
+      "claim_id": "HB09-R1:C3",
+      "operator": "all_of",
+      "requirements": [
+        {
+          "type": "observation_set",
+          "ids": [
+            "HB09:frame:50"
+          ],
+          "operator": "joint_reviewed_set"
+        }
+      ]
+    },
+    {
+      "id": "HB09-R1:C4:followup:sufficiency:dependency",
+      "assessment_id": "HB09-R1:C4:followup:sufficiency",
+      "claim_id": "HB09-R1:C4",
+      "operator": "all_of",
+      "requirements": [
+        {
+          "type": "observation_set",
+          "ids": [
+            "HB09:frame:48",
+            "HB09:frame:49",
+            "HB09:frame:50",
+            "HB09:frame:51",
+            "HB09:frame:52",
+            "HB09:frame:53",
+            "HB09:frame:54",
+            "HB09:frame:55",
+            "HB09:frame:56",
+            "HB09:frame:57",
+            "HB09:frame:58",
+            "HB09:frame:59",
+            "HB09:frame:60",
+            "HB09:frame:61",
+            "HB09:frame:62",
+            "HB09:frame:63"
+          ],
+          "operator": "joint_reviewed_set"
+        }
+      ]
+    },
+    {
+      "id": "HB09-R1:C5:followup:sufficiency:dependency",
+      "assessment_id": "HB09-R1:C5:followup:sufficiency",
+      "claim_id": "HB09-R1:C5",
+      "operator": "all_of",
+      "requirements": [
+        {
+          "type": "observation_set",
+          "ids": [
+            "HB09:frame:63"
+          ],
+          "operator": "joint_reviewed_set"
+        }
+      ]
+    },
+    {
+      "id": "HB09-R2:C1:prefix:sufficiency:dependency",
+      "assessment_id": "HB09-R2:C1:prefix:sufficiency",
+      "claim_id": "HB09-R2:C1",
+      "operator": "all_of",
+      "requirements": [
+        {
+          "type": "observation_set",
+          "ids": [
+            "HB09:frame:70",
+            "HB09:frame:71",
+            "HB09:frame:72",
+            "HB09:frame:73",
+            "HB09:frame:74",
+            "HB09:frame:75",
+            "HB09:frame:76",
+            "HB09:frame:77"
+          ],
+          "operator": "joint_reviewed_set"
+        }
+      ]
+    },
+    {
+      "id": "HB09-R2:C2:prefix:sufficiency:dependency",
+      "assessment_id": "HB09-R2:C2:prefix:sufficiency",
+      "claim_id": "HB09-R2:C2",
+      "operator": "all_of",
+      "requirements": [
+        {
+          "type": "observation_set",
+          "ids": [
+            "HB09:frame:72"
+          ],
+          "operator": "joint_reviewed_set"
+        }
+      ]
+    },
+    {
+      "id": "HB09-R2:C3:prefix:sufficiency:dependency",
+      "assessment_id": "HB09-R2:C3:prefix:sufficiency",
+      "claim_id": "HB09-R2:C3",
+      "operator": "all_of",
+      "requirements": [
+        {
+          "type": "observation_set",
+          "ids": [
+            "HB09:frame:77"
+          ],
+          "operator": "joint_reviewed_set"
+        }
+      ]
+    },
+    {
+      "id": "HB09-R2:C4:prefix:sufficiency:dependency",
+      "assessment_id": "HB09-R2:C4:prefix:sufficiency",
+      "claim_id": "HB09-R2:C4",
+      "operator": "all_of",
+      "requirements": [
+        {
+          "type": "observation_set",
+          "ids": [
+            "HB09:frame:70",
+            "HB09:frame:71",
+            "HB09:frame:72",
+            "HB09:frame:73",
+            "HB09:frame:74",
+            "HB09:frame:75",
+            "HB09:frame:76",
+            "HB09:frame:77"
+          ],
+          "operator": "joint_reviewed_set"
+        }
+      ]
+    },
+    {
+      "id": "HB09-R2:C5:prefix:sufficiency:dependency",
+      "assessment_id": "HB09-R2:C5:prefix:sufficiency",
+      "claim_id": "HB09-R2:C5",
+      "operator": "all_of",
+      "requirements": [
+        {
+          "type": "observation_set",
+          "ids": [
+            "HB09:frame:77"
+          ],
+          "operator": "joint_reviewed_set"
+        }
+      ]
+    },
+    {
+      "id": "HB09-R2:C1:reveal:sufficiency:dependency",
+      "assessment_id": "HB09-R2:C1:reveal:sufficiency",
+      "claim_id": "HB09-R2:C1",
+      "operator": "all_of",
+      "requirements": [
+        {
+          "type": "observation_set",
+          "ids": [
+            "HB09:frame:79"
+          ],
+          "operator": "joint_reviewed_set"
+        },
+        {
+          "type": "observation_set",
+          "ids": [
+            "HB09:frame:77",
+            "HB09:frame:78"
+          ],
+          "operator": "review_for_continuity"
+        },
+        {
+          "type": "continuity_review",
+          "id": "HB09-R2:continuity_dependency",
+          "argument": "The same upper front cover opens onto four colour-marked positions before installed-cartridge handling. Loose spare cartridges are not merged with installed ones by colour."
+        },
+        {
+          "type": "historical_reference",
+          "id": "HB09-R2:historical_reference"
+        }
+      ]
+    },
+    {
+      "id": "HB09-R2:C2:reveal:sufficiency:dependency",
+      "assessment_id": "HB09-R2:C2:reveal:sufficiency",
+      "claim_id": "HB09-R2:C2",
+      "operator": "all_of",
+      "requirements": [
+        {
+          "type": "observation_set",
+          "ids": [
+            "HB09:frame:72"
+          ],
+          "operator": "joint_reviewed_set"
+        }
+      ]
+    },
+    {
+      "id": "HB09-R2:C3:reveal:sufficiency:dependency",
+      "assessment_id": "HB09-R2:C3:reveal:sufficiency",
+      "claim_id": "HB09-R2:C3",
+      "operator": "all_of",
+      "requirements": [
+        {
+          "type": "observation_set",
+          "ids": [
+            "HB09:frame:77"
+          ],
+          "operator": "joint_reviewed_set"
+        }
+      ]
+    },
+    {
+      "id": "HB09-R2:C4:reveal:sufficiency:dependency",
+      "assessment_id": "HB09-R2:C4:reveal:sufficiency",
+      "claim_id": "HB09-R2:C4",
+      "operator": "all_of",
+      "requirements": [
+        {
+          "type": "observation_set",
+          "ids": [
+            "HB09:frame:70",
+            "HB09:frame:71",
+            "HB09:frame:72",
+            "HB09:frame:73",
+            "HB09:frame:74",
+            "HB09:frame:75",
+            "HB09:frame:76",
+            "HB09:frame:77",
+            "HB09:frame:78",
+            "HB09:frame:79",
+            "HB09:frame:80"
+          ],
+          "operator": "joint_reviewed_set"
+        }
+      ]
+    },
+    {
+      "id": "HB09-R2:C5:reveal:sufficiency:dependency",
+      "assessment_id": "HB09-R2:C5:reveal:sufficiency",
+      "claim_id": "HB09-R2:C5",
+      "operator": "all_of",
+      "requirements": [
+        {
+          "type": "observation_set",
+          "ids": [
+            "HB09:frame:80"
+          ],
+          "operator": "joint_reviewed_set"
+        }
+      ]
+    },
+    {
+      "id": "HB09-R2:C1:followup:sufficiency:dependency",
+      "assessment_id": "HB09-R2:C1:followup:sufficiency",
+      "claim_id": "HB09-R2:C1",
+      "operator": "all_of",
+      "requirements": [
+        {
+          "type": "observation_set",
+          "ids": [
+            "HB09:frame:79"
+          ],
+          "operator": "joint_reviewed_set"
+        },
+        {
+          "type": "observation_set",
+          "ids": [
+            "HB09:frame:77",
+            "HB09:frame:78"
+          ],
+          "operator": "review_for_continuity"
+        },
+        {
+          "type": "continuity_review",
+          "id": "HB09-R2:continuity_dependency",
+          "argument": "The same upper front cover opens onto four colour-marked positions before installed-cartridge handling. Loose spare cartridges are not merged with installed ones by colour."
+        },
+        {
+          "type": "historical_reference",
+          "id": "HB09-R2:historical_reference"
+        }
+      ]
+    },
+    {
+      "id": "HB09-R2:C2:followup:sufficiency:dependency",
+      "assessment_id": "HB09-R2:C2:followup:sufficiency",
+      "claim_id": "HB09-R2:C2",
+      "operator": "all_of",
+      "requirements": [
+        {
+          "type": "observation_set",
+          "ids": [
+            "HB09:frame:72"
+          ],
+          "operator": "joint_reviewed_set"
+        }
+      ]
+    },
+    {
+      "id": "HB09-R2:C3:followup:sufficiency:dependency",
+      "assessment_id": "HB09-R2:C3:followup:sufficiency",
+      "claim_id": "HB09-R2:C3",
+      "operator": "all_of",
+      "requirements": [
+        {
+          "type": "observation_set",
+          "ids": [
+            "HB09:frame:77"
+          ],
+          "operator": "joint_reviewed_set"
+        }
+      ]
+    },
+    {
+      "id": "HB09-R2:C4:followup:sufficiency:dependency",
+      "assessment_id": "HB09-R2:C4:followup:sufficiency",
+      "claim_id": "HB09-R2:C4",
+      "operator": "all_of",
+      "requirements": [
+        {
+          "type": "observation_set",
+          "ids": [
+            "HB09:frame:70",
+            "HB09:frame:71",
+            "HB09:frame:72",
+            "HB09:frame:73",
+            "HB09:frame:74",
+            "HB09:frame:75",
+            "HB09:frame:76",
+            "HB09:frame:77",
+            "HB09:frame:78",
+            "HB09:frame:79",
+            "HB09:frame:80",
+            "HB09:frame:81",
+            "HB09:frame:82",
+            "HB09:frame:83",
+            "HB09:frame:84",
+            "HB09:frame:85",
+            "HB09:frame:86",
+            "HB09:frame:87",
+            "HB09:frame:88",
+            "HB09:frame:89",
+            "HB09:frame:90"
+          ],
+          "operator": "joint_reviewed_set"
+        }
+      ]
+    },
+    {
+      "id": "HB09-R2:C5:followup:sufficiency:dependency",
+      "assessment_id": "HB09-R2:C5:followup:sufficiency",
+      "claim_id": "HB09-R2:C5",
+      "operator": "all_of",
+      "requirements": [
+        {
+          "type": "observation_set",
+          "ids": [
+            "HB09:frame:90"
+          ],
+          "operator": "joint_reviewed_set"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "source": "HB09:frame:48",
+      "target": "HB09-R1:C1",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB09-R1:C1:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The selected cutoff precedes first drawer opening. An external sheet does not establish an existing stack inside the closed drawer."
+    },
+    {
+      "source": "HB09:frame:49",
+      "target": "HB09-R1:C1",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB09-R1:C1:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The selected cutoff precedes first drawer opening. An external sheet does not establish an existing stack inside the closed drawer."
+    },
+    {
+      "source": "HB09:frame:50",
+      "target": "HB09-R1:C1",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB09-R1:C1:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The selected cutoff precedes first drawer opening. An external sheet does not establish an existing stack inside the closed drawer."
+    },
+    {
+      "source": "HB09:frame:50",
+      "target": "HB09-R1:C2",
+      "relation": "supports",
+      "assessment_id": "HB09-R1:C2:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Direct view at the specified reference time."
+    },
+    {
+      "source": "HB09:frame:50",
+      "target": "HB09-R1:C3",
+      "relation": "contradicts",
+      "assessment_id": "HB09-R1:C3:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Direct view at the specified reference time."
+    },
+    {
+      "source": "HB09:frame:48",
+      "target": "HB09-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB09-R1:C4:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed paper surfaces are inspected; buried/reverse faces remain unverified."
+    },
+    {
+      "source": "HB09:frame:49",
+      "target": "HB09-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB09-R1:C4:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed paper surfaces are inspected; buried/reverse faces remain unverified."
+    },
+    {
+      "source": "HB09:frame:50",
+      "target": "HB09-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB09-R1:C4:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed paper surfaces are inspected; buried/reverse faces remain unverified."
+    },
+    {
+      "source": "HB09:frame:50",
+      "target": "HB09-R1:C5",
+      "relation": "contradicts",
+      "assessment_id": "HB09-R1:C5:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Direct view at the specified reference time."
+    },
+    {
+      "source": "HB09:frame:50",
+      "target": "HB09-R1:C1",
+      "relation": "irrelevant",
+      "checkpoint": "prefix",
+      "assessment_id": "HB09-R1:C1:prefix:sufficiency",
+      "assessment_scope": "Only the context fact At 49.978558 s, was a separate white sheet visible outside the printer?",
+      "context_claim_id": "HB09-R1:C2",
+      "rationale": "The context fact alone cannot resolve the hidden property. The selected cutoff precedes first drawer opening. An external sheet does not establish an existing stack inside the closed drawer."
+    },
+    {
+      "source": "HB09:frame:53",
+      "target": "HB09-R1:C1",
+      "relation": "supports",
+      "assessment_id": "HB09-R1:C1:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Same drawer handle/front is followed; the existing paper is revealed before the separate held sheet is lowered toward it."
+    },
+    {
+      "source": "HB09:frame:50",
+      "target": "HB09-R1:C2",
+      "relation": "supports",
+      "assessment_id": "HB09-R1:C2:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Direct view at the specified reference time."
+    },
+    {
+      "source": "HB09:frame:50",
+      "target": "HB09-R1:C3",
+      "relation": "contradicts",
+      "assessment_id": "HB09-R1:C3:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Direct view at the specified reference time."
+    },
+    {
+      "source": "HB09:frame:48",
+      "target": "HB09-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB09-R1:C4:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed paper surfaces are inspected; buried/reverse faces remain unverified."
+    },
+    {
+      "source": "HB09:frame:49",
+      "target": "HB09-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB09-R1:C4:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed paper surfaces are inspected; buried/reverse faces remain unverified."
+    },
+    {
+      "source": "HB09:frame:50",
+      "target": "HB09-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB09-R1:C4:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed paper surfaces are inspected; buried/reverse faces remain unverified."
+    },
+    {
+      "source": "HB09:frame:51",
+      "target": "HB09-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB09-R1:C4:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed paper surfaces are inspected; buried/reverse faces remain unverified."
+    },
+    {
+      "source": "HB09:frame:52",
+      "target": "HB09-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB09-R1:C4:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed paper surfaces are inspected; buried/reverse faces remain unverified."
+    },
+    {
+      "source": "HB09:frame:53",
+      "target": "HB09-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB09-R1:C4:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed paper surfaces are inspected; buried/reverse faces remain unverified."
+    },
+    {
+      "source": "HB09:frame:54",
+      "target": "HB09-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB09-R1:C4:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed paper surfaces are inspected; buried/reverse faces remain unverified."
+    },
+    {
+      "source": "HB09:frame:54",
+      "target": "HB09-R1:C5",
+      "relation": "supports",
+      "assessment_id": "HB09-R1:C5:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Direct view at the specified reference time."
+    },
+    {
+      "source": "HB09:frame:50",
+      "target": "HB09-R1:C1",
+      "relation": "irrelevant",
+      "checkpoint": "reveal",
+      "assessment_id": "HB09-R1:C1:reveal:sufficiency",
+      "assessment_scope": "Only the context fact At 49.978558 s, was a separate white sheet visible outside the printer?",
+      "context_claim_id": "HB09-R1:C2",
+      "rationale": "The context fact alone cannot resolve the hidden property. The selected cutoff precedes first drawer opening. An external sheet does not establish an existing stack inside the closed drawer."
+    },
+    {
+      "source": "HB09:frame:53",
+      "target": "HB09-R1:C1",
+      "relation": "supports",
+      "assessment_id": "HB09-R1:C1:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Same drawer handle/front is followed; the existing paper is revealed before the separate held sheet is lowered toward it."
+    },
+    {
+      "source": "HB09:frame:50",
+      "target": "HB09-R1:C2",
+      "relation": "supports",
+      "assessment_id": "HB09-R1:C2:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Direct view at the specified reference time."
+    },
+    {
+      "source": "HB09:frame:50",
+      "target": "HB09-R1:C3",
+      "relation": "contradicts",
+      "assessment_id": "HB09-R1:C3:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Direct view at the specified reference time."
+    },
+    {
+      "source": "HB09:frame:48",
+      "target": "HB09-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB09-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed paper surfaces are inspected; buried/reverse faces remain unverified."
+    },
+    {
+      "source": "HB09:frame:49",
+      "target": "HB09-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB09-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed paper surfaces are inspected; buried/reverse faces remain unverified."
+    },
+    {
+      "source": "HB09:frame:50",
+      "target": "HB09-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB09-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed paper surfaces are inspected; buried/reverse faces remain unverified."
+    },
+    {
+      "source": "HB09:frame:51",
+      "target": "HB09-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB09-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed paper surfaces are inspected; buried/reverse faces remain unverified."
+    },
+    {
+      "source": "HB09:frame:52",
+      "target": "HB09-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB09-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed paper surfaces are inspected; buried/reverse faces remain unverified."
+    },
+    {
+      "source": "HB09:frame:53",
+      "target": "HB09-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB09-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed paper surfaces are inspected; buried/reverse faces remain unverified."
+    },
+    {
+      "source": "HB09:frame:54",
+      "target": "HB09-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB09-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed paper surfaces are inspected; buried/reverse faces remain unverified."
+    },
+    {
+      "source": "HB09:frame:55",
+      "target": "HB09-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB09-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed paper surfaces are inspected; buried/reverse faces remain unverified."
+    },
+    {
+      "source": "HB09:frame:56",
+      "target": "HB09-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB09-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed paper surfaces are inspected; buried/reverse faces remain unverified."
+    },
+    {
+      "source": "HB09:frame:57",
+      "target": "HB09-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB09-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed paper surfaces are inspected; buried/reverse faces remain unverified."
+    },
+    {
+      "source": "HB09:frame:58",
+      "target": "HB09-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB09-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed paper surfaces are inspected; buried/reverse faces remain unverified."
+    },
+    {
+      "source": "HB09:frame:59",
+      "target": "HB09-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB09-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed paper surfaces are inspected; buried/reverse faces remain unverified."
+    },
+    {
+      "source": "HB09:frame:60",
+      "target": "HB09-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB09-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed paper surfaces are inspected; buried/reverse faces remain unverified."
+    },
+    {
+      "source": "HB09:frame:61",
+      "target": "HB09-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB09-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed paper surfaces are inspected; buried/reverse faces remain unverified."
+    },
+    {
+      "source": "HB09:frame:62",
+      "target": "HB09-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB09-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed paper surfaces are inspected; buried/reverse faces remain unverified."
+    },
+    {
+      "source": "HB09:frame:63",
+      "target": "HB09-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB09-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Only exposed paper surfaces are inspected; buried/reverse faces remain unverified."
+    },
+    {
+      "source": "HB09:frame:63",
+      "target": "HB09-R1:C5",
+      "relation": "contradicts",
+      "assessment_id": "HB09-R1:C5:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Direct view at the specified reference time."
+    },
+    {
+      "source": "HB09:frame:50",
+      "target": "HB09-R1:C1",
+      "relation": "irrelevant",
+      "checkpoint": "followup",
+      "assessment_id": "HB09-R1:C1:followup:sufficiency",
+      "assessment_scope": "Only the context fact At 49.978558 s, was a separate white sheet visible outside the printer?",
+      "context_claim_id": "HB09-R1:C2",
+      "rationale": "The context fact alone cannot resolve the hidden property. The selected cutoff precedes first drawer opening. An external sheet does not establish an existing stack inside the closed drawer."
+    },
+    {
+      "source": "HB09:frame:70",
+      "target": "HB09-R2:C1",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB09-R2:C1:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The upper front cover hides installed positions. Spare colour-marked cartridges on the adjacent surface are distinct objects, not evidence of the installed layout."
+    },
+    {
+      "source": "HB09:frame:71",
+      "target": "HB09-R2:C1",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB09-R2:C1:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The upper front cover hides installed positions. Spare colour-marked cartridges on the adjacent surface are distinct objects, not evidence of the installed layout."
+    },
+    {
+      "source": "HB09:frame:72",
+      "target": "HB09-R2:C1",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB09-R2:C1:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The upper front cover hides installed positions. Spare colour-marked cartridges on the adjacent surface are distinct objects, not evidence of the installed layout."
+    },
+    {
+      "source": "HB09:frame:73",
+      "target": "HB09-R2:C1",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB09-R2:C1:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The upper front cover hides installed positions. Spare colour-marked cartridges on the adjacent surface are distinct objects, not evidence of the installed layout."
+    },
+    {
+      "source": "HB09:frame:74",
+      "target": "HB09-R2:C1",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB09-R2:C1:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The upper front cover hides installed positions. Spare colour-marked cartridges on the adjacent surface are distinct objects, not evidence of the installed layout."
+    },
+    {
+      "source": "HB09:frame:75",
+      "target": "HB09-R2:C1",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB09-R2:C1:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The upper front cover hides installed positions. Spare colour-marked cartridges on the adjacent surface are distinct objects, not evidence of the installed layout."
+    },
+    {
+      "source": "HB09:frame:76",
+      "target": "HB09-R2:C1",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB09-R2:C1:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The upper front cover hides installed positions. Spare colour-marked cartridges on the adjacent surface are distinct objects, not evidence of the installed layout."
+    },
+    {
+      "source": "HB09:frame:77",
+      "target": "HB09-R2:C1",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB09-R2:C1:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The upper front cover hides installed positions. Spare colour-marked cartridges on the adjacent surface are distinct objects, not evidence of the installed layout."
+    },
+    {
+      "source": "HB09:frame:72",
+      "target": "HB09-R2:C2",
+      "relation": "supports",
+      "assessment_id": "HB09-R2:C2:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Direct view at the specified reference time."
+    },
+    {
+      "source": "HB09:frame:77",
+      "target": "HB09-R2:C3",
+      "relation": "contradicts",
+      "assessment_id": "HB09-R2:C3:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Direct view at the specified reference time."
+    },
+    {
+      "source": "HB09:frame:70",
+      "target": "HB09-R2:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB09-R2:C4:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Visible colour markers/layout do not establish full toner quantity in every cartridge."
+    },
+    {
+      "source": "HB09:frame:71",
+      "target": "HB09-R2:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB09-R2:C4:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Visible colour markers/layout do not establish full toner quantity in every cartridge."
+    },
+    {
+      "source": "HB09:frame:72",
+      "target": "HB09-R2:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB09-R2:C4:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Visible colour markers/layout do not establish full toner quantity in every cartridge."
+    },
+    {
+      "source": "HB09:frame:73",
+      "target": "HB09-R2:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB09-R2:C4:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Visible colour markers/layout do not establish full toner quantity in every cartridge."
+    },
+    {
+      "source": "HB09:frame:74",
+      "target": "HB09-R2:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB09-R2:C4:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Visible colour markers/layout do not establish full toner quantity in every cartridge."
+    },
+    {
+      "source": "HB09:frame:75",
+      "target": "HB09-R2:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB09-R2:C4:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Visible colour markers/layout do not establish full toner quantity in every cartridge."
+    },
+    {
+      "source": "HB09:frame:76",
+      "target": "HB09-R2:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB09-R2:C4:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Visible colour markers/layout do not establish full toner quantity in every cartridge."
+    },
+    {
+      "source": "HB09:frame:77",
+      "target": "HB09-R2:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB09-R2:C4:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Visible colour markers/layout do not establish full toner quantity in every cartridge."
+    },
+    {
+      "source": "HB09:frame:77",
+      "target": "HB09-R2:C5",
+      "relation": "contradicts",
+      "assessment_id": "HB09-R2:C5:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Direct view at the specified reference time."
+    },
+    {
+      "source": "HB09:frame:72",
+      "target": "HB09-R2:C1",
+      "relation": "irrelevant",
+      "checkpoint": "prefix",
+      "assessment_id": "HB09-R2:C1:prefix:sufficiency",
+      "assessment_scope": "Only the context fact At 71.983794 s, was a loose cylindrical cartridge held outside the printer?",
+      "context_claim_id": "HB09-R2:C2",
+      "rationale": "The context fact alone cannot resolve the hidden property. The upper front cover hides installed positions. Spare colour-marked cartridges on the adjacent surface are distinct objects, not evidence of the installed layout."
+    },
+    {
+      "source": "HB09:frame:79",
+      "target": "HB09-R2:C1",
+      "relation": "contradicts",
+      "assessment_id": "HB09-R2:C1:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The same upper front cover opens onto four colour-marked positions before installed-cartridge handling. Loose spare cartridges are not merged with installed ones by colour."
+    },
+    {
+      "source": "HB09:frame:72",
+      "target": "HB09-R2:C2",
+      "relation": "supports",
+      "assessment_id": "HB09-R2:C2:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Direct view at the specified reference time."
+    },
+    {
+      "source": "HB09:frame:77",
+      "target": "HB09-R2:C3",
+      "relation": "contradicts",
+      "assessment_id": "HB09-R2:C3:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Direct view at the specified reference time."
+    },
+    {
+      "source": "HB09:frame:70",
+      "target": "HB09-R2:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB09-R2:C4:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Visible colour markers/layout do not establish full toner quantity in every cartridge."
+    },
+    {
+      "source": "HB09:frame:71",
+      "target": "HB09-R2:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB09-R2:C4:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Visible colour markers/layout do not establish full toner quantity in every cartridge."
+    },
+    {
+      "source": "HB09:frame:72",
+      "target": "HB09-R2:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB09-R2:C4:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Visible colour markers/layout do not establish full toner quantity in every cartridge."
+    },
+    {
+      "source": "HB09:frame:73",
+      "target": "HB09-R2:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB09-R2:C4:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Visible colour markers/layout do not establish full toner quantity in every cartridge."
+    },
+    {
+      "source": "HB09:frame:74",
+      "target": "HB09-R2:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB09-R2:C4:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Visible colour markers/layout do not establish full toner quantity in every cartridge."
+    },
+    {
+      "source": "HB09:frame:75",
+      "target": "HB09-R2:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB09-R2:C4:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Visible colour markers/layout do not establish full toner quantity in every cartridge."
+    },
+    {
+      "source": "HB09:frame:76",
+      "target": "HB09-R2:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB09-R2:C4:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Visible colour markers/layout do not establish full toner quantity in every cartridge."
+    },
+    {
+      "source": "HB09:frame:77",
+      "target": "HB09-R2:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB09-R2:C4:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Visible colour markers/layout do not establish full toner quantity in every cartridge."
+    },
+    {
+      "source": "HB09:frame:78",
+      "target": "HB09-R2:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB09-R2:C4:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Visible colour markers/layout do not establish full toner quantity in every cartridge."
+    },
+    {
+      "source": "HB09:frame:79",
+      "target": "HB09-R2:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB09-R2:C4:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Visible colour markers/layout do not establish full toner quantity in every cartridge."
+    },
+    {
+      "source": "HB09:frame:80",
+      "target": "HB09-R2:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB09-R2:C4:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Visible colour markers/layout do not establish full toner quantity in every cartridge."
+    },
+    {
+      "source": "HB09:frame:80",
+      "target": "HB09-R2:C5",
+      "relation": "supports",
+      "assessment_id": "HB09-R2:C5:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Direct view at the specified reference time."
+    },
+    {
+      "source": "HB09:frame:72",
+      "target": "HB09-R2:C1",
+      "relation": "irrelevant",
+      "checkpoint": "reveal",
+      "assessment_id": "HB09-R2:C1:reveal:sufficiency",
+      "assessment_scope": "Only the context fact At 71.983794 s, was a loose cylindrical cartridge held outside the printer?",
+      "context_claim_id": "HB09-R2:C2",
+      "rationale": "The context fact alone cannot resolve the hidden property. The upper front cover hides installed positions. Spare colour-marked cartridges on the adjacent surface are distinct objects, not evidence of the installed layout."
+    },
+    {
+      "source": "HB09:frame:79",
+      "target": "HB09-R2:C1",
+      "relation": "contradicts",
+      "assessment_id": "HB09-R2:C1:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The same upper front cover opens onto four colour-marked positions before installed-cartridge handling. Loose spare cartridges are not merged with installed ones by colour."
+    },
+    {
+      "source": "HB09:frame:72",
+      "target": "HB09-R2:C2",
+      "relation": "supports",
+      "assessment_id": "HB09-R2:C2:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Direct view at the specified reference time."
+    },
+    {
+      "source": "HB09:frame:77",
+      "target": "HB09-R2:C3",
+      "relation": "contradicts",
+      "assessment_id": "HB09-R2:C3:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Direct view at the specified reference time."
+    },
+    {
+      "source": "HB09:frame:70",
+      "target": "HB09-R2:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB09-R2:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Visible colour markers/layout do not establish full toner quantity in every cartridge."
+    },
+    {
+      "source": "HB09:frame:71",
+      "target": "HB09-R2:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB09-R2:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Visible colour markers/layout do not establish full toner quantity in every cartridge."
+    },
+    {
+      "source": "HB09:frame:72",
+      "target": "HB09-R2:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB09-R2:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Visible colour markers/layout do not establish full toner quantity in every cartridge."
+    },
+    {
+      "source": "HB09:frame:73",
+      "target": "HB09-R2:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB09-R2:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Visible colour markers/layout do not establish full toner quantity in every cartridge."
+    },
+    {
+      "source": "HB09:frame:74",
+      "target": "HB09-R2:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB09-R2:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Visible colour markers/layout do not establish full toner quantity in every cartridge."
+    },
+    {
+      "source": "HB09:frame:75",
+      "target": "HB09-R2:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB09-R2:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Visible colour markers/layout do not establish full toner quantity in every cartridge."
+    },
+    {
+      "source": "HB09:frame:76",
+      "target": "HB09-R2:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB09-R2:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Visible colour markers/layout do not establish full toner quantity in every cartridge."
+    },
+    {
+      "source": "HB09:frame:77",
+      "target": "HB09-R2:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB09-R2:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Visible colour markers/layout do not establish full toner quantity in every cartridge."
+    },
+    {
+      "source": "HB09:frame:78",
+      "target": "HB09-R2:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB09-R2:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Visible colour markers/layout do not establish full toner quantity in every cartridge."
+    },
+    {
+      "source": "HB09:frame:79",
+      "target": "HB09-R2:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB09-R2:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Visible colour markers/layout do not establish full toner quantity in every cartridge."
+    },
+    {
+      "source": "HB09:frame:80",
+      "target": "HB09-R2:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB09-R2:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Visible colour markers/layout do not establish full toner quantity in every cartridge."
+    },
+    {
+      "source": "HB09:frame:81",
+      "target": "HB09-R2:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB09-R2:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Visible colour markers/layout do not establish full toner quantity in every cartridge."
+    },
+    {
+      "source": "HB09:frame:82",
+      "target": "HB09-R2:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB09-R2:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Visible colour markers/layout do not establish full toner quantity in every cartridge."
+    },
+    {
+      "source": "HB09:frame:83",
+      "target": "HB09-R2:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB09-R2:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Visible colour markers/layout do not establish full toner quantity in every cartridge."
+    },
+    {
+      "source": "HB09:frame:84",
+      "target": "HB09-R2:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB09-R2:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Visible colour markers/layout do not establish full toner quantity in every cartridge."
+    },
+    {
+      "source": "HB09:frame:85",
+      "target": "HB09-R2:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB09-R2:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Visible colour markers/layout do not establish full toner quantity in every cartridge."
+    },
+    {
+      "source": "HB09:frame:86",
+      "target": "HB09-R2:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB09-R2:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Visible colour markers/layout do not establish full toner quantity in every cartridge."
+    },
+    {
+      "source": "HB09:frame:87",
+      "target": "HB09-R2:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB09-R2:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Visible colour markers/layout do not establish full toner quantity in every cartridge."
+    },
+    {
+      "source": "HB09:frame:88",
+      "target": "HB09-R2:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB09-R2:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Visible colour markers/layout do not establish full toner quantity in every cartridge."
+    },
+    {
+      "source": "HB09:frame:89",
+      "target": "HB09-R2:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB09-R2:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Visible colour markers/layout do not establish full toner quantity in every cartridge."
+    },
+    {
+      "source": "HB09:frame:90",
+      "target": "HB09-R2:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB09-R2:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Visible colour markers/layout do not establish full toner quantity in every cartridge."
+    },
+    {
+      "source": "HB09:frame:90",
+      "target": "HB09-R2:C5",
+      "relation": "supports",
+      "assessment_id": "HB09-R2:C5:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Direct view at the specified reference time."
+    },
+    {
+      "source": "HB09:frame:72",
+      "target": "HB09-R2:C1",
+      "relation": "irrelevant",
+      "checkpoint": "followup",
+      "assessment_id": "HB09-R2:C1:followup:sufficiency",
+      "assessment_scope": "Only the context fact At 71.983794 s, was a loose cylindrical cartridge held outside the printer?",
+      "context_claim_id": "HB09-R2:C2",
+      "rationale": "The context fact alone cannot resolve the hidden property. The upper front cover hides installed positions. Spare colour-marked cartridges on the adjacent surface are distinct objects, not evidence of the installed layout."
+    }
+  ],
+  "default_unlinked_relation": "unassessed",
+  "contradiction_scope": "same literal proposition at same historical reference; a changed current state is not contradictory evidence"
+}

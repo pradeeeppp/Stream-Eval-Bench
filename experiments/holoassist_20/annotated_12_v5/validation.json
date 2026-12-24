@@ -1,0 +1,20 @@
+{
+  "status": "passed",
+  "semantic_label_tier": "screened_single_reviewer",
+  "independent_admission": false,
+  "checks": [
+    "source/image/review hashes",
+    "every-native-frame continuity coverage",
+    "object/event/claim references",
+    "two prefix-supported invariant protected claims",
+    "fixed historical question wording",
+    "strict causal frame cutoffs",
+    "disjoint incremental deltas",
+    "joint/delta information equivalence",
+    "replay uses only old captures",
+    "model/evaluator separation",
+    "explicit review provenance",
+    "1616 full-source captures and image hashes",
+    "full graph event/claim connectivity and causal support"
+  ]
+}

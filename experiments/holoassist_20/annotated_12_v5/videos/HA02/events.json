@@ -1,0 +1,111 @@
+[
+  {
+    "key": "feeder_handling",
+    "start": 44,
+    "end": 58,
+    "description": "Lift and separate external papers at top feeder.",
+    "objects": [
+      "sheet_a",
+      "sheet_b",
+      "held_papers",
+      "feeder"
+    ]
+  },
+  {
+    "key": "drawer1_open",
+    "start": 60,
+    "end": 61,
+    "description": "Open first drawer and expose existing paper.",
+    "objects": [
+      "drawer1",
+      "stack1"
+    ]
+  },
+  {
+    "key": "drawer1_close",
+    "start": 62,
+    "end": 62,
+    "description": "First drawer is closed after exposure.",
+    "objects": [
+      "drawer1"
+    ]
+  },
+  {
+    "key": "drawer2_open",
+    "start": 63,
+    "end": 65,
+    "description": "Open a different lower drawer and approach with external paper.",
+    "objects": [
+      "drawer2",
+      "stack2",
+      "sheet_later"
+    ]
+  },
+  {
+    "key": "initial_controls",
+    "start": 6,
+    "end": 15,
+    "description": "Press printer controls while main LCD remains dark.",
+    "objects": [
+      "printer",
+      "lcd"
+    ]
+  },
+  {
+    "key": "lcd_menu",
+    "start": 16,
+    "end": 36,
+    "description": "Illuminated central LCD/menu interaction; side lights remain separate components.",
+    "objects": [
+      "lcd"
+    ]
+  },
+  {
+    "key": "lcd_dark",
+    "start": 37,
+    "end": 44,
+    "description": "Central display darkens; no power-off conclusion is licensed.",
+    "objects": [
+      "lcd"
+    ]
+  },
+  {
+    "key": "load_second_drawer",
+    "start": 66,
+    "end": 69,
+    "description": "Lower external paper into second drawer.",
+    "objects": [
+      "sheet_later",
+      "drawer2",
+      "stack2"
+    ]
+  },
+  {
+    "key": "close_second_drawer",
+    "start": 70,
+    "end": 71,
+    "description": "Close second drawer.",
+    "objects": [
+      "drawer2"
+    ]
+  },
+  {
+    "key": "return_panel",
+    "start": 72,
+    "end": 74,
+    "description": "Return viewpoint to printer controls.",
+    "objects": [
+      "printer",
+      "lcd"
+    ]
+  },
+  {
+    "key": "wall_poster",
+    "start": 75,
+    "end": 76,
+    "description": "View and point toward wall instruction poster.",
+    "objects": [
+      "poster"
+    ]
+  }
+]

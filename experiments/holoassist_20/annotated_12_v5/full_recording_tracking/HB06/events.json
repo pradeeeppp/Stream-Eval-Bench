@@ -1,0 +1,133 @@
+[
+  {
+    "key": "chassis_position",
+    "start": 11,
+    "end": 13,
+    "description": "Position closed chassis in foam cradle.",
+    "objects": [
+      "chassis",
+      "panel",
+      "cradle"
+    ]
+  },
+  {
+    "key": "panel_open",
+    "start": 14,
+    "end": 16,
+    "description": "Lift side panel to reveal installed blue board.",
+    "objects": [
+      "panel",
+      "board"
+    ]
+  },
+  {
+    "key": "retainer_work_a",
+    "start": 17,
+    "end": 42,
+    "description": "Manipulate expansion-card retainer/connectors.",
+    "objects": [
+      "card_retainer",
+      "board"
+    ]
+  },
+  {
+    "key": "reposition",
+    "start": 43,
+    "end": 50,
+    "description": "Reposition viewpoint/chassis; earlier concealed layout remains a fixed fact.",
+    "objects": [
+      "chassis"
+    ]
+  },
+  {
+    "key": "retainer_work_b",
+    "start": 51,
+    "end": 76,
+    "description": "Further retainer manipulation.",
+    "objects": [
+      "card_retainer"
+    ]
+  },
+  {
+    "key": "board_remove_a",
+    "start": 77,
+    "end": 79,
+    "description": "First green-board removal/placement.",
+    "objects": [
+      "card_a"
+    ]
+  },
+  {
+    "key": "board_remove_b",
+    "start": 80,
+    "end": 84,
+    "description": "Additional green-board handling/removal.",
+    "objects": [
+      "card_b"
+    ]
+  },
+  {
+    "key": "room_initial",
+    "start": 0,
+    "end": 6,
+    "description": "Survey room and approach closed computer.",
+    "objects": [
+      "room_cartons",
+      "stored_computers",
+      "white_table"
+    ]
+  },
+  {
+    "key": "disconnect",
+    "start": 7,
+    "end": 10,
+    "description": "Manipulate rear connections before carrying chassis.",
+    "objects": [
+      "chassis",
+      "rear_cable"
+    ]
+  },
+  {
+    "key": "boards_return",
+    "start": 85,
+    "end": 101,
+    "description": "Place loose boards beside chassis then manipulate return/retainer region. Board identity after overlap is unresolved.",
+    "objects": [
+      "card_a",
+      "card_b",
+      "return_board",
+      "card_retainer"
+    ]
+  },
+  {
+    "key": "panel_return",
+    "start": 102,
+    "end": 110,
+    "description": "Return opaque panel and lift chassis from cradle.",
+    "objects": [
+      "panel",
+      "chassis",
+      "cradle"
+    ]
+  },
+  {
+    "key": "reconnect",
+    "start": 111,
+    "end": 121,
+    "description": "Set computer upright and reconnect rear leads.",
+    "objects": [
+      "chassis",
+      "rear_cable"
+    ]
+  },
+  {
+    "key": "room_finish",
+    "start": 122,
+    "end": 124,
+    "description": "Return viewpoint to storage room.",
+    "objects": [
+      "red_storage",
+      "room_cartons"
+    ]
+  }
+]

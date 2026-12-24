@@ -1,0 +1,294 @@
+{
+  "outcomes": [
+    {
+      "id": "HA04:event:latch:outcome",
+      "event_id": "HA04:event:latch",
+      "outcome": "unobservable",
+      "observable_goal": "release latch",
+      "evidence_snapshot_ids": [
+        "HA04:frame:11",
+        "HA04:frame:14",
+        "HA04:frame:18"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "Goal cannot be verified from this sample set. No failure inferred.",
+      "review_status": "sampled_visual_review",
+      "reversed": null
+    },
+    {
+      "id": "HA04:event:main_open:outcome",
+      "event_id": "HA04:event:main_open",
+      "outcome": "succeeded",
+      "observable_goal": {
+        "object_id": "HA04:door",
+        "predicate": "open",
+        "value": "YES"
+      },
+      "evidence_snapshot_ids": [
+        "HA04:frame:21"
+      ],
+      "later_reversal_event_ids": [
+        "HA04:event:main_close_first"
+      ],
+      "assessment_scope": "Only this observable state goal is established; functional success is not inferred.",
+      "review_status": "derived_from_screened_direct_state_witness",
+      "reversed": true,
+      "case_id": "HA04-R1"
+    },
+    {
+      "id": "HA04:event:interior_inspect:outcome",
+      "event_id": "HA04:event:interior_inspect",
+      "outcome": "not_applicable",
+      "observable_goal": null,
+      "evidence_snapshot_ids": [
+        "HA04:frame:21",
+        "HA04:frame:28",
+        "HA04:frame:35"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "No physical goal scored for this view or inspection.",
+      "review_status": "sampled_visual_review",
+      "reversed": null
+    },
+    {
+      "id": "HA04:event:adjacent_gate:outcome",
+      "event_id": "HA04:event:adjacent_gate",
+      "outcome": "unobservable",
+      "observable_goal": "reposition gate",
+      "evidence_snapshot_ids": [
+        "HA04:frame:34",
+        "HA04:frame:37",
+        "HA04:frame:41"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "Goal cannot be verified from this sample set. No failure inferred.",
+      "review_status": "sampled_visual_review",
+      "reversed": null
+    },
+    {
+      "id": "HA04:event:closed_exterior:outcome",
+      "event_id": "HA04:event:closed_exterior",
+      "outcome": "not_applicable",
+      "observable_goal": null,
+      "evidence_snapshot_ids": [
+        "HA04:frame:5",
+        "HA04:frame:12"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "No physical goal scored for this view or inspection.",
+      "review_status": "sampled_visual_review",
+      "reversed": null
+    },
+    {
+      "id": "HA04:event:shelf_inspect:outcome",
+      "event_id": "HA04:event:shelf_inspect",
+      "outcome": "not_applicable",
+      "observable_goal": null,
+      "evidence_snapshot_ids": [
+        "HA04:frame:40",
+        "HA04:frame:42",
+        "HA04:frame:44"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "No physical goal scored for this view or inspection.",
+      "review_status": "sampled_visual_review",
+      "reversed": null
+    },
+    {
+      "id": "HA04:event:chest_approach:outcome",
+      "event_id": "HA04:event:chest_approach",
+      "outcome": "not_applicable",
+      "observable_goal": null,
+      "evidence_snapshot_ids": [
+        "HA04:frame:47",
+        "HA04:frame:50",
+        "HA04:frame:54"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "No physical goal scored for this view or inspection.",
+      "review_status": "sampled_visual_review",
+      "reversed": null
+    },
+    {
+      "id": "HA04:event:chest_drawer_open:outcome",
+      "event_id": "HA04:event:chest_drawer_open",
+      "outcome": "succeeded",
+      "observable_goal": "extend drawer",
+      "evidence_snapshot_ids": [
+        "HA04:frame:54"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "Intermediate visible milestone only.",
+      "review_status": "sampled_visual_review",
+      "reversed": null
+    },
+    {
+      "id": "HA04:event:chest_lid_open:outcome",
+      "event_id": "HA04:event:chest_lid_open",
+      "outcome": "succeeded",
+      "observable_goal": {
+        "object_id": "HA04:chest_lid",
+        "predicate": "open",
+        "value": "YES"
+      },
+      "evidence_snapshot_ids": [
+        "HA04:frame:58"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "Only this observable state goal is established; functional success is not inferred.",
+      "review_status": "derived_from_screened_direct_state_witness",
+      "reversed": null
+    },
+    {
+      "id": "HA04:event:chest_close:outcome",
+      "event_id": "HA04:event:chest_close",
+      "outcome": "unobservable",
+      "observable_goal": "close chest",
+      "evidence_snapshot_ids": [
+        "HA04:frame:58",
+        "HA04:frame:59",
+        "HA04:frame:61"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "Goal cannot be verified from this sample set. No failure inferred.",
+      "review_status": "sampled_visual_review",
+      "reversed": null
+    },
+    {
+      "id": "HA04:event:module_insert:outcome",
+      "event_id": "HA04:event:module_insert",
+      "outcome": "unobservable",
+      "observable_goal": "seat module",
+      "evidence_snapshot_ids": [
+        "HA04:frame:62",
+        "HA04:frame:68",
+        "HA04:frame:74"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "Goal cannot be verified from this sample set. No failure inferred.",
+      "review_status": "sampled_visual_review",
+      "reversed": null
+    },
+    {
+      "id": "HA04:event:main_close_first:outcome",
+      "event_id": "HA04:event:main_close_first",
+      "outcome": "succeeded",
+      "observable_goal": {
+        "object_id": "HA04:door",
+        "predicate": "open",
+        "value": "NO"
+      },
+      "evidence_snapshot_ids": [
+        "HA04:frame:78"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "Only this observable state goal is established; functional success is not inferred.",
+      "review_status": "derived_from_screened_direct_state_witness",
+      "reversed": null
+    },
+    {
+      "id": "HA04:event:exterior_buttons:outcome",
+      "event_id": "HA04:event:exterior_buttons",
+      "outcome": "unobservable",
+      "observable_goal": "elicit indicator change",
+      "evidence_snapshot_ids": [
+        "HA04:frame:78",
+        "HA04:frame:83",
+        "HA04:frame:89"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "Goal cannot be verified from this sample set. No failure inferred.",
+      "review_status": "sampled_visual_review",
+      "reversed": null
+    },
+    {
+      "id": "HA04:event:beacon_view:outcome",
+      "event_id": "HA04:event:beacon_view",
+      "outcome": "not_applicable",
+      "observable_goal": null,
+      "evidence_snapshot_ids": [
+        "HA04:frame:89",
+        "HA04:frame:98",
+        "HA04:frame:108"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "No physical goal scored for this view or inspection.",
+      "review_status": "sampled_visual_review",
+      "reversed": null
+    },
+    {
+      "id": "HA04:event:main_open_second:outcome",
+      "event_id": "HA04:event:main_open_second",
+      "outcome": "succeeded",
+      "observable_goal": "expose bay",
+      "evidence_snapshot_ids": [
+        "HA04:frame:114"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "Adjacent endpoint only. No attribution to a unique action.",
+      "review_status": "sampled_visual_review",
+      "reversed": null
+    },
+    {
+      "id": "HA04:event:module_remove_later:outcome",
+      "event_id": "HA04:event:module_remove_later",
+      "outcome": "unobservable",
+      "observable_goal": "separate module",
+      "evidence_snapshot_ids": [
+        "HA04:frame:113",
+        "HA04:frame:118",
+        "HA04:frame:123"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "Goal cannot be verified from this sample set. No failure inferred.",
+      "review_status": "sampled_visual_review",
+      "reversed": null
+    },
+    {
+      "id": "HA04:event:main_close_second:outcome",
+      "event_id": "HA04:event:main_close_second",
+      "outcome": "succeeded",
+      "observable_goal": {
+        "object_id": "HA04:door",
+        "predicate": "open",
+        "value": "NO"
+      },
+      "evidence_snapshot_ids": [
+        "HA04:frame:128"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "Only this observable state goal is established; functional success is not inferred.",
+      "review_status": "derived_from_screened_direct_state_witness",
+      "reversed": null
+    },
+    {
+      "id": "HA04:event:return_chest:outcome",
+      "event_id": "HA04:event:return_chest",
+      "outcome": "not_applicable",
+      "observable_goal": null,
+      "evidence_snapshot_ids": [
+        "HA04:frame:128",
+        "HA04:frame:133",
+        "HA04:frame:138"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "No physical goal scored for this view or inspection.",
+      "review_status": "sampled_visual_review",
+      "reversed": null
+    },
+    {
+      "id": "HA04:event:final_exterior:outcome",
+      "event_id": "HA04:event:final_exterior",
+      "outcome": "not_applicable",
+      "observable_goal": null,
+      "evidence_snapshot_ids": [
+        "HA04:frame:137",
+        "HA04:frame:140"
+      ],
+      "later_reversal_event_ids": [],
+      "assessment_scope": "No physical goal scored for this view or inspection.",
+      "review_status": "sampled_visual_review",
+      "reversed": null
+    }
+  ]
+}

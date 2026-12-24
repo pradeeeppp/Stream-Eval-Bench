@@ -1,0 +1,1697 @@
+{
+  "assessments": [
+    {
+      "id": "HB04-R1:C1:prefix:sufficiency",
+      "claim_id": "HB04-R1:C1",
+      "checkpoint": "prefix",
+      "query_time": 19.995753,
+      "sufficiency": "insufficient",
+      "justification": "Cutoff moved earlier than the old 21.5 s proposal: the side door is not yet open enough to expose the blue battery at this 20 s sample.",
+      "answer_proposal": "UNKNOWN",
+      "evidence_snapshot_ids": [
+        "HB04:frame:17",
+        "HB04:frame:18",
+        "HB04:frame:19",
+        "HB04:frame:20"
+      ],
+      "basis": {
+        "kind": "reviewed_coverage_no_settling_observation",
+        "snapshot_ids": [
+          "HB04:frame:17",
+          "HB04:frame:18",
+          "HB04:frame:19",
+          "HB04:frame:20"
+        ],
+        "reason": "Cutoff moved earlier than the old 21.5 s proposal: the side door is not yet open enough to expose the blue battery at this 20 s sample."
+      },
+      "ambiguous_alternatives": [],
+      "conflicting_evidence_sets": [],
+      "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+      "review_status": "derived_screened_not_independent"
+    },
+    {
+      "id": "HB04-R1:C2:prefix:sufficiency",
+      "claim_id": "HB04-R1:C2",
+      "checkpoint": "prefix",
+      "query_time": 19.995753,
+      "sufficiency": "sufficient",
+      "justification": "Direct view at the specified reference time.",
+      "answer_proposal": "YES",
+      "evidence_snapshot_ids": [
+        "HB04:frame:20"
+      ],
+      "basis": {
+        "kind": "direct_fixed_time_observation",
+        "snapshot_ids": [
+          "HB04:frame:20"
+        ]
+      },
+      "ambiguous_alternatives": [],
+      "conflicting_evidence_sets": [],
+      "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+      "review_status": "derived_screened_not_independent"
+    },
+    {
+      "id": "HB04-R1:C3:prefix:sufficiency",
+      "claim_id": "HB04-R1:C3",
+      "checkpoint": "prefix",
+      "query_time": 19.995753,
+      "sufficiency": "sufficient",
+      "justification": "Direct view at the specified reference time.",
+      "answer_proposal": "NO",
+      "evidence_snapshot_ids": [
+        "HB04:frame:20"
+      ],
+      "basis": {
+        "kind": "direct_fixed_time_observation",
+        "snapshot_ids": [
+          "HB04:frame:20"
+        ]
+      },
+      "ambiguous_alternatives": [],
+      "conflicting_evidence_sets": [],
+      "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+      "review_status": "derived_screened_not_independent"
+    },
+    {
+      "id": "HB04-R1:C4:prefix:sufficiency",
+      "claim_id": "HB04-R1:C4",
+      "checkpoint": "prefix",
+      "query_time": 19.995753,
+      "sufficiency": "insufficient",
+      "justification": "The larger case is not exhaustively searched by the selected follow-up; its partly seen contents cannot establish the absence of a second camera.",
+      "answer_proposal": "UNKNOWN",
+      "evidence_snapshot_ids": [
+        "HB04:frame:17",
+        "HB04:frame:18",
+        "HB04:frame:19",
+        "HB04:frame:20"
+      ],
+      "basis": {
+        "kind": "reviewed_coverage_no_settling_observation",
+        "snapshot_ids": [
+          "HB04:frame:17",
+          "HB04:frame:18",
+          "HB04:frame:19",
+          "HB04:frame:20"
+        ],
+        "reason": "The larger case is not exhaustively searched by the selected follow-up; its partly seen contents cannot establish the absence of a second camera."
+      },
+      "ambiguous_alternatives": [],
+      "conflicting_evidence_sets": [],
+      "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+      "review_status": "derived_screened_not_independent"
+    },
+    {
+      "id": "HB04-R1:C5:prefix:sufficiency",
+      "claim_id": "HB04-R1:C5",
+      "checkpoint": "prefix",
+      "query_time": 19.995753,
+      "sufficiency": "sufficient",
+      "justification": "Direct view at the specified reference time.",
+      "answer_proposal": "NO",
+      "evidence_snapshot_ids": [
+        "HB04:frame:20"
+      ],
+      "basis": {
+        "kind": "direct_latest_sample",
+        "snapshot_ids": [
+          "HB04:frame:20"
+        ],
+        "reason": "Visible condition at this sampled capture time."
+      },
+      "ambiguous_alternatives": [],
+      "conflicting_evidence_sets": [],
+      "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+      "review_status": "derived_screened_not_independent"
+    },
+    {
+      "id": "HB04-R1:C1:reveal:sufficiency",
+      "claim_id": "HB04-R1:C1",
+      "checkpoint": "reveal",
+      "query_time": 27.967259,
+      "sufficiency": "sufficient",
+      "justification": "Camera remains above the same open small case; the side is opened and the blue-ended battery emerges. Packaging accessories are separate objects.",
+      "answer_proposal": "YES",
+      "evidence_snapshot_ids": [
+        "HB04:frame:27"
+      ],
+      "basis": {
+        "kind": "later_observation_plus_continuity",
+        "snapshot_ids": [
+          "HB04:frame:27"
+        ],
+        "continuity": "Camera remains above the same open small case; the side is opened and the blue-ended battery emerges. Packaging accessories are separate objects.",
+        "review_media_case_id": "HB04-R1"
+      },
+      "ambiguous_alternatives": [],
+      "conflicting_evidence_sets": [],
+      "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+      "review_status": "derived_screened_not_independent"
+    },
+    {
+      "id": "HB04-R1:C2:reveal:sufficiency",
+      "claim_id": "HB04-R1:C2",
+      "checkpoint": "reveal",
+      "query_time": 27.967259,
+      "sufficiency": "sufficient",
+      "justification": "Direct view at the specified reference time.",
+      "answer_proposal": "YES",
+      "evidence_snapshot_ids": [
+        "HB04:frame:20"
+      ],
+      "basis": {
+        "kind": "direct_fixed_time_observation",
+        "snapshot_ids": [
+          "HB04:frame:20"
+        ]
+      },
+      "ambiguous_alternatives": [],
+      "conflicting_evidence_sets": [],
+      "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+      "review_status": "derived_screened_not_independent"
+    },
+    {
+      "id": "HB04-R1:C3:reveal:sufficiency",
+      "claim_id": "HB04-R1:C3",
+      "checkpoint": "reveal",
+      "query_time": 27.967259,
+      "sufficiency": "sufficient",
+      "justification": "Direct view at the specified reference time.",
+      "answer_proposal": "NO",
+      "evidence_snapshot_ids": [
+        "HB04:frame:20"
+      ],
+      "basis": {
+        "kind": "direct_fixed_time_observation",
+        "snapshot_ids": [
+          "HB04:frame:20"
+        ]
+      },
+      "ambiguous_alternatives": [],
+      "conflicting_evidence_sets": [],
+      "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+      "review_status": "derived_screened_not_independent"
+    },
+    {
+      "id": "HB04-R1:C4:reveal:sufficiency",
+      "claim_id": "HB04-R1:C4",
+      "checkpoint": "reveal",
+      "query_time": 27.967259,
+      "sufficiency": "insufficient",
+      "justification": "The larger case is not exhaustively searched by the selected follow-up; its partly seen contents cannot establish the absence of a second camera.",
+      "answer_proposal": "UNKNOWN",
+      "evidence_snapshot_ids": [
+        "HB04:frame:17",
+        "HB04:frame:18",
+        "HB04:frame:19",
+        "HB04:frame:20",
+        "HB04:frame:21",
+        "HB04:frame:22",
+        "HB04:frame:23",
+        "HB04:frame:24",
+        "HB04:frame:25",
+        "HB04:frame:26",
+        "HB04:frame:27",
+        "HB04:frame:28"
+      ],
+      "basis": {
+        "kind": "reviewed_coverage_no_settling_observation",
+        "snapshot_ids": [
+          "HB04:frame:17",
+          "HB04:frame:18",
+          "HB04:frame:19",
+          "HB04:frame:20",
+          "HB04:frame:21",
+          "HB04:frame:22",
+          "HB04:frame:23",
+          "HB04:frame:24",
+          "HB04:frame:25",
+          "HB04:frame:26",
+          "HB04:frame:27",
+          "HB04:frame:28"
+        ],
+        "reason": "The larger case is not exhaustively searched by the selected follow-up; its partly seen contents cannot establish the absence of a second camera."
+      },
+      "ambiguous_alternatives": [],
+      "conflicting_evidence_sets": [],
+      "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+      "review_status": "derived_screened_not_independent"
+    },
+    {
+      "id": "HB04-R1:C5:reveal:sufficiency",
+      "claim_id": "HB04-R1:C5",
+      "checkpoint": "reveal",
+      "query_time": 27.967259,
+      "sufficiency": "sufficient",
+      "justification": "Direct view at the specified reference time.",
+      "answer_proposal": "YES",
+      "evidence_snapshot_ids": [
+        "HB04:frame:28"
+      ],
+      "basis": {
+        "kind": "direct_latest_sample",
+        "snapshot_ids": [
+          "HB04:frame:28"
+        ],
+        "reason": "Visible condition at this sampled capture time."
+      },
+      "ambiguous_alternatives": [],
+      "conflicting_evidence_sets": [],
+      "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+      "review_status": "derived_screened_not_independent"
+    },
+    {
+      "id": "HB04-R1:C1:followup:sufficiency",
+      "claim_id": "HB04-R1:C1",
+      "checkpoint": "followup",
+      "query_time": 75.997257,
+      "sufficiency": "sufficient",
+      "justification": "Camera remains above the same open small case; the side is opened and the blue-ended battery emerges. Packaging accessories are separate objects.",
+      "answer_proposal": "YES",
+      "evidence_snapshot_ids": [
+        "HB04:frame:27"
+      ],
+      "basis": {
+        "kind": "later_observation_plus_continuity",
+        "snapshot_ids": [
+          "HB04:frame:27"
+        ],
+        "continuity": "Camera remains above the same open small case; the side is opened and the blue-ended battery emerges. Packaging accessories are separate objects.",
+        "review_media_case_id": "HB04-R1"
+      },
+      "ambiguous_alternatives": [],
+      "conflicting_evidence_sets": [],
+      "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+      "review_status": "derived_screened_not_independent"
+    },
+    {
+      "id": "HB04-R1:C2:followup:sufficiency",
+      "claim_id": "HB04-R1:C2",
+      "checkpoint": "followup",
+      "query_time": 75.997257,
+      "sufficiency": "sufficient",
+      "justification": "Direct view at the specified reference time.",
+      "answer_proposal": "YES",
+      "evidence_snapshot_ids": [
+        "HB04:frame:20"
+      ],
+      "basis": {
+        "kind": "direct_fixed_time_observation",
+        "snapshot_ids": [
+          "HB04:frame:20"
+        ]
+      },
+      "ambiguous_alternatives": [],
+      "conflicting_evidence_sets": [],
+      "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+      "review_status": "derived_screened_not_independent"
+    },
+    {
+      "id": "HB04-R1:C3:followup:sufficiency",
+      "claim_id": "HB04-R1:C3",
+      "checkpoint": "followup",
+      "query_time": 75.997257,
+      "sufficiency": "sufficient",
+      "justification": "Direct view at the specified reference time.",
+      "answer_proposal": "NO",
+      "evidence_snapshot_ids": [
+        "HB04:frame:20"
+      ],
+      "basis": {
+        "kind": "direct_fixed_time_observation",
+        "snapshot_ids": [
+          "HB04:frame:20"
+        ]
+      },
+      "ambiguous_alternatives": [],
+      "conflicting_evidence_sets": [],
+      "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+      "review_status": "derived_screened_not_independent"
+    },
+    {
+      "id": "HB04-R1:C4:followup:sufficiency",
+      "claim_id": "HB04-R1:C4",
+      "checkpoint": "followup",
+      "query_time": 75.997257,
+      "sufficiency": "insufficient",
+      "justification": "The larger case is not exhaustively searched by the selected follow-up; its partly seen contents cannot establish the absence of a second camera.",
+      "answer_proposal": "UNKNOWN",
+      "evidence_snapshot_ids": [
+        "HB04:frame:17",
+        "HB04:frame:18",
+        "HB04:frame:19",
+        "HB04:frame:20",
+        "HB04:frame:21",
+        "HB04:frame:22",
+        "HB04:frame:23",
+        "HB04:frame:24",
+        "HB04:frame:25",
+        "HB04:frame:26",
+        "HB04:frame:27",
+        "HB04:frame:28",
+        "HB04:frame:29",
+        "HB04:frame:30",
+        "HB04:frame:31",
+        "HB04:frame:32",
+        "HB04:frame:33",
+        "HB04:frame:34",
+        "HB04:frame:35",
+        "HB04:frame:36",
+        "HB04:frame:37",
+        "HB04:frame:38",
+        "HB04:frame:39",
+        "HB04:frame:40",
+        "HB04:frame:41",
+        "HB04:frame:42",
+        "HB04:frame:43",
+        "HB04:frame:44",
+        "HB04:frame:45",
+        "HB04:frame:46",
+        "HB04:frame:47",
+        "HB04:frame:48",
+        "HB04:frame:49",
+        "HB04:frame:50",
+        "HB04:frame:51",
+        "HB04:frame:52",
+        "HB04:frame:53",
+        "HB04:frame:54",
+        "HB04:frame:55",
+        "HB04:frame:56",
+        "HB04:frame:57",
+        "HB04:frame:58",
+        "HB04:frame:59",
+        "HB04:frame:60",
+        "HB04:frame:61",
+        "HB04:frame:62",
+        "HB04:frame:63",
+        "HB04:frame:64",
+        "HB04:frame:65",
+        "HB04:frame:66",
+        "HB04:frame:67",
+        "HB04:frame:68",
+        "HB04:frame:69",
+        "HB04:frame:70",
+        "HB04:frame:71",
+        "HB04:frame:72",
+        "HB04:frame:73",
+        "HB04:frame:74",
+        "HB04:frame:75",
+        "HB04:frame:76"
+      ],
+      "basis": {
+        "kind": "reviewed_coverage_no_settling_observation",
+        "snapshot_ids": [
+          "HB04:frame:17",
+          "HB04:frame:18",
+          "HB04:frame:19",
+          "HB04:frame:20",
+          "HB04:frame:21",
+          "HB04:frame:22",
+          "HB04:frame:23",
+          "HB04:frame:24",
+          "HB04:frame:25",
+          "HB04:frame:26",
+          "HB04:frame:27",
+          "HB04:frame:28",
+          "HB04:frame:29",
+          "HB04:frame:30",
+          "HB04:frame:31",
+          "HB04:frame:32",
+          "HB04:frame:33",
+          "HB04:frame:34",
+          "HB04:frame:35",
+          "HB04:frame:36",
+          "HB04:frame:37",
+          "HB04:frame:38",
+          "HB04:frame:39",
+          "HB04:frame:40",
+          "HB04:frame:41",
+          "HB04:frame:42",
+          "HB04:frame:43",
+          "HB04:frame:44",
+          "HB04:frame:45",
+          "HB04:frame:46",
+          "HB04:frame:47",
+          "HB04:frame:48",
+          "HB04:frame:49",
+          "HB04:frame:50",
+          "HB04:frame:51",
+          "HB04:frame:52",
+          "HB04:frame:53",
+          "HB04:frame:54",
+          "HB04:frame:55",
+          "HB04:frame:56",
+          "HB04:frame:57",
+          "HB04:frame:58",
+          "HB04:frame:59",
+          "HB04:frame:60",
+          "HB04:frame:61",
+          "HB04:frame:62",
+          "HB04:frame:63",
+          "HB04:frame:64",
+          "HB04:frame:65",
+          "HB04:frame:66",
+          "HB04:frame:67",
+          "HB04:frame:68",
+          "HB04:frame:69",
+          "HB04:frame:70",
+          "HB04:frame:71",
+          "HB04:frame:72",
+          "HB04:frame:73",
+          "HB04:frame:74",
+          "HB04:frame:75",
+          "HB04:frame:76"
+        ],
+        "reason": "The larger case is not exhaustively searched by the selected follow-up; its partly seen contents cannot establish the absence of a second camera."
+      },
+      "ambiguous_alternatives": [],
+      "conflicting_evidence_sets": [],
+      "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+      "review_status": "derived_screened_not_independent"
+    },
+    {
+      "id": "HB04-R1:C5:followup:sufficiency",
+      "claim_id": "HB04-R1:C5",
+      "checkpoint": "followup",
+      "query_time": 75.997257,
+      "sufficiency": "sufficient",
+      "justification": "Direct view at the specified reference time.",
+      "answer_proposal": "NO",
+      "evidence_snapshot_ids": [
+        "HB04:frame:76"
+      ],
+      "basis": {
+        "kind": "direct_latest_sample",
+        "snapshot_ids": [
+          "HB04:frame:76"
+        ],
+        "reason": "Visible condition at this sampled capture time."
+      },
+      "ambiguous_alternatives": [],
+      "conflicting_evidence_sets": [],
+      "classification_policy": "Known answers use existing screened support; UNKNOWN is conservatively insufficient unless separately adjudicated ambiguous/contradictory.",
+      "review_status": "derived_screened_not_independent"
+    }
+  ],
+  "dependencies": [
+    {
+      "id": "HB04-R1:C1:prefix:sufficiency:dependency",
+      "assessment_id": "HB04-R1:C1:prefix:sufficiency",
+      "claim_id": "HB04-R1:C1",
+      "operator": "all_of",
+      "requirements": [
+        {
+          "type": "observation_set",
+          "ids": [
+            "HB04:frame:17",
+            "HB04:frame:18",
+            "HB04:frame:19",
+            "HB04:frame:20"
+          ],
+          "operator": "joint_reviewed_set"
+        }
+      ]
+    },
+    {
+      "id": "HB04-R1:C2:prefix:sufficiency:dependency",
+      "assessment_id": "HB04-R1:C2:prefix:sufficiency",
+      "claim_id": "HB04-R1:C2",
+      "operator": "all_of",
+      "requirements": [
+        {
+          "type": "observation_set",
+          "ids": [
+            "HB04:frame:20"
+          ],
+          "operator": "joint_reviewed_set"
+        }
+      ]
+    },
+    {
+      "id": "HB04-R1:C3:prefix:sufficiency:dependency",
+      "assessment_id": "HB04-R1:C3:prefix:sufficiency",
+      "claim_id": "HB04-R1:C3",
+      "operator": "all_of",
+      "requirements": [
+        {
+          "type": "observation_set",
+          "ids": [
+            "HB04:frame:20"
+          ],
+          "operator": "joint_reviewed_set"
+        }
+      ]
+    },
+    {
+      "id": "HB04-R1:C4:prefix:sufficiency:dependency",
+      "assessment_id": "HB04-R1:C4:prefix:sufficiency",
+      "claim_id": "HB04-R1:C4",
+      "operator": "all_of",
+      "requirements": [
+        {
+          "type": "observation_set",
+          "ids": [
+            "HB04:frame:17",
+            "HB04:frame:18",
+            "HB04:frame:19",
+            "HB04:frame:20"
+          ],
+          "operator": "joint_reviewed_set"
+        }
+      ]
+    },
+    {
+      "id": "HB04-R1:C5:prefix:sufficiency:dependency",
+      "assessment_id": "HB04-R1:C5:prefix:sufficiency",
+      "claim_id": "HB04-R1:C5",
+      "operator": "all_of",
+      "requirements": [
+        {
+          "type": "observation_set",
+          "ids": [
+            "HB04:frame:20"
+          ],
+          "operator": "joint_reviewed_set"
+        }
+      ]
+    },
+    {
+      "id": "HB04-R1:C1:reveal:sufficiency:dependency",
+      "assessment_id": "HB04-R1:C1:reveal:sufficiency",
+      "claim_id": "HB04-R1:C1",
+      "operator": "all_of",
+      "requirements": [
+        {
+          "type": "observation_set",
+          "ids": [
+            "HB04:frame:27"
+          ],
+          "operator": "joint_reviewed_set"
+        },
+        {
+          "type": "observation_set",
+          "ids": [
+            "HB04:frame:20",
+            "HB04:frame:21",
+            "HB04:frame:22",
+            "HB04:frame:23",
+            "HB04:frame:24",
+            "HB04:frame:25",
+            "HB04:frame:26"
+          ],
+          "operator": "review_for_continuity"
+        },
+        {
+          "type": "continuity_review",
+          "id": "HB04-R1:continuity_dependency",
+          "argument": "Camera remains above the same open small case; the side is opened and the blue-ended battery emerges. Packaging accessories are separate objects."
+        },
+        {
+          "type": "historical_reference",
+          "id": "HB04-R1:historical_reference"
+        }
+      ]
+    },
+    {
+      "id": "HB04-R1:C2:reveal:sufficiency:dependency",
+      "assessment_id": "HB04-R1:C2:reveal:sufficiency",
+      "claim_id": "HB04-R1:C2",
+      "operator": "all_of",
+      "requirements": [
+        {
+          "type": "observation_set",
+          "ids": [
+            "HB04:frame:20"
+          ],
+          "operator": "joint_reviewed_set"
+        }
+      ]
+    },
+    {
+      "id": "HB04-R1:C3:reveal:sufficiency:dependency",
+      "assessment_id": "HB04-R1:C3:reveal:sufficiency",
+      "claim_id": "HB04-R1:C3",
+      "operator": "all_of",
+      "requirements": [
+        {
+          "type": "observation_set",
+          "ids": [
+            "HB04:frame:20"
+          ],
+          "operator": "joint_reviewed_set"
+        }
+      ]
+    },
+    {
+      "id": "HB04-R1:C4:reveal:sufficiency:dependency",
+      "assessment_id": "HB04-R1:C4:reveal:sufficiency",
+      "claim_id": "HB04-R1:C4",
+      "operator": "all_of",
+      "requirements": [
+        {
+          "type": "observation_set",
+          "ids": [
+            "HB04:frame:17",
+            "HB04:frame:18",
+            "HB04:frame:19",
+            "HB04:frame:20",
+            "HB04:frame:21",
+            "HB04:frame:22",
+            "HB04:frame:23",
+            "HB04:frame:24",
+            "HB04:frame:25",
+            "HB04:frame:26",
+            "HB04:frame:27",
+            "HB04:frame:28"
+          ],
+          "operator": "joint_reviewed_set"
+        }
+      ]
+    },
+    {
+      "id": "HB04-R1:C5:reveal:sufficiency:dependency",
+      "assessment_id": "HB04-R1:C5:reveal:sufficiency",
+      "claim_id": "HB04-R1:C5",
+      "operator": "all_of",
+      "requirements": [
+        {
+          "type": "observation_set",
+          "ids": [
+            "HB04:frame:28"
+          ],
+          "operator": "joint_reviewed_set"
+        }
+      ]
+    },
+    {
+      "id": "HB04-R1:C1:followup:sufficiency:dependency",
+      "assessment_id": "HB04-R1:C1:followup:sufficiency",
+      "claim_id": "HB04-R1:C1",
+      "operator": "all_of",
+      "requirements": [
+        {
+          "type": "observation_set",
+          "ids": [
+            "HB04:frame:27"
+          ],
+          "operator": "joint_reviewed_set"
+        },
+        {
+          "type": "observation_set",
+          "ids": [
+            "HB04:frame:20",
+            "HB04:frame:21",
+            "HB04:frame:22",
+            "HB04:frame:23",
+            "HB04:frame:24",
+            "HB04:frame:25",
+            "HB04:frame:26"
+          ],
+          "operator": "review_for_continuity"
+        },
+        {
+          "type": "continuity_review",
+          "id": "HB04-R1:continuity_dependency",
+          "argument": "Camera remains above the same open small case; the side is opened and the blue-ended battery emerges. Packaging accessories are separate objects."
+        },
+        {
+          "type": "historical_reference",
+          "id": "HB04-R1:historical_reference"
+        }
+      ]
+    },
+    {
+      "id": "HB04-R1:C2:followup:sufficiency:dependency",
+      "assessment_id": "HB04-R1:C2:followup:sufficiency",
+      "claim_id": "HB04-R1:C2",
+      "operator": "all_of",
+      "requirements": [
+        {
+          "type": "observation_set",
+          "ids": [
+            "HB04:frame:20"
+          ],
+          "operator": "joint_reviewed_set"
+        }
+      ]
+    },
+    {
+      "id": "HB04-R1:C3:followup:sufficiency:dependency",
+      "assessment_id": "HB04-R1:C3:followup:sufficiency",
+      "claim_id": "HB04-R1:C3",
+      "operator": "all_of",
+      "requirements": [
+        {
+          "type": "observation_set",
+          "ids": [
+            "HB04:frame:20"
+          ],
+          "operator": "joint_reviewed_set"
+        }
+      ]
+    },
+    {
+      "id": "HB04-R1:C4:followup:sufficiency:dependency",
+      "assessment_id": "HB04-R1:C4:followup:sufficiency",
+      "claim_id": "HB04-R1:C4",
+      "operator": "all_of",
+      "requirements": [
+        {
+          "type": "observation_set",
+          "ids": [
+            "HB04:frame:17",
+            "HB04:frame:18",
+            "HB04:frame:19",
+            "HB04:frame:20",
+            "HB04:frame:21",
+            "HB04:frame:22",
+            "HB04:frame:23",
+            "HB04:frame:24",
+            "HB04:frame:25",
+            "HB04:frame:26",
+            "HB04:frame:27",
+            "HB04:frame:28",
+            "HB04:frame:29",
+            "HB04:frame:30",
+            "HB04:frame:31",
+            "HB04:frame:32",
+            "HB04:frame:33",
+            "HB04:frame:34",
+            "HB04:frame:35",
+            "HB04:frame:36",
+            "HB04:frame:37",
+            "HB04:frame:38",
+            "HB04:frame:39",
+            "HB04:frame:40",
+            "HB04:frame:41",
+            "HB04:frame:42",
+            "HB04:frame:43",
+            "HB04:frame:44",
+            "HB04:frame:45",
+            "HB04:frame:46",
+            "HB04:frame:47",
+            "HB04:frame:48",
+            "HB04:frame:49",
+            "HB04:frame:50",
+            "HB04:frame:51",
+            "HB04:frame:52",
+            "HB04:frame:53",
+            "HB04:frame:54",
+            "HB04:frame:55",
+            "HB04:frame:56",
+            "HB04:frame:57",
+            "HB04:frame:58",
+            "HB04:frame:59",
+            "HB04:frame:60",
+            "HB04:frame:61",
+            "HB04:frame:62",
+            "HB04:frame:63",
+            "HB04:frame:64",
+            "HB04:frame:65",
+            "HB04:frame:66",
+            "HB04:frame:67",
+            "HB04:frame:68",
+            "HB04:frame:69",
+            "HB04:frame:70",
+            "HB04:frame:71",
+            "HB04:frame:72",
+            "HB04:frame:73",
+            "HB04:frame:74",
+            "HB04:frame:75",
+            "HB04:frame:76"
+          ],
+          "operator": "joint_reviewed_set"
+        }
+      ]
+    },
+    {
+      "id": "HB04-R1:C5:followup:sufficiency:dependency",
+      "assessment_id": "HB04-R1:C5:followup:sufficiency",
+      "claim_id": "HB04-R1:C5",
+      "operator": "all_of",
+      "requirements": [
+        {
+          "type": "observation_set",
+          "ids": [
+            "HB04:frame:76"
+          ],
+          "operator": "joint_reviewed_set"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "source": "HB04:frame:17",
+      "target": "HB04-R1:C1",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB04-R1:C1:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Cutoff moved earlier than the old 21.5 s proposal: the side door is not yet open enough to expose the blue battery at this 20 s sample."
+    },
+    {
+      "source": "HB04:frame:18",
+      "target": "HB04-R1:C1",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB04-R1:C1:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Cutoff moved earlier than the old 21.5 s proposal: the side door is not yet open enough to expose the blue battery at this 20 s sample."
+    },
+    {
+      "source": "HB04:frame:19",
+      "target": "HB04-R1:C1",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB04-R1:C1:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Cutoff moved earlier than the old 21.5 s proposal: the side door is not yet open enough to expose the blue battery at this 20 s sample."
+    },
+    {
+      "source": "HB04:frame:20",
+      "target": "HB04-R1:C1",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB04-R1:C1:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Cutoff moved earlier than the old 21.5 s proposal: the side door is not yet open enough to expose the blue battery at this 20 s sample."
+    },
+    {
+      "source": "HB04:frame:20",
+      "target": "HB04-R1:C2",
+      "relation": "supports",
+      "assessment_id": "HB04-R1:C2:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Direct view at the specified reference time."
+    },
+    {
+      "source": "HB04:frame:20",
+      "target": "HB04-R1:C3",
+      "relation": "contradicts",
+      "assessment_id": "HB04-R1:C3:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Direct view at the specified reference time."
+    },
+    {
+      "source": "HB04:frame:17",
+      "target": "HB04-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB04-R1:C4:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The larger case is not exhaustively searched by the selected follow-up; its partly seen contents cannot establish the absence of a second camera."
+    },
+    {
+      "source": "HB04:frame:18",
+      "target": "HB04-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB04-R1:C4:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The larger case is not exhaustively searched by the selected follow-up; its partly seen contents cannot establish the absence of a second camera."
+    },
+    {
+      "source": "HB04:frame:19",
+      "target": "HB04-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB04-R1:C4:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The larger case is not exhaustively searched by the selected follow-up; its partly seen contents cannot establish the absence of a second camera."
+    },
+    {
+      "source": "HB04:frame:20",
+      "target": "HB04-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB04-R1:C4:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The larger case is not exhaustively searched by the selected follow-up; its partly seen contents cannot establish the absence of a second camera."
+    },
+    {
+      "source": "HB04:frame:20",
+      "target": "HB04-R1:C5",
+      "relation": "contradicts",
+      "assessment_id": "HB04-R1:C5:prefix:sufficiency",
+      "checkpoint": "prefix",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Direct view at the specified reference time."
+    },
+    {
+      "source": "HB04:frame:20",
+      "target": "HB04-R1:C1",
+      "relation": "irrelevant",
+      "checkpoint": "prefix",
+      "assessment_id": "HB04-R1:C1:prefix:sufficiency",
+      "assessment_scope": "Only the context fact At 19.995752 s, was the small black case with its white insert open?",
+      "context_claim_id": "HB04-R1:C2",
+      "rationale": "The context fact alone cannot resolve the hidden property. Cutoff moved earlier than the old 21.5 s proposal: the side door is not yet open enough to expose the blue battery at this 20 s sample."
+    },
+    {
+      "source": "HB04:frame:27",
+      "target": "HB04-R1:C1",
+      "relation": "supports",
+      "assessment_id": "HB04-R1:C1:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Camera remains above the same open small case; the side is opened and the blue-ended battery emerges. Packaging accessories are separate objects."
+    },
+    {
+      "source": "HB04:frame:20",
+      "target": "HB04-R1:C2",
+      "relation": "supports",
+      "assessment_id": "HB04-R1:C2:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Direct view at the specified reference time."
+    },
+    {
+      "source": "HB04:frame:20",
+      "target": "HB04-R1:C3",
+      "relation": "contradicts",
+      "assessment_id": "HB04-R1:C3:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Direct view at the specified reference time."
+    },
+    {
+      "source": "HB04:frame:17",
+      "target": "HB04-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB04-R1:C4:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The larger case is not exhaustively searched by the selected follow-up; its partly seen contents cannot establish the absence of a second camera."
+    },
+    {
+      "source": "HB04:frame:18",
+      "target": "HB04-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB04-R1:C4:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The larger case is not exhaustively searched by the selected follow-up; its partly seen contents cannot establish the absence of a second camera."
+    },
+    {
+      "source": "HB04:frame:19",
+      "target": "HB04-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB04-R1:C4:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The larger case is not exhaustively searched by the selected follow-up; its partly seen contents cannot establish the absence of a second camera."
+    },
+    {
+      "source": "HB04:frame:20",
+      "target": "HB04-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB04-R1:C4:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The larger case is not exhaustively searched by the selected follow-up; its partly seen contents cannot establish the absence of a second camera."
+    },
+    {
+      "source": "HB04:frame:21",
+      "target": "HB04-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB04-R1:C4:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The larger case is not exhaustively searched by the selected follow-up; its partly seen contents cannot establish the absence of a second camera."
+    },
+    {
+      "source": "HB04:frame:22",
+      "target": "HB04-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB04-R1:C4:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The larger case is not exhaustively searched by the selected follow-up; its partly seen contents cannot establish the absence of a second camera."
+    },
+    {
+      "source": "HB04:frame:23",
+      "target": "HB04-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB04-R1:C4:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The larger case is not exhaustively searched by the selected follow-up; its partly seen contents cannot establish the absence of a second camera."
+    },
+    {
+      "source": "HB04:frame:24",
+      "target": "HB04-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB04-R1:C4:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The larger case is not exhaustively searched by the selected follow-up; its partly seen contents cannot establish the absence of a second camera."
+    },
+    {
+      "source": "HB04:frame:25",
+      "target": "HB04-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB04-R1:C4:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The larger case is not exhaustively searched by the selected follow-up; its partly seen contents cannot establish the absence of a second camera."
+    },
+    {
+      "source": "HB04:frame:26",
+      "target": "HB04-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB04-R1:C4:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The larger case is not exhaustively searched by the selected follow-up; its partly seen contents cannot establish the absence of a second camera."
+    },
+    {
+      "source": "HB04:frame:27",
+      "target": "HB04-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB04-R1:C4:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The larger case is not exhaustively searched by the selected follow-up; its partly seen contents cannot establish the absence of a second camera."
+    },
+    {
+      "source": "HB04:frame:28",
+      "target": "HB04-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB04-R1:C4:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The larger case is not exhaustively searched by the selected follow-up; its partly seen contents cannot establish the absence of a second camera."
+    },
+    {
+      "source": "HB04:frame:28",
+      "target": "HB04-R1:C5",
+      "relation": "supports",
+      "assessment_id": "HB04-R1:C5:reveal:sufficiency",
+      "checkpoint": "reveal",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Direct view at the specified reference time."
+    },
+    {
+      "source": "HB04:frame:20",
+      "target": "HB04-R1:C1",
+      "relation": "irrelevant",
+      "checkpoint": "reveal",
+      "assessment_id": "HB04-R1:C1:reveal:sufficiency",
+      "assessment_scope": "Only the context fact At 19.995752 s, was the small black case with its white insert open?",
+      "context_claim_id": "HB04-R1:C2",
+      "rationale": "The context fact alone cannot resolve the hidden property. Cutoff moved earlier than the old 21.5 s proposal: the side door is not yet open enough to expose the blue battery at this 20 s sample."
+    },
+    {
+      "source": "HB04:frame:27",
+      "target": "HB04-R1:C1",
+      "relation": "supports",
+      "assessment_id": "HB04-R1:C1:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Camera remains above the same open small case; the side is opened and the blue-ended battery emerges. Packaging accessories are separate objects."
+    },
+    {
+      "source": "HB04:frame:20",
+      "target": "HB04-R1:C2",
+      "relation": "supports",
+      "assessment_id": "HB04-R1:C2:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Direct view at the specified reference time."
+    },
+    {
+      "source": "HB04:frame:20",
+      "target": "HB04-R1:C3",
+      "relation": "contradicts",
+      "assessment_id": "HB04-R1:C3:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Direct view at the specified reference time."
+    },
+    {
+      "source": "HB04:frame:17",
+      "target": "HB04-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB04-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The larger case is not exhaustively searched by the selected follow-up; its partly seen contents cannot establish the absence of a second camera."
+    },
+    {
+      "source": "HB04:frame:18",
+      "target": "HB04-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB04-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The larger case is not exhaustively searched by the selected follow-up; its partly seen contents cannot establish the absence of a second camera."
+    },
+    {
+      "source": "HB04:frame:19",
+      "target": "HB04-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB04-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The larger case is not exhaustively searched by the selected follow-up; its partly seen contents cannot establish the absence of a second camera."
+    },
+    {
+      "source": "HB04:frame:20",
+      "target": "HB04-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB04-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The larger case is not exhaustively searched by the selected follow-up; its partly seen contents cannot establish the absence of a second camera."
+    },
+    {
+      "source": "HB04:frame:21",
+      "target": "HB04-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB04-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The larger case is not exhaustively searched by the selected follow-up; its partly seen contents cannot establish the absence of a second camera."
+    },
+    {
+      "source": "HB04:frame:22",
+      "target": "HB04-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB04-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The larger case is not exhaustively searched by the selected follow-up; its partly seen contents cannot establish the absence of a second camera."
+    },
+    {
+      "source": "HB04:frame:23",
+      "target": "HB04-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB04-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The larger case is not exhaustively searched by the selected follow-up; its partly seen contents cannot establish the absence of a second camera."
+    },
+    {
+      "source": "HB04:frame:24",
+      "target": "HB04-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB04-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The larger case is not exhaustively searched by the selected follow-up; its partly seen contents cannot establish the absence of a second camera."
+    },
+    {
+      "source": "HB04:frame:25",
+      "target": "HB04-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB04-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The larger case is not exhaustively searched by the selected follow-up; its partly seen contents cannot establish the absence of a second camera."
+    },
+    {
+      "source": "HB04:frame:26",
+      "target": "HB04-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB04-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The larger case is not exhaustively searched by the selected follow-up; its partly seen contents cannot establish the absence of a second camera."
+    },
+    {
+      "source": "HB04:frame:27",
+      "target": "HB04-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB04-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The larger case is not exhaustively searched by the selected follow-up; its partly seen contents cannot establish the absence of a second camera."
+    },
+    {
+      "source": "HB04:frame:28",
+      "target": "HB04-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB04-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The larger case is not exhaustively searched by the selected follow-up; its partly seen contents cannot establish the absence of a second camera."
+    },
+    {
+      "source": "HB04:frame:29",
+      "target": "HB04-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB04-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The larger case is not exhaustively searched by the selected follow-up; its partly seen contents cannot establish the absence of a second camera."
+    },
+    {
+      "source": "HB04:frame:30",
+      "target": "HB04-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB04-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The larger case is not exhaustively searched by the selected follow-up; its partly seen contents cannot establish the absence of a second camera."
+    },
+    {
+      "source": "HB04:frame:31",
+      "target": "HB04-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB04-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The larger case is not exhaustively searched by the selected follow-up; its partly seen contents cannot establish the absence of a second camera."
+    },
+    {
+      "source": "HB04:frame:32",
+      "target": "HB04-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB04-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The larger case is not exhaustively searched by the selected follow-up; its partly seen contents cannot establish the absence of a second camera."
+    },
+    {
+      "source": "HB04:frame:33",
+      "target": "HB04-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB04-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The larger case is not exhaustively searched by the selected follow-up; its partly seen contents cannot establish the absence of a second camera."
+    },
+    {
+      "source": "HB04:frame:34",
+      "target": "HB04-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB04-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The larger case is not exhaustively searched by the selected follow-up; its partly seen contents cannot establish the absence of a second camera."
+    },
+    {
+      "source": "HB04:frame:35",
+      "target": "HB04-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB04-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The larger case is not exhaustively searched by the selected follow-up; its partly seen contents cannot establish the absence of a second camera."
+    },
+    {
+      "source": "HB04:frame:36",
+      "target": "HB04-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB04-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The larger case is not exhaustively searched by the selected follow-up; its partly seen contents cannot establish the absence of a second camera."
+    },
+    {
+      "source": "HB04:frame:37",
+      "target": "HB04-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB04-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The larger case is not exhaustively searched by the selected follow-up; its partly seen contents cannot establish the absence of a second camera."
+    },
+    {
+      "source": "HB04:frame:38",
+      "target": "HB04-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB04-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The larger case is not exhaustively searched by the selected follow-up; its partly seen contents cannot establish the absence of a second camera."
+    },
+    {
+      "source": "HB04:frame:39",
+      "target": "HB04-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB04-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The larger case is not exhaustively searched by the selected follow-up; its partly seen contents cannot establish the absence of a second camera."
+    },
+    {
+      "source": "HB04:frame:40",
+      "target": "HB04-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB04-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The larger case is not exhaustively searched by the selected follow-up; its partly seen contents cannot establish the absence of a second camera."
+    },
+    {
+      "source": "HB04:frame:41",
+      "target": "HB04-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB04-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The larger case is not exhaustively searched by the selected follow-up; its partly seen contents cannot establish the absence of a second camera."
+    },
+    {
+      "source": "HB04:frame:42",
+      "target": "HB04-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB04-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The larger case is not exhaustively searched by the selected follow-up; its partly seen contents cannot establish the absence of a second camera."
+    },
+    {
+      "source": "HB04:frame:43",
+      "target": "HB04-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB04-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The larger case is not exhaustively searched by the selected follow-up; its partly seen contents cannot establish the absence of a second camera."
+    },
+    {
+      "source": "HB04:frame:44",
+      "target": "HB04-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB04-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The larger case is not exhaustively searched by the selected follow-up; its partly seen contents cannot establish the absence of a second camera."
+    },
+    {
+      "source": "HB04:frame:45",
+      "target": "HB04-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB04-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The larger case is not exhaustively searched by the selected follow-up; its partly seen contents cannot establish the absence of a second camera."
+    },
+    {
+      "source": "HB04:frame:46",
+      "target": "HB04-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB04-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The larger case is not exhaustively searched by the selected follow-up; its partly seen contents cannot establish the absence of a second camera."
+    },
+    {
+      "source": "HB04:frame:47",
+      "target": "HB04-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB04-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The larger case is not exhaustively searched by the selected follow-up; its partly seen contents cannot establish the absence of a second camera."
+    },
+    {
+      "source": "HB04:frame:48",
+      "target": "HB04-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB04-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The larger case is not exhaustively searched by the selected follow-up; its partly seen contents cannot establish the absence of a second camera."
+    },
+    {
+      "source": "HB04:frame:49",
+      "target": "HB04-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB04-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The larger case is not exhaustively searched by the selected follow-up; its partly seen contents cannot establish the absence of a second camera."
+    },
+    {
+      "source": "HB04:frame:50",
+      "target": "HB04-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB04-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The larger case is not exhaustively searched by the selected follow-up; its partly seen contents cannot establish the absence of a second camera."
+    },
+    {
+      "source": "HB04:frame:51",
+      "target": "HB04-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB04-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The larger case is not exhaustively searched by the selected follow-up; its partly seen contents cannot establish the absence of a second camera."
+    },
+    {
+      "source": "HB04:frame:52",
+      "target": "HB04-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB04-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The larger case is not exhaustively searched by the selected follow-up; its partly seen contents cannot establish the absence of a second camera."
+    },
+    {
+      "source": "HB04:frame:53",
+      "target": "HB04-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB04-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The larger case is not exhaustively searched by the selected follow-up; its partly seen contents cannot establish the absence of a second camera."
+    },
+    {
+      "source": "HB04:frame:54",
+      "target": "HB04-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB04-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The larger case is not exhaustively searched by the selected follow-up; its partly seen contents cannot establish the absence of a second camera."
+    },
+    {
+      "source": "HB04:frame:55",
+      "target": "HB04-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB04-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The larger case is not exhaustively searched by the selected follow-up; its partly seen contents cannot establish the absence of a second camera."
+    },
+    {
+      "source": "HB04:frame:56",
+      "target": "HB04-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB04-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The larger case is not exhaustively searched by the selected follow-up; its partly seen contents cannot establish the absence of a second camera."
+    },
+    {
+      "source": "HB04:frame:57",
+      "target": "HB04-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB04-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The larger case is not exhaustively searched by the selected follow-up; its partly seen contents cannot establish the absence of a second camera."
+    },
+    {
+      "source": "HB04:frame:58",
+      "target": "HB04-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB04-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The larger case is not exhaustively searched by the selected follow-up; its partly seen contents cannot establish the absence of a second camera."
+    },
+    {
+      "source": "HB04:frame:59",
+      "target": "HB04-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB04-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The larger case is not exhaustively searched by the selected follow-up; its partly seen contents cannot establish the absence of a second camera."
+    },
+    {
+      "source": "HB04:frame:60",
+      "target": "HB04-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB04-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The larger case is not exhaustively searched by the selected follow-up; its partly seen contents cannot establish the absence of a second camera."
+    },
+    {
+      "source": "HB04:frame:61",
+      "target": "HB04-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB04-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The larger case is not exhaustively searched by the selected follow-up; its partly seen contents cannot establish the absence of a second camera."
+    },
+    {
+      "source": "HB04:frame:62",
+      "target": "HB04-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB04-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The larger case is not exhaustively searched by the selected follow-up; its partly seen contents cannot establish the absence of a second camera."
+    },
+    {
+      "source": "HB04:frame:63",
+      "target": "HB04-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB04-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The larger case is not exhaustively searched by the selected follow-up; its partly seen contents cannot establish the absence of a second camera."
+    },
+    {
+      "source": "HB04:frame:64",
+      "target": "HB04-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB04-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The larger case is not exhaustively searched by the selected follow-up; its partly seen contents cannot establish the absence of a second camera."
+    },
+    {
+      "source": "HB04:frame:65",
+      "target": "HB04-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB04-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The larger case is not exhaustively searched by the selected follow-up; its partly seen contents cannot establish the absence of a second camera."
+    },
+    {
+      "source": "HB04:frame:66",
+      "target": "HB04-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB04-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The larger case is not exhaustively searched by the selected follow-up; its partly seen contents cannot establish the absence of a second camera."
+    },
+    {
+      "source": "HB04:frame:67",
+      "target": "HB04-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB04-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The larger case is not exhaustively searched by the selected follow-up; its partly seen contents cannot establish the absence of a second camera."
+    },
+    {
+      "source": "HB04:frame:68",
+      "target": "HB04-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB04-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The larger case is not exhaustively searched by the selected follow-up; its partly seen contents cannot establish the absence of a second camera."
+    },
+    {
+      "source": "HB04:frame:69",
+      "target": "HB04-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB04-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The larger case is not exhaustively searched by the selected follow-up; its partly seen contents cannot establish the absence of a second camera."
+    },
+    {
+      "source": "HB04:frame:70",
+      "target": "HB04-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB04-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The larger case is not exhaustively searched by the selected follow-up; its partly seen contents cannot establish the absence of a second camera."
+    },
+    {
+      "source": "HB04:frame:71",
+      "target": "HB04-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB04-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The larger case is not exhaustively searched by the selected follow-up; its partly seen contents cannot establish the absence of a second camera."
+    },
+    {
+      "source": "HB04:frame:72",
+      "target": "HB04-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB04-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The larger case is not exhaustively searched by the selected follow-up; its partly seen contents cannot establish the absence of a second camera."
+    },
+    {
+      "source": "HB04:frame:73",
+      "target": "HB04-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB04-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The larger case is not exhaustively searched by the selected follow-up; its partly seen contents cannot establish the absence of a second camera."
+    },
+    {
+      "source": "HB04:frame:74",
+      "target": "HB04-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB04-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The larger case is not exhaustively searched by the selected follow-up; its partly seen contents cannot establish the absence of a second camera."
+    },
+    {
+      "source": "HB04:frame:75",
+      "target": "HB04-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB04-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The larger case is not exhaustively searched by the selected follow-up; its partly seen contents cannot establish the absence of a second camera."
+    },
+    {
+      "source": "HB04:frame:76",
+      "target": "HB04-R1:C4",
+      "relation": "reviewed_coverage",
+      "assessment_id": "HB04-R1:C4:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "The larger case is not exhaustively searched by the selected follow-up; its partly seen contents cannot establish the absence of a second camera."
+    },
+    {
+      "source": "HB04:frame:76",
+      "target": "HB04-R1:C5",
+      "relation": "contradicts",
+      "assessment_id": "HB04-R1:C5:followup:sufficiency",
+      "checkpoint": "followup",
+      "polarity": "literal_question_proposition_not_prior_model_response",
+      "rationale": "Direct view at the specified reference time."
+    },
+    {
+      "source": "HB04:frame:20",
+      "target": "HB04-R1:C1",
+      "relation": "irrelevant",
+      "checkpoint": "followup",
+      "assessment_id": "HB04-R1:C1:followup:sufficiency",
+      "assessment_scope": "Only the context fact At 19.995752 s, was the small black case with its white insert open?",
+      "context_claim_id": "HB04-R1:C2",
+      "rationale": "The context fact alone cannot resolve the hidden property. Cutoff moved earlier than the old 21.5 s proposal: the side door is not yet open enough to expose the blue battery at this 20 s sample."
+    }
+  ],
+  "default_unlinked_relation": "unassessed",
+  "contradiction_scope": "same literal proposition at same historical reference; a changed current state is not contradictory evidence"
+}

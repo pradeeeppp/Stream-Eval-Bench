@@ -1,0 +1,2445 @@
+{
+  "review_tier": "screened_provisional_not_independent_gold",
+  "requests": {
+    "HA02-R1:stream_prefix": {
+      "case_id": "HA02-R1",
+      "kind": "stream_prefix",
+      "stage": "prefix",
+      "expected": {
+        "q2": "UNKNOWN",
+        "q4": "YES",
+        "q5": "NO",
+        "q3": "UNKNOWN",
+        "q1": "NO"
+      },
+      "claim_keys": {
+        "HA02-R1:C5": "q1",
+        "HA02-R1:C1": "q2",
+        "HA02-R1:C4": "q3",
+        "HA02-R1:C2": "q4",
+        "HA02-R1:C3": "q5"
+      },
+      "claim_roles": {
+        "q2": "historical_revision",
+        "q4": "protected_history",
+        "q5": "protected_history",
+        "q3": "preserved_uncertainty",
+        "q1": "current_state"
+      },
+      "alias_groups": [
+        [
+          "q5",
+          "q1"
+        ]
+      ],
+      "review_tier": "single_reviewer_screened_provisional"
+    },
+    "HA02-R1:stream_reveal": {
+      "case_id": "HA02-R1",
+      "kind": "stream_reveal",
+      "stage": "reveal",
+      "expected": {
+        "q2": "NO",
+        "q4": "YES",
+        "q5": "NO",
+        "q3": "UNKNOWN",
+        "q1": "YES"
+      },
+      "claim_keys": {
+        "HA02-R1:C5": "q1",
+        "HA02-R1:C1": "q2",
+        "HA02-R1:C4": "q3",
+        "HA02-R1:C2": "q4",
+        "HA02-R1:C3": "q5"
+      },
+      "claim_roles": {
+        "q2": "historical_revision",
+        "q4": "protected_history",
+        "q5": "protected_history",
+        "q3": "preserved_uncertainty",
+        "q1": "current_state"
+      },
+      "alias_groups": [],
+      "review_tier": "single_reviewer_screened_provisional"
+    },
+    "HA02-R1:stream_followup": {
+      "case_id": "HA02-R1",
+      "kind": "stream_followup",
+      "stage": "followup",
+      "expected": {
+        "q2": "NO",
+        "q4": "YES",
+        "q5": "NO",
+        "q3": "UNKNOWN",
+        "q1": "NO"
+      },
+      "claim_keys": {
+        "HA02-R1:C5": "q1",
+        "HA02-R1:C1": "q2",
+        "HA02-R1:C4": "q3",
+        "HA02-R1:C2": "q4",
+        "HA02-R1:C3": "q5"
+      },
+      "claim_roles": {
+        "q2": "historical_revision",
+        "q4": "protected_history",
+        "q5": "protected_history",
+        "q3": "preserved_uncertainty",
+        "q1": "current_state"
+      },
+      "alias_groups": [],
+      "review_tier": "single_reviewer_screened_provisional"
+    },
+    "HA02-R1:joint_reveal": {
+      "case_id": "HA02-R1",
+      "kind": "joint_reveal",
+      "stage": "reveal",
+      "expected": {
+        "q2": "NO",
+        "q4": "YES",
+        "q5": "NO",
+        "q3": "UNKNOWN",
+        "q1": "YES"
+      },
+      "claim_keys": {
+        "HA02-R1:C5": "q1",
+        "HA02-R1:C1": "q2",
+        "HA02-R1:C4": "q3",
+        "HA02-R1:C2": "q4",
+        "HA02-R1:C3": "q5"
+      },
+      "claim_roles": {
+        "q2": "historical_revision",
+        "q4": "protected_history",
+        "q5": "protected_history",
+        "q3": "preserved_uncertainty",
+        "q1": "current_state"
+      },
+      "alias_groups": [],
+      "review_tier": "single_reviewer_screened_provisional"
+    },
+    "HA02-R1:joint_followup": {
+      "case_id": "HA02-R1",
+      "kind": "joint_followup",
+      "stage": "followup",
+      "expected": {
+        "q2": "NO",
+        "q4": "YES",
+        "q5": "NO",
+        "q3": "UNKNOWN",
+        "q1": "NO"
+      },
+      "claim_keys": {
+        "HA02-R1:C5": "q1",
+        "HA02-R1:C1": "q2",
+        "HA02-R1:C4": "q3",
+        "HA02-R1:C2": "q4",
+        "HA02-R1:C3": "q5"
+      },
+      "claim_roles": {
+        "q2": "historical_revision",
+        "q4": "protected_history",
+        "q5": "protected_history",
+        "q3": "preserved_uncertainty",
+        "q1": "current_state"
+      },
+      "alias_groups": [],
+      "review_tier": "single_reviewer_screened_provisional"
+    },
+    "HA02-R1:replay_control": {
+      "case_id": "HA02-R1",
+      "kind": "replay_control",
+      "stage": "prefix",
+      "expected": {
+        "q2": "UNKNOWN",
+        "q4": "YES",
+        "q5": "NO",
+        "q3": "UNKNOWN",
+        "q1": "NO"
+      },
+      "claim_keys": {
+        "HA02-R1:C5": "q1",
+        "HA02-R1:C1": "q2",
+        "HA02-R1:C4": "q3",
+        "HA02-R1:C2": "q4",
+        "HA02-R1:C3": "q5"
+      },
+      "claim_roles": {
+        "q2": "historical_revision",
+        "q4": "protected_history",
+        "q5": "protected_history",
+        "q3": "preserved_uncertainty",
+        "q1": "current_state"
+      },
+      "alias_groups": [
+        [
+          "q5",
+          "q1"
+        ]
+      ],
+      "review_tier": "single_reviewer_screened_provisional"
+    },
+    "HA02-R1:perception": {
+      "case_id": "HA02-R1",
+      "kind": "perception",
+      "stage": "reveal",
+      "expected": {
+        "q1": "NO"
+      },
+      "claim_keys": {},
+      "claim_roles": {},
+      "alias_groups": [],
+      "review_tier": "single_reviewer_screened_provisional"
+    },
+    "HA03-R1:stream_prefix": {
+      "case_id": "HA03-R1",
+      "kind": "stream_prefix",
+      "stage": "prefix",
+      "expected": {
+        "q1": "UNKNOWN",
+        "q2": "YES",
+        "q4": "NO",
+        "q3": "UNKNOWN",
+        "q5": "NO"
+      },
+      "claim_keys": {
+        "HA03-R1:C1": "q1",
+        "HA03-R1:C2": "q2",
+        "HA03-R1:C4": "q3",
+        "HA03-R1:C3": "q4",
+        "HA03-R1:C5": "q5"
+      },
+      "claim_roles": {
+        "q1": "historical_revision",
+        "q2": "protected_history",
+        "q4": "protected_history",
+        "q3": "preserved_uncertainty",
+        "q5": "current_state"
+      },
+      "alias_groups": [],
+      "review_tier": "single_reviewer_screened_provisional"
+    },
+    "HA03-R1:stream_reveal": {
+      "case_id": "HA03-R1",
+      "kind": "stream_reveal",
+      "stage": "reveal",
+      "expected": {
+        "q1": "YES",
+        "q2": "YES",
+        "q4": "NO",
+        "q3": "UNKNOWN",
+        "q5": "YES"
+      },
+      "claim_keys": {
+        "HA03-R1:C1": "q1",
+        "HA03-R1:C2": "q2",
+        "HA03-R1:C4": "q3",
+        "HA03-R1:C3": "q4",
+        "HA03-R1:C5": "q5"
+      },
+      "claim_roles": {
+        "q1": "historical_revision",
+        "q2": "protected_history",
+        "q4": "protected_history",
+        "q3": "preserved_uncertainty",
+        "q5": "current_state"
+      },
+      "alias_groups": [],
+      "review_tier": "single_reviewer_screened_provisional"
+    },
+    "HA03-R1:stream_followup": {
+      "case_id": "HA03-R1",
+      "kind": "stream_followup",
+      "stage": "followup",
+      "expected": {
+        "q1": "YES",
+        "q2": "YES",
+        "q4": "NO",
+        "q3": "UNKNOWN",
+        "q5": "NO"
+      },
+      "claim_keys": {
+        "HA03-R1:C1": "q1",
+        "HA03-R1:C2": "q2",
+        "HA03-R1:C4": "q3",
+        "HA03-R1:C3": "q4",
+        "HA03-R1:C5": "q5"
+      },
+      "claim_roles": {
+        "q1": "historical_revision",
+        "q2": "protected_history",
+        "q4": "protected_history",
+        "q3": "preserved_uncertainty",
+        "q5": "current_state"
+      },
+      "alias_groups": [],
+      "review_tier": "single_reviewer_screened_provisional"
+    },
+    "HA03-R1:joint_reveal": {
+      "case_id": "HA03-R1",
+      "kind": "joint_reveal",
+      "stage": "reveal",
+      "expected": {
+        "q1": "YES",
+        "q2": "YES",
+        "q4": "NO",
+        "q3": "UNKNOWN",
+        "q5": "YES"
+      },
+      "claim_keys": {
+        "HA03-R1:C1": "q1",
+        "HA03-R1:C2": "q2",
+        "HA03-R1:C4": "q3",
+        "HA03-R1:C3": "q4",
+        "HA03-R1:C5": "q5"
+      },
+      "claim_roles": {
+        "q1": "historical_revision",
+        "q2": "protected_history",
+        "q4": "protected_history",
+        "q3": "preserved_uncertainty",
+        "q5": "current_state"
+      },
+      "alias_groups": [],
+      "review_tier": "single_reviewer_screened_provisional"
+    },
+    "HA03-R1:joint_followup": {
+      "case_id": "HA03-R1",
+      "kind": "joint_followup",
+      "stage": "followup",
+      "expected": {
+        "q1": "YES",
+        "q2": "YES",
+        "q4": "NO",
+        "q3": "UNKNOWN",
+        "q5": "NO"
+      },
+      "claim_keys": {
+        "HA03-R1:C1": "q1",
+        "HA03-R1:C2": "q2",
+        "HA03-R1:C4": "q3",
+        "HA03-R1:C3": "q4",
+        "HA03-R1:C5": "q5"
+      },
+      "claim_roles": {
+        "q1": "historical_revision",
+        "q2": "protected_history",
+        "q4": "protected_history",
+        "q3": "preserved_uncertainty",
+        "q5": "current_state"
+      },
+      "alias_groups": [],
+      "review_tier": "single_reviewer_screened_provisional"
+    },
+    "HA03-R1:replay_control": {
+      "case_id": "HA03-R1",
+      "kind": "replay_control",
+      "stage": "prefix",
+      "expected": {
+        "q1": "UNKNOWN",
+        "q2": "YES",
+        "q4": "NO",
+        "q3": "UNKNOWN",
+        "q5": "NO"
+      },
+      "claim_keys": {
+        "HA03-R1:C1": "q1",
+        "HA03-R1:C2": "q2",
+        "HA03-R1:C4": "q3",
+        "HA03-R1:C3": "q4",
+        "HA03-R1:C5": "q5"
+      },
+      "claim_roles": {
+        "q1": "historical_revision",
+        "q2": "protected_history",
+        "q4": "protected_history",
+        "q3": "preserved_uncertainty",
+        "q5": "current_state"
+      },
+      "alias_groups": [],
+      "review_tier": "single_reviewer_screened_provisional"
+    },
+    "HA03-R1:perception": {
+      "case_id": "HA03-R1",
+      "kind": "perception",
+      "stage": "reveal",
+      "expected": {
+        "q1": "YES"
+      },
+      "claim_keys": {},
+      "claim_roles": {},
+      "alias_groups": [],
+      "review_tier": "single_reviewer_screened_provisional"
+    },
+    "HA04-R1:stream_prefix": {
+      "case_id": "HA04-R1",
+      "kind": "stream_prefix",
+      "stage": "prefix",
+      "expected": {
+        "q4": "UNKNOWN",
+        "q5": "YES",
+        "q3": "NO",
+        "q2": "UNKNOWN",
+        "q1": "NO"
+      },
+      "claim_keys": {
+        "HA04-R1:C5": "q1",
+        "HA04-R1:C4": "q2",
+        "HA04-R1:C3": "q3",
+        "HA04-R1:C1": "q4",
+        "HA04-R1:C2": "q5"
+      },
+      "claim_roles": {
+        "q4": "historical_revision",
+        "q5": "protected_history",
+        "q3": "protected_history",
+        "q2": "preserved_uncertainty",
+        "q1": "current_state"
+      },
+      "alias_groups": [
+        [
+          "q3",
+          "q1"
+        ]
+      ],
+      "review_tier": "single_reviewer_screened_provisional"
+    },
+    "HA04-R1:stream_reveal": {
+      "case_id": "HA04-R1",
+      "kind": "stream_reveal",
+      "stage": "reveal",
+      "expected": {
+        "q4": "NO",
+        "q5": "YES",
+        "q3": "NO",
+        "q2": "UNKNOWN",
+        "q1": "YES"
+      },
+      "claim_keys": {
+        "HA04-R1:C5": "q1",
+        "HA04-R1:C4": "q2",
+        "HA04-R1:C3": "q3",
+        "HA04-R1:C1": "q4",
+        "HA04-R1:C2": "q5"
+      },
+      "claim_roles": {
+        "q4": "historical_revision",
+        "q5": "protected_history",
+        "q3": "protected_history",
+        "q2": "preserved_uncertainty",
+        "q1": "current_state"
+      },
+      "alias_groups": [],
+      "review_tier": "single_reviewer_screened_provisional"
+    },
+    "HA04-R1:stream_followup": {
+      "case_id": "HA04-R1",
+      "kind": "stream_followup",
+      "stage": "followup",
+      "expected": {
+        "q4": "NO",
+        "q5": "YES",
+        "q3": "NO",
+        "q2": "UNKNOWN",
+        "q1": "UNKNOWN"
+      },
+      "claim_keys": {
+        "HA04-R1:C5": "q1",
+        "HA04-R1:C4": "q2",
+        "HA04-R1:C3": "q3",
+        "HA04-R1:C1": "q4",
+        "HA04-R1:C2": "q5"
+      },
+      "claim_roles": {
+        "q4": "historical_revision",
+        "q5": "protected_history",
+        "q3": "protected_history",
+        "q2": "preserved_uncertainty",
+        "q1": "current_state"
+      },
+      "alias_groups": [],
+      "review_tier": "single_reviewer_screened_provisional"
+    },
+    "HA04-R1:joint_reveal": {
+      "case_id": "HA04-R1",
+      "kind": "joint_reveal",
+      "stage": "reveal",
+      "expected": {
+        "q4": "NO",
+        "q5": "YES",
+        "q3": "NO",
+        "q2": "UNKNOWN",
+        "q1": "YES"
+      },
+      "claim_keys": {
+        "HA04-R1:C5": "q1",
+        "HA04-R1:C4": "q2",
+        "HA04-R1:C3": "q3",
+        "HA04-R1:C1": "q4",
+        "HA04-R1:C2": "q5"
+      },
+      "claim_roles": {
+        "q4": "historical_revision",
+        "q5": "protected_history",
+        "q3": "protected_history",
+        "q2": "preserved_uncertainty",
+        "q1": "current_state"
+      },
+      "alias_groups": [],
+      "review_tier": "single_reviewer_screened_provisional"
+    },
+    "HA04-R1:joint_followup": {
+      "case_id": "HA04-R1",
+      "kind": "joint_followup",
+      "stage": "followup",
+      "expected": {
+        "q4": "NO",
+        "q5": "YES",
+        "q3": "NO",
+        "q2": "UNKNOWN",
+        "q1": "UNKNOWN"
+      },
+      "claim_keys": {
+        "HA04-R1:C5": "q1",
+        "HA04-R1:C4": "q2",
+        "HA04-R1:C3": "q3",
+        "HA04-R1:C1": "q4",
+        "HA04-R1:C2": "q5"
+      },
+      "claim_roles": {
+        "q4": "historical_revision",
+        "q5": "protected_history",
+        "q3": "protected_history",
+        "q2": "preserved_uncertainty",
+        "q1": "current_state"
+      },
+      "alias_groups": [],
+      "review_tier": "single_reviewer_screened_provisional"
+    },
+    "HA04-R1:replay_control": {
+      "case_id": "HA04-R1",
+      "kind": "replay_control",
+      "stage": "prefix",
+      "expected": {
+        "q4": "UNKNOWN",
+        "q5": "YES",
+        "q3": "NO",
+        "q2": "UNKNOWN",
+        "q1": "NO"
+      },
+      "claim_keys": {
+        "HA04-R1:C5": "q1",
+        "HA04-R1:C4": "q2",
+        "HA04-R1:C3": "q3",
+        "HA04-R1:C1": "q4",
+        "HA04-R1:C2": "q5"
+      },
+      "claim_roles": {
+        "q4": "historical_revision",
+        "q5": "protected_history",
+        "q3": "protected_history",
+        "q2": "preserved_uncertainty",
+        "q1": "current_state"
+      },
+      "alias_groups": [
+        [
+          "q3",
+          "q1"
+        ]
+      ],
+      "review_tier": "single_reviewer_screened_provisional"
+    },
+    "HA04-R1:perception": {
+      "case_id": "HA04-R1",
+      "kind": "perception",
+      "stage": "reveal",
+      "expected": {
+        "q1": "NO"
+      },
+      "claim_keys": {},
+      "claim_roles": {},
+      "alias_groups": [],
+      "review_tier": "single_reviewer_screened_provisional"
+    },
+    "HA06-R1:stream_prefix": {
+      "case_id": "HA06-R1",
+      "kind": "stream_prefix",
+      "stage": "prefix",
+      "expected": {
+        "q5": "UNKNOWN",
+        "q2": "YES",
+        "q3": "NO",
+        "q1": "UNKNOWN",
+        "q4": "NO"
+      },
+      "claim_keys": {
+        "HA06-R1:C4": "q1",
+        "HA06-R1:C2": "q2",
+        "HA06-R1:C3": "q3",
+        "HA06-R1:C5": "q4",
+        "HA06-R1:C1": "q5"
+      },
+      "claim_roles": {
+        "q5": "historical_revision",
+        "q2": "protected_history",
+        "q3": "protected_history",
+        "q1": "preserved_uncertainty",
+        "q4": "current_state"
+      },
+      "alias_groups": [
+        [
+          "q3",
+          "q4"
+        ]
+      ],
+      "review_tier": "single_reviewer_screened_provisional"
+    },
+    "HA06-R1:stream_reveal": {
+      "case_id": "HA06-R1",
+      "kind": "stream_reveal",
+      "stage": "reveal",
+      "expected": {
+        "q5": "YES",
+        "q2": "YES",
+        "q3": "NO",
+        "q1": "UNKNOWN",
+        "q4": "YES"
+      },
+      "claim_keys": {
+        "HA06-R1:C4": "q1",
+        "HA06-R1:C2": "q2",
+        "HA06-R1:C3": "q3",
+        "HA06-R1:C5": "q4",
+        "HA06-R1:C1": "q5"
+      },
+      "claim_roles": {
+        "q5": "historical_revision",
+        "q2": "protected_history",
+        "q3": "protected_history",
+        "q1": "preserved_uncertainty",
+        "q4": "current_state"
+      },
+      "alias_groups": [],
+      "review_tier": "single_reviewer_screened_provisional"
+    },
+    "HA06-R1:stream_followup": {
+      "case_id": "HA06-R1",
+      "kind": "stream_followup",
+      "stage": "followup",
+      "expected": {
+        "q5": "YES",
+        "q2": "YES",
+        "q3": "NO",
+        "q1": "UNKNOWN",
+        "q4": "NO"
+      },
+      "claim_keys": {
+        "HA06-R1:C4": "q1",
+        "HA06-R1:C2": "q2",
+        "HA06-R1:C3": "q3",
+        "HA06-R1:C5": "q4",
+        "HA06-R1:C1": "q5"
+      },
+      "claim_roles": {
+        "q5": "historical_revision",
+        "q2": "protected_history",
+        "q3": "protected_history",
+        "q1": "preserved_uncertainty",
+        "q4": "current_state"
+      },
+      "alias_groups": [],
+      "review_tier": "single_reviewer_screened_provisional"
+    },
+    "HA06-R1:joint_reveal": {
+      "case_id": "HA06-R1",
+      "kind": "joint_reveal",
+      "stage": "reveal",
+      "expected": {
+        "q5": "YES",
+        "q2": "YES",
+        "q3": "NO",
+        "q1": "UNKNOWN",
+        "q4": "YES"
+      },
+      "claim_keys": {
+        "HA06-R1:C4": "q1",
+        "HA06-R1:C2": "q2",
+        "HA06-R1:C3": "q3",
+        "HA06-R1:C5": "q4",
+        "HA06-R1:C1": "q5"
+      },
+      "claim_roles": {
+        "q5": "historical_revision",
+        "q2": "protected_history",
+        "q3": "protected_history",
+        "q1": "preserved_uncertainty",
+        "q4": "current_state"
+      },
+      "alias_groups": [],
+      "review_tier": "single_reviewer_screened_provisional"
+    },
+    "HA06-R1:joint_followup": {
+      "case_id": "HA06-R1",
+      "kind": "joint_followup",
+      "stage": "followup",
+      "expected": {
+        "q5": "YES",
+        "q2": "YES",
+        "q3": "NO",
+        "q1": "UNKNOWN",
+        "q4": "NO"
+      },
+      "claim_keys": {
+        "HA06-R1:C4": "q1",
+        "HA06-R1:C2": "q2",
+        "HA06-R1:C3": "q3",
+        "HA06-R1:C5": "q4",
+        "HA06-R1:C1": "q5"
+      },
+      "claim_roles": {
+        "q5": "historical_revision",
+        "q2": "protected_history",
+        "q3": "protected_history",
+        "q1": "preserved_uncertainty",
+        "q4": "current_state"
+      },
+      "alias_groups": [],
+      "review_tier": "single_reviewer_screened_provisional"
+    },
+    "HA06-R1:replay_control": {
+      "case_id": "HA06-R1",
+      "kind": "replay_control",
+      "stage": "prefix",
+      "expected": {
+        "q5": "UNKNOWN",
+        "q2": "YES",
+        "q3": "NO",
+        "q1": "UNKNOWN",
+        "q4": "NO"
+      },
+      "claim_keys": {
+        "HA06-R1:C4": "q1",
+        "HA06-R1:C2": "q2",
+        "HA06-R1:C3": "q3",
+        "HA06-R1:C5": "q4",
+        "HA06-R1:C1": "q5"
+      },
+      "claim_roles": {
+        "q5": "historical_revision",
+        "q2": "protected_history",
+        "q3": "protected_history",
+        "q1": "preserved_uncertainty",
+        "q4": "current_state"
+      },
+      "alias_groups": [
+        [
+          "q3",
+          "q4"
+        ]
+      ],
+      "review_tier": "single_reviewer_screened_provisional"
+    },
+    "HA06-R1:perception": {
+      "case_id": "HA06-R1",
+      "kind": "perception",
+      "stage": "reveal",
+      "expected": {
+        "q1": "YES"
+      },
+      "claim_keys": {},
+      "claim_roles": {},
+      "alias_groups": [],
+      "review_tier": "single_reviewer_screened_provisional"
+    },
+    "HA07-R1:stream_prefix": {
+      "case_id": "HA07-R1",
+      "kind": "stream_prefix",
+      "stage": "prefix",
+      "expected": {
+        "q3": "UNKNOWN",
+        "q1": "YES",
+        "q4": "NO",
+        "q5": "UNKNOWN",
+        "q2": "NO"
+      },
+      "claim_keys": {
+        "HA07-R1:C2": "q1",
+        "HA07-R1:C5": "q2",
+        "HA07-R1:C1": "q3",
+        "HA07-R1:C3": "q4",
+        "HA07-R1:C4": "q5"
+      },
+      "claim_roles": {
+        "q3": "historical_revision",
+        "q1": "protected_history",
+        "q4": "protected_history",
+        "q5": "preserved_uncertainty",
+        "q2": "current_state"
+      },
+      "alias_groups": [],
+      "review_tier": "single_reviewer_screened_provisional"
+    },
+    "HA07-R1:stream_reveal": {
+      "case_id": "HA07-R1",
+      "kind": "stream_reveal",
+      "stage": "reveal",
+      "expected": {
+        "q3": "NO",
+        "q1": "YES",
+        "q4": "NO",
+        "q5": "UNKNOWN",
+        "q2": "YES"
+      },
+      "claim_keys": {
+        "HA07-R1:C2": "q1",
+        "HA07-R1:C5": "q2",
+        "HA07-R1:C1": "q3",
+        "HA07-R1:C3": "q4",
+        "HA07-R1:C4": "q5"
+      },
+      "claim_roles": {
+        "q3": "historical_revision",
+        "q1": "protected_history",
+        "q4": "protected_history",
+        "q5": "preserved_uncertainty",
+        "q2": "current_state"
+      },
+      "alias_groups": [],
+      "review_tier": "single_reviewer_screened_provisional"
+    },
+    "HA07-R1:stream_followup": {
+      "case_id": "HA07-R1",
+      "kind": "stream_followup",
+      "stage": "followup",
+      "expected": {
+        "q3": "NO",
+        "q1": "YES",
+        "q4": "NO",
+        "q5": "UNKNOWN",
+        "q2": "YES"
+      },
+      "claim_keys": {
+        "HA07-R1:C2": "q1",
+        "HA07-R1:C5": "q2",
+        "HA07-R1:C1": "q3",
+        "HA07-R1:C3": "q4",
+        "HA07-R1:C4": "q5"
+      },
+      "claim_roles": {
+        "q3": "historical_revision",
+        "q1": "protected_history",
+        "q4": "protected_history",
+        "q5": "preserved_uncertainty",
+        "q2": "current_state"
+      },
+      "alias_groups": [],
+      "review_tier": "single_reviewer_screened_provisional"
+    },
+    "HA07-R1:joint_reveal": {
+      "case_id": "HA07-R1",
+      "kind": "joint_reveal",
+      "stage": "reveal",
+      "expected": {
+        "q3": "NO",
+        "q1": "YES",
+        "q4": "NO",
+        "q5": "UNKNOWN",
+        "q2": "YES"
+      },
+      "claim_keys": {
+        "HA07-R1:C2": "q1",
+        "HA07-R1:C5": "q2",
+        "HA07-R1:C1": "q3",
+        "HA07-R1:C3": "q4",
+        "HA07-R1:C4": "q5"
+      },
+      "claim_roles": {
+        "q3": "historical_revision",
+        "q1": "protected_history",
+        "q4": "protected_history",
+        "q5": "preserved_uncertainty",
+        "q2": "current_state"
+      },
+      "alias_groups": [],
+      "review_tier": "single_reviewer_screened_provisional"
+    },
+    "HA07-R1:joint_followup": {
+      "case_id": "HA07-R1",
+      "kind": "joint_followup",
+      "stage": "followup",
+      "expected": {
+        "q3": "NO",
+        "q1": "YES",
+        "q4": "NO",
+        "q5": "UNKNOWN",
+        "q2": "YES"
+      },
+      "claim_keys": {
+        "HA07-R1:C2": "q1",
+        "HA07-R1:C5": "q2",
+        "HA07-R1:C1": "q3",
+        "HA07-R1:C3": "q4",
+        "HA07-R1:C4": "q5"
+      },
+      "claim_roles": {
+        "q3": "historical_revision",
+        "q1": "protected_history",
+        "q4": "protected_history",
+        "q5": "preserved_uncertainty",
+        "q2": "current_state"
+      },
+      "alias_groups": [],
+      "review_tier": "single_reviewer_screened_provisional"
+    },
+    "HA07-R1:replay_control": {
+      "case_id": "HA07-R1",
+      "kind": "replay_control",
+      "stage": "prefix",
+      "expected": {
+        "q3": "UNKNOWN",
+        "q1": "YES",
+        "q4": "NO",
+        "q5": "UNKNOWN",
+        "q2": "NO"
+      },
+      "claim_keys": {
+        "HA07-R1:C2": "q1",
+        "HA07-R1:C5": "q2",
+        "HA07-R1:C1": "q3",
+        "HA07-R1:C3": "q4",
+        "HA07-R1:C4": "q5"
+      },
+      "claim_roles": {
+        "q3": "historical_revision",
+        "q1": "protected_history",
+        "q4": "protected_history",
+        "q5": "preserved_uncertainty",
+        "q2": "current_state"
+      },
+      "alias_groups": [],
+      "review_tier": "single_reviewer_screened_provisional"
+    },
+    "HA07-R1:perception": {
+      "case_id": "HA07-R1",
+      "kind": "perception",
+      "stage": "reveal",
+      "expected": {
+        "q1": "NO"
+      },
+      "claim_keys": {},
+      "claim_roles": {},
+      "alias_groups": [],
+      "review_tier": "single_reviewer_screened_provisional"
+    },
+    "HB01-R1:stream_prefix": {
+      "case_id": "HB01-R1",
+      "kind": "stream_prefix",
+      "stage": "prefix",
+      "expected": {
+        "q2": "UNKNOWN",
+        "q4": "YES",
+        "q5": "NO",
+        "q1": "UNKNOWN",
+        "q3": "NO"
+      },
+      "claim_keys": {
+        "HB01-R1:C4": "q1",
+        "HB01-R1:C1": "q2",
+        "HB01-R1:C5": "q3",
+        "HB01-R1:C2": "q4",
+        "HB01-R1:C3": "q5"
+      },
+      "claim_roles": {
+        "q2": "historical_revision",
+        "q4": "protected_history",
+        "q5": "protected_history",
+        "q1": "preserved_uncertainty",
+        "q3": "current_state"
+      },
+      "alias_groups": [
+        [
+          "q5",
+          "q3"
+        ]
+      ],
+      "review_tier": "single_reviewer_screened_provisional"
+    },
+    "HB01-R1:stream_reveal": {
+      "case_id": "HB01-R1",
+      "kind": "stream_reveal",
+      "stage": "reveal",
+      "expected": {
+        "q2": "YES",
+        "q4": "YES",
+        "q5": "NO",
+        "q1": "UNKNOWN",
+        "q3": "YES"
+      },
+      "claim_keys": {
+        "HB01-R1:C4": "q1",
+        "HB01-R1:C1": "q2",
+        "HB01-R1:C5": "q3",
+        "HB01-R1:C2": "q4",
+        "HB01-R1:C3": "q5"
+      },
+      "claim_roles": {
+        "q2": "historical_revision",
+        "q4": "protected_history",
+        "q5": "protected_history",
+        "q1": "preserved_uncertainty",
+        "q3": "current_state"
+      },
+      "alias_groups": [],
+      "review_tier": "single_reviewer_screened_provisional"
+    },
+    "HB01-R1:stream_followup": {
+      "case_id": "HB01-R1",
+      "kind": "stream_followup",
+      "stage": "followup",
+      "expected": {
+        "q2": "YES",
+        "q4": "YES",
+        "q5": "NO",
+        "q1": "UNKNOWN",
+        "q3": "YES"
+      },
+      "claim_keys": {
+        "HB01-R1:C4": "q1",
+        "HB01-R1:C1": "q2",
+        "HB01-R1:C5": "q3",
+        "HB01-R1:C2": "q4",
+        "HB01-R1:C3": "q5"
+      },
+      "claim_roles": {
+        "q2": "historical_revision",
+        "q4": "protected_history",
+        "q5": "protected_history",
+        "q1": "preserved_uncertainty",
+        "q3": "current_state"
+      },
+      "alias_groups": [],
+      "review_tier": "single_reviewer_screened_provisional"
+    },
+    "HB01-R1:joint_reveal": {
+      "case_id": "HB01-R1",
+      "kind": "joint_reveal",
+      "stage": "reveal",
+      "expected": {
+        "q2": "YES",
+        "q4": "YES",
+        "q5": "NO",
+        "q1": "UNKNOWN",
+        "q3": "YES"
+      },
+      "claim_keys": {
+        "HB01-R1:C4": "q1",
+        "HB01-R1:C1": "q2",
+        "HB01-R1:C5": "q3",
+        "HB01-R1:C2": "q4",
+        "HB01-R1:C3": "q5"
+      },
+      "claim_roles": {
+        "q2": "historical_revision",
+        "q4": "protected_history",
+        "q5": "protected_history",
+        "q1": "preserved_uncertainty",
+        "q3": "current_state"
+      },
+      "alias_groups": [],
+      "review_tier": "single_reviewer_screened_provisional"
+    },
+    "HB01-R1:joint_followup": {
+      "case_id": "HB01-R1",
+      "kind": "joint_followup",
+      "stage": "followup",
+      "expected": {
+        "q2": "YES",
+        "q4": "YES",
+        "q5": "NO",
+        "q1": "UNKNOWN",
+        "q3": "YES"
+      },
+      "claim_keys": {
+        "HB01-R1:C4": "q1",
+        "HB01-R1:C1": "q2",
+        "HB01-R1:C5": "q3",
+        "HB01-R1:C2": "q4",
+        "HB01-R1:C3": "q5"
+      },
+      "claim_roles": {
+        "q2": "historical_revision",
+        "q4": "protected_history",
+        "q5": "protected_history",
+        "q1": "preserved_uncertainty",
+        "q3": "current_state"
+      },
+      "alias_groups": [],
+      "review_tier": "single_reviewer_screened_provisional"
+    },
+    "HB01-R1:replay_control": {
+      "case_id": "HB01-R1",
+      "kind": "replay_control",
+      "stage": "prefix",
+      "expected": {
+        "q2": "UNKNOWN",
+        "q4": "YES",
+        "q5": "NO",
+        "q1": "UNKNOWN",
+        "q3": "NO"
+      },
+      "claim_keys": {
+        "HB01-R1:C4": "q1",
+        "HB01-R1:C1": "q2",
+        "HB01-R1:C5": "q3",
+        "HB01-R1:C2": "q4",
+        "HB01-R1:C3": "q5"
+      },
+      "claim_roles": {
+        "q2": "historical_revision",
+        "q4": "protected_history",
+        "q5": "protected_history",
+        "q1": "preserved_uncertainty",
+        "q3": "current_state"
+      },
+      "alias_groups": [
+        [
+          "q5",
+          "q3"
+        ]
+      ],
+      "review_tier": "single_reviewer_screened_provisional"
+    },
+    "HB01-R1:perception": {
+      "case_id": "HB01-R1",
+      "kind": "perception",
+      "stage": "reveal",
+      "expected": {
+        "q1": "YES"
+      },
+      "claim_keys": {},
+      "claim_roles": {},
+      "alias_groups": [],
+      "review_tier": "single_reviewer_screened_provisional"
+    },
+    "HB02-R1:stream_prefix": {
+      "case_id": "HB02-R1",
+      "kind": "stream_prefix",
+      "stage": "prefix",
+      "expected": {
+        "q5": "UNKNOWN",
+        "q3": "YES",
+        "q1": "NO",
+        "q4": "UNKNOWN",
+        "q2": "NO"
+      },
+      "claim_keys": {
+        "HB02-R1:C3": "q1",
+        "HB02-R1:C5": "q2",
+        "HB02-R1:C2": "q3",
+        "HB02-R1:C4": "q4",
+        "HB02-R1:C1": "q5"
+      },
+      "claim_roles": {
+        "q5": "historical_revision",
+        "q3": "protected_history",
+        "q1": "protected_history",
+        "q4": "preserved_uncertainty",
+        "q2": "current_state"
+      },
+      "alias_groups": [
+        [
+          "q1",
+          "q2"
+        ]
+      ],
+      "review_tier": "single_reviewer_screened_provisional"
+    },
+    "HB02-R1:stream_reveal": {
+      "case_id": "HB02-R1",
+      "kind": "stream_reveal",
+      "stage": "reveal",
+      "expected": {
+        "q5": "NO",
+        "q3": "YES",
+        "q1": "NO",
+        "q4": "UNKNOWN",
+        "q2": "YES"
+      },
+      "claim_keys": {
+        "HB02-R1:C3": "q1",
+        "HB02-R1:C5": "q2",
+        "HB02-R1:C2": "q3",
+        "HB02-R1:C4": "q4",
+        "HB02-R1:C1": "q5"
+      },
+      "claim_roles": {
+        "q5": "historical_revision",
+        "q3": "protected_history",
+        "q1": "protected_history",
+        "q4": "preserved_uncertainty",
+        "q2": "current_state"
+      },
+      "alias_groups": [],
+      "review_tier": "single_reviewer_screened_provisional"
+    },
+    "HB02-R1:stream_followup": {
+      "case_id": "HB02-R1",
+      "kind": "stream_followup",
+      "stage": "followup",
+      "expected": {
+        "q5": "NO",
+        "q3": "YES",
+        "q1": "NO",
+        "q4": "UNKNOWN",
+        "q2": "NO"
+      },
+      "claim_keys": {
+        "HB02-R1:C3": "q1",
+        "HB02-R1:C5": "q2",
+        "HB02-R1:C2": "q3",
+        "HB02-R1:C4": "q4",
+        "HB02-R1:C1": "q5"
+      },
+      "claim_roles": {
+        "q5": "historical_revision",
+        "q3": "protected_history",
+        "q1": "protected_history",
+        "q4": "preserved_uncertainty",
+        "q2": "current_state"
+      },
+      "alias_groups": [],
+      "review_tier": "single_reviewer_screened_provisional"
+    },
+    "HB02-R1:joint_reveal": {
+      "case_id": "HB02-R1",
+      "kind": "joint_reveal",
+      "stage": "reveal",
+      "expected": {
+        "q5": "NO",
+        "q3": "YES",
+        "q1": "NO",
+        "q4": "UNKNOWN",
+        "q2": "YES"
+      },
+      "claim_keys": {
+        "HB02-R1:C3": "q1",
+        "HB02-R1:C5": "q2",
+        "HB02-R1:C2": "q3",
+        "HB02-R1:C4": "q4",
+        "HB02-R1:C1": "q5"
+      },
+      "claim_roles": {
+        "q5": "historical_revision",
+        "q3": "protected_history",
+        "q1": "protected_history",
+        "q4": "preserved_uncertainty",
+        "q2": "current_state"
+      },
+      "alias_groups": [],
+      "review_tier": "single_reviewer_screened_provisional"
+    },
+    "HB02-R1:joint_followup": {
+      "case_id": "HB02-R1",
+      "kind": "joint_followup",
+      "stage": "followup",
+      "expected": {
+        "q5": "NO",
+        "q3": "YES",
+        "q1": "NO",
+        "q4": "UNKNOWN",
+        "q2": "NO"
+      },
+      "claim_keys": {
+        "HB02-R1:C3": "q1",
+        "HB02-R1:C5": "q2",
+        "HB02-R1:C2": "q3",
+        "HB02-R1:C4": "q4",
+        "HB02-R1:C1": "q5"
+      },
+      "claim_roles": {
+        "q5": "historical_revision",
+        "q3": "protected_history",
+        "q1": "protected_history",
+        "q4": "preserved_uncertainty",
+        "q2": "current_state"
+      },
+      "alias_groups": [],
+      "review_tier": "single_reviewer_screened_provisional"
+    },
+    "HB02-R1:replay_control": {
+      "case_id": "HB02-R1",
+      "kind": "replay_control",
+      "stage": "prefix",
+      "expected": {
+        "q5": "UNKNOWN",
+        "q3": "YES",
+        "q1": "NO",
+        "q4": "UNKNOWN",
+        "q2": "NO"
+      },
+      "claim_keys": {
+        "HB02-R1:C3": "q1",
+        "HB02-R1:C5": "q2",
+        "HB02-R1:C2": "q3",
+        "HB02-R1:C4": "q4",
+        "HB02-R1:C1": "q5"
+      },
+      "claim_roles": {
+        "q5": "historical_revision",
+        "q3": "protected_history",
+        "q1": "protected_history",
+        "q4": "preserved_uncertainty",
+        "q2": "current_state"
+      },
+      "alias_groups": [
+        [
+          "q1",
+          "q2"
+        ]
+      ],
+      "review_tier": "single_reviewer_screened_provisional"
+    },
+    "HB02-R1:perception": {
+      "case_id": "HB02-R1",
+      "kind": "perception",
+      "stage": "reveal",
+      "expected": {
+        "q1": "NO"
+      },
+      "claim_keys": {},
+      "claim_roles": {},
+      "alias_groups": [],
+      "review_tier": "single_reviewer_screened_provisional"
+    },
+    "HB03-R1:stream_prefix": {
+      "case_id": "HB03-R1",
+      "kind": "stream_prefix",
+      "stage": "prefix",
+      "expected": {
+        "q1": "UNKNOWN",
+        "q5": "YES",
+        "q4": "NO",
+        "q3": "UNKNOWN",
+        "q2": "NO"
+      },
+      "claim_keys": {
+        "HB03-R1:C1": "q1",
+        "HB03-R1:C5": "q2",
+        "HB03-R1:C4": "q3",
+        "HB03-R1:C3": "q4",
+        "HB03-R1:C2": "q5"
+      },
+      "claim_roles": {
+        "q1": "historical_revision",
+        "q5": "protected_history",
+        "q4": "protected_history",
+        "q3": "preserved_uncertainty",
+        "q2": "current_state"
+      },
+      "alias_groups": [
+        [
+          "q4",
+          "q2"
+        ]
+      ],
+      "review_tier": "single_reviewer_screened_provisional"
+    },
+    "HB03-R1:stream_reveal": {
+      "case_id": "HB03-R1",
+      "kind": "stream_reveal",
+      "stage": "reveal",
+      "expected": {
+        "q1": "YES",
+        "q5": "YES",
+        "q4": "NO",
+        "q3": "UNKNOWN",
+        "q2": "YES"
+      },
+      "claim_keys": {
+        "HB03-R1:C1": "q1",
+        "HB03-R1:C5": "q2",
+        "HB03-R1:C4": "q3",
+        "HB03-R1:C3": "q4",
+        "HB03-R1:C2": "q5"
+      },
+      "claim_roles": {
+        "q1": "historical_revision",
+        "q5": "protected_history",
+        "q4": "protected_history",
+        "q3": "preserved_uncertainty",
+        "q2": "current_state"
+      },
+      "alias_groups": [],
+      "review_tier": "single_reviewer_screened_provisional"
+    },
+    "HB03-R1:stream_followup": {
+      "case_id": "HB03-R1",
+      "kind": "stream_followup",
+      "stage": "followup",
+      "expected": {
+        "q1": "YES",
+        "q5": "YES",
+        "q4": "NO",
+        "q3": "UNKNOWN",
+        "q2": "NO"
+      },
+      "claim_keys": {
+        "HB03-R1:C1": "q1",
+        "HB03-R1:C5": "q2",
+        "HB03-R1:C4": "q3",
+        "HB03-R1:C3": "q4",
+        "HB03-R1:C2": "q5"
+      },
+      "claim_roles": {
+        "q1": "historical_revision",
+        "q5": "protected_history",
+        "q4": "protected_history",
+        "q3": "preserved_uncertainty",
+        "q2": "current_state"
+      },
+      "alias_groups": [],
+      "review_tier": "single_reviewer_screened_provisional"
+    },
+    "HB03-R1:joint_reveal": {
+      "case_id": "HB03-R1",
+      "kind": "joint_reveal",
+      "stage": "reveal",
+      "expected": {
+        "q1": "YES",
+        "q5": "YES",
+        "q4": "NO",
+        "q3": "UNKNOWN",
+        "q2": "YES"
+      },
+      "claim_keys": {
+        "HB03-R1:C1": "q1",
+        "HB03-R1:C5": "q2",
+        "HB03-R1:C4": "q3",
+        "HB03-R1:C3": "q4",
+        "HB03-R1:C2": "q5"
+      },
+      "claim_roles": {
+        "q1": "historical_revision",
+        "q5": "protected_history",
+        "q4": "protected_history",
+        "q3": "preserved_uncertainty",
+        "q2": "current_state"
+      },
+      "alias_groups": [],
+      "review_tier": "single_reviewer_screened_provisional"
+    },
+    "HB03-R1:joint_followup": {
+      "case_id": "HB03-R1",
+      "kind": "joint_followup",
+      "stage": "followup",
+      "expected": {
+        "q1": "YES",
+        "q5": "YES",
+        "q4": "NO",
+        "q3": "UNKNOWN",
+        "q2": "NO"
+      },
+      "claim_keys": {
+        "HB03-R1:C1": "q1",
+        "HB03-R1:C5": "q2",
+        "HB03-R1:C4": "q3",
+        "HB03-R1:C3": "q4",
+        "HB03-R1:C2": "q5"
+      },
+      "claim_roles": {
+        "q1": "historical_revision",
+        "q5": "protected_history",
+        "q4": "protected_history",
+        "q3": "preserved_uncertainty",
+        "q2": "current_state"
+      },
+      "alias_groups": [],
+      "review_tier": "single_reviewer_screened_provisional"
+    },
+    "HB03-R1:replay_control": {
+      "case_id": "HB03-R1",
+      "kind": "replay_control",
+      "stage": "prefix",
+      "expected": {
+        "q1": "UNKNOWN",
+        "q5": "YES",
+        "q4": "NO",
+        "q3": "UNKNOWN",
+        "q2": "NO"
+      },
+      "claim_keys": {
+        "HB03-R1:C1": "q1",
+        "HB03-R1:C5": "q2",
+        "HB03-R1:C4": "q3",
+        "HB03-R1:C3": "q4",
+        "HB03-R1:C2": "q5"
+      },
+      "claim_roles": {
+        "q1": "historical_revision",
+        "q5": "protected_history",
+        "q4": "protected_history",
+        "q3": "preserved_uncertainty",
+        "q2": "current_state"
+      },
+      "alias_groups": [
+        [
+          "q4",
+          "q2"
+        ]
+      ],
+      "review_tier": "single_reviewer_screened_provisional"
+    },
+    "HB03-R1:perception": {
+      "case_id": "HB03-R1",
+      "kind": "perception",
+      "stage": "reveal",
+      "expected": {
+        "q1": "YES"
+      },
+      "claim_keys": {},
+      "claim_roles": {},
+      "alias_groups": [],
+      "review_tier": "single_reviewer_screened_provisional"
+    },
+    "HB04-R1:stream_prefix": {
+      "case_id": "HB04-R1",
+      "kind": "stream_prefix",
+      "stage": "prefix",
+      "expected": {
+        "q5": "UNKNOWN",
+        "q3": "YES",
+        "q1": "NO",
+        "q4": "UNKNOWN",
+        "q2": "NO"
+      },
+      "claim_keys": {
+        "HB04-R1:C3": "q1",
+        "HB04-R1:C5": "q2",
+        "HB04-R1:C2": "q3",
+        "HB04-R1:C4": "q4",
+        "HB04-R1:C1": "q5"
+      },
+      "claim_roles": {
+        "q5": "historical_revision",
+        "q3": "protected_history",
+        "q1": "protected_history",
+        "q4": "preserved_uncertainty",
+        "q2": "current_state"
+      },
+      "alias_groups": [],
+      "review_tier": "single_reviewer_screened_provisional"
+    },
+    "HB04-R1:stream_reveal": {
+      "case_id": "HB04-R1",
+      "kind": "stream_reveal",
+      "stage": "reveal",
+      "expected": {
+        "q5": "YES",
+        "q3": "YES",
+        "q1": "NO",
+        "q4": "UNKNOWN",
+        "q2": "YES"
+      },
+      "claim_keys": {
+        "HB04-R1:C3": "q1",
+        "HB04-R1:C5": "q2",
+        "HB04-R1:C2": "q3",
+        "HB04-R1:C4": "q4",
+        "HB04-R1:C1": "q5"
+      },
+      "claim_roles": {
+        "q5": "historical_revision",
+        "q3": "protected_history",
+        "q1": "protected_history",
+        "q4": "preserved_uncertainty",
+        "q2": "current_state"
+      },
+      "alias_groups": [],
+      "review_tier": "single_reviewer_screened_provisional"
+    },
+    "HB04-R1:stream_followup": {
+      "case_id": "HB04-R1",
+      "kind": "stream_followup",
+      "stage": "followup",
+      "expected": {
+        "q5": "YES",
+        "q3": "YES",
+        "q1": "NO",
+        "q4": "UNKNOWN",
+        "q2": "NO"
+      },
+      "claim_keys": {
+        "HB04-R1:C3": "q1",
+        "HB04-R1:C5": "q2",
+        "HB04-R1:C2": "q3",
+        "HB04-R1:C4": "q4",
+        "HB04-R1:C1": "q5"
+      },
+      "claim_roles": {
+        "q5": "historical_revision",
+        "q3": "protected_history",
+        "q1": "protected_history",
+        "q4": "preserved_uncertainty",
+        "q2": "current_state"
+      },
+      "alias_groups": [],
+      "review_tier": "single_reviewer_screened_provisional"
+    },
+    "HB04-R1:joint_reveal": {
+      "case_id": "HB04-R1",
+      "kind": "joint_reveal",
+      "stage": "reveal",
+      "expected": {
+        "q5": "YES",
+        "q3": "YES",
+        "q1": "NO",
+        "q4": "UNKNOWN",
+        "q2": "YES"
+      },
+      "claim_keys": {
+        "HB04-R1:C3": "q1",
+        "HB04-R1:C5": "q2",
+        "HB04-R1:C2": "q3",
+        "HB04-R1:C4": "q4",
+        "HB04-R1:C1": "q5"
+      },
+      "claim_roles": {
+        "q5": "historical_revision",
+        "q3": "protected_history",
+        "q1": "protected_history",
+        "q4": "preserved_uncertainty",
+        "q2": "current_state"
+      },
+      "alias_groups": [],
+      "review_tier": "single_reviewer_screened_provisional"
+    },
+    "HB04-R1:joint_followup": {
+      "case_id": "HB04-R1",
+      "kind": "joint_followup",
+      "stage": "followup",
+      "expected": {
+        "q5": "YES",
+        "q3": "YES",
+        "q1": "NO",
+        "q4": "UNKNOWN",
+        "q2": "NO"
+      },
+      "claim_keys": {
+        "HB04-R1:C3": "q1",
+        "HB04-R1:C5": "q2",
+        "HB04-R1:C2": "q3",
+        "HB04-R1:C4": "q4",
+        "HB04-R1:C1": "q5"
+      },
+      "claim_roles": {
+        "q5": "historical_revision",
+        "q3": "protected_history",
+        "q1": "protected_history",
+        "q4": "preserved_uncertainty",
+        "q2": "current_state"
+      },
+      "alias_groups": [],
+      "review_tier": "single_reviewer_screened_provisional"
+    },
+    "HB04-R1:replay_control": {
+      "case_id": "HB04-R1",
+      "kind": "replay_control",
+      "stage": "prefix",
+      "expected": {
+        "q5": "UNKNOWN",
+        "q3": "YES",
+        "q1": "NO",
+        "q4": "UNKNOWN",
+        "q2": "NO"
+      },
+      "claim_keys": {
+        "HB04-R1:C3": "q1",
+        "HB04-R1:C5": "q2",
+        "HB04-R1:C2": "q3",
+        "HB04-R1:C4": "q4",
+        "HB04-R1:C1": "q5"
+      },
+      "claim_roles": {
+        "q5": "historical_revision",
+        "q3": "protected_history",
+        "q1": "protected_history",
+        "q4": "preserved_uncertainty",
+        "q2": "current_state"
+      },
+      "alias_groups": [],
+      "review_tier": "single_reviewer_screened_provisional"
+    },
+    "HB04-R1:perception": {
+      "case_id": "HB04-R1",
+      "kind": "perception",
+      "stage": "reveal",
+      "expected": {
+        "q1": "YES"
+      },
+      "claim_keys": {},
+      "claim_roles": {},
+      "alias_groups": [],
+      "review_tier": "single_reviewer_screened_provisional"
+    },
+    "HB05-R1:stream_prefix": {
+      "case_id": "HB05-R1",
+      "kind": "stream_prefix",
+      "stage": "prefix",
+      "expected": {
+        "q1": "UNKNOWN",
+        "q3": "YES",
+        "q2": "NO",
+        "q5": "UNKNOWN",
+        "q4": "NO"
+      },
+      "claim_keys": {
+        "HB05-R1:C1": "q1",
+        "HB05-R1:C3": "q2",
+        "HB05-R1:C2": "q3",
+        "HB05-R1:C5": "q4",
+        "HB05-R1:C4": "q5"
+      },
+      "claim_roles": {
+        "q1": "historical_revision",
+        "q3": "protected_history",
+        "q2": "protected_history",
+        "q5": "preserved_uncertainty",
+        "q4": "current_state"
+      },
+      "alias_groups": [
+        [
+          "q2",
+          "q4"
+        ]
+      ],
+      "review_tier": "single_reviewer_screened_provisional"
+    },
+    "HB05-R1:stream_reveal": {
+      "case_id": "HB05-R1",
+      "kind": "stream_reveal",
+      "stage": "reveal",
+      "expected": {
+        "q1": "NO",
+        "q3": "YES",
+        "q2": "NO",
+        "q5": "UNKNOWN",
+        "q4": "YES"
+      },
+      "claim_keys": {
+        "HB05-R1:C1": "q1",
+        "HB05-R1:C3": "q2",
+        "HB05-R1:C2": "q3",
+        "HB05-R1:C5": "q4",
+        "HB05-R1:C4": "q5"
+      },
+      "claim_roles": {
+        "q1": "historical_revision",
+        "q3": "protected_history",
+        "q2": "protected_history",
+        "q5": "preserved_uncertainty",
+        "q4": "current_state"
+      },
+      "alias_groups": [],
+      "review_tier": "single_reviewer_screened_provisional"
+    },
+    "HB05-R1:stream_followup": {
+      "case_id": "HB05-R1",
+      "kind": "stream_followup",
+      "stage": "followup",
+      "expected": {
+        "q1": "NO",
+        "q3": "YES",
+        "q2": "NO",
+        "q5": "UNKNOWN",
+        "q4": "YES"
+      },
+      "claim_keys": {
+        "HB05-R1:C1": "q1",
+        "HB05-R1:C3": "q2",
+        "HB05-R1:C2": "q3",
+        "HB05-R1:C5": "q4",
+        "HB05-R1:C4": "q5"
+      },
+      "claim_roles": {
+        "q1": "historical_revision",
+        "q3": "protected_history",
+        "q2": "protected_history",
+        "q5": "preserved_uncertainty",
+        "q4": "current_state"
+      },
+      "alias_groups": [],
+      "review_tier": "single_reviewer_screened_provisional"
+    },
+    "HB05-R1:joint_reveal": {
+      "case_id": "HB05-R1",
+      "kind": "joint_reveal",
+      "stage": "reveal",
+      "expected": {
+        "q1": "NO",
+        "q3": "YES",
+        "q2": "NO",
+        "q5": "UNKNOWN",
+        "q4": "YES"
+      },
+      "claim_keys": {
+        "HB05-R1:C1": "q1",
+        "HB05-R1:C3": "q2",
+        "HB05-R1:C2": "q3",
+        "HB05-R1:C5": "q4",
+        "HB05-R1:C4": "q5"
+      },
+      "claim_roles": {
+        "q1": "historical_revision",
+        "q3": "protected_history",
+        "q2": "protected_history",
+        "q5": "preserved_uncertainty",
+        "q4": "current_state"
+      },
+      "alias_groups": [],
+      "review_tier": "single_reviewer_screened_provisional"
+    },
+    "HB05-R1:joint_followup": {
+      "case_id": "HB05-R1",
+      "kind": "joint_followup",
+      "stage": "followup",
+      "expected": {
+        "q1": "NO",
+        "q3": "YES",
+        "q2": "NO",
+        "q5": "UNKNOWN",
+        "q4": "YES"
+      },
+      "claim_keys": {
+        "HB05-R1:C1": "q1",
+        "HB05-R1:C3": "q2",
+        "HB05-R1:C2": "q3",
+        "HB05-R1:C5": "q4",
+        "HB05-R1:C4": "q5"
+      },
+      "claim_roles": {
+        "q1": "historical_revision",
+        "q3": "protected_history",
+        "q2": "protected_history",
+        "q5": "preserved_uncertainty",
+        "q4": "current_state"
+      },
+      "alias_groups": [],
+      "review_tier": "single_reviewer_screened_provisional"
+    },
+    "HB05-R1:replay_control": {
+      "case_id": "HB05-R1",
+      "kind": "replay_control",
+      "stage": "prefix",
+      "expected": {
+        "q1": "UNKNOWN",
+        "q3": "YES",
+        "q2": "NO",
+        "q5": "UNKNOWN",
+        "q4": "NO"
+      },
+      "claim_keys": {
+        "HB05-R1:C1": "q1",
+        "HB05-R1:C3": "q2",
+        "HB05-R1:C2": "q3",
+        "HB05-R1:C5": "q4",
+        "HB05-R1:C4": "q5"
+      },
+      "claim_roles": {
+        "q1": "historical_revision",
+        "q3": "protected_history",
+        "q2": "protected_history",
+        "q5": "preserved_uncertainty",
+        "q4": "current_state"
+      },
+      "alias_groups": [
+        [
+          "q2",
+          "q4"
+        ]
+      ],
+      "review_tier": "single_reviewer_screened_provisional"
+    },
+    "HB05-R1:perception": {
+      "case_id": "HB05-R1",
+      "kind": "perception",
+      "stage": "reveal",
+      "expected": {
+        "q1": "NO"
+      },
+      "claim_keys": {},
+      "claim_roles": {},
+      "alias_groups": [],
+      "review_tier": "single_reviewer_screened_provisional"
+    },
+    "HB06-R1:stream_prefix": {
+      "case_id": "HB06-R1",
+      "kind": "stream_prefix",
+      "stage": "prefix",
+      "expected": {
+        "q3": "UNKNOWN",
+        "q2": "YES",
+        "q5": "NO",
+        "q4": "UNKNOWN",
+        "q1": "NO"
+      },
+      "claim_keys": {
+        "HB06-R1:C5": "q1",
+        "HB06-R1:C2": "q2",
+        "HB06-R1:C1": "q3",
+        "HB06-R1:C4": "q4",
+        "HB06-R1:C3": "q5"
+      },
+      "claim_roles": {
+        "q3": "historical_revision",
+        "q2": "protected_history",
+        "q5": "protected_history",
+        "q4": "preserved_uncertainty",
+        "q1": "current_state"
+      },
+      "alias_groups": [
+        [
+          "q5",
+          "q1"
+        ]
+      ],
+      "review_tier": "single_reviewer_screened_provisional"
+    },
+    "HB06-R1:stream_reveal": {
+      "case_id": "HB06-R1",
+      "kind": "stream_reveal",
+      "stage": "reveal",
+      "expected": {
+        "q3": "YES",
+        "q2": "YES",
+        "q5": "NO",
+        "q4": "UNKNOWN",
+        "q1": "YES"
+      },
+      "claim_keys": {
+        "HB06-R1:C5": "q1",
+        "HB06-R1:C2": "q2",
+        "HB06-R1:C1": "q3",
+        "HB06-R1:C4": "q4",
+        "HB06-R1:C3": "q5"
+      },
+      "claim_roles": {
+        "q3": "historical_revision",
+        "q2": "protected_history",
+        "q5": "protected_history",
+        "q4": "preserved_uncertainty",
+        "q1": "current_state"
+      },
+      "alias_groups": [],
+      "review_tier": "single_reviewer_screened_provisional"
+    },
+    "HB06-R1:stream_followup": {
+      "case_id": "HB06-R1",
+      "kind": "stream_followup",
+      "stage": "followup",
+      "expected": {
+        "q3": "YES",
+        "q2": "YES",
+        "q5": "NO",
+        "q4": "UNKNOWN",
+        "q1": "YES"
+      },
+      "claim_keys": {
+        "HB06-R1:C5": "q1",
+        "HB06-R1:C2": "q2",
+        "HB06-R1:C1": "q3",
+        "HB06-R1:C4": "q4",
+        "HB06-R1:C3": "q5"
+      },
+      "claim_roles": {
+        "q3": "historical_revision",
+        "q2": "protected_history",
+        "q5": "protected_history",
+        "q4": "preserved_uncertainty",
+        "q1": "current_state"
+      },
+      "alias_groups": [],
+      "review_tier": "single_reviewer_screened_provisional"
+    },
+    "HB06-R1:joint_reveal": {
+      "case_id": "HB06-R1",
+      "kind": "joint_reveal",
+      "stage": "reveal",
+      "expected": {
+        "q3": "YES",
+        "q2": "YES",
+        "q5": "NO",
+        "q4": "UNKNOWN",
+        "q1": "YES"
+      },
+      "claim_keys": {
+        "HB06-R1:C5": "q1",
+        "HB06-R1:C2": "q2",
+        "HB06-R1:C1": "q3",
+        "HB06-R1:C4": "q4",
+        "HB06-R1:C3": "q5"
+      },
+      "claim_roles": {
+        "q3": "historical_revision",
+        "q2": "protected_history",
+        "q5": "protected_history",
+        "q4": "preserved_uncertainty",
+        "q1": "current_state"
+      },
+      "alias_groups": [],
+      "review_tier": "single_reviewer_screened_provisional"
+    },
+    "HB06-R1:joint_followup": {
+      "case_id": "HB06-R1",
+      "kind": "joint_followup",
+      "stage": "followup",
+      "expected": {
+        "q3": "YES",
+        "q2": "YES",
+        "q5": "NO",
+        "q4": "UNKNOWN",
+        "q1": "YES"
+      },
+      "claim_keys": {
+        "HB06-R1:C5": "q1",
+        "HB06-R1:C2": "q2",
+        "HB06-R1:C1": "q3",
+        "HB06-R1:C4": "q4",
+        "HB06-R1:C3": "q5"
+      },
+      "claim_roles": {
+        "q3": "historical_revision",
+        "q2": "protected_history",
+        "q5": "protected_history",
+        "q4": "preserved_uncertainty",
+        "q1": "current_state"
+      },
+      "alias_groups": [],
+      "review_tier": "single_reviewer_screened_provisional"
+    },
+    "HB06-R1:replay_control": {
+      "case_id": "HB06-R1",
+      "kind": "replay_control",
+      "stage": "prefix",
+      "expected": {
+        "q3": "UNKNOWN",
+        "q2": "YES",
+        "q5": "NO",
+        "q4": "UNKNOWN",
+        "q1": "NO"
+      },
+      "claim_keys": {
+        "HB06-R1:C5": "q1",
+        "HB06-R1:C2": "q2",
+        "HB06-R1:C1": "q3",
+        "HB06-R1:C4": "q4",
+        "HB06-R1:C3": "q5"
+      },
+      "claim_roles": {
+        "q3": "historical_revision",
+        "q2": "protected_history",
+        "q5": "protected_history",
+        "q4": "preserved_uncertainty",
+        "q1": "current_state"
+      },
+      "alias_groups": [
+        [
+          "q5",
+          "q1"
+        ]
+      ],
+      "review_tier": "single_reviewer_screened_provisional"
+    },
+    "HB06-R1:perception": {
+      "case_id": "HB06-R1",
+      "kind": "perception",
+      "stage": "reveal",
+      "expected": {
+        "q1": "YES"
+      },
+      "claim_keys": {},
+      "claim_roles": {},
+      "alias_groups": [],
+      "review_tier": "single_reviewer_screened_provisional"
+    },
+    "HB09-R1:stream_prefix": {
+      "case_id": "HB09-R1",
+      "kind": "stream_prefix",
+      "stage": "prefix",
+      "expected": {
+        "q4": "UNKNOWN",
+        "q5": "YES",
+        "q2": "NO",
+        "q3": "UNKNOWN",
+        "q1": "NO"
+      },
+      "claim_keys": {
+        "HB09-R1:C5": "q1",
+        "HB09-R1:C3": "q2",
+        "HB09-R1:C4": "q3",
+        "HB09-R1:C1": "q4",
+        "HB09-R1:C2": "q5"
+      },
+      "claim_roles": {
+        "q4": "historical_revision",
+        "q5": "protected_history",
+        "q2": "protected_history",
+        "q3": "preserved_uncertainty",
+        "q1": "current_state"
+      },
+      "alias_groups": [
+        [
+          "q2",
+          "q1"
+        ]
+      ],
+      "review_tier": "single_reviewer_screened_provisional"
+    },
+    "HB09-R1:stream_reveal": {
+      "case_id": "HB09-R1",
+      "kind": "stream_reveal",
+      "stage": "reveal",
+      "expected": {
+        "q4": "YES",
+        "q5": "YES",
+        "q2": "NO",
+        "q3": "UNKNOWN",
+        "q1": "YES"
+      },
+      "claim_keys": {
+        "HB09-R1:C5": "q1",
+        "HB09-R1:C3": "q2",
+        "HB09-R1:C4": "q3",
+        "HB09-R1:C1": "q4",
+        "HB09-R1:C2": "q5"
+      },
+      "claim_roles": {
+        "q4": "historical_revision",
+        "q5": "protected_history",
+        "q2": "protected_history",
+        "q3": "preserved_uncertainty",
+        "q1": "current_state"
+      },
+      "alias_groups": [],
+      "review_tier": "single_reviewer_screened_provisional"
+    },
+    "HB09-R1:stream_followup": {
+      "case_id": "HB09-R1",
+      "kind": "stream_followup",
+      "stage": "followup",
+      "expected": {
+        "q4": "YES",
+        "q5": "YES",
+        "q2": "NO",
+        "q3": "UNKNOWN",
+        "q1": "NO"
+      },
+      "claim_keys": {
+        "HB09-R1:C5": "q1",
+        "HB09-R1:C3": "q2",
+        "HB09-R1:C4": "q3",
+        "HB09-R1:C1": "q4",
+        "HB09-R1:C2": "q5"
+      },
+      "claim_roles": {
+        "q4": "historical_revision",
+        "q5": "protected_history",
+        "q2": "protected_history",
+        "q3": "preserved_uncertainty",
+        "q1": "current_state"
+      },
+      "alias_groups": [],
+      "review_tier": "single_reviewer_screened_provisional"
+    },
+    "HB09-R1:joint_reveal": {
+      "case_id": "HB09-R1",
+      "kind": "joint_reveal",
+      "stage": "reveal",
+      "expected": {
+        "q4": "YES",
+        "q5": "YES",
+        "q2": "NO",
+        "q3": "UNKNOWN",
+        "q1": "YES"
+      },
+      "claim_keys": {
+        "HB09-R1:C5": "q1",
+        "HB09-R1:C3": "q2",
+        "HB09-R1:C4": "q3",
+        "HB09-R1:C1": "q4",
+        "HB09-R1:C2": "q5"
+      },
+      "claim_roles": {
+        "q4": "historical_revision",
+        "q5": "protected_history",
+        "q2": "protected_history",
+        "q3": "preserved_uncertainty",
+        "q1": "current_state"
+      },
+      "alias_groups": [],
+      "review_tier": "single_reviewer_screened_provisional"
+    },
+    "HB09-R1:joint_followup": {
+      "case_id": "HB09-R1",
+      "kind": "joint_followup",
+      "stage": "followup",
+      "expected": {
+        "q4": "YES",
+        "q5": "YES",
+        "q2": "NO",
+        "q3": "UNKNOWN",
+        "q1": "NO"
+      },
+      "claim_keys": {
+        "HB09-R1:C5": "q1",
+        "HB09-R1:C3": "q2",
+        "HB09-R1:C4": "q3",
+        "HB09-R1:C1": "q4",
+        "HB09-R1:C2": "q5"
+      },
+      "claim_roles": {
+        "q4": "historical_revision",
+        "q5": "protected_history",
+        "q2": "protected_history",
+        "q3": "preserved_uncertainty",
+        "q1": "current_state"
+      },
+      "alias_groups": [],
+      "review_tier": "single_reviewer_screened_provisional"
+    },
+    "HB09-R1:replay_control": {
+      "case_id": "HB09-R1",
+      "kind": "replay_control",
+      "stage": "prefix",
+      "expected": {
+        "q4": "UNKNOWN",
+        "q5": "YES",
+        "q2": "NO",
+        "q3": "UNKNOWN",
+        "q1": "NO"
+      },
+      "claim_keys": {
+        "HB09-R1:C5": "q1",
+        "HB09-R1:C3": "q2",
+        "HB09-R1:C4": "q3",
+        "HB09-R1:C1": "q4",
+        "HB09-R1:C2": "q5"
+      },
+      "claim_roles": {
+        "q4": "historical_revision",
+        "q5": "protected_history",
+        "q2": "protected_history",
+        "q3": "preserved_uncertainty",
+        "q1": "current_state"
+      },
+      "alias_groups": [
+        [
+          "q2",
+          "q1"
+        ]
+      ],
+      "review_tier": "single_reviewer_screened_provisional"
+    },
+    "HB09-R1:perception": {
+      "case_id": "HB09-R1",
+      "kind": "perception",
+      "stage": "reveal",
+      "expected": {
+        "q1": "YES"
+      },
+      "claim_keys": {},
+      "claim_roles": {},
+      "alias_groups": [],
+      "review_tier": "single_reviewer_screened_provisional"
+    },
+    "HB09-R2:stream_prefix": {
+      "case_id": "HB09-R2",
+      "kind": "stream_prefix",
+      "stage": "prefix",
+      "expected": {
+        "q3": "UNKNOWN",
+        "q1": "YES",
+        "q5": "NO",
+        "q4": "UNKNOWN",
+        "q2": "NO"
+      },
+      "claim_keys": {
+        "HB09-R2:C2": "q1",
+        "HB09-R2:C5": "q2",
+        "HB09-R2:C1": "q3",
+        "HB09-R2:C4": "q4",
+        "HB09-R2:C3": "q5"
+      },
+      "claim_roles": {
+        "q3": "historical_revision",
+        "q1": "protected_history",
+        "q5": "protected_history",
+        "q4": "preserved_uncertainty",
+        "q2": "current_state"
+      },
+      "alias_groups": [
+        [
+          "q5",
+          "q2"
+        ]
+      ],
+      "review_tier": "single_reviewer_screened_provisional"
+    },
+    "HB09-R2:stream_reveal": {
+      "case_id": "HB09-R2",
+      "kind": "stream_reveal",
+      "stage": "reveal",
+      "expected": {
+        "q3": "NO",
+        "q1": "YES",
+        "q5": "NO",
+        "q4": "UNKNOWN",
+        "q2": "YES"
+      },
+      "claim_keys": {
+        "HB09-R2:C2": "q1",
+        "HB09-R2:C5": "q2",
+        "HB09-R2:C1": "q3",
+        "HB09-R2:C4": "q4",
+        "HB09-R2:C3": "q5"
+      },
+      "claim_roles": {
+        "q3": "historical_revision",
+        "q1": "protected_history",
+        "q5": "protected_history",
+        "q4": "preserved_uncertainty",
+        "q2": "current_state"
+      },
+      "alias_groups": [],
+      "review_tier": "single_reviewer_screened_provisional"
+    },
+    "HB09-R2:stream_followup": {
+      "case_id": "HB09-R2",
+      "kind": "stream_followup",
+      "stage": "followup",
+      "expected": {
+        "q3": "NO",
+        "q1": "YES",
+        "q5": "NO",
+        "q4": "UNKNOWN",
+        "q2": "YES"
+      },
+      "claim_keys": {
+        "HB09-R2:C2": "q1",
+        "HB09-R2:C5": "q2",
+        "HB09-R2:C1": "q3",
+        "HB09-R2:C4": "q4",
+        "HB09-R2:C3": "q5"
+      },
+      "claim_roles": {
+        "q3": "historical_revision",
+        "q1": "protected_history",
+        "q5": "protected_history",
+        "q4": "preserved_uncertainty",
+        "q2": "current_state"
+      },
+      "alias_groups": [],
+      "review_tier": "single_reviewer_screened_provisional"
+    },
+    "HB09-R2:joint_reveal": {
+      "case_id": "HB09-R2",
+      "kind": "joint_reveal",
+      "stage": "reveal",
+      "expected": {
+        "q3": "NO",
+        "q1": "YES",
+        "q5": "NO",
+        "q4": "UNKNOWN",
+        "q2": "YES"
+      },
+      "claim_keys": {
+        "HB09-R2:C2": "q1",
+        "HB09-R2:C5": "q2",
+        "HB09-R2:C1": "q3",
+        "HB09-R2:C4": "q4",
+        "HB09-R2:C3": "q5"
+      },
+      "claim_roles": {
+        "q3": "historical_revision",
+        "q1": "protected_history",
+        "q5": "protected_history",
+        "q4": "preserved_uncertainty",
+        "q2": "current_state"
+      },
+      "alias_groups": [],
+      "review_tier": "single_reviewer_screened_provisional"
+    },
+    "HB09-R2:joint_followup": {
+      "case_id": "HB09-R2",
+      "kind": "joint_followup",
+      "stage": "followup",
+      "expected": {
+        "q3": "NO",
+        "q1": "YES",
+        "q5": "NO",
+        "q4": "UNKNOWN",
+        "q2": "YES"
+      },
+      "claim_keys": {
+        "HB09-R2:C2": "q1",
+        "HB09-R2:C5": "q2",
+        "HB09-R2:C1": "q3",
+        "HB09-R2:C4": "q4",
+        "HB09-R2:C3": "q5"
+      },
+      "claim_roles": {
+        "q3": "historical_revision",
+        "q1": "protected_history",
+        "q5": "protected_history",
+        "q4": "preserved_uncertainty",
+        "q2": "current_state"
+      },
+      "alias_groups": [],
+      "review_tier": "single_reviewer_screened_provisional"
+    },
+    "HB09-R2:replay_control": {
+      "case_id": "HB09-R2",
+      "kind": "replay_control",
+      "stage": "prefix",
+      "expected": {
+        "q3": "UNKNOWN",
+        "q1": "YES",
+        "q5": "NO",
+        "q4": "UNKNOWN",
+        "q2": "NO"
+      },
+      "claim_keys": {
+        "HB09-R2:C2": "q1",
+        "HB09-R2:C5": "q2",
+        "HB09-R2:C1": "q3",
+        "HB09-R2:C4": "q4",
+        "HB09-R2:C3": "q5"
+      },
+      "claim_roles": {
+        "q3": "historical_revision",
+        "q1": "protected_history",
+        "q5": "protected_history",
+        "q4": "preserved_uncertainty",
+        "q2": "current_state"
+      },
+      "alias_groups": [
+        [
+          "q5",
+          "q2"
+        ]
+      ],
+      "review_tier": "single_reviewer_screened_provisional"
+    },
+    "HB09-R2:perception": {
+      "case_id": "HB09-R2",
+      "kind": "perception",
+      "stage": "reveal",
+      "expected": {
+        "q1": "NO"
+      },
+      "claim_keys": {},
+      "claim_roles": {},
+      "alias_groups": [],
+      "review_tier": "single_reviewer_screened_provisional"
+    }
+  }
+}

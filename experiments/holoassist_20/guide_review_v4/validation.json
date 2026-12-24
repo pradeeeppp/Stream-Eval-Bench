@@ -1,0 +1,20 @@
+{
+  "status": "passed",
+  "source_hashes": 20,
+  "snapshots": 3245,
+  "detail_frames": 57,
+  "unique_tasks": 95,
+  "query_packets": 170,
+  "checks": [
+    "source and source-PTS hashes",
+    "latest-at-or-before native sampling",
+    "frame and sheet hashes",
+    "legacy evidence hashes",
+    "unique IDs",
+    "graph endpoints",
+    "causal packet cutoffs",
+    "post-only comparison scheduling",
+    "null gold labels and scoring exclusion"
+  ],
+  "semantic_gold_validation": false
+}

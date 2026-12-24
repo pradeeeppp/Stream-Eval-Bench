@@ -1,0 +1,138 @@
+[
+  {
+    "key": "panel_remove",
+    "start": 26,
+    "end": 28,
+    "description": "Lift opaque side panel to reveal already installed blue board.",
+    "objects": [
+      "panel",
+      "chassis",
+      "board"
+    ]
+  },
+  {
+    "key": "inside_inspect",
+    "start": 29,
+    "end": 37,
+    "description": "Inspect internal components.",
+    "objects": [
+      "board",
+      "cooler",
+      "cables"
+    ]
+  },
+  {
+    "key": "ram_remove_a",
+    "start": 38,
+    "end": 43,
+    "description": "Remove first observed green module and deposit beside chassis.",
+    "objects": [
+      "ram_a",
+      "ram_stack"
+    ]
+  },
+  {
+    "key": "ram_remove_b",
+    "start": 44,
+    "end": 47,
+    "description": "Remove another green module.",
+    "objects": [
+      "ram_b",
+      "ram_stack"
+    ]
+  },
+  {
+    "key": "ram_remove_c",
+    "start": 48,
+    "end": 52,
+    "description": "Handle/remove another green module.",
+    "objects": [
+      "ram_c",
+      "ram_stack"
+    ]
+  },
+  {
+    "key": "ram_remove_d",
+    "start": 53,
+    "end": 58,
+    "description": "Handle/remove another green module.",
+    "objects": [
+      "ram_d",
+      "ram_stack"
+    ]
+  },
+  {
+    "key": "ram_show",
+    "start": 59,
+    "end": 62,
+    "description": "Lift/fan overlapping green modules; exact individual labels remain unresolved.",
+    "objects": [
+      "ram_stack"
+    ]
+  },
+  {
+    "key": "room_initial",
+    "start": 0,
+    "end": 10,
+    "description": "Survey storage room and empty cradle; approach computer.",
+    "objects": [
+      "room_cartons",
+      "stored_computers",
+      "cradle"
+    ]
+  },
+  {
+    "key": "disconnect_carry",
+    "start": 11,
+    "end": 21,
+    "description": "Manipulate rear connections and carry closed computer to cradle.",
+    "objects": [
+      "chassis",
+      "rear_cable"
+    ]
+  },
+  {
+    "key": "ram_return_all",
+    "start": 63,
+    "end": 98,
+    "description": "Select four loose green modules in sequence and work at memory slots; individual match to removed modules remains unresolved.",
+    "objects": [
+      "ram_return_a",
+      "ram_return_b",
+      "ram_return_c",
+      "ram_return_d",
+      "board"
+    ]
+  },
+  {
+    "key": "panel_replace",
+    "start": 99,
+    "end": 106,
+    "description": "Replace side panel and lift computer from cradle.",
+    "objects": [
+      "panel",
+      "chassis",
+      "cradle"
+    ]
+  },
+  {
+    "key": "reconnect",
+    "start": 107,
+    "end": 120,
+    "description": "Return computer upright and manipulate rear connectors.",
+    "objects": [
+      "chassis",
+      "rear_cable"
+    ]
+  },
+  {
+    "key": "room_finish",
+    "start": 121,
+    "end": 121,
+    "description": "Look back across storage room.",
+    "objects": [
+      "room_cartons",
+      "stored_computers"
+    ]
+  }
+]

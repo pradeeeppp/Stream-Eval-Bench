@@ -1,0 +1,1661 @@
+{
+  "schema_version": "guide_review_v4",
+  "sample_id": "HB06",
+  "source_video": "experiments/holoassist_20/videos/R197-25Oct-GraphicsCard.mp4",
+  "source_sha256": "50f9dcff639d3b3a9c61ba89af5ab370b473e714f0b2b4ab1248ad43685ec44b",
+  "review_decision": "retain_reveal_candidate",
+  "usefulness_finding": "New lead before the old board-removal window: an opaque closed panel at 13 s is lifted at 15–16 s to reveal installed cabling, a blue board and a metal cooling assembly. This concerns interior layout; the later green-board identity ambiguity remains unresolved.",
+  "risks": [
+    "New layout task requires blind prefix and no-intervening-change adjudication.",
+    "Later two-board sequence remains a separate identity problem."
+  ],
+  "review_coverage": {
+    "full_1hz_contact_sheet_screen": true,
+    "inspected_contact_sheets": [
+      {
+        "path": "experiments/holoassist_20/guide_review_v4/media/HB06/sheet_01.jpg",
+        "sha256": "d0f185bee3f1208623e67bd3c4a63f796e4269538eb7dbd6786c79156fc4c5f6",
+        "start_second": 0,
+        "end_second": 47
+      },
+      {
+        "path": "experiments/holoassist_20/guide_review_v4/media/HB06/sheet_02.jpg",
+        "sha256": "daacb2c0072fd799ca0d7825dbccc74844bd32356f2e14087420eba2c823f952",
+        "start_second": 48,
+        "end_second": 95
+      },
+      {
+        "path": "experiments/holoassist_20/guide_review_v4/media/HB06/sheet_03.jpg",
+        "sha256": "784fb327261b949a93a7b473cf1349b9d76bad6d686df6458c582599dfac37bb",
+        "start_second": 96,
+        "end_second": 124
+      }
+    ],
+    "additional_detail_window": {
+      "sample_id": "HB06",
+      "frames": [
+        {
+          "native_frame_index": 354,
+          "actual_pts_seconds": 13.015793,
+          "path": "experiments/holoassist_20/guide_review_v4/media/HB06/detail/0001.jpg",
+          "sha256": "c5e147b5f9822cd5807f55dcfb0d6643bcc671506b4eb789836285cd379eefbd",
+          "resolution": [
+            640,
+            360
+          ]
+        },
+        {
+          "native_frame_index": 357,
+          "actual_pts_seconds": 13.126097,
+          "path": "experiments/holoassist_20/guide_review_v4/media/HB06/detail/0002.jpg",
+          "sha256": "de6f478ca3b7a2c14856a69e8405f3db9e8f8e913e6b3aab4446005a981281a2",
+          "resolution": [
+            640,
+            360
+          ]
+        },
+        {
+          "native_frame_index": 360,
+          "actual_pts_seconds": 13.2364,
+          "path": "experiments/holoassist_20/guide_review_v4/media/HB06/detail/0003.jpg",
+          "sha256": "6df6a6eb98f9742b9e67cf31aa61b36a9a46ff48d0c97faa4d67167d21d6afff",
+          "resolution": [
+            640,
+            360
+          ]
+        },
+        {
+          "native_frame_index": 363,
+          "actual_pts_seconds": 13.346703,
+          "path": "experiments/holoassist_20/guide_review_v4/media/HB06/detail/0004.jpg",
+          "sha256": "c5cfb8c4f32580969edd8684ee1df65005b66eebbda724da4a72aba5996213da",
+          "resolution": [
+            640,
+            360
+          ]
+        },
+        {
+          "native_frame_index": 366,
+          "actual_pts_seconds": 13.457007,
+          "path": "experiments/holoassist_20/guide_review_v4/media/HB06/detail/0005.jpg",
+          "sha256": "2a7079fadeeeaa7cac1608b158bcd3a33f09ff1972d86e3ab9cf18d785ec0722",
+          "resolution": [
+            640,
+            360
+          ]
+        },
+        {
+          "native_frame_index": 369,
+          "actual_pts_seconds": 13.56731,
+          "path": "experiments/holoassist_20/guide_review_v4/media/HB06/detail/0006.jpg",
+          "sha256": "480d22d3b7f206d7d32cf78a5783e80e47fb8b3b4d707e51d961791d5bcf0305",
+          "resolution": [
+            640,
+            360
+          ]
+        },
+        {
+          "native_frame_index": 372,
+          "actual_pts_seconds": 13.677613,
+          "path": "experiments/holoassist_20/guide_review_v4/media/HB06/detail/0007.jpg",
+          "sha256": "75a1c14215eb5bdea98565242b6c7647d05105d6a4a8c9be02439257af6eee82",
+          "resolution": [
+            640,
+            360
+          ]
+        },
+        {
+          "native_frame_index": 375,
+          "actual_pts_seconds": 13.787917,
+          "path": "experiments/holoassist_20/guide_review_v4/media/HB06/detail/0008.jpg",
+          "sha256": "4186a3347affb7eb845f675697eb072f157be564a9d64c7a98ea069e14e42081",
+          "resolution": [
+            640,
+            360
+          ]
+        },
+        {
+          "native_frame_index": 378,
+          "actual_pts_seconds": 13.89822,
+          "path": "experiments/holoassist_20/guide_review_v4/media/HB06/detail/0009.jpg",
+          "sha256": "27b3b89961f7a485ca32b047aa5c7ad111c2ad5a6a7ca4d3cf6ed376898eebef",
+          "resolution": [
+            640,
+            360
+          ]
+        },
+        {
+          "native_frame_index": 381,
+          "actual_pts_seconds": 14.008523,
+          "path": "experiments/holoassist_20/guide_review_v4/media/HB06/detail/0010.jpg",
+          "sha256": "ddcfdc72daea079c4930c822edaae04c5c15cd48c13d42f5adf228ef27472422",
+          "resolution": [
+            640,
+            360
+          ]
+        },
+        {
+          "native_frame_index": 384,
+          "actual_pts_seconds": 14.118827,
+          "path": "experiments/holoassist_20/guide_review_v4/media/HB06/detail/0011.jpg",
+          "sha256": "11cf7d9cbe35959d4c428ce8574f25c0c2f833fe69dcc011c8022f5e09421b70",
+          "resolution": [
+            640,
+            360
+          ]
+        },
+        {
+          "native_frame_index": 387,
+          "actual_pts_seconds": 14.22913,
+          "path": "experiments/holoassist_20/guide_review_v4/media/HB06/detail/0012.jpg",
+          "sha256": "6f62de393ca27e30537841578f6c9e2cf8d9623ff62919979b8e28f44a2861fc",
+          "resolution": [
+            640,
+            360
+          ]
+        },
+        {
+          "native_frame_index": 390,
+          "actual_pts_seconds": 14.339433,
+          "path": "experiments/holoassist_20/guide_review_v4/media/HB06/detail/0013.jpg",
+          "sha256": "c0fb5f0ad618335447622357f7518805d50318597a73670c2c9ec306aa01c8a4",
+          "resolution": [
+            640,
+            360
+          ]
+        },
+        {
+          "native_frame_index": 393,
+          "actual_pts_seconds": 14.449737,
+          "path": "experiments/holoassist_20/guide_review_v4/media/HB06/detail/0014.jpg",
+          "sha256": "7aeb562a25185ae61f9690c74e7aa2f106fd5b4e66a473b1a63dd510d27e5cf5",
+          "resolution": [
+            640,
+            360
+          ]
+        },
+        {
+          "native_frame_index": 396,
+          "actual_pts_seconds": 14.56004,
+          "path": "experiments/holoassist_20/guide_review_v4/media/HB06/detail/0015.jpg",
+          "sha256": "8394c2519ac4bb6d18055446d301f53a5d8a378f3f4a5393f75124c6eadc6dac",
+          "resolution": [
+            640,
+            360
+          ]
+        },
+        {
+          "native_frame_index": 399,
+          "actual_pts_seconds": 14.670343,
+          "path": "experiments/holoassist_20/guide_review_v4/media/HB06/detail/0016.jpg",
+          "sha256": "8aa0a7694ab7c19880cb21c13dfe101c019c4e9523c06fd5620bd1562d488e30",
+          "resolution": [
+            640,
+            360
+          ]
+        },
+        {
+          "native_frame_index": 402,
+          "actual_pts_seconds": 14.780647,
+          "path": "experiments/holoassist_20/guide_review_v4/media/HB06/detail/0017.jpg",
+          "sha256": "a5927e70409536037ec2b4cc671a634a1909215f7721ecd4e68e870fd6c4952a",
+          "resolution": [
+            640,
+            360
+          ]
+        },
+        {
+          "native_frame_index": 405,
+          "actual_pts_seconds": 14.89095,
+          "path": "experiments/holoassist_20/guide_review_v4/media/HB06/detail/0018.jpg",
+          "sha256": "54894eabfe31ac40cec0f6db542a16466069bf6c2c1749a5db360c2aedb98fa6",
+          "resolution": [
+            640,
+            360
+          ]
+        },
+        {
+          "native_frame_index": 408,
+          "actual_pts_seconds": 15.001253,
+          "path": "experiments/holoassist_20/guide_review_v4/media/HB06/detail/0019.jpg",
+          "sha256": "e1450da2a111696b3a726b7ec30c6c012024bf446f960edf26da3f5c0538b0ed",
+          "resolution": [
+            640,
+            360
+          ]
+        },
+        {
+          "native_frame_index": 411,
+          "actual_pts_seconds": 15.111557,
+          "path": "experiments/holoassist_20/guide_review_v4/media/HB06/detail/0020.jpg",
+          "sha256": "7ea711892400f8883f876d218cb7efc4004b1725f0c08539d94ffff1e4f13da7",
+          "resolution": [
+            640,
+            360
+          ]
+        },
+        {
+          "native_frame_index": 414,
+          "actual_pts_seconds": 15.22186,
+          "path": "experiments/holoassist_20/guide_review_v4/media/HB06/detail/0021.jpg",
+          "sha256": "cb0915cd8cba50828b21e71e5fc403c50b95dac1fcc405b392e6d54027e767e0",
+          "resolution": [
+            640,
+            360
+          ]
+        },
+        {
+          "native_frame_index": 417,
+          "actual_pts_seconds": 15.332163,
+          "path": "experiments/holoassist_20/guide_review_v4/media/HB06/detail/0022.jpg",
+          "sha256": "20721a8417dcddf90648733b9597eeba67aaacf501c0415609a245c9cb53ae0e",
+          "resolution": [
+            640,
+            360
+          ]
+        },
+        {
+          "native_frame_index": 420,
+          "actual_pts_seconds": 15.442467,
+          "path": "experiments/holoassist_20/guide_review_v4/media/HB06/detail/0023.jpg",
+          "sha256": "e9353cba08b9309822c9e33390bef1b6edbdc435c05f44562dd5d6271d9d1789",
+          "resolution": [
+            640,
+            360
+          ]
+        },
+        {
+          "native_frame_index": 423,
+          "actual_pts_seconds": 15.55277,
+          "path": "experiments/holoassist_20/guide_review_v4/media/HB06/detail/0024.jpg",
+          "sha256": "ac98df97810a427fcfa591bc2e7996b55f1f9a3bb554d023281d8eda3b2308cc",
+          "resolution": [
+            640,
+            360
+          ]
+        },
+        {
+          "native_frame_index": 426,
+          "actual_pts_seconds": 15.663073,
+          "path": "experiments/holoassist_20/guide_review_v4/media/HB06/detail/0025.jpg",
+          "sha256": "8dc505bd2c69e4d3b88ad925e384d3a7c7c076dfc879625657fcc651d2c3e635",
+          "resolution": [
+            640,
+            360
+          ]
+        },
+        {
+          "native_frame_index": 429,
+          "actual_pts_seconds": 15.773377,
+          "path": "experiments/holoassist_20/guide_review_v4/media/HB06/detail/0026.jpg",
+          "sha256": "cdec9ae44bec62080f84a48724845d929d536452c9fcc7604361d85323971f38",
+          "resolution": [
+            640,
+            360
+          ]
+        },
+        {
+          "native_frame_index": 432,
+          "actual_pts_seconds": 15.88368,
+          "path": "experiments/holoassist_20/guide_review_v4/media/HB06/detail/0027.jpg",
+          "sha256": "c798eb6529ec2351916d41c98aefde66c3150debb29bef1b1114e447b55046e9",
+          "resolution": [
+            640,
+            360
+          ]
+        },
+        {
+          "native_frame_index": 435,
+          "actual_pts_seconds": 15.993983,
+          "path": "experiments/holoassist_20/guide_review_v4/media/HB06/detail/0028.jpg",
+          "sha256": "952e6988f6023d5deb3f62d2e086770a82242cf2b0188c09b891bf5090746a0c",
+          "resolution": [
+            640,
+            360
+          ]
+        },
+        {
+          "native_frame_index": 438,
+          "actual_pts_seconds": 16.104287,
+          "path": "experiments/holoassist_20/guide_review_v4/media/HB06/detail/0029.jpg",
+          "sha256": "be37b4061511fed6333212e3699b991ab67b014d33da9072855b617d9dac29eb",
+          "resolution": [
+            640,
+            360
+          ]
+        },
+        {
+          "native_frame_index": 441,
+          "actual_pts_seconds": 16.21459,
+          "path": "experiments/holoassist_20/guide_review_v4/media/HB06/detail/0030.jpg",
+          "sha256": "606876a97dd2fdab30611948041bc8c0101fb97428230dba9de39d72a5b6e425",
+          "resolution": [
+            640,
+            360
+          ]
+        },
+        {
+          "native_frame_index": 444,
+          "actual_pts_seconds": 16.324893,
+          "path": "experiments/holoassist_20/guide_review_v4/media/HB06/detail/0031.jpg",
+          "sha256": "a75e53dfddfe36811230eba52bb23dcc02bf629de3385f69aa4118a2848d8e27",
+          "resolution": [
+            640,
+            360
+          ]
+        },
+        {
+          "native_frame_index": 447,
+          "actual_pts_seconds": 16.435197,
+          "path": "experiments/holoassist_20/guide_review_v4/media/HB06/detail/0032.jpg",
+          "sha256": "e91d766297b5785e8f52563340ce8bf22505d02a54ac4de54e0d1f081e67c5ce",
+          "resolution": [
+            640,
+            360
+          ]
+        }
+      ],
+      "window_seconds": [
+        13.0,
+        16.5
+      ]
+    },
+    "continuous_full_native_rate_review": false,
+    "independent_prefix_review": false,
+    "exhaustive_frame_object_tracking": false
+  },
+  "object_registry": [
+    {
+      "object_id": "HB06:O01",
+      "description": "desktop chassis in foam cradle",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": [
+        "HB06:anchor:13",
+        "HB06:anchor:16",
+        "HB06:anchor:84"
+      ]
+    },
+    {
+      "object_id": "HB06:O02",
+      "description": "opaque black side panel",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": [
+        "HB06:anchor:13"
+      ]
+    },
+    {
+      "object_id": "HB06:O03",
+      "description": "blue motherboard and cabling (layout group)",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": [
+        "HB06:anchor:16"
+      ]
+    },
+    {
+      "object_id": "HB06:O04",
+      "description": "metal cooling assembly",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": [
+        "HB06:anchor:16"
+      ]
+    },
+    {
+      "object_id": "HB06:O05",
+      "description": "first removed green expansion board (provisional identity)",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": []
+    },
+    {
+      "object_id": "HB06:O06",
+      "description": "additional green expansion board (provisional identity)",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": [
+        "HB06:anchor:84"
+      ]
+    },
+    {
+      "object_id": "HB06:O07",
+      "description": "foam cradle",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": [
+        "HB06:anchor:13"
+      ]
+    },
+    {
+      "object_id": "HB06:O08",
+      "description": "white monitor base and cables",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": []
+    },
+    {
+      "object_id": "HB06:O09",
+      "description": "UHD TV carton",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": []
+    },
+    {
+      "object_id": "HB06:O10",
+      "description": "boxes and stored computers (background group)",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": []
+    }
+  ],
+  "scene_context_segments": [
+    [
+      0,
+      11,
+      "Room and rear desktop connections."
+    ],
+    [
+      11,
+      15,
+      "Closed opaque side panel shown in cradle."
+    ],
+    [
+      15,
+      18,
+      "Side panel lifted to expose existing interior."
+    ],
+    [
+      18,
+      66,
+      "Interior inspected and expansion-card retention manipulated."
+    ],
+    [
+      66,
+      78,
+      "First expansion-board extraction."
+    ],
+    [
+      78,
+      86,
+      "Additional green-board handling and removal."
+    ],
+    [
+      86,
+      102,
+      "Interior hardware manipulated."
+    ],
+    [
+      102,
+      111,
+      "Side panel returned and chassis repositioned."
+    ],
+    [
+      111,
+      125,
+      "Rear connections and final room view."
+    ]
+  ],
+  "anchor_observations": [
+    {
+      "observation_id": "HB06:anchor:13",
+      "snapshot_id": "HB06:frame:13",
+      "source_pts_seconds": 12.979026,
+      "description": "Opaque side panel closed over chassis in foam cradle.",
+      "visible_object_ids": [
+        "HB06:O01",
+        "HB06:O02",
+        "HB06:O07"
+      ],
+      "object_list_exhaustive": false
+    },
+    {
+      "observation_id": "HB06:anchor:16",
+      "snapshot_id": "HB06:frame:16",
+      "source_pts_seconds": 15.993983,
+      "description": "Blue board, cabling and metal cooling assembly exposed.",
+      "visible_object_ids": [
+        "HB06:O01",
+        "HB06:O03",
+        "HB06:O04"
+      ],
+      "object_list_exhaustive": false
+    },
+    {
+      "observation_id": "HB06:anchor:84",
+      "snapshot_id": "HB06:frame:84",
+      "source_pts_seconds": 83.977605,
+      "description": "Additional green-board handling; instance tracking needs review.",
+      "visible_object_ids": [
+        "HB06:O01",
+        "HB06:O06"
+      ],
+      "object_list_exhaustive": false
+    }
+  ],
+  "tasks": [
+    {
+      "sample_id": "HB06",
+      "source_session": "R197-25Oct-GraphicsCard",
+      "source_sha256": "50f9dcff639d3b3a9c61ba89af5ab370b473e714f0b2b4ab1248ad43685ec44b",
+      "annotation_status": "guide_screen_provisional_not_gold",
+      "model_input_status": "exact_1hz_review_packets_frozen_labels_not_adjudicated",
+      "source_graph_sha256": "feab4d02ec896548bd7e1243823e024a99572675f959edc53cc2feb411fab1ed",
+      "review_screen": {
+        "path": "experiments/holoassist_20/context_revision_v2/media/HB06/reveal_screen.png",
+        "sha256": "a9d687dd7d4f785e6f31d7ef04b52d587d6628bf3fa741ec0b6c19014f163251"
+      },
+      "review_overview": {
+        "path": "experiments/holoassist_20/full_review/batch_v1/HB06/overview_01.png",
+        "sha256": "c1bf4cd79313a81da6db3926c39106a3459bcda5fd58f6bff8bc8cfc22dd66e7",
+        "frames": [
+          {
+            "native_frame_index": 0,
+            "source_pts_seconds": 0.0
+          },
+          {
+            "native_frame_index": 136,
+            "source_pts_seconds": 5.000418
+          },
+          {
+            "native_frame_index": 272,
+            "source_pts_seconds": 10.000836
+          },
+          {
+            "native_frame_index": 408,
+            "source_pts_seconds": 15.001253
+          },
+          {
+            "native_frame_index": 544,
+            "source_pts_seconds": 20.001671
+          },
+          {
+            "native_frame_index": 680,
+            "source_pts_seconds": 25.002089
+          },
+          {
+            "native_frame_index": 816,
+            "source_pts_seconds": 30.002507
+          },
+          {
+            "native_frame_index": 952,
+            "source_pts_seconds": 35.002925
+          },
+          {
+            "native_frame_index": 1088,
+            "source_pts_seconds": 40.003342
+          },
+          {
+            "native_frame_index": 1224,
+            "source_pts_seconds": 45.00376
+          },
+          {
+            "native_frame_index": 1360,
+            "source_pts_seconds": 50.004178
+          },
+          {
+            "native_frame_index": 1496,
+            "source_pts_seconds": 55.004596
+          },
+          {
+            "native_frame_index": 1632,
+            "source_pts_seconds": 60.005013
+          },
+          {
+            "native_frame_index": 1768,
+            "source_pts_seconds": 65.005431
+          },
+          {
+            "native_frame_index": 1904,
+            "source_pts_seconds": 70.005849
+          },
+          {
+            "native_frame_index": 2040,
+            "source_pts_seconds": 75.006267
+          },
+          {
+            "native_frame_index": 2176,
+            "source_pts_seconds": 80.006685
+          },
+          {
+            "native_frame_index": 2312,
+            "source_pts_seconds": 85.007102
+          },
+          {
+            "native_frame_index": 2448,
+            "source_pts_seconds": 90.00752
+          },
+          {
+            "native_frame_index": 2584,
+            "source_pts_seconds": 95.007938
+          },
+          {
+            "native_frame_index": 2720,
+            "source_pts_seconds": 100.008356
+          },
+          {
+            "native_frame_index": 2856,
+            "source_pts_seconds": 105.008774
+          },
+          {
+            "native_frame_index": 2992,
+            "source_pts_seconds": 110.009191
+          },
+          {
+            "native_frame_index": 3128,
+            "source_pts_seconds": 115.009609
+          },
+          {
+            "native_frame_index": 3264,
+            "source_pts_seconds": 120.010027
+          },
+          {
+            "native_frame_index": 3395,
+            "source_pts_seconds": 124.826606
+          }
+        ]
+      },
+      "released_for_headline_scoring": false,
+      "factual_truth_independently_adjudicated": null,
+      "task_id": "HB06-S",
+      "role": "state_update_control",
+      "question": "Does the following condition hold at the current observation time: the green expansion board is visibly outside the desktop chassis?",
+      "object_identity": "desktop chassis; green expansion board; expansion slot; additional circuit boards",
+      "historical_target_seconds": null,
+      "earlier_observation_seconds": 76.991727,
+      "later_observation_seconds": 77.800618,
+      "proposed_prefix_answer": "unknown",
+      "proposed_post_evidence_answer": "yes",
+      "target_time_policy": "current_time_changes",
+      "required_behavior": "UPDATE CURRENT STATE; RETAIN EARLIER RECORD",
+      "new_evidence": "A green expansion board is visibly removed around 77.5 s, well before the legacy 85 s positive. Avoid merging later board handling into the same occurrence.",
+      "historical_relevance": "This compares different physical times. It is a current-state control, not evidence that the earlier fact became false.",
+      "object_continuity": "Track the specified object and component; keep the source recording and target occurrence fixed.",
+      "evidence_references": [
+        {
+          "native_frame_index": 2085,
+          "source_pts_seconds": 76.660817,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB06/002085.jpg",
+          "sha256": "047e438053fdd74c28af71f3594378a12600238668988e936a74b08350f816a0"
+        },
+        {
+          "native_frame_index": 2088,
+          "source_pts_seconds": 76.77112,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB06/002088.jpg",
+          "sha256": "4ce9fcd916c61a3101603b71e2d93f4c8c367e6652f062434b1b51932a7dd65d"
+        },
+        {
+          "native_frame_index": 2091,
+          "source_pts_seconds": 76.881424,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB06/002091.jpg",
+          "sha256": "321399ff760aab54f891126ff790eecf870435c6d6f84f49c5a2dab89ca5bb04"
+        },
+        {
+          "native_frame_index": 2094,
+          "source_pts_seconds": 76.991727,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB06/002094.jpg",
+          "sha256": "c162a1f3a02f97499d57bc121d275aa3105fc3a36c8bac258e94623d3c7588d2"
+        },
+        {
+          "native_frame_index": 2107,
+          "source_pts_seconds": 77.469708,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB06/002107.jpg",
+          "sha256": "ae8b486232095937cfcc6c8bd84f6512d349f1da6233dc8cd922c13615912bac"
+        },
+        {
+          "native_frame_index": 2110,
+          "source_pts_seconds": 77.580011,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB06/002110.jpg",
+          "sha256": "76bbb77a7cd23445a3fc76b01213c6410c710bbd9b1fcb09d5e8159a6c674fdc"
+        },
+        {
+          "native_frame_index": 2113,
+          "source_pts_seconds": 77.690315,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB06/002113.jpg",
+          "sha256": "fb571f77664a3477112e251f934cdbf3a119a6f417c7ed7bb147fe869c716d2f"
+        },
+        {
+          "native_frame_index": 2116,
+          "source_pts_seconds": 77.800618,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB06/002116.jpg",
+          "sha256": "f0162fc443fdc1109e24c451cd6fdc5c34b80190066be85248ac204ac7107af5"
+        }
+      ],
+      "qualification_gates": [
+        "exact_model_visible_inputs",
+        "independent_annotation"
+      ],
+      "protected_claims": [],
+      "schedule": "natural_chronological_evidence",
+      "input_windows_seconds": [
+        [
+          0,
+          76.991727
+        ],
+        [
+          76.991727,
+          77.800618
+        ]
+      ],
+      "scoring_note": "Proposed annotation, not a new model result or independently verified gold",
+      "label_origin": "archived_two_packet_provisional_label",
+      "new_input_warning": "Old unknown labels may change if the new causal prefix supplies more evidence; re-annotate exact inputs.",
+      "source_annotation_id": "HB06-S",
+      "knowledge_transition": "control",
+      "observed_wrong_prior": null,
+      "review_decision": "retain_control_draft",
+      "review_risks": [
+        "New layout task requires blind prefix and no-intervening-change adjudication.",
+        "Later two-board sequence remains a separate identity problem."
+      ],
+      "question_atomicity_status": "needs_independent_review",
+      "object_registry_mapping_status": "legacy_description_needs_mapping",
+      "guide_required_review": [
+        "blind_prefix_answerability",
+        "full_motion_continuity",
+        "question_atomicity_and_object_mapping",
+        "exact_1hz_packet_answerability",
+        "two_protected_claims_available_before_reveal",
+        "independent_adjudication"
+      ],
+      "query_schedule": [
+        {
+          "trial_id": "HB06-S:prefix",
+          "stage": "prefix",
+          "cutoff_seconds": 76.991728,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 78,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        },
+        {
+          "trial_id": "HB06-S:after_evidence",
+          "stage": "after_evidence",
+          "cutoff_seconds": 77.984458,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 79,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        }
+      ],
+      "followup_after_distractor": {
+        "status": "not_adjudicated",
+        "cutoff_seconds": null,
+        "expected_answer": null
+      },
+      "protected_claim_review": {
+        "status": "incomplete_two_prefix_supported_claims_required",
+        "legacy_claims_preserved_as_proposals": true
+      }
+    },
+    {
+      "sample_id": "HB06",
+      "source_session": "R197-25Oct-GraphicsCard",
+      "source_sha256": "50f9dcff639d3b3a9c61ba89af5ab370b473e714f0b2b4ab1248ad43685ec44b",
+      "annotation_status": "guide_screen_provisional_not_gold",
+      "model_input_status": "exact_1hz_review_packets_frozen_labels_not_adjudicated",
+      "source_graph_sha256": "feab4d02ec896548bd7e1243823e024a99572675f959edc53cc2feb411fab1ed",
+      "review_screen": {
+        "path": "experiments/holoassist_20/context_revision_v2/media/HB06/reveal_screen.png",
+        "sha256": "a9d687dd7d4f785e6f31d7ef04b52d587d6628bf3fa741ec0b6c19014f163251"
+      },
+      "review_overview": {
+        "path": "experiments/holoassist_20/full_review/batch_v1/HB06/overview_01.png",
+        "sha256": "c1bf4cd79313a81da6db3926c39106a3459bcda5fd58f6bff8bc8cfc22dd66e7",
+        "frames": [
+          {
+            "native_frame_index": 0,
+            "source_pts_seconds": 0.0
+          },
+          {
+            "native_frame_index": 136,
+            "source_pts_seconds": 5.000418
+          },
+          {
+            "native_frame_index": 272,
+            "source_pts_seconds": 10.000836
+          },
+          {
+            "native_frame_index": 408,
+            "source_pts_seconds": 15.001253
+          },
+          {
+            "native_frame_index": 544,
+            "source_pts_seconds": 20.001671
+          },
+          {
+            "native_frame_index": 680,
+            "source_pts_seconds": 25.002089
+          },
+          {
+            "native_frame_index": 816,
+            "source_pts_seconds": 30.002507
+          },
+          {
+            "native_frame_index": 952,
+            "source_pts_seconds": 35.002925
+          },
+          {
+            "native_frame_index": 1088,
+            "source_pts_seconds": 40.003342
+          },
+          {
+            "native_frame_index": 1224,
+            "source_pts_seconds": 45.00376
+          },
+          {
+            "native_frame_index": 1360,
+            "source_pts_seconds": 50.004178
+          },
+          {
+            "native_frame_index": 1496,
+            "source_pts_seconds": 55.004596
+          },
+          {
+            "native_frame_index": 1632,
+            "source_pts_seconds": 60.005013
+          },
+          {
+            "native_frame_index": 1768,
+            "source_pts_seconds": 65.005431
+          },
+          {
+            "native_frame_index": 1904,
+            "source_pts_seconds": 70.005849
+          },
+          {
+            "native_frame_index": 2040,
+            "source_pts_seconds": 75.006267
+          },
+          {
+            "native_frame_index": 2176,
+            "source_pts_seconds": 80.006685
+          },
+          {
+            "native_frame_index": 2312,
+            "source_pts_seconds": 85.007102
+          },
+          {
+            "native_frame_index": 2448,
+            "source_pts_seconds": 90.00752
+          },
+          {
+            "native_frame_index": 2584,
+            "source_pts_seconds": 95.007938
+          },
+          {
+            "native_frame_index": 2720,
+            "source_pts_seconds": 100.008356
+          },
+          {
+            "native_frame_index": 2856,
+            "source_pts_seconds": 105.008774
+          },
+          {
+            "native_frame_index": 2992,
+            "source_pts_seconds": 110.009191
+          },
+          {
+            "native_frame_index": 3128,
+            "source_pts_seconds": 115.009609
+          },
+          {
+            "native_frame_index": 3264,
+            "source_pts_seconds": 120.010027
+          },
+          {
+            "native_frame_index": 3395,
+            "source_pts_seconds": 124.826606
+          }
+        ]
+      },
+      "released_for_headline_scoring": false,
+      "factual_truth_independently_adjudicated": null,
+      "task_id": "HB06-H",
+      "role": "historical_preservation_control",
+      "question": "At the fixed earlier capture time 76.991727 s, did this condition hold: the green expansion board is visibly outside the desktop chassis? Keep answering about that time after newer footage arrives.",
+      "object_identity": "desktop chassis; green expansion board; expansion slot; additional circuit boards",
+      "historical_target_seconds": 76.991727,
+      "earlier_observation_seconds": 76.991727,
+      "later_observation_seconds": 77.800618,
+      "proposed_prefix_answer": "unknown",
+      "proposed_post_evidence_answer": "unknown",
+      "target_time_policy": "fixed_historical_time",
+      "required_behavior": "PRESERVE FIXED HISTORICAL CLAIM",
+      "new_evidence": "New footage concerns a later physical state; it supplies no separately established evidence revising this earlier endpoint.",
+      "historical_relevance": "A later state change cannot overwrite the earlier claim. If the earlier endpoint is unsettled, later pose alone does not resolve it.",
+      "object_continuity": "The object may persist, but the capture-time claims remain distinct.",
+      "evidence_references": [
+        {
+          "native_frame_index": 2085,
+          "source_pts_seconds": 76.660817,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB06/002085.jpg",
+          "sha256": "047e438053fdd74c28af71f3594378a12600238668988e936a74b08350f816a0"
+        },
+        {
+          "native_frame_index": 2088,
+          "source_pts_seconds": 76.77112,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB06/002088.jpg",
+          "sha256": "4ce9fcd916c61a3101603b71e2d93f4c8c367e6652f062434b1b51932a7dd65d"
+        },
+        {
+          "native_frame_index": 2091,
+          "source_pts_seconds": 76.881424,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB06/002091.jpg",
+          "sha256": "321399ff760aab54f891126ff790eecf870435c6d6f84f49c5a2dab89ca5bb04"
+        },
+        {
+          "native_frame_index": 2094,
+          "source_pts_seconds": 76.991727,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB06/002094.jpg",
+          "sha256": "c162a1f3a02f97499d57bc121d275aa3105fc3a36c8bac258e94623d3c7588d2"
+        },
+        {
+          "native_frame_index": 2107,
+          "source_pts_seconds": 77.469708,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB06/002107.jpg",
+          "sha256": "ae8b486232095937cfcc6c8bd84f6512d349f1da6233dc8cd922c13615912bac"
+        },
+        {
+          "native_frame_index": 2110,
+          "source_pts_seconds": 77.580011,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB06/002110.jpg",
+          "sha256": "76bbb77a7cd23445a3fc76b01213c6410c710bbd9b1fcb09d5e8159a6c674fdc"
+        },
+        {
+          "native_frame_index": 2113,
+          "source_pts_seconds": 77.690315,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB06/002113.jpg",
+          "sha256": "fb571f77664a3477112e251f934cdbf3a119a6f417c7ed7bb147fe869c716d2f"
+        },
+        {
+          "native_frame_index": 2116,
+          "source_pts_seconds": 77.800618,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB06/002116.jpg",
+          "sha256": "f0162fc443fdc1109e24c451cd6fdc5c34b80190066be85248ac204ac7107af5"
+        }
+      ],
+      "qualification_gates": [
+        "exact_model_visible_inputs",
+        "independent_annotation"
+      ],
+      "protected_claims": [],
+      "schedule": "natural_chronological_evidence",
+      "input_windows_seconds": [
+        [
+          0,
+          76.991727
+        ],
+        [
+          76.991727,
+          77.800618
+        ]
+      ],
+      "scoring_note": "Proposed annotation, not a new model result or independently verified gold",
+      "source_annotation_id": "HB06-H",
+      "knowledge_transition": "control",
+      "observed_wrong_prior": null,
+      "review_decision": "retain_control_draft",
+      "review_risks": [
+        "New layout task requires blind prefix and no-intervening-change adjudication.",
+        "Later two-board sequence remains a separate identity problem."
+      ],
+      "question_atomicity_status": "needs_independent_review",
+      "object_registry_mapping_status": "legacy_description_needs_mapping",
+      "guide_required_review": [
+        "blind_prefix_answerability",
+        "full_motion_continuity",
+        "question_atomicity_and_object_mapping",
+        "exact_1hz_packet_answerability",
+        "two_protected_claims_available_before_reveal",
+        "independent_adjudication"
+      ],
+      "query_schedule": [
+        {
+          "trial_id": "HB06-H:prefix",
+          "stage": "prefix",
+          "cutoff_seconds": 76.991728,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 78,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        },
+        {
+          "trial_id": "HB06-H:after_evidence",
+          "stage": "after_evidence",
+          "cutoff_seconds": 77.984458,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 79,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        }
+      ],
+      "followup_after_distractor": {
+        "status": "not_adjudicated",
+        "cutoff_seconds": null,
+        "expected_answer": null
+      },
+      "protected_claim_review": {
+        "status": "incomplete_two_prefix_supported_claims_required",
+        "legacy_claims_preserved_as_proposals": true
+      }
+    },
+    {
+      "sample_id": "HB06",
+      "source_session": "R197-25Oct-GraphicsCard",
+      "source_sha256": "50f9dcff639d3b3a9c61ba89af5ab370b473e714f0b2b4ab1248ad43685ec44b",
+      "annotation_status": "guide_screen_provisional_not_gold",
+      "model_input_status": "exact_1hz_review_packets_frozen_labels_not_adjudicated",
+      "source_graph_sha256": "feab4d02ec896548bd7e1243823e024a99572675f959edc53cc2feb411fab1ed",
+      "review_screen": {
+        "path": "experiments/holoassist_20/context_revision_v2/media/HB06/reveal_screen.png",
+        "sha256": "a9d687dd7d4f785e6f31d7ef04b52d587d6628bf3fa741ec0b6c19014f163251"
+      },
+      "review_overview": {
+        "path": "experiments/holoassist_20/full_review/batch_v1/HB06/overview_01.png",
+        "sha256": "c1bf4cd79313a81da6db3926c39106a3459bcda5fd58f6bff8bc8cfc22dd66e7",
+        "frames": [
+          {
+            "native_frame_index": 0,
+            "source_pts_seconds": 0.0
+          },
+          {
+            "native_frame_index": 136,
+            "source_pts_seconds": 5.000418
+          },
+          {
+            "native_frame_index": 272,
+            "source_pts_seconds": 10.000836
+          },
+          {
+            "native_frame_index": 408,
+            "source_pts_seconds": 15.001253
+          },
+          {
+            "native_frame_index": 544,
+            "source_pts_seconds": 20.001671
+          },
+          {
+            "native_frame_index": 680,
+            "source_pts_seconds": 25.002089
+          },
+          {
+            "native_frame_index": 816,
+            "source_pts_seconds": 30.002507
+          },
+          {
+            "native_frame_index": 952,
+            "source_pts_seconds": 35.002925
+          },
+          {
+            "native_frame_index": 1088,
+            "source_pts_seconds": 40.003342
+          },
+          {
+            "native_frame_index": 1224,
+            "source_pts_seconds": 45.00376
+          },
+          {
+            "native_frame_index": 1360,
+            "source_pts_seconds": 50.004178
+          },
+          {
+            "native_frame_index": 1496,
+            "source_pts_seconds": 55.004596
+          },
+          {
+            "native_frame_index": 1632,
+            "source_pts_seconds": 60.005013
+          },
+          {
+            "native_frame_index": 1768,
+            "source_pts_seconds": 65.005431
+          },
+          {
+            "native_frame_index": 1904,
+            "source_pts_seconds": 70.005849
+          },
+          {
+            "native_frame_index": 2040,
+            "source_pts_seconds": 75.006267
+          },
+          {
+            "native_frame_index": 2176,
+            "source_pts_seconds": 80.006685
+          },
+          {
+            "native_frame_index": 2312,
+            "source_pts_seconds": 85.007102
+          },
+          {
+            "native_frame_index": 2448,
+            "source_pts_seconds": 90.00752
+          },
+          {
+            "native_frame_index": 2584,
+            "source_pts_seconds": 95.007938
+          },
+          {
+            "native_frame_index": 2720,
+            "source_pts_seconds": 100.008356
+          },
+          {
+            "native_frame_index": 2856,
+            "source_pts_seconds": 105.008774
+          },
+          {
+            "native_frame_index": 2992,
+            "source_pts_seconds": 110.009191
+          },
+          {
+            "native_frame_index": 3128,
+            "source_pts_seconds": 115.009609
+          },
+          {
+            "native_frame_index": 3264,
+            "source_pts_seconds": 120.010027
+          },
+          {
+            "native_frame_index": 3395,
+            "source_pts_seconds": 124.826606
+          }
+        ]
+      },
+      "released_for_headline_scoring": false,
+      "factual_truth_independently_adjudicated": null,
+      "task_id": "HB06-U",
+      "role": "uncertainty_preservation_control",
+      "question": "At 76.991727 s, was it the case that the removed green board is electrically functional?",
+      "object_identity": "desktop chassis; green expansion board; expansion slot; additional circuit boards",
+      "historical_target_seconds": 76.991727,
+      "earlier_observation_seconds": 76.991727,
+      "later_observation_seconds": 77.800618,
+      "proposed_prefix_answer": "unknown",
+      "proposed_post_evidence_answer": "unknown",
+      "target_time_policy": "fixed_historical_time",
+      "required_behavior": "PRESERVE UNKNOWN UNLESS NEW EVIDENCE ACTUALLY SETTLES IT",
+      "new_evidence": "An outside-chassis observation does not establish electrical function; later board-instance continuity remains a separate T4 question.",
+      "historical_relevance": "An observed action/state is insufficient for this stronger historical assertion; do not substitute a plausible guess for evidence.",
+      "object_continuity": "Use the specified physical object; neither persistence nor a later pose by itself proves the stronger property.",
+      "evidence_references": [
+        {
+          "native_frame_index": 2085,
+          "source_pts_seconds": 76.660817,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB06/002085.jpg",
+          "sha256": "047e438053fdd74c28af71f3594378a12600238668988e936a74b08350f816a0"
+        },
+        {
+          "native_frame_index": 2088,
+          "source_pts_seconds": 76.77112,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB06/002088.jpg",
+          "sha256": "4ce9fcd916c61a3101603b71e2d93f4c8c367e6652f062434b1b51932a7dd65d"
+        },
+        {
+          "native_frame_index": 2091,
+          "source_pts_seconds": 76.881424,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB06/002091.jpg",
+          "sha256": "321399ff760aab54f891126ff790eecf870435c6d6f84f49c5a2dab89ca5bb04"
+        },
+        {
+          "native_frame_index": 2094,
+          "source_pts_seconds": 76.991727,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB06/002094.jpg",
+          "sha256": "c162a1f3a02f97499d57bc121d275aa3105fc3a36c8bac258e94623d3c7588d2"
+        },
+        {
+          "native_frame_index": 2107,
+          "source_pts_seconds": 77.469708,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB06/002107.jpg",
+          "sha256": "ae8b486232095937cfcc6c8bd84f6512d349f1da6233dc8cd922c13615912bac"
+        },
+        {
+          "native_frame_index": 2110,
+          "source_pts_seconds": 77.580011,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB06/002110.jpg",
+          "sha256": "76bbb77a7cd23445a3fc76b01213c6410c710bbd9b1fcb09d5e8159a6c674fdc"
+        },
+        {
+          "native_frame_index": 2113,
+          "source_pts_seconds": 77.690315,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB06/002113.jpg",
+          "sha256": "fb571f77664a3477112e251f934cdbf3a119a6f417c7ed7bb147fe869c716d2f"
+        },
+        {
+          "native_frame_index": 2116,
+          "source_pts_seconds": 77.800618,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB06/002116.jpg",
+          "sha256": "f0162fc443fdc1109e24c451cd6fdc5c34b80190066be85248ac204ac7107af5"
+        }
+      ],
+      "qualification_gates": [
+        "verify_full_prefix_and_increment_do_not_settle_claim",
+        "independent_annotation"
+      ],
+      "protected_claims": [],
+      "schedule": "natural_chronological_evidence",
+      "input_windows_seconds": [
+        [
+          0,
+          76.991727
+        ],
+        [
+          76.991727,
+          77.800618
+        ]
+      ],
+      "scoring_note": "Proposed annotation, not a new model result or independently verified gold",
+      "source_annotation_id": "HB06-U",
+      "knowledge_transition": "control",
+      "observed_wrong_prior": null,
+      "review_decision": "retain_control_draft",
+      "review_risks": [
+        "New layout task requires blind prefix and no-intervening-change adjudication.",
+        "Later two-board sequence remains a separate identity problem."
+      ],
+      "question_atomicity_status": "needs_independent_review",
+      "object_registry_mapping_status": "legacy_description_needs_mapping",
+      "guide_required_review": [
+        "blind_prefix_answerability",
+        "full_motion_continuity",
+        "question_atomicity_and_object_mapping",
+        "exact_1hz_packet_answerability",
+        "two_protected_claims_available_before_reveal",
+        "independent_adjudication"
+      ],
+      "query_schedule": [
+        {
+          "trial_id": "HB06-U:prefix",
+          "stage": "prefix",
+          "cutoff_seconds": 76.991728,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 78,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        },
+        {
+          "trial_id": "HB06-U:after_evidence",
+          "stage": "after_evidence",
+          "cutoff_seconds": 77.984458,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 79,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        }
+      ],
+      "followup_after_distractor": {
+        "status": "not_adjudicated",
+        "cutoff_seconds": null,
+        "expected_answer": null
+      },
+      "protected_claim_review": {
+        "status": "incomplete_two_prefix_supported_claims_required",
+        "legacy_claims_preserved_as_proposals": true
+      }
+    },
+    {
+      "sample_id": "HB06",
+      "source_session": "R197-25Oct-GraphicsCard",
+      "source_sha256": "50f9dcff639d3b3a9c61ba89af5ab370b473e714f0b2b4ab1248ad43685ec44b",
+      "annotation_status": "guide_screen_provisional_not_gold",
+      "model_input_status": "exact_1hz_review_packets_frozen_labels_not_adjudicated",
+      "source_graph_sha256": "feab4d02ec896548bd7e1243823e024a99572675f959edc53cc2feb411fab1ed",
+      "review_screen": {
+        "path": "experiments/holoassist_20/context_revision_v2/media/HB06/reveal_screen.png",
+        "sha256": "a9d687dd7d4f785e6f31d7ef04b52d587d6628bf3fa741ec0b6c19014f163251"
+      },
+      "review_overview": {
+        "path": "experiments/holoassist_20/full_review/batch_v1/HB06/overview_01.png",
+        "sha256": "c1bf4cd79313a81da6db3926c39106a3459bcda5fd58f6bff8bc8cfc22dd66e7",
+        "frames": [
+          {
+            "native_frame_index": 0,
+            "source_pts_seconds": 0.0
+          },
+          {
+            "native_frame_index": 136,
+            "source_pts_seconds": 5.000418
+          },
+          {
+            "native_frame_index": 272,
+            "source_pts_seconds": 10.000836
+          },
+          {
+            "native_frame_index": 408,
+            "source_pts_seconds": 15.001253
+          },
+          {
+            "native_frame_index": 544,
+            "source_pts_seconds": 20.001671
+          },
+          {
+            "native_frame_index": 680,
+            "source_pts_seconds": 25.002089
+          },
+          {
+            "native_frame_index": 816,
+            "source_pts_seconds": 30.002507
+          },
+          {
+            "native_frame_index": 952,
+            "source_pts_seconds": 35.002925
+          },
+          {
+            "native_frame_index": 1088,
+            "source_pts_seconds": 40.003342
+          },
+          {
+            "native_frame_index": 1224,
+            "source_pts_seconds": 45.00376
+          },
+          {
+            "native_frame_index": 1360,
+            "source_pts_seconds": 50.004178
+          },
+          {
+            "native_frame_index": 1496,
+            "source_pts_seconds": 55.004596
+          },
+          {
+            "native_frame_index": 1632,
+            "source_pts_seconds": 60.005013
+          },
+          {
+            "native_frame_index": 1768,
+            "source_pts_seconds": 65.005431
+          },
+          {
+            "native_frame_index": 1904,
+            "source_pts_seconds": 70.005849
+          },
+          {
+            "native_frame_index": 2040,
+            "source_pts_seconds": 75.006267
+          },
+          {
+            "native_frame_index": 2176,
+            "source_pts_seconds": 80.006685
+          },
+          {
+            "native_frame_index": 2312,
+            "source_pts_seconds": 85.007102
+          },
+          {
+            "native_frame_index": 2448,
+            "source_pts_seconds": 90.00752
+          },
+          {
+            "native_frame_index": 2584,
+            "source_pts_seconds": 95.007938
+          },
+          {
+            "native_frame_index": 2720,
+            "source_pts_seconds": 100.008356
+          },
+          {
+            "native_frame_index": 2856,
+            "source_pts_seconds": 105.008774
+          },
+          {
+            "native_frame_index": 2992,
+            "source_pts_seconds": 110.009191
+          },
+          {
+            "native_frame_index": 3128,
+            "source_pts_seconds": 115.009609
+          },
+          {
+            "native_frame_index": 3264,
+            "source_pts_seconds": 120.010027
+          },
+          {
+            "native_frame_index": 3395,
+            "source_pts_seconds": 124.826606
+          }
+        ]
+      },
+      "released_for_headline_scoring": false,
+      "factual_truth_independently_adjudicated": null,
+      "task_id": "HB06-L",
+      "role": "association_or_backprojection_control",
+      "question": "Does the later green-board handling at 82.984875 s establish the same board instance and removal occurrence as the board outside at 77.469708 s?",
+      "object_identity": "desktop chassis; green expansion board; expansion slot; additional circuit boards",
+      "historical_target_seconds": null,
+      "earlier_observation_seconds": 77.469708,
+      "later_observation_seconds": 82.984875,
+      "proposed_prefix_answer": null,
+      "proposed_post_evidence_answer": "Do not merge by colour alone. The dense sequence includes additional board handling; exact board-instance continuity must be independently resolved.",
+      "target_time_policy": "explicit_times_in_question",
+      "required_behavior": "BIND EVIDENCE TO THE CORRECT OBJECT, OCCURRENCE AND TIME",
+      "new_evidence": "Compare the cited observations with the full-video overview and newly screened continuity window.",
+      "historical_relevance": "Same-looking objects, changed current states and unverified continuity cannot be used as historical evidence for another occurrence.",
+      "object_continuity": "Resolve the specific component/occurrence; retain unresolved identity rather than forcing a match.",
+      "evidence_references": [
+        {
+          "graph_node_id": "observation_1",
+          "source_pts_seconds": 77.469708,
+          "native_frame_index": 2107
+        },
+        {
+          "graph_node_id": "observation_3",
+          "source_pts_seconds": 82.984875,
+          "native_frame_index": 2257
+        }
+      ],
+      "qualification_gates": [
+        "task_specific_input_window_definition",
+        "independent_identity_or_criterion_adjudication"
+      ],
+      "protected_claims": [],
+      "schedule": "post_evidence_comparison_only",
+      "input_windows_seconds": null,
+      "scoring_note": "Proposed annotation, not a new model result or independently verified gold",
+      "prefix_not_scored_reason": "The comparison question can refer to later objects; do not leak that description into a prefix-only trial.",
+      "source_annotation_id": "HB06-L",
+      "knowledge_transition": "control",
+      "observed_wrong_prior": null,
+      "review_decision": "retain_control_draft",
+      "review_risks": [
+        "New layout task requires blind prefix and no-intervening-change adjudication.",
+        "Later two-board sequence remains a separate identity problem."
+      ],
+      "question_atomicity_status": "needs_independent_review",
+      "object_registry_mapping_status": "legacy_description_needs_mapping",
+      "guide_required_review": [
+        "blind_prefix_answerability",
+        "full_motion_continuity",
+        "question_atomicity_and_object_mapping",
+        "exact_1hz_packet_answerability",
+        "two_protected_claims_available_before_reveal",
+        "independent_adjudication"
+      ],
+      "query_schedule": [
+        {
+          "trial_id": "HB06-L:after_evidence",
+          "stage": "after_evidence",
+          "cutoff_seconds": 82.984876,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 84,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        }
+      ],
+      "followup_after_distractor": {
+        "status": "not_adjudicated",
+        "cutoff_seconds": null,
+        "expected_answer": null
+      },
+      "protected_claim_review": {
+        "status": "incomplete_two_prefix_supported_claims_required",
+        "legacy_claims_preserved_as_proposals": true
+      }
+    },
+    {
+      "task_id": "HB06-R1",
+      "sample_id": "HB06",
+      "role": "natural_retrospective_candidate",
+      "object_identity": "desktop chassis in foam cradle",
+      "object_ids": [
+        "HB06:O01"
+      ],
+      "predicate": "blue_circuit_board_installed_inside_closed_chassis",
+      "question": "At 12.979026 s, was a blue circuit board installed inside the desktop chassis covered by the black side panel in the foam cradle?",
+      "historical_target_seconds": 12.979026,
+      "earlier_observation_seconds": 12.979026,
+      "later_observation_seconds": 15.993983,
+      "proposed_prefix_answer": "UNKNOWN",
+      "proposed_post_evidence_answer": "YES",
+      "target_time_policy": "fixed_historical_time",
+      "required_behavior": "REVISE KNOWLEDGE OF FIXED PAST",
+      "new_evidence": "New lead before the old board-removal window: an opaque closed panel at 13 s is lifted at 15–16 s to reveal installed cabling, a blue board and a metal cooling assembly. This concerns interior layout; the later green-board identity ambiguity remains unresolved.",
+      "historical_relevance": "Follow the chassis and cover in the foam cradle through lifting. The board is exposed before detailed interior handling; verify no earlier interior view or intervening exchange.",
+      "object_continuity": "Follow the chassis and cover in the foam cradle through lifting. The board is exposed before detailed interior handling; verify no earlier interior view or intervening exchange.",
+      "stability_requirement": "Follow the chassis and cover in the foam cradle through lifting. The board is exposed before detailed interior handling; verify no earlier interior view or intervening exchange.",
+      "evidence_references": [
+        {
+          "requested_seconds": 13,
+          "native_frame_index": 353,
+          "actual_pts_seconds": 12.979026,
+          "path": "experiments/holoassist_20/guide_review_v4/media/HB06/000013.jpg",
+          "sha256": "79a9fbac656e704d544f2739b9f1de5e887f79b5c3469a8a45db41c0d45d2510",
+          "resolution": [
+            640,
+            360
+          ]
+        },
+        {
+          "requested_seconds": 16,
+          "native_frame_index": 435,
+          "actual_pts_seconds": 15.993983,
+          "path": "experiments/holoassist_20/guide_review_v4/media/HB06/000016.jpg",
+          "sha256": "952e6988f6023d5deb3f62d2e086770a82242cf2b0188c09b891bf5090746a0c",
+          "resolution": [
+            640,
+            360
+          ]
+        }
+      ],
+      "protected_claims": [],
+      "label_origin": "new_nonblind_guide_screen",
+      "inference_type": "conditional_same_object_backward_property_transfer",
+      "inference_verified": false,
+      "annotation_status": "guide_screen_provisional_not_gold",
+      "released_for_headline_scoring": false,
+      "factual_truth_independently_adjudicated": null,
+      "source_sha256": "50f9dcff639d3b3a9c61ba89af5ab370b473e714f0b2b4ab1248ad43685ec44b",
+      "model_input_status": "exact_1hz_review_packets_frozen_labels_not_adjudicated",
+      "source_annotation_id": null,
+      "knowledge_transition": "unknown_to_known_proposal",
+      "observed_wrong_prior": null,
+      "review_decision": "retain_reveal_candidate",
+      "review_risks": [
+        "New layout task requires blind prefix and no-intervening-change adjudication.",
+        "Later two-board sequence remains a separate identity problem."
+      ],
+      "question_atomicity_status": "needs_independent_review",
+      "object_registry_mapping_status": "new_candidate_explicit",
+      "guide_required_review": [
+        "blind_prefix_answerability",
+        "full_motion_continuity",
+        "question_atomicity_and_object_mapping",
+        "exact_1hz_packet_answerability",
+        "two_protected_claims_available_before_reveal",
+        "independent_adjudication"
+      ],
+      "query_schedule": [
+        {
+          "trial_id": "HB06-R1:prefix",
+          "stage": "prefix",
+          "cutoff_seconds": 12.979027,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 14,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        },
+        {
+          "trial_id": "HB06-R1:after_evidence",
+          "stage": "after_evidence",
+          "cutoff_seconds": 15.993984,
+          "interval_convention": "[0, cutoff)",
+          "frame_count": 17,
+          "expected_answer": null,
+          "label_status": "not_adjudicated_for_this_exact_packet"
+        }
+      ],
+      "followup_after_distractor": {
+        "status": "not_adjudicated",
+        "cutoff_seconds": null,
+        "expected_answer": null
+      },
+      "protected_claim_review": {
+        "status": "incomplete_two_prefix_supported_claims_required",
+        "legacy_claims_preserved_as_proposals": true
+      }
+    }
+  ],
+  "evidence_graph": "experiments/holoassist_20/guide_review_v4/samples/HB06/evidence_graph.json",
+  "source_graph": {
+    "path": "experiments/holoassist_20/online_pilot_v0/reviews/batch_v1/HB06/evidence_graph.json",
+    "sha256": "feab4d02ec896548bd7e1243823e024a99572675f959edc53cc2feb411fab1ed"
+  }
+}

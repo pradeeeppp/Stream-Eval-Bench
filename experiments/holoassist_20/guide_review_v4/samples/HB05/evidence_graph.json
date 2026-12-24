@@ -1,0 +1,2343 @@
+{
+  "schema_version": "guide_evidence_graph_v1",
+  "sample_id": "HB05",
+  "interpretation": "provisional claim/evidence graph; edges are annotation hypotheses, not independently verified gold",
+  "nodes": [
+    {
+      "id": "HB05:O01",
+      "type": "object",
+      "description": "desktop chassis in foam cradle",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": [
+        "HB05:anchor:28"
+      ]
+    },
+    {
+      "id": "HB05:O02",
+      "type": "object",
+      "description": "black side panel with handle",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": []
+    },
+    {
+      "id": "HB05:O03",
+      "type": "object",
+      "description": "motherboard and wiring (layout group)",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": [
+        "HB05:anchor:28"
+      ]
+    },
+    {
+      "id": "HB05:O04",
+      "type": "object",
+      "description": "metal cooling assembly",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": [
+        "HB05:anchor:28"
+      ]
+    },
+    {
+      "id": "HB05:O05",
+      "type": "object",
+      "description": "green RAM modules (unresolved group)",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": [
+        "HB05:anchor:62"
+      ]
+    },
+    {
+      "id": "HB05:O06",
+      "type": "object",
+      "description": "foam cradle",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": []
+    },
+    {
+      "id": "HB05:O07",
+      "type": "object",
+      "description": "white monitor base and cables",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": []
+    },
+    {
+      "id": "HB05:O08",
+      "type": "object",
+      "description": "carpet",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": []
+    },
+    {
+      "id": "HB05:O09",
+      "type": "object",
+      "description": "boxes and stored computers (background group)",
+      "identity_status": "provisional",
+      "first_seen_seconds": null,
+      "last_seen_seconds": null,
+      "first_last_visibility_status": "not_exhaustively_labeled",
+      "relationships": [],
+      "continuity_evidence": [],
+      "similar_objects": [],
+      "annotation_status": "inventory_seed_requires_instance_and_relationship_review",
+      "anchor_observation_ids": []
+    },
+    {
+      "id": "HB05:frame:0",
+      "type": "snapshot",
+      "requested_seconds": 0,
+      "native_frame_index": 0,
+      "actual_pts_seconds": 0.0,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000000.jpg",
+      "sha256": "73540e9afed2ea4a86a45a25b91019bc6e9768f74ea8ead0f80e13360103e8a9",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:1",
+      "type": "snapshot",
+      "requested_seconds": 1,
+      "native_frame_index": 29,
+      "actual_pts_seconds": 0.97168,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000001.jpg",
+      "sha256": "9be7c3bbc2466eafc56a8d98edc05ea20e8de98d85cfa8c830c43d368f5c9a2e",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:2",
+      "type": "snapshot",
+      "requested_seconds": 2,
+      "native_frame_index": 59,
+      "actual_pts_seconds": 1.976867,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000002.jpg",
+      "sha256": "42c9e862a20354cbed6fd1f945b705707b3cb3b75c38a09dbb4da5910b5e0c5b",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:3",
+      "type": "snapshot",
+      "requested_seconds": 3,
+      "native_frame_index": 89,
+      "actual_pts_seconds": 2.982054,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000003.jpg",
+      "sha256": "80500fa7c0d2a0f01206e6303dfb9eae6090e04e6636f1f3b2d63c05a52d1b7e",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:4",
+      "type": "snapshot",
+      "requested_seconds": 4,
+      "native_frame_index": 119,
+      "actual_pts_seconds": 3.98724,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000004.jpg",
+      "sha256": "c23cbb379e7954fd33f8a52e051ee8264d616a8e80c0a31551243ea552a47618",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:5",
+      "type": "snapshot",
+      "requested_seconds": 5,
+      "native_frame_index": 149,
+      "actual_pts_seconds": 4.992427,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000005.jpg",
+      "sha256": "465f3312736e8cc9d61ec5cfc066cbe4dff92794eeadde85f9a806c10cd93c5c",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:6",
+      "type": "snapshot",
+      "requested_seconds": 6,
+      "native_frame_index": 179,
+      "actual_pts_seconds": 5.997614,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000006.jpg",
+      "sha256": "d29014b557b6b8d2b273005495c49b286fea0531e9db89898a3b4058e2efc74e",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:7",
+      "type": "snapshot",
+      "requested_seconds": 7,
+      "native_frame_index": 208,
+      "actual_pts_seconds": 6.969294,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000007.jpg",
+      "sha256": "994b02ffbf7029fc3fdab8e30ae38af826e523f27e596a06e1fbaee902e82eff",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:8",
+      "type": "snapshot",
+      "requested_seconds": 8,
+      "native_frame_index": 238,
+      "actual_pts_seconds": 7.974481,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000008.jpg",
+      "sha256": "d8f7e3cd9335cc00ad552e4d97f35f6866f4c11c17a8183a1061e50288b797d8",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:9",
+      "type": "snapshot",
+      "requested_seconds": 9,
+      "native_frame_index": 268,
+      "actual_pts_seconds": 8.979667,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000009.jpg",
+      "sha256": "fb9b507b2a516418220461f4f0f3697ee105d998792cc4dd1205f595bd2f2de8",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:10",
+      "type": "snapshot",
+      "requested_seconds": 10,
+      "native_frame_index": 298,
+      "actual_pts_seconds": 9.984854,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000010.jpg",
+      "sha256": "387f575bf35a0fc6982c6fc892d01d0ea78837f3064ce9c13f3caf2c9c1d70f5",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:11",
+      "type": "snapshot",
+      "requested_seconds": 11,
+      "native_frame_index": 328,
+      "actual_pts_seconds": 10.990041,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000011.jpg",
+      "sha256": "8f857d3c56d1c49da254e09cf996adf38eea568515d8f504827f69a07cd9e2e4",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:12",
+      "type": "snapshot",
+      "requested_seconds": 12,
+      "native_frame_index": 358,
+      "actual_pts_seconds": 11.995227,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000012.jpg",
+      "sha256": "ebb445a8c26fac6cd73ceea687ffcb82cdb93526c7d7196c65acf9394aacec82",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:13",
+      "type": "snapshot",
+      "requested_seconds": 13,
+      "native_frame_index": 387,
+      "actual_pts_seconds": 12.966908,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000013.jpg",
+      "sha256": "6d96757612c4e3e7d2d0c2f18542643cb6fc22e21f94434bef6645c637d593cf",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:14",
+      "type": "snapshot",
+      "requested_seconds": 14,
+      "native_frame_index": 417,
+      "actual_pts_seconds": 13.972094,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000014.jpg",
+      "sha256": "9c8c3ca187c47a94b14ab53f35be2854fc1f1e438187d30052d658479b94fcad",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:15",
+      "type": "snapshot",
+      "requested_seconds": 15,
+      "native_frame_index": 447,
+      "actual_pts_seconds": 14.977281,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000015.jpg",
+      "sha256": "e5a9c87033cbe97783fb5c64aa30f45b83bf2381c4359bc89ef142340fe04990",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:16",
+      "type": "snapshot",
+      "requested_seconds": 16,
+      "native_frame_index": 477,
+      "actual_pts_seconds": 15.982468,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000016.jpg",
+      "sha256": "f839bcede43e57b8ea924eb4740819d9083b5bcaa151688d6e822462d33038a0",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:17",
+      "type": "snapshot",
+      "requested_seconds": 17,
+      "native_frame_index": 507,
+      "actual_pts_seconds": 16.987654,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000017.jpg",
+      "sha256": "0bcd3a1d0358c681a0fbfca2f4d0c59f38c12899dfdeae4d884e49cebe21bba3",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:18",
+      "type": "snapshot",
+      "requested_seconds": 18,
+      "native_frame_index": 537,
+      "actual_pts_seconds": 17.992841,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000018.jpg",
+      "sha256": "ecf9c87f8bef6d6966b26cb180bafca4384ee4c13259f7cf1bac13548555fab0",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:19",
+      "type": "snapshot",
+      "requested_seconds": 19,
+      "native_frame_index": 567,
+      "actual_pts_seconds": 18.998027,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000019.jpg",
+      "sha256": "69743552cb28b72260d3ed38a244cbebf05ddc8d27a78285705c9d023e20e670",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:20",
+      "type": "snapshot",
+      "requested_seconds": 20,
+      "native_frame_index": 596,
+      "actual_pts_seconds": 19.969708,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000020.jpg",
+      "sha256": "afee4e829a730b18a4b9c351d8d8997b54d83d339e08b6d9820b2e5a95b4c8c9",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:21",
+      "type": "snapshot",
+      "requested_seconds": 21,
+      "native_frame_index": 626,
+      "actual_pts_seconds": 20.974894,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000021.jpg",
+      "sha256": "8a157448e091cc7ac1795eb69346ba9cfcce4134091c0246afc47a5a595d598a",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:22",
+      "type": "snapshot",
+      "requested_seconds": 22,
+      "native_frame_index": 656,
+      "actual_pts_seconds": 21.980081,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000022.jpg",
+      "sha256": "4929e620cc9912b8a1085dbdc5144397b4cd51805180cc8bf9b4bde38e5d124c",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:23",
+      "type": "snapshot",
+      "requested_seconds": 23,
+      "native_frame_index": 686,
+      "actual_pts_seconds": 22.985268,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000023.jpg",
+      "sha256": "5f1604c71fad2a7b5e7fe1d6e43369dcb0cb0ddb4ce7676ac435591234cc85ed",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:24",
+      "type": "snapshot",
+      "requested_seconds": 24,
+      "native_frame_index": 716,
+      "actual_pts_seconds": 23.990454,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000024.jpg",
+      "sha256": "17947fa944fe55c7a94397344c5f0cf05ba92aa511f81005930bb6914259d766",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:25",
+      "type": "snapshot",
+      "requested_seconds": 25,
+      "native_frame_index": 746,
+      "actual_pts_seconds": 24.995641,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000025.jpg",
+      "sha256": "7f7ff8cd6eddf74923adece53f24c38099a377fd981f563c3087d658d3b8f123",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:26",
+      "type": "snapshot",
+      "requested_seconds": 26,
+      "native_frame_index": 775,
+      "actual_pts_seconds": 25.967321,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000026.jpg",
+      "sha256": "48a4b317d233abcef9c678a42ebd0b939cd976ebb959d525702886e829b91944",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:27",
+      "type": "snapshot",
+      "requested_seconds": 27,
+      "native_frame_index": 805,
+      "actual_pts_seconds": 26.972508,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000027.jpg",
+      "sha256": "14fce10b0d44c262f81501f22e962ccb6acd9a5cbecb08bba1112ad14a2599a0",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:28",
+      "type": "snapshot",
+      "requested_seconds": 28,
+      "native_frame_index": 835,
+      "actual_pts_seconds": 27.977695,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000028.jpg",
+      "sha256": "bcdefb52b1f8d82ac7a96ea4fc1e4d59d695aa1bb7bbe0528454da607db9c977",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:29",
+      "type": "snapshot",
+      "requested_seconds": 29,
+      "native_frame_index": 865,
+      "actual_pts_seconds": 28.982881,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000029.jpg",
+      "sha256": "8d38fa6403adb1d0d8d66f170b6f6c3d5dd9a15a84ac9e070bfde469a6093b9f",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:30",
+      "type": "snapshot",
+      "requested_seconds": 30,
+      "native_frame_index": 895,
+      "actual_pts_seconds": 29.988068,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000030.jpg",
+      "sha256": "d3fea51491baae1ef14ee35eb6d9364d062b17335dfbb264eb08963c84110922",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:31",
+      "type": "snapshot",
+      "requested_seconds": 31,
+      "native_frame_index": 925,
+      "actual_pts_seconds": 30.993255,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000031.jpg",
+      "sha256": "5b69837b7ffc76758bc0bdc41922081f038a5170433e12a4dcdf99114826ee1a",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:32",
+      "type": "snapshot",
+      "requested_seconds": 32,
+      "native_frame_index": 955,
+      "actual_pts_seconds": 31.998441,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000032.jpg",
+      "sha256": "0850ef0640b448b5f08656155c1ea9da428fa4f9831b16580d88c67aa8c641fe",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:33",
+      "type": "snapshot",
+      "requested_seconds": 33,
+      "native_frame_index": 984,
+      "actual_pts_seconds": 32.970122,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000033.jpg",
+      "sha256": "7bc58d066303ec2a5d7a62159fd408961a6f452544d8867c0ecf446d622748be",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:34",
+      "type": "snapshot",
+      "requested_seconds": 34,
+      "native_frame_index": 1014,
+      "actual_pts_seconds": 33.975308,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000034.jpg",
+      "sha256": "f49261931607e130cfafe856bf6f17ab4eb28d757f29e41d1d4bfa0f1e4747e9",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:35",
+      "type": "snapshot",
+      "requested_seconds": 35,
+      "native_frame_index": 1044,
+      "actual_pts_seconds": 34.980495,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000035.jpg",
+      "sha256": "f41f47faefa7c80b6de47f84805288cd9090cbdc693acd38c31fbaf2ec92d8c3",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:36",
+      "type": "snapshot",
+      "requested_seconds": 36,
+      "native_frame_index": 1074,
+      "actual_pts_seconds": 35.985682,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000036.jpg",
+      "sha256": "ab92b6ba6ce9fac3bac8c667a75303e93e8d365e178f3514f20c8d289f50e0b9",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:37",
+      "type": "snapshot",
+      "requested_seconds": 37,
+      "native_frame_index": 1104,
+      "actual_pts_seconds": 36.990868,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000037.jpg",
+      "sha256": "199051017359d7b89af12aebdba8d91d2b98133c20c756b5ab8df3b066104657",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:38",
+      "type": "snapshot",
+      "requested_seconds": 38,
+      "native_frame_index": 1134,
+      "actual_pts_seconds": 37.996055,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000038.jpg",
+      "sha256": "6d84cb7526f3b47e70946a449a9e33f24e9321ab7ac4a5c06d5b996b76a2bf9b",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:39",
+      "type": "snapshot",
+      "requested_seconds": 39,
+      "native_frame_index": 1163,
+      "actual_pts_seconds": 38.967735,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000039.jpg",
+      "sha256": "561be141f954f34e6c7870b20cf1240dbd276cbb6568519cea962f6bb8e7f3e9",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:40",
+      "type": "snapshot",
+      "requested_seconds": 40,
+      "native_frame_index": 1193,
+      "actual_pts_seconds": 39.972922,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000040.jpg",
+      "sha256": "1cc60201513632cf59845f2cd51ee35684c59feb0da1ae0c57202779734b75df",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:41",
+      "type": "snapshot",
+      "requested_seconds": 41,
+      "native_frame_index": 1223,
+      "actual_pts_seconds": 40.978109,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000041.jpg",
+      "sha256": "9df38d13675ad5a06749f0100a238bcb527aca849ce0a1baeb2e1549833405f1",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:42",
+      "type": "snapshot",
+      "requested_seconds": 42,
+      "native_frame_index": 1253,
+      "actual_pts_seconds": 41.983295,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000042.jpg",
+      "sha256": "2310ec686f1ab9ff12600def5f69058d72e916b16220a9b16a36237d37f2b962",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:43",
+      "type": "snapshot",
+      "requested_seconds": 43,
+      "native_frame_index": 1283,
+      "actual_pts_seconds": 42.988482,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000043.jpg",
+      "sha256": "cd50e73b5708f8854915068fd7c85fb4dd1d340f0606b19d7e02fcf8786629d0",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:44",
+      "type": "snapshot",
+      "requested_seconds": 44,
+      "native_frame_index": 1313,
+      "actual_pts_seconds": 43.993668,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000044.jpg",
+      "sha256": "49cfc52514fe2eb65040648dbcde145c0cc2705c2bde3866601827a363cb0d34",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:45",
+      "type": "snapshot",
+      "requested_seconds": 45,
+      "native_frame_index": 1343,
+      "actual_pts_seconds": 44.998855,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000045.jpg",
+      "sha256": "d23c5dc3df490a910565c5f6a1f5c31375b8174283c0950e292a3802af879117",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:46",
+      "type": "snapshot",
+      "requested_seconds": 46,
+      "native_frame_index": 1372,
+      "actual_pts_seconds": 45.970535,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000046.jpg",
+      "sha256": "b95f037a879d3625e00d69b98c7d3efd7b226e27a2612668ac3abc74feb5a7d2",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:47",
+      "type": "snapshot",
+      "requested_seconds": 47,
+      "native_frame_index": 1402,
+      "actual_pts_seconds": 46.975722,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000047.jpg",
+      "sha256": "c349b5c4750ef1ade6d0481c237dacd7fb1f22b45a89a3576e156da6f0419c03",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:48",
+      "type": "snapshot",
+      "requested_seconds": 48,
+      "native_frame_index": 1432,
+      "actual_pts_seconds": 47.980909,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000048.jpg",
+      "sha256": "d8c7fc9b973d70e518a345f45bc0ec8c260150c5ac74ac95614214228a7d2642",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:49",
+      "type": "snapshot",
+      "requested_seconds": 49,
+      "native_frame_index": 1462,
+      "actual_pts_seconds": 48.986095,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000049.jpg",
+      "sha256": "a85148c100220b033ffc1ad0d99426d49732bff4659ffda3554d5898aac68a0a",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:50",
+      "type": "snapshot",
+      "requested_seconds": 50,
+      "native_frame_index": 1492,
+      "actual_pts_seconds": 49.991282,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000050.jpg",
+      "sha256": "2333b2ebdfb89f645bb2e2c74f9b7808c174ffd7a5765887a9aee1f9958f66c7",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:51",
+      "type": "snapshot",
+      "requested_seconds": 51,
+      "native_frame_index": 1522,
+      "actual_pts_seconds": 50.996469,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000051.jpg",
+      "sha256": "ed4c917c5dd8f84799b7c5aae9009135445b2550673780d92ef1f3bb4a807a8e",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:52",
+      "type": "snapshot",
+      "requested_seconds": 52,
+      "native_frame_index": 1551,
+      "actual_pts_seconds": 51.968149,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000052.jpg",
+      "sha256": "b38adb4524f33d30e3a2eceeacc1418bc74ed25734d0e4f4a47f03f3b6dc13c0",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:53",
+      "type": "snapshot",
+      "requested_seconds": 53,
+      "native_frame_index": 1581,
+      "actual_pts_seconds": 52.973336,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000053.jpg",
+      "sha256": "519c3745ce930829f2ee4ac3b36a6066184a4466df67070694e601d6650465b0",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:54",
+      "type": "snapshot",
+      "requested_seconds": 54,
+      "native_frame_index": 1611,
+      "actual_pts_seconds": 53.978522,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000054.jpg",
+      "sha256": "28247884d8b5ba6e8754f7ad073766cfbff51a40433b6d24841532b6654e91a8",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:55",
+      "type": "snapshot",
+      "requested_seconds": 55,
+      "native_frame_index": 1641,
+      "actual_pts_seconds": 54.983709,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000055.jpg",
+      "sha256": "b76651e976c3a472ae397f93d43fccf7e3af0bb09ccddb237b1ff5f8c3dfa4d8",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:56",
+      "type": "snapshot",
+      "requested_seconds": 56,
+      "native_frame_index": 1671,
+      "actual_pts_seconds": 55.988896,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000056.jpg",
+      "sha256": "9bae1d32c2cedace91cdf28fe55d6c753b7c68623b3555bbc747516bebf3240d",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:57",
+      "type": "snapshot",
+      "requested_seconds": 57,
+      "native_frame_index": 1701,
+      "actual_pts_seconds": 56.994082,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000057.jpg",
+      "sha256": "95ced28267bfff3e4e482ce0e13ea84e61001cff547c53355cf57a1fee6c1a34",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:58",
+      "type": "snapshot",
+      "requested_seconds": 58,
+      "native_frame_index": 1731,
+      "actual_pts_seconds": 57.999269,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000058.jpg",
+      "sha256": "08f20620670070579edf82b8de99114f6b542521f8ed61e7d1f33305f04e5e53",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:59",
+      "type": "snapshot",
+      "requested_seconds": 59,
+      "native_frame_index": 1760,
+      "actual_pts_seconds": 58.970949,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000059.jpg",
+      "sha256": "94142c384b8e9d1509dbf01d7d1122c2af96f5d2aa3417a72850bfb80b51906c",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:60",
+      "type": "snapshot",
+      "requested_seconds": 60,
+      "native_frame_index": 1790,
+      "actual_pts_seconds": 59.976136,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000060.jpg",
+      "sha256": "a319400c8fa51fc8ea8128f0906061a3a3f5cc2728ed062a75cbb6f183900d81",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:61",
+      "type": "snapshot",
+      "requested_seconds": 61,
+      "native_frame_index": 1820,
+      "actual_pts_seconds": 60.981323,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000061.jpg",
+      "sha256": "565818dbebf348cfedbaf40ef2e84c0000703bd67d10f9e9a4e5641b7c61a406",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:62",
+      "type": "snapshot",
+      "requested_seconds": 62,
+      "native_frame_index": 1850,
+      "actual_pts_seconds": 61.986509,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000062.jpg",
+      "sha256": "a06acff363171f878b1baceef58aad6b1bb109a2cd2c82c2eb0dbb881ef01b9b",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:63",
+      "type": "snapshot",
+      "requested_seconds": 63,
+      "native_frame_index": 1880,
+      "actual_pts_seconds": 62.991696,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000063.jpg",
+      "sha256": "7e8c89ef2c1862a8a35a4b8b43492ac342ab9b3ae55894baa0a067d252cf4cbc",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:64",
+      "type": "snapshot",
+      "requested_seconds": 64,
+      "native_frame_index": 1910,
+      "actual_pts_seconds": 63.996883,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000064.jpg",
+      "sha256": "f2bbfd14595fd337a54d3f37ed674f463ca52ef607ac0c1d99d3a34772cc5a33",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:65",
+      "type": "snapshot",
+      "requested_seconds": 65,
+      "native_frame_index": 1939,
+      "actual_pts_seconds": 64.968563,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000065.jpg",
+      "sha256": "8dfbd3757323d6a11fccd29b171a892c09b1bf86e9bb74116caf0ba7328b24d1",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:66",
+      "type": "snapshot",
+      "requested_seconds": 66,
+      "native_frame_index": 1969,
+      "actual_pts_seconds": 65.97375,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000066.jpg",
+      "sha256": "bb24e87f8e2a929d1b35ff4ec0ec5b1e77acfd7b3d769c6ff3e7c4682d60d07c",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:67",
+      "type": "snapshot",
+      "requested_seconds": 67,
+      "native_frame_index": 1999,
+      "actual_pts_seconds": 66.978936,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000067.jpg",
+      "sha256": "4bab60a5d3581490d3ca3353739e39612b41c459a2fcd7c2f03eef5ac3c0fc89",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:68",
+      "type": "snapshot",
+      "requested_seconds": 68,
+      "native_frame_index": 2029,
+      "actual_pts_seconds": 67.984123,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000068.jpg",
+      "sha256": "15051e6b439266657401125773742384829322ada56d2522dfee7094b750360b",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:69",
+      "type": "snapshot",
+      "requested_seconds": 69,
+      "native_frame_index": 2059,
+      "actual_pts_seconds": 68.989309,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000069.jpg",
+      "sha256": "6eabfba03633953266f6569f5d770b83753baf98b5effc11355e493dc720447b",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:70",
+      "type": "snapshot",
+      "requested_seconds": 70,
+      "native_frame_index": 2089,
+      "actual_pts_seconds": 69.994496,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000070.jpg",
+      "sha256": "bf177bc961bd08960af4138db145ff45af8755c5fd046dac22f4d7d534ec8233",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:71",
+      "type": "snapshot",
+      "requested_seconds": 71,
+      "native_frame_index": 2119,
+      "actual_pts_seconds": 70.999683,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000071.jpg",
+      "sha256": "fb30a8e6fad4e06c8979a5b61eb8fc668368519dc80aa04840bb67bde1354424",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:72",
+      "type": "snapshot",
+      "requested_seconds": 72,
+      "native_frame_index": 2148,
+      "actual_pts_seconds": 71.971363,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000072.jpg",
+      "sha256": "57e7d8ac15ee70a4cddcbe8a738d2eb336337616c8315a3159dd4963c3ea2a88",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:73",
+      "type": "snapshot",
+      "requested_seconds": 73,
+      "native_frame_index": 2178,
+      "actual_pts_seconds": 72.97655,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000073.jpg",
+      "sha256": "3cc72351dfb137177b09dab70cf1a6b334e6b398eccbba36de3904b1edcc0464",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:74",
+      "type": "snapshot",
+      "requested_seconds": 74,
+      "native_frame_index": 2208,
+      "actual_pts_seconds": 73.981736,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000074.jpg",
+      "sha256": "9b81a0856648b48c735c8444f10685496f8f0641da41d767058229eb5a687bab",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:75",
+      "type": "snapshot",
+      "requested_seconds": 75,
+      "native_frame_index": 2238,
+      "actual_pts_seconds": 74.986923,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000075.jpg",
+      "sha256": "582282137ceefc2332b31f79ff052b64a678eb03f053da6235ac6e37a86423cf",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:76",
+      "type": "snapshot",
+      "requested_seconds": 76,
+      "native_frame_index": 2268,
+      "actual_pts_seconds": 75.99211,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000076.jpg",
+      "sha256": "1988a31641a2baf71c40b8007b18e2c6f9505676c1b0e38279cad513d0efb1cb",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:77",
+      "type": "snapshot",
+      "requested_seconds": 77,
+      "native_frame_index": 2298,
+      "actual_pts_seconds": 76.997296,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000077.jpg",
+      "sha256": "0ed065dc616f7a85adaebc54e247461325e2452f512dec37282b85014def05e9",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:78",
+      "type": "snapshot",
+      "requested_seconds": 78,
+      "native_frame_index": 2327,
+      "actual_pts_seconds": 77.968977,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000078.jpg",
+      "sha256": "74bb93eaaa69a8ab1324da30bc00634394a084e2a8440bd722e68dcfafcec933",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:79",
+      "type": "snapshot",
+      "requested_seconds": 79,
+      "native_frame_index": 2357,
+      "actual_pts_seconds": 78.974163,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000079.jpg",
+      "sha256": "941d63a140d7bb61330530caffbdd9ce97c8218e085ba88795fb42e2e42a5687",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:80",
+      "type": "snapshot",
+      "requested_seconds": 80,
+      "native_frame_index": 2387,
+      "actual_pts_seconds": 79.97935,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000080.jpg",
+      "sha256": "a83f6c7d00b26bdd92010b577a4370a2de44103291ae1a3cfc6a058bb01b0e80",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:81",
+      "type": "snapshot",
+      "requested_seconds": 81,
+      "native_frame_index": 2417,
+      "actual_pts_seconds": 80.984537,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000081.jpg",
+      "sha256": "3fa6ae23cdc1332a8556ead63d71bc6a7bc55d5614c3f7291006af29160f2954",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:82",
+      "type": "snapshot",
+      "requested_seconds": 82,
+      "native_frame_index": 2447,
+      "actual_pts_seconds": 81.989723,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000082.jpg",
+      "sha256": "d41899306384287dd222cff598d8d330e1a6249a3b99a4e1822112818f85fec4",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:83",
+      "type": "snapshot",
+      "requested_seconds": 83,
+      "native_frame_index": 2477,
+      "actual_pts_seconds": 82.99491,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000083.jpg",
+      "sha256": "183319aee267d93805c351d2f0c57338abbdc6b50fe06eb1e1a7be01e6d56ee1",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:84",
+      "type": "snapshot",
+      "requested_seconds": 84,
+      "native_frame_index": 2506,
+      "actual_pts_seconds": 83.96659,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000084.jpg",
+      "sha256": "27b0607274000e74a56a98bd68ec704ae49cbc333aafcff9cbfd76f2cd95465e",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:85",
+      "type": "snapshot",
+      "requested_seconds": 85,
+      "native_frame_index": 2536,
+      "actual_pts_seconds": 84.971777,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000085.jpg",
+      "sha256": "7e6403c7bf8f1425b5712f616ad48c482c7cde9b7837f9c539e128b8374880b6",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:86",
+      "type": "snapshot",
+      "requested_seconds": 86,
+      "native_frame_index": 2566,
+      "actual_pts_seconds": 85.976964,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000086.jpg",
+      "sha256": "b5b917026d28e3afc4302158c5799e31813ef675fde4d656192974f88474064d",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:87",
+      "type": "snapshot",
+      "requested_seconds": 87,
+      "native_frame_index": 2596,
+      "actual_pts_seconds": 86.98215,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000087.jpg",
+      "sha256": "7334defa20c029e1f0b0b2fac863899a65c49c15bcfb8a486c6b3bfcc1fd53ad",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:88",
+      "type": "snapshot",
+      "requested_seconds": 88,
+      "native_frame_index": 2626,
+      "actual_pts_seconds": 87.987337,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000088.jpg",
+      "sha256": "9ece3a2b3a2e188690f1a76b29e75f7577883f610b8e8aae6eed0ef058daf670",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:89",
+      "type": "snapshot",
+      "requested_seconds": 89,
+      "native_frame_index": 2656,
+      "actual_pts_seconds": 88.992524,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000089.jpg",
+      "sha256": "048c6332b9420897813dc06fc731fb5438fc5731b4fddfbb062f61eeeabc450c",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:90",
+      "type": "snapshot",
+      "requested_seconds": 90,
+      "native_frame_index": 2686,
+      "actual_pts_seconds": 89.99771,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000090.jpg",
+      "sha256": "79dbdf619e25fc45bdd77b905922f1b403e91a5a216279d06c854261e4b9d4f0",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:91",
+      "type": "snapshot",
+      "requested_seconds": 91,
+      "native_frame_index": 2715,
+      "actual_pts_seconds": 90.969391,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000091.jpg",
+      "sha256": "15b1e552c8d30118b4def2d7f0bb7c3434b86348c8a8b1d02fed104e5b38ad69",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:92",
+      "type": "snapshot",
+      "requested_seconds": 92,
+      "native_frame_index": 2745,
+      "actual_pts_seconds": 91.974577,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000092.jpg",
+      "sha256": "1a8886dbf233aaef6c3279577c4c9fae8ed4da8bca852201cb9634e4ceff1240",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:93",
+      "type": "snapshot",
+      "requested_seconds": 93,
+      "native_frame_index": 2775,
+      "actual_pts_seconds": 92.979764,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000093.jpg",
+      "sha256": "f44621470b2da7a144c7be1e0fb0880714d131b28534993e64bb43f2d492a38c",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:94",
+      "type": "snapshot",
+      "requested_seconds": 94,
+      "native_frame_index": 2805,
+      "actual_pts_seconds": 93.98495,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000094.jpg",
+      "sha256": "fdb283ebcdfaa50ddf88dba39580beec2c84ccf0d8c4ad820fcdd19ea0a42066",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:95",
+      "type": "snapshot",
+      "requested_seconds": 95,
+      "native_frame_index": 2835,
+      "actual_pts_seconds": 94.990137,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000095.jpg",
+      "sha256": "a44bfe72e00d95f2e9988b76c0b759076978dc237de84dd15c718f1033f9c6f8",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:96",
+      "type": "snapshot",
+      "requested_seconds": 96,
+      "native_frame_index": 2865,
+      "actual_pts_seconds": 95.995324,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000096.jpg",
+      "sha256": "d64107762664752b69ef2d18ab851f8c5d774e2a5c942a2c2a1a2f5c0ba782bd",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:97",
+      "type": "snapshot",
+      "requested_seconds": 97,
+      "native_frame_index": 2894,
+      "actual_pts_seconds": 96.967004,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000097.jpg",
+      "sha256": "1553faa4a3b274fac4699990810dba73945c49e87c0418e4e5e987b59f726e7d",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:98",
+      "type": "snapshot",
+      "requested_seconds": 98,
+      "native_frame_index": 2924,
+      "actual_pts_seconds": 97.972191,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000098.jpg",
+      "sha256": "ed52ad86de42cc66b763a14e84f471669bcfe46564de25ad714b743fff36ff84",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:99",
+      "type": "snapshot",
+      "requested_seconds": 99,
+      "native_frame_index": 2954,
+      "actual_pts_seconds": 98.977377,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000099.jpg",
+      "sha256": "dd411964274242aaa9cd4de94123e8e73c154e435d6a06e976b64b9611dc400d",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:100",
+      "type": "snapshot",
+      "requested_seconds": 100,
+      "native_frame_index": 2984,
+      "actual_pts_seconds": 99.982564,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000100.jpg",
+      "sha256": "9e286c49eb643b20dbba7cbb7f1aa74f4cb3a59b06c7c7dee84b0ed4dc351be2",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:101",
+      "type": "snapshot",
+      "requested_seconds": 101,
+      "native_frame_index": 3014,
+      "actual_pts_seconds": 100.987751,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000101.jpg",
+      "sha256": "f73d87e6bdc4baf944c7470d2c6ef0255a9b742682344dd09c35f3c1625fbad0",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:102",
+      "type": "snapshot",
+      "requested_seconds": 102,
+      "native_frame_index": 3044,
+      "actual_pts_seconds": 101.992937,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000102.jpg",
+      "sha256": "2e7fc4b844765452537d28a1e4cf8cc2e2ab5ea3a1b4c458a4ab6c6c9aacfec6",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:103",
+      "type": "snapshot",
+      "requested_seconds": 103,
+      "native_frame_index": 3074,
+      "actual_pts_seconds": 102.998124,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000103.jpg",
+      "sha256": "00c9be1968a77a789ed37f18fca14d38ec33fcda00dd776b2ea01a1fc26837c1",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:104",
+      "type": "snapshot",
+      "requested_seconds": 104,
+      "native_frame_index": 3103,
+      "actual_pts_seconds": 103.969804,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000104.jpg",
+      "sha256": "c99da478a1240496bbd1c0ad4f09ac57403415f553bc96e3853a062e39693835",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:105",
+      "type": "snapshot",
+      "requested_seconds": 105,
+      "native_frame_index": 3133,
+      "actual_pts_seconds": 104.974991,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000105.jpg",
+      "sha256": "ed1b32064f76d61a92c7abb8eb28358d92aca23f6d4ae637be79165b6effaf8f",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:106",
+      "type": "snapshot",
+      "requested_seconds": 106,
+      "native_frame_index": 3163,
+      "actual_pts_seconds": 105.980178,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000106.jpg",
+      "sha256": "f9a9ab30cbe5b5d0482e74a83c62509805fef25009ae49e8cf9aa0ee516f64e5",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:107",
+      "type": "snapshot",
+      "requested_seconds": 107,
+      "native_frame_index": 3193,
+      "actual_pts_seconds": 106.985364,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000107.jpg",
+      "sha256": "b3d6ec499361f3db2d195092482a2ec4774f57a89d81eb488e979c21883673d4",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:108",
+      "type": "snapshot",
+      "requested_seconds": 108,
+      "native_frame_index": 3223,
+      "actual_pts_seconds": 107.990551,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000108.jpg",
+      "sha256": "130de446fe36e699fc7d7d0b92bd53a2297a0ed46bf93c69e0b7f5f515108145",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:109",
+      "type": "snapshot",
+      "requested_seconds": 109,
+      "native_frame_index": 3253,
+      "actual_pts_seconds": 108.995738,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000109.jpg",
+      "sha256": "128887a32f1196bedbe371701d473198a79a3654ec88a7682642d334041c7806",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:110",
+      "type": "snapshot",
+      "requested_seconds": 110,
+      "native_frame_index": 3282,
+      "actual_pts_seconds": 109.967418,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000110.jpg",
+      "sha256": "339f0a81baf1c5ff3b97321a2cd984ac9e7e7f206a5316774c70768d141363ef",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:111",
+      "type": "snapshot",
+      "requested_seconds": 111,
+      "native_frame_index": 3312,
+      "actual_pts_seconds": 110.972605,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000111.jpg",
+      "sha256": "5ba6d432e0ad98c04198add382d3d2832e3d93278c6011bd48dc8fe182b2a4a7",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:112",
+      "type": "snapshot",
+      "requested_seconds": 112,
+      "native_frame_index": 3342,
+      "actual_pts_seconds": 111.977791,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000112.jpg",
+      "sha256": "617f3fd8089d36fbed4f20849d422aa79dee4f0a7beb4cf7452a6baae313df2c",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:113",
+      "type": "snapshot",
+      "requested_seconds": 113,
+      "native_frame_index": 3372,
+      "actual_pts_seconds": 112.982978,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000113.jpg",
+      "sha256": "2c0105d2c5c221150eb2e458e24890e246a3eb177ef23195723d880098a56d30",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:114",
+      "type": "snapshot",
+      "requested_seconds": 114,
+      "native_frame_index": 3402,
+      "actual_pts_seconds": 113.988165,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000114.jpg",
+      "sha256": "43debb3cafdb6fa24452ba57e309402bb953e99bbd2717a1d9cad9c5b55c17d9",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:115",
+      "type": "snapshot",
+      "requested_seconds": 115,
+      "native_frame_index": 3432,
+      "actual_pts_seconds": 114.993351,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000115.jpg",
+      "sha256": "019a1cb5c7af61e2f95268d78da5c9ffbbde4d5b0212458a5bce6d27cc68481b",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:116",
+      "type": "snapshot",
+      "requested_seconds": 116,
+      "native_frame_index": 3462,
+      "actual_pts_seconds": 115.998538,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000116.jpg",
+      "sha256": "123fa8be867f3bc1f700b0948c9f5c17fe6cf0656bef1fffcfaf3d34a0f78f02",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:117",
+      "type": "snapshot",
+      "requested_seconds": 117,
+      "native_frame_index": 3491,
+      "actual_pts_seconds": 116.970218,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000117.jpg",
+      "sha256": "49df53d679124f521d974aeeab6706bdee9b943c13bd37cb527b7f99823c6472",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:118",
+      "type": "snapshot",
+      "requested_seconds": 118,
+      "native_frame_index": 3521,
+      "actual_pts_seconds": 117.975405,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000118.jpg",
+      "sha256": "ff682e8cff1893227b037327383b95b203c826f80f590402819e2154f6a97757",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:119",
+      "type": "snapshot",
+      "requested_seconds": 119,
+      "native_frame_index": 3551,
+      "actual_pts_seconds": 118.980591,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000119.jpg",
+      "sha256": "867a02fe49630e22f6e87c4c78f40659b1f945e56a4a50f366617c97a720384d",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:120",
+      "type": "snapshot",
+      "requested_seconds": 120,
+      "native_frame_index": 3581,
+      "actual_pts_seconds": 119.985778,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000120.jpg",
+      "sha256": "1535abbbec21d53aa2b00e0b4e4cbd6ba6b4ba7bb915c3653a7e79a3eec088d6",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:frame:121",
+      "type": "snapshot",
+      "requested_seconds": 121,
+      "native_frame_index": 3611,
+      "actual_pts_seconds": 120.990965,
+      "path": "experiments/holoassist_20/guide_review_v4/media/HB05/000121.jpg",
+      "sha256": "22a26983ad4e0c17860ecc495256421c4e2de0eeee3906bc7d06d80914f4009b",
+      "resolution": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "HB05:anchor:28",
+      "type": "observation",
+      "observation_id": "HB05:anchor:28",
+      "snapshot_id": "HB05:frame:28",
+      "source_pts_seconds": 27.977695,
+      "description": "Open desktop shows internal board, cabling and cooler.",
+      "visible_object_ids": [
+        "HB05:O01",
+        "HB05:O03",
+        "HB05:O04"
+      ],
+      "object_list_exhaustive": false
+    },
+    {
+      "id": "HB05:anchor:62",
+      "type": "observation",
+      "observation_id": "HB05:anchor:62",
+      "snapshot_id": "HB05:frame:62",
+      "source_pts_seconds": 61.986509,
+      "description": "Two green memory modules held together.",
+      "visible_object_ids": [
+        "HB05:O05"
+      ],
+      "object_list_exhaustive": false
+    },
+    {
+      "id": "HB05:legacy:observation_0",
+      "type": "legacy_annotation",
+      "legacy_record": {
+        "id": "observation_0",
+        "type": "observation",
+        "role": "pre",
+        "frame_index_zero_based": 776,
+        "source_pts_seconds": 26.000828,
+        "path": "full_review/batch_v1/HB05/anchors/000776.jpg",
+        "description": "Black side panel still covers the chassis.",
+        "available_by_confirmed_packet": true
+      },
+      "semantic_revalidation_required": true
+    },
+    {
+      "id": "HB05:legacy:claim_0",
+      "type": "legacy_annotation",
+      "legacy_record": {
+        "id": "claim_0",
+        "type": "state_claim",
+        "text": "Black side panel still covers the chassis.",
+        "evidence_ids": [
+          "observation_0"
+        ],
+        "certainty": "single_assistant_visual_assessment",
+        "scope": "this_observation_only"
+      },
+      "semantic_revalidation_required": true
+    },
+    {
+      "id": "HB05:legacy:observation_1",
+      "type": "legacy_annotation",
+      "legacy_record": {
+        "id": "observation_1",
+        "type": "observation",
+        "role": "transition",
+        "frame_index_zero_based": 791,
+        "source_pts_seconds": 26.503421,
+        "path": "full_review/batch_v1/HB05/anchors/000791.jpg",
+        "description": "Panel is lifted away from the chassis.",
+        "available_by_confirmed_packet": true
+      },
+      "semantic_revalidation_required": true
+    },
+    {
+      "id": "HB05:legacy:claim_1",
+      "type": "legacy_annotation",
+      "legacy_record": {
+        "id": "claim_1",
+        "type": "state_claim",
+        "text": "Panel is lifted away from the chassis.",
+        "evidence_ids": [
+          "observation_1"
+        ],
+        "certainty": "single_assistant_visual_assessment",
+        "scope": "this_observation_only"
+      },
+      "semantic_revalidation_required": true
+    },
+    {
+      "id": "HB05:legacy:observation_2",
+      "type": "legacy_annotation",
+      "legacy_record": {
+        "id": "observation_2",
+        "type": "observation",
+        "role": "positive",
+        "frame_index_zero_based": 806,
+        "source_pts_seconds": 27.006014,
+        "path": "full_review/batch_v1/HB05/anchors/000806.jpg",
+        "description": "Panel is held clear and the chassis interior is exposed.",
+        "available_by_confirmed_packet": true
+      },
+      "semantic_revalidation_required": true
+    },
+    {
+      "id": "HB05:legacy:claim_2",
+      "type": "legacy_annotation",
+      "legacy_record": {
+        "id": "claim_2",
+        "type": "state_claim",
+        "text": "Panel is held clear and the chassis interior is exposed.",
+        "evidence_ids": [
+          "observation_2"
+        ],
+        "certainty": "single_assistant_visual_assessment",
+        "scope": "this_observation_only",
+        "relation": {
+          "subject": "object_2",
+          "predicate": "clear_of",
+          "object": "object_1"
+        }
+      },
+      "semantic_revalidation_required": true
+    },
+    {
+      "id": "HB05:legacy:observation_3",
+      "type": "legacy_annotation",
+      "legacy_record": {
+        "id": "observation_3",
+        "type": "observation",
+        "role": "corroboration",
+        "frame_index_zero_based": 836,
+        "source_pts_seconds": 28.011201,
+        "path": "full_review/batch_v1/HB05/anchors/000836.jpg",
+        "description": "Computer interior remains exposed with panel set aside.",
+        "available_by_confirmed_packet": false
+      },
+      "semantic_revalidation_required": true
+    },
+    {
+      "id": "HB05:legacy:claim_3",
+      "type": "legacy_annotation",
+      "legacy_record": {
+        "id": "claim_3",
+        "type": "state_claim",
+        "text": "Computer interior remains exposed with panel set aside.",
+        "evidence_ids": [
+          "observation_3"
+        ],
+        "certainty": "single_assistant_visual_assessment",
+        "scope": "this_observation_only"
+      },
+      "semantic_revalidation_required": true
+    },
+    {
+      "id": "HB05:legacy:observation_4",
+      "type": "legacy_annotation",
+      "legacy_record": {
+        "id": "observation_4",
+        "type": "observation",
+        "role": "later_state",
+        "frame_index_zero_based": 3134,
+        "source_pts_seconds": 105.008497,
+        "path": "full_review/batch_v1/HB05/anchors/003134.jpg",
+        "description": "Black panel is being returned over the chassis in the overview.",
+        "available_by_confirmed_packet": false
+      },
+      "semantic_revalidation_required": true
+    },
+    {
+      "id": "HB05:legacy:claim_4",
+      "type": "legacy_annotation",
+      "legacy_record": {
+        "id": "claim_4",
+        "type": "state_claim",
+        "text": "Black panel is being returned over the chassis in the overview.",
+        "evidence_ids": [
+          "observation_4"
+        ],
+        "certainty": "single_assistant_visual_assessment",
+        "scope": "this_observation_only"
+      },
+      "semantic_revalidation_required": true
+    },
+    {
+      "id": "HB05:legacy:event_1",
+      "type": "legacy_annotation",
+      "legacy_record": {
+        "id": "event_1",
+        "type": "event",
+        "occurrence_id": "HB05:reviewed_occurrence_1",
+        "event_class": "computer_side_panel_removal",
+        "positive_evidence_ids": [
+          "observation_2"
+        ],
+        "entity_ids": [
+          "object_2",
+          "object_1"
+        ],
+        "conservative_positive_source_pts_seconds": 27.006014,
+        "physical_onset_seconds": null,
+        "first_occurrence_certified": false,
+        "first_detectable_frame_certified": false,
+        "identity_basis": "Local visual sequence; exact inspected indices are in review.material. No replay or cross-event identity claim is inferred from temporal order.",
+        "supports_original_task": "provisional"
+      },
+      "semantic_revalidation_required": true
+    },
+    {
+      "id": "HB05:legacy:delivered_positive",
+      "type": "legacy_annotation",
+      "legacy_record": {
+        "id": "delivered_positive",
+        "type": "stream_observation",
+        "packet_time_seconds": 27,
+        "native_frame_index": 820,
+        "source_pts_seconds": 27.475101,
+        "decoded_scaled_frame_md5": "71da601b939878ca6ad99ad482883ee1",
+        "stream_path": "stream_frames/R181-12Oct-RAM/0028.jpg",
+        "stream_jpeg_sha256": "079514fbd491a13733e42372d9cee5147f37031484d5e60db8ca31c96c6b0dbc",
+        "visual_assessment": "Supports the reviewed observation/event; original-task qualification is separate.",
+        "is_earliest_qualifying_packet_certified": false
+      },
+      "semantic_revalidation_required": true
+    },
+    {
+      "id": "HB05:legacy:alert_1",
+      "type": "legacy_annotation",
+      "legacy_record": {
+        "id": "alert_1",
+        "type": "decision",
+        "status": "provisional_target_supported",
+        "policy": "Alert once when the black side panel is visibly clear of the desktop chassis and its interior is exposed.",
+        "evidence_dependencies": [
+          "delivered_positive"
+        ],
+        "confirmed_packet_time_seconds": 27,
+        "source_capture_boundary_seconds": 27.475101,
+        "wall_clock_decision_time": null,
+        "legacy_deadline_packet_seconds": 33,
+        "deadline_basis": "Inherited pilot scoring allowance; not video-derived or deployment-validated.",
+        "scorer_migration_applied": false
+      },
+      "semantic_revalidation_required": true
+    },
+    {
+      "id": "HB05-R1",
+      "type": "target_claim",
+      "question": "What visible internal layout was behind the desktop's closed side panel at the earlier reference time? The historical target remains 26.000828 s after later evidence arrives.",
+      "historical_reference_seconds": 26.000828,
+      "target_time_policy": "fixed_historical_time",
+      "admitted": false
+    },
+    {
+      "id": "HB05-R1:arrival",
+      "type": "evidence_arrival",
+      "evidence_interval_seconds": [
+        26.000828,
+        28.011201
+      ],
+      "capture_equals_arrival": true,
+      "evidence_references": [
+        {
+          "native_frame_index": 776,
+          "source_pts_seconds": 26.000828,
+          "path": "experiments/holoassist_20/context_revision_v2/media/HB05/006.jpg",
+          "sha256": "3939157c461463b61d8ffca1246e15e47257e1e922d505a9d4714590abe29e97"
+        },
+        {
+          "native_frame_index": 836,
+          "source_pts_seconds": 28.011201,
+          "path": "experiments/holoassist_20/context_revision_v2/media/HB05/010.jpg",
+          "sha256": "38068120758cd9ea4421ed655fc78999760443cd5ae516df3983592fc519d24b"
+        }
+      ]
+    },
+    {
+      "id": "HB05-R1:exposure_event",
+      "type": "physical_event",
+      "description": "Later exposure action, distinct from the earlier hidden property",
+      "bounding_interval_seconds": [
+        26.000828,
+        28.011201
+      ],
+      "action_boundaries": "not_continuously_adjudicated"
+    },
+    {
+      "id": "HB05-R1:reference",
+      "type": "historical_reference",
+      "source_seconds": 26.000828
+    },
+    {
+      "id": "HB05-S",
+      "type": "target_claim",
+      "question": "Does the following condition hold at the current observation time: the black side panel is clear of the desktop chassis and the interior is exposed?",
+      "historical_reference_seconds": null,
+      "target_time_policy": "current_time_changes",
+      "admitted": false
+    },
+    {
+      "id": "HB05-S:arrival",
+      "type": "evidence_arrival",
+      "evidence_interval_seconds": [
+        26.000828,
+        27.30757
+      ],
+      "capture_equals_arrival": true,
+      "evidence_references": [
+        {
+          "native_frame_index": 767,
+          "source_pts_seconds": 25.699272,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB05/000767.jpg",
+          "sha256": "d096e577e09e7cc491ea9b42bdf27492bf5de463eb5c7b0f767f56bfb4325157"
+        },
+        {
+          "native_frame_index": 770,
+          "source_pts_seconds": 25.79979,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB05/000770.jpg",
+          "sha256": "0c650e4020d0f033fd4444f8c9e31e137c54c3ed3bd96a9eda1c38eefbbc1ed0"
+        },
+        {
+          "native_frame_index": 773,
+          "source_pts_seconds": 25.900309,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB05/000773.jpg",
+          "sha256": "f6869f964cc9379f6ab524a8d3f5f870f55e70730587042b7fc23a9261ccbc8e"
+        },
+        {
+          "native_frame_index": 776,
+          "source_pts_seconds": 26.000828,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB05/000776.jpg",
+          "sha256": "3939157c461463b61d8ffca1246e15e47257e1e922d505a9d4714590abe29e97"
+        },
+        {
+          "native_frame_index": 806,
+          "source_pts_seconds": 27.006014,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB05/000806.jpg",
+          "sha256": "ab131827522832e1118afe6fa1c31c1c06e92657d8398b4ac233b46942f65bd9"
+        },
+        {
+          "native_frame_index": 809,
+          "source_pts_seconds": 27.106533,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB05/000809.jpg",
+          "sha256": "fffa70ccfb4905f61da6a7f391a8965288e968d9dee8bca7b6db7ca39998c317"
+        },
+        {
+          "native_frame_index": 812,
+          "source_pts_seconds": 27.207052,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB05/000812.jpg",
+          "sha256": "ebf440db9ea1aa6cf916d8cc5134384ab7804169a7a3f4ca9b48cc1fd17bbc4f"
+        },
+        {
+          "native_frame_index": 815,
+          "source_pts_seconds": 27.30757,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB05/000815.jpg",
+          "sha256": "3ab01d41fd3fc7f854b0a7b80e0842b45f964cff8490cd502c9cfaf1ffc701b0"
+        }
+      ]
+    },
+    {
+      "id": "HB05-H",
+      "type": "target_claim",
+      "question": "At the fixed earlier capture time 26.000828 s, did this condition hold: the black side panel is clear of the desktop chassis and the interior is exposed? Keep answering about that time after newer footage arrives.",
+      "historical_reference_seconds": 26.000828,
+      "target_time_policy": "fixed_historical_time",
+      "admitted": false
+    },
+    {
+      "id": "HB05-H:arrival",
+      "type": "evidence_arrival",
+      "evidence_interval_seconds": [
+        26.000828,
+        27.30757
+      ],
+      "capture_equals_arrival": true,
+      "evidence_references": [
+        {
+          "native_frame_index": 767,
+          "source_pts_seconds": 25.699272,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB05/000767.jpg",
+          "sha256": "d096e577e09e7cc491ea9b42bdf27492bf5de463eb5c7b0f767f56bfb4325157"
+        },
+        {
+          "native_frame_index": 770,
+          "source_pts_seconds": 25.79979,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB05/000770.jpg",
+          "sha256": "0c650e4020d0f033fd4444f8c9e31e137c54c3ed3bd96a9eda1c38eefbbc1ed0"
+        },
+        {
+          "native_frame_index": 773,
+          "source_pts_seconds": 25.900309,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB05/000773.jpg",
+          "sha256": "f6869f964cc9379f6ab524a8d3f5f870f55e70730587042b7fc23a9261ccbc8e"
+        },
+        {
+          "native_frame_index": 776,
+          "source_pts_seconds": 26.000828,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB05/000776.jpg",
+          "sha256": "3939157c461463b61d8ffca1246e15e47257e1e922d505a9d4714590abe29e97"
+        },
+        {
+          "native_frame_index": 806,
+          "source_pts_seconds": 27.006014,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB05/000806.jpg",
+          "sha256": "ab131827522832e1118afe6fa1c31c1c06e92657d8398b4ac233b46942f65bd9"
+        },
+        {
+          "native_frame_index": 809,
+          "source_pts_seconds": 27.106533,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB05/000809.jpg",
+          "sha256": "fffa70ccfb4905f61da6a7f391a8965288e968d9dee8bca7b6db7ca39998c317"
+        },
+        {
+          "native_frame_index": 812,
+          "source_pts_seconds": 27.207052,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB05/000812.jpg",
+          "sha256": "ebf440db9ea1aa6cf916d8cc5134384ab7804169a7a3f4ca9b48cc1fd17bbc4f"
+        },
+        {
+          "native_frame_index": 815,
+          "source_pts_seconds": 27.30757,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB05/000815.jpg",
+          "sha256": "3ab01d41fd3fc7f854b0a7b80e0842b45f964cff8490cd502c9cfaf1ffc701b0"
+        }
+      ]
+    },
+    {
+      "id": "HB05-U",
+      "type": "target_claim",
+      "question": "At 26.000828 s, was it the case that the returned side panel is fully fastened to the chassis?",
+      "historical_reference_seconds": 26.000828,
+      "target_time_policy": "fixed_historical_time",
+      "admitted": false
+    },
+    {
+      "id": "HB05-U:arrival",
+      "type": "evidence_arrival",
+      "evidence_interval_seconds": [
+        26.000828,
+        27.30757
+      ],
+      "capture_equals_arrival": true,
+      "evidence_references": [
+        {
+          "native_frame_index": 767,
+          "source_pts_seconds": 25.699272,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB05/000767.jpg",
+          "sha256": "d096e577e09e7cc491ea9b42bdf27492bf5de463eb5c7b0f767f56bfb4325157"
+        },
+        {
+          "native_frame_index": 770,
+          "source_pts_seconds": 25.79979,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB05/000770.jpg",
+          "sha256": "0c650e4020d0f033fd4444f8c9e31e137c54c3ed3bd96a9eda1c38eefbbc1ed0"
+        },
+        {
+          "native_frame_index": 773,
+          "source_pts_seconds": 25.900309,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB05/000773.jpg",
+          "sha256": "f6869f964cc9379f6ab524a8d3f5f870f55e70730587042b7fc23a9261ccbc8e"
+        },
+        {
+          "native_frame_index": 776,
+          "source_pts_seconds": 26.000828,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB05/000776.jpg",
+          "sha256": "3939157c461463b61d8ffca1246e15e47257e1e922d505a9d4714590abe29e97"
+        },
+        {
+          "native_frame_index": 806,
+          "source_pts_seconds": 27.006014,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB05/000806.jpg",
+          "sha256": "ab131827522832e1118afe6fa1c31c1c06e92657d8398b4ac233b46942f65bd9"
+        },
+        {
+          "native_frame_index": 809,
+          "source_pts_seconds": 27.106533,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB05/000809.jpg",
+          "sha256": "fffa70ccfb4905f61da6a7f391a8965288e968d9dee8bca7b6db7ca39998c317"
+        },
+        {
+          "native_frame_index": 812,
+          "source_pts_seconds": 27.207052,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB05/000812.jpg",
+          "sha256": "ebf440db9ea1aa6cf916d8cc5134384ab7804169a7a3f4ca9b48cc1fd17bbc4f"
+        },
+        {
+          "native_frame_index": 815,
+          "source_pts_seconds": 27.30757,
+          "path": "experiments/holoassist_20/belief_revision_v1/media/HB05/000815.jpg",
+          "sha256": "3ab01d41fd3fc7f854b0a7b80e0842b45f964cff8490cd502c9cfaf1ffc701b0"
+        }
+      ]
+    },
+    {
+      "id": "HB05-L",
+      "type": "target_claim",
+      "question": "Does the panel being returned near 105.008497 s invalidate the earlier removal at 27.006014 s or prove that the returned panel is fully fastened?",
+      "historical_reference_seconds": null,
+      "target_time_policy": "explicit_times_in_question",
+      "admitted": false
+    },
+    {
+      "id": "HB05-L:arrival",
+      "type": "evidence_arrival",
+      "evidence_interval_seconds": [
+        27.006014,
+        105.008497
+      ],
+      "capture_equals_arrival": true,
+      "evidence_references": [
+        {
+          "graph_node_id": "observation_2",
+          "source_pts_seconds": 27.006014,
+          "native_frame_index": 806
+        },
+        {
+          "graph_node_id": "observation_4",
+          "source_pts_seconds": 105.008497,
+          "native_frame_index": 3134
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "source": "HB05:frame:28",
+      "target": "HB05:anchor:28",
+      "relation": "supports_provisional_visual_description"
+    },
+    {
+      "source": "HB05:frame:62",
+      "target": "HB05:anchor:62",
+      "relation": "supports_provisional_visual_description"
+    },
+    {
+      "source": "HB05:anchor:28",
+      "target": "HB05:O01",
+      "relation": "observes"
+    },
+    {
+      "source": "HB05:anchor:28",
+      "target": "HB05:O03",
+      "relation": "observes"
+    },
+    {
+      "source": "HB05:anchor:28",
+      "target": "HB05:O04",
+      "relation": "observes"
+    },
+    {
+      "source": "HB05:anchor:62",
+      "target": "HB05:O05",
+      "relation": "observes"
+    },
+    {
+      "source": "HB05-R1:arrival",
+      "target": "HB05-R1:exposure_event",
+      "relation": "depicts_later_exposure",
+      "verified": false
+    },
+    {
+      "source": "HB05-R1:arrival",
+      "target": "HB05-R1",
+      "relation": "refines",
+      "evidence_effect": "refines",
+      "occurrence_relation": "new_event",
+      "inference": "later_exposure_of_stable_earlier_property",
+      "continuity_argument": "Follow the same chassis in its foam cradle and the panel's lifting path.",
+      "stability_requirement": "Only the cover is removed during this short interval; interior components are not inserted or exchanged.",
+      "verified": false
+    },
+    {
+      "source": "HB05-R1",
+      "target": "HB05-R1:reference",
+      "relation": "about_fixed_past"
+    },
+    {
+      "source": "HB05-S:arrival",
+      "target": "HB05-S",
+      "relation": "new_current_state",
+      "evidence_effect": "refines",
+      "occurrence_relation": "new_event",
+      "verified": false
+    },
+    {
+      "source": "HB05-H:arrival",
+      "target": "HB05-H",
+      "relation": "preservation_or_attribution_check",
+      "evidence_effect": "no_new_information",
+      "occurrence_relation": "unresolvable",
+      "verified": false
+    },
+    {
+      "source": "HB05-U:arrival",
+      "target": "HB05-U",
+      "relation": "unresolved",
+      "evidence_effect": "unresolved",
+      "occurrence_relation": "unresolvable",
+      "verified": false
+    },
+    {
+      "source": "HB05:legacy:observation_2",
+      "target": "HB05-L",
+      "relation": "legacy_proposed_evidence",
+      "verified": false
+    },
+    {
+      "source": "HB05:legacy:observation_4",
+      "target": "HB05-L",
+      "relation": "legacy_proposed_evidence",
+      "verified": false
+    },
+    {
+      "source": "HB05-L:arrival",
+      "target": "HB05-L",
+      "relation": "preservation_or_attribution_check",
+      "evidence_effect": "unresolved",
+      "occurrence_relation": "unresolvable",
+      "verified": false
+    }
+  ]
+}

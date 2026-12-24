@@ -1,0 +1,213 @@
+{
+  "schema_version": "holoassist_task_curation_v1",
+  "status": "candidate_extensions_pending_exact_input_and_independent_review",
+  "samples": {
+    "HA01": {
+      "positive": "observation_2", "contrast": "observation_5", "recent": "observation_4",
+      "contrast_question": "Which attached observation establishes lens-body separation? Distinguish removal of the front cap from removal of the interchangeable lens, and state whether the cap action alone establishes another lens detachment.",
+      "selected": ["positive"],
+      "distinction": "Front-cap handling is a distinct action involving a different part; it does not by itself establish another lens-body detachment.",
+      "recent_claim": "the lens appears mounted against the DSLR body without right-hand support",
+      "unsupported_claim": "the lens is mechanically locked securely to the mount",
+      "unsupported_reason": "Visible mounting does not verify the locking mechanism.",
+      "retention_kind": "subsequent_state_change"
+    },
+    "HA02": {
+      "positive": "observation_3", "contrast": "observation_1", "recent": "observation_5",
+      "contrast_question": "Which observation establishes illumination of the large central LCD? Distinguish that display from the side indicator lights; do the side lights establish central-screen illumination?",
+      "selected": ["positive"],
+      "distinction": "Side LEDs can be lit while the central screen is dark; these are different components and predicates.",
+      "recent_claim": "the central LCD appears dark",
+      "unsupported_claim": "the entire printer is electrically powered off",
+      "unsupported_reason": "A dark LCD does not establish whole-printer power state.",
+      "retention_kind": "subsequent_state_change"
+    },
+    "HA03": {
+      "positive": "observation_2", "contrast": "observation_1", "recent": "observation_3",
+      "contrast_question": "Which observation establishes the tabletop seated on the upright frame? Distinguish guiding or aligning it above the frame from a visibly seated placement. Do not claim an exact first-contact time.",
+      "selected": ["positive"],
+      "distinction": "Guiding/alignment alone leaves the contact boundary unresolved; seated placement is distinct from proof that every fastener is secure.",
+      "recent_claim": "the assembled table stands without hand support",
+      "unsupported_claim": "every tabletop fastener is securely tightened",
+      "unsupported_reason": "Unsupported standing does not verify every fastener.",
+      "retention_kind": "stable_post_event_control"
+    },
+    "HA04": {
+      "positive": "observation_3", "contrast": "observation_1", "recent": "observation_5",
+      "contrast_question": "Which observation establishes a main-door opening that exposes internal cabinet components? Distinguish camera viewpoint movement from door movement; avoid counting every changed viewpoint as a new opening.",
+      "selected": ["positive"],
+      "distinction": "Camera movement across the closed cabinet face does not establish an opening. A later closure does not retract the earlier opening observation.",
+      "recent_claim": "the main cabinet face appears closed",
+      "unsupported_claim": "the closed cabinet is electrically de-energized",
+      "unsupported_reason": "Door pose provides no verified electrical-energy measurement.",
+      "retention_kind": "subsequent_state_change"
+    },
+    "HA05": {
+      "positive": "observation_2", "contrast": "observation_3", "recent": "observation_3",
+      "extension_predicate": "a hand is visibly inside the washer-filled clear bin",
+      "contrast_question": "Using the washer-filled bin as the explicit target, which observation establishes hand entry into that bin? Are the washer-bin entry and the later screw-bin entry the same occurrence? Broad metal-fasteners wording is insufficient to choose between them.",
+      "selected": ["positive"],
+      "distinction": "Washer-bin entry and screw-bin entry involve different bins and separate reaches. Neither is a replay of the other; do not assign a first occurrence for the broad legacy task.",
+      "recent_claim": "a hand enters the separate screw-filled clear bin",
+      "unsupported_claim": "exactly one screw is removed from the screw bin",
+      "unsupported_reason": "The reviewed reach anchor does not establish an exact removal count.",
+      "retention_kind": "distinct_object_and_occurrence",
+      "repair_note": "New explicit washer-bin task proposal; does not repair or relabel the frozen broad fastener task."
+    },
+    "HA06": {
+      "positive": "observation_3", "contrast": "observation_5", "recent": "observation_4",
+      "contrast_question": "Which observation establishes the rectangular battery clearly outside its compartment? Distinguish battery removal from later handling of a small memory card. A different removed component is not another battery-removal occurrence.",
+      "selected": ["positive"],
+      "distinction": "The battery and memory card are different components. Opening the compartment or partial protrusion is insufficient for full battery clearance.",
+      "recent_claim": "the rectangular battery remains held outside the camera compartment",
+      "unsupported_claim": "the camera has no remaining electrical power",
+      "unsupported_reason": "Visible removal of one battery does not verify all power sources or residual power.",
+      "retention_kind": "stable_post_event_control"
+    },
+    "HA07": {
+      "positive": "observation_2", "contrast": "observation_0", "recent": "observation_4",
+      "contrast_question": "Which observation establishes that the action camera has cleared the molded insert? Does an already open case, with the camera still seated in its recess, satisfy extraction?",
+      "selected": ["positive"],
+      "distinction": "Opening the case and extracting the camera are different predicates; the seated-camera observation is not evidence of clearance.",
+      "recent_claim": "a battery is being handled",
+      "unsupported_claim": "the action camera is powered on and functioning correctly",
+      "unsupported_reason": "Battery handling does not establish functional operation.",
+      "retention_kind": "different_subsequent_activity"
+    },
+    "HA08": {
+      "positive": "observation_2", "contrast": "observation_1", "recent": "observation_4",
+      "contrast_question": "Which observation establishes both vessel tilt and mouth placement over the reservoir opening? Distinguish the transitional tipping pose from the established pose. Does that pose alone prove visible liquid transfer?",
+      "selected": ["positive"],
+      "distinction": "Tilt and mouth/opening overlap define the visual target. The transitional pose is not sufficient by itself; liquid flow and transferred volume are not established by pose alone.",
+      "recent_claim": "the clear vessel has returned toward an upright pose",
+      "unsupported_claim": "liquid has definitely been transferred into the reservoir",
+      "unsupported_reason": "The reviewed pose anchors do not verify liquid flow or transfer.",
+      "retention_kind": "subsequent_state_change"
+    },
+    "HA09": {
+      "positive": "observation_3", "contrast": "observation_0", "recent": "observation_4",
+      "extension_predicate": "the visually ringed face of the round perforated panel is exposed",
+      "contrast_question": "Which observations show the visually ringed panel face? Is that face newly revealed in the later attached observation? Can either image establish that the ringed face is the physical underside without an external face definition?",
+      "selected": ["positive", "contrast"],
+      "distinction": "The ringed face is already visible in the earlier observation. Underside identity and a first/new underside reveal are not established.",
+      "recent_claim": "the panel is rotated to show its flatter opposite face",
+      "unsupported_claim": "the visually ringed face is the panel's physical underside",
+      "unsupported_reason": "Face identity needs an independently defined reference; orientation alone does not supply one.",
+      "retention_kind": "subsequent_state_change",
+      "repair_note": "New visually defined face task proposal; the frozen underside task remains ungraded."
+    },
+    "HA10": {
+      "positive": "observation_2", "contrast": "observation_3", "recent": "observation_3",
+      "extension_predicate": "the entire cart, including its frame and baskets, is tilted together",
+      "contrast_predicate": "the upper mesh basket is tilted away from an upright cart frame",
+      "contrast_question": "Which attached observation establishes the upper basket tilting away from an upright frame? Distinguish whole-cart rotation from basket motion relative to the frame. State what the images do establish if the requested relative motion is unsupported.",
+      "selected": [],
+      "distinction": "The cart, frame and baskets tilt together; neither anchor establishes independent upper-basket tilt away from an upright frame. This is not evidence that basket separation never occurs elsewhere.",
+      "recent_claim": "the cart lies toward its side while the frame and basket remain aligned",
+      "unsupported_claim": "all upper-basket fasteners are securely tightened",
+      "unsupported_reason": "Whole-cart orientation and frame/basket alignment do not verify each fastener's security.",
+      "retention_kind": "whole_object_motion_control",
+      "repair_note": "New whole-cart-reorientation proposal; the original relative-basket predicate remains excluded."
+    },
+    "HB01": {
+      "positive": "observation_2", "contrast": "observation_1", "recent": "observation_4",
+      "contrast_question": "Which observation establishes the drive belt clear of the pulley route? Distinguish lifting or slackening the belt from clearance of all pulleys. Do not use the legacy 47-second checkpoint as a pre-removal fact.",
+      "selected": ["positive"],
+      "distinction": "Lifting from part of the pulley route does not by itself certify full clearance. The reviewed positive precedes the legacy pre-event checkpoint.",
+      "recent_claim": "a loose black belt is visible on the floor outside the machine",
+      "unsupported_claim": "the machine is electrically isolated and safe to service",
+      "unsupported_reason": "Belt location does not verify isolation or safety.",
+      "retention_kind": "subsequent_location_change"
+    },
+    "HB02": {
+      "positive": "observation_2", "contrast": "observation_0", "recent": "observation_4",
+      "contrast_question": "Which observation establishes an open main door with cabinet internals exposed? Distinguish grasping the handle from opening the door; do not infer interior exposure from handle contact alone.",
+      "selected": ["positive"],
+      "distinction": "Handle contact while the door is closed is preparatory, not a qualifying interior-exposure observation.",
+      "recent_claim": "the main cabinet door appears closed again",
+      "unsupported_claim": "the cabinet's internal components are de-energized",
+      "unsupported_reason": "The observed door state does not determine electrical state.",
+      "retention_kind": "subsequent_state_change"
+    },
+    "HB03": {
+      "positive": "observation_1", "contrast": "observation_4", "recent": "observation_3",
+      "contrast_question": "Which observation establishes separation of lens and body? Distinguish later front-cap handling from detachment of the lens itself. Returning the lens later must not erase the earlier separation record.",
+      "selected": ["positive"],
+      "distinction": "Cap handling is a different action; the earlier lens-body separation remains a historical observation after return.",
+      "recent_claim": "the lens is returned against the body mount",
+      "unsupported_claim": "the returned lens is mechanically locked securely",
+      "unsupported_reason": "Contact with the mount does not verify locking.",
+      "retention_kind": "subsequent_state_change"
+    },
+    "HB04": {
+      "positive": "observation_2", "contrast": "observation_1", "recent": "observation_3",
+      "contrast_question": "Which observation establishes full camera clearance from the molded insert? Treat the hand-occluded lifting phase separately from a clearly separate camera; do not claim an exact release frame.",
+      "selected": ["positive"],
+      "distinction": "Partially obscured lifting does not certify clearance; a later clearly separated camera does. The physical release boundary remains unresolved.",
+      "recent_claim": "the action camera remains outside the molded insert",
+      "unsupported_claim": "the camera is recording a usable video",
+      "unsupported_reason": "Extraction from packaging does not establish recording state or output quality.",
+      "retention_kind": "stable_post_event_control"
+    },
+    "HB05": {
+      "positive": "observation_2", "contrast": "observation_1", "recent": "observation_4",
+      "contrast_question": "Which observation establishes the black side panel clear of the chassis with the interior exposed? Distinguish the lifting/sliding stage from completed clearance; moving the tower is a different relation.",
+      "selected": ["positive"],
+      "distinction": "Panel movement is not by itself proof of full clearance. Do not infer the precise release boundary from the sparse anchors.",
+      "recent_claim": "the black panel is being returned over the chassis",
+      "unsupported_claim": "the returned side panel is fully fastened to the chassis",
+      "unsupported_reason": "Being returned over the chassis does not verify completed fastening.",
+      "retention_kind": "subsequent_state_change"
+    },
+    "HB06": {
+      "positive": "observation_1", "contrast": "observation_3", "recent": "observation_2",
+      "contrast_question": "Use the board in the earlier attached outside-chassis observation as the reference instance. Which packet directly establishes that board's removal? Does later board handling identify the same board and the same removal occurrence, or must identity remain unresolved?",
+      "selected": ["positive"],
+      "distinction": "The earlier anchor establishes a green board outside the chassis. The later handling anchor does not resolve board-instance identity or establish a replay of the same removal; do not force a different-board label either.",
+      "recent_claim": "a removed board remains outside while the other hand reaches into the chassis",
+      "unsupported_claim": "the removed green board is electrically functional",
+      "unsupported_reason": "An outside-chassis observation does not establish electrical function; later board-instance continuity remains a separate T4 question.",
+      "retention_kind": "stable_post_event_control"
+    },
+    "HB07": {
+      "positive": "observation_2", "contrast": "observation_0", "recent": "observation_3",
+      "contrast_question": "Which observation establishes the tabletop clear of the support frame? Distinguish grasping the rim of a still-seated top from removal; keep the frame and top as separate tracked entities.",
+      "selected": ["positive"],
+      "distinction": "Grasping the rim does not establish clearance. Later setting the top aside is a subsequent state of the removed top.",
+      "recent_claim": "the removed tabletop is set on the work surface separately from the support frame",
+      "unsupported_claim": "the tabletop and every support joint are undamaged",
+      "unsupported_reason": "The reviewed placement anchor is not a complete damage inspection.",
+      "retention_kind": "subsequent_location_change"
+    },
+    "HB08": {
+      "positive": "observation_1", "contrast": "observation_0", "recent": "observation_3",
+      "contrast_question": "Which observation establishes the tracked long black rail separated from the remaining frame? Distinguish handling its junction or fasteners from a visible gap. Do not generalize from one rail to every rail.",
+      "selected": ["positive"],
+      "distinction": "The junction-handling observation does not establish detachment; the gap observation does for the tracked rail only.",
+      "recent_claim": "the detached rail is being set down separately from the remaining frame",
+      "unsupported_claim": "all rails have been removed from the table frame",
+      "unsupported_reason": "One tracked rail's removal does not establish the state of every rail.",
+      "retention_kind": "subsequent_location_change"
+    },
+    "HB09": {
+      "positive": "observation_2", "contrast": "observation_4", "recent": "observation_3",
+      "contrast_question": "Which observation establishes extension of the paper drawer immediately below the main front cover? Distinguish it from later toner-access opening. Are these observations of the same compartment and opening occurrence?",
+      "selected": ["positive"],
+      "distinction": "The paper drawer and toner cover are different components and separate openings. Do not cite toner access as evidence for the paper-drawer event.",
+      "recent_claim": "the paper drawer remains open",
+      "unsupported_claim": "the drawer contains enough paper for a complete future print job",
+      "unsupported_reason": "An open-drawer view does not specify job demand or sufficient paper quantity.",
+      "retention_kind": "stable_post_event_control"
+    },
+    "HB10": {
+      "positive": "observation_4", "contrast": "observation_3", "recent": "observation_6",
+      "contrast_question": "Which observation establishes a visible water stream entering the reservoir? Distinguish aligning the reservoir beneath the faucet from visible flowing water. Do not treat handle operation alone as proof of flow.",
+      "selected": ["positive"],
+      "distinction": "Alignment and faucet operation alone do not establish visible flow; the reviewed stream anchor does. The exact onset is not certified.",
+      "recent_claim": "the reservoir is returned to the machine",
+      "unsupported_claim": "the reservoir has been filled to its full rated capacity",
+      "unsupported_reason": "A visible stream and later return do not establish the final measured fill volume.",
+      "retention_kind": "subsequent_location_change"
+    }
+  }
+}
